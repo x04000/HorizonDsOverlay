@@ -1,0 +1,1128 @@
+ ms	 ms
+ y {} más	 e mais {}
+ · [Banner]({})	 · [Banner]({})
+ · bot	 · bot
+ · confirmado en pantalla	 · confirmado na tela
+(con la app cerrada)	(com o app fechado)
+**Recordatorio:** {}	**Lembrete:** {}
+/roll  /choose  /coin	/roll  /choose  /coin
+/userinfo  /avatar	/userinfo  /avatar
+00:12 transcurrido	00:12 decorrido
+1 año	1 ano
+1 día	1 dia
+1 hora	1 hora
+1 mes	1 mês
+1 minuto	1 minuto
+> Cita	> Citação
+Abajo a la izquierda y donde aparezcas	Embaixo à esquerda e onde você aparecer
+Abajo derecha	Embaixo à direita
+Abajo izquierda	Embaixo à esquerda
+Abre Discord para elegir el servidor; solo pide permiso para gestionar emojis y stickers	Abre o Discord para escolher o servidor; só pede permissão para gerenciar emojis e figurinhas
+Abre el Developer Portal e inicia sesión con tu cuenta de Discord.	Abra o Developer Portal e entre com sua conta do Discord.
+Abrir carpeta	Abrir pasta
+Abrir el Developer Portal	Abrir o Developer Portal
+Abrir el asistente	Abrir o assistente
+Abrir en Discord	Abrir no Discord
+Abrir este panel	Abrir este painel
+Abrir la carpeta	Abrir a pasta
+Abrir panel	Abrir painel
+Abrir su perfil en Discord	Abrir o perfil no Discord
+Acento	Destaque
+Acepta la ventana de autorización en Discord…	Aceite a janela de autorização no Discord…
+Activa «Quién está en los canales de voz ocultos» en Plugins para verlo aquí.	Ative «Quem está nos canais de voz ocultos» em Plugins para ver aqui.
+Activados	Ativados
+Activo	Ativo
+Actualizar lista	Atualizar lista
+Adjunto: {}	Anexo: {}
+Ahora	Agora
+Ahora eres amigo de {}	Agora você é amigo de {}
+Ahorro	Economia
+Ajustes	Configurações
+Ajustes de Discord → Avanzado → Modo desarrollador; luego clic derecho en tu perfil → Copiar ID.	Configurações do Discord → Avançado → Modo desenvolvedor; depois clique com o botão direito no seu perfil → Copiar ID.
+Ajustes de detección	Configurações de detecção
+Ajustes de {}	Configurações de {}
+Al cambiar de canal o de servidor, una animación corta sobre la zona del chat y una etiqueta con el nombre del canal.	Ao trocar de canal ou de servidor, uma animação curta sobre a área do chat e uma etiqueta com o nome do canal.
+Al copiar un enlace de X, Instagram, TikTok o Reddit lo cambia por uno que se ve bien en Discord y le quita los rastreadores.	Ao copiar um link do X, Instagram, TikTok ou Reddit, troca por um que aparece bem no Discord e tira os rastreadores.
+Al copiar un enlace suelto, se cambia por uno que Discord incrusta bien	Ao copiar um link sozinho, ele é trocado por um que o Discord incorpora bem
+Al entrar	Ao entrar
+Al entrar alguien	Quando alguém entra
+Al iniciar	Ao iniciar
+Al irse	Ao sair
+Al irse alguien	Quando alguém sai
+Al silenciarse o activar el micro	Ao silenciar ou ativar o microfone
+Alemán	Alemão
+Alt sobre un mensaje	Alt sobre uma mensagem
+Alt sobre un nombre	Alt sobre um nome
+Amigos	Amigos
+Amigos desde	Amigos desde
+Amistades	Amizades
+Animar siempre	Animar sempre
+Antes	Antes
+Antes: {}	Antes: {}
+Apagado	Desligado
+Apagados	Desligados
+Aparece arriba del chat durante un segundo	Aparece acima do chat por um segundo
+Apariencia	Aparência
+Aplicación de Discord	Aplicativo do Discord
+Aplicación «{}» encontrada.	Aplicativo «{}» encontrado.
+Application ID (solo cifras)	Application ID (só números)
+Archivos originales del CDN público de Discord: PNG, GIF los animados y JSON los stickers vectoriales.	Arquivos originais do CDN público do Discord: PNG, GIF os animados e JSON as figurinhas vetoriais.
+Arrancar en la bandeja	Iniciar na bandeja
+Arregla un enlace para que se incruste	Corrige um link para que seja incorporado
+Arregla un enlace para que se incruste bien y sin rastreadores	Corrige um link para que seja incorporado bem e sem rastreadores
+Arreglar enlaces	Corrigir links
+Arreglar enlaces al copiarlos	Corrigir links ao copiá-los
+Arreglo de enlaces	Correção de links
+Arriba derecha	Em cima à direita
+Arriba izquierda	Em cima à esquerda
+Así se ven los avisos de Horizon dsOverlay	Assim aparecem os avisos do Horizon dsOverlay
+Atajos de teclado	Atalhos de teclado
+Automático ({})	Automático ({})
+Autoriza la voz	Autorize a voz
+Autorización cancelada o rechazada: {}	Autorização cancelada ou recusada: {}
+Autorizado	Autorizado
+Autorizar en Discord	Autorizar no Discord
+Avatar y banner a máxima resolución	Avatar e banner em resolução máxima
+Avatares de los demás	Avatares dos outros
+Avatares, marcos de perfil e iconos de servidor animados todo el tiempo, no solo al pasar el ratón. Solo se animan los que ya son animados en Discord.	Avatares, molduras de perfil e ícones de servidor animados o tempo todo, não só ao passar o mouse. Só se animam os que já são animados no Discord.
+Avisar de borrados	Avisar exclusões
+Avisar de ediciones	Avisar edições
+Avisar en el overlay	Avisar no overlay
+Avisos	Avisos
+Avisos de cambios sociales	Avisos de mudanças sociais
+Añadir	Adicionar
+Añadir el bot a un servidor	Adicionar o bot a um servidor
+Añádelos en el panel	Adicione-os no painel
+Aún no hay nada registrado: se hace al leer la caché de Discord, unos segundos después de abrir Horizon.	Ainda não há nada registrado: isso acontece ao ler o cache do Discord, alguns segundos depois de abrir o Horizon.
+Barra de servidores de la izquierda	Barra de servidores à esquerda
+Blanco	Branco
+Bloque de código	Bloco de código
+Bloqueos	Bloqueios
+Borrado	Apagada
+Borrados	Apagadas
+Borrados registrados	Exclusões registradas
+Borrados, cambios de amistad, recordatorios y enlaces arreglados	Exclusões, mudanças de amizade, lembretes e links corrigidos
+Borrar token	Apagar token
+Bot «{}» de la aplicación «{}».	Bot «{}» do aplicativo «{}».
+Bot «{}» de «{}»	Bot «{}» de «{}»
+Botones (texto y URL)	Botões (texto e URL)
+Buscando…	Procurando…
+Buscar	Buscar
+Buscar autor, canal o texto	Buscar autor, canal ou texto
+Buscar plugin (nombre o el de Vencord)	Buscar plugin (nome ou o do Vencord)
+Buscar servidor	Buscar servidor
+Buscar servidor o DM	Buscar servidor ou DM
+CPU y RAM	CPU e RAM
+Caché local de Discord	Cache local do Discord
+Cada cuánto se relee la interfaz de Discord. Al cambiar de canal o hacer clic se lee al momento en cualquier modo.	De quanto em quanto tempo a interface do Discord é relida. Ao trocar de canal ou clicar, é lida na hora em qualquer modo.
+Cada lectura tarda {} ms; más despacio con Discord en segundo plano.	Cada leitura leva {} ms; mais devagar com o Discord em segundo plano.
+Calculadora	Calculadora
+Calculadora (+ - * / ^ %, sqrt, sin, log, pi…)	Calculadora (+ - * / ^ %, sqrt, sin, log, pi…)
+Calculando permisos de cada canal	Calculando as permissões de cada canal
+Cambia el logo de Discord de arriba a la izquierda (el botón de mensajes directos). El botón sigue funcionando igual.	Muda o logo do Discord no canto superior esquerdo (o botão de mensagens diretas). O botão continua funcionando igual.
+Cambiar	Mudar
+Cambiar el icono	Mudar o ícone
+Cambios de nombre	Mudanças de nome
+Cambios sociales	Mudanças sociais
+Canal de anuncios oculto	Canal de anúncios oculto
+Canal de texto oculto	Canal de texto oculto
+Canal de voz oculto	Canal de voz oculto
+Canal multimedia oculto	Canal de mídia oculto
+Canales cuyos datos recibe tu cliente pero que tus roles no te dejan ver. También aparecen junto al nombre del servidor en Discord.	Canais cujos dados seu cliente recebe, mas que seus cargos não deixam ver. Também aparecem ao lado do nome do servidor no Discord.
+Canales ocultos	Canais ocultos
+Cantidad	Quantidade
+Caracteres (por defecto 20)	Caracteres (padrão 20)
+Carpeta sin nombre	Pasta sem nome
+Carpeta: {}	Pasta: {}
+Catalán	Catalão
+Categoría oculta	Categoria oculta
+Cerrar	Fechar
+Cerrar (Esc)	Fechar (Esc)
+Cerrar el panel (sigue en la bandeja)	Fechar o painel (continua na bandeja)
+Cerrar un popup del overlay	Fechar um popup do overlay
+Chino	Chinês
+Clave de Art Asset o URL https://	Chave de Art Asset ou URL https://
+Clave o URL	Chave ou URL
+Clic derecho en un mensaje → Apps	Botão direito numa mensagem → Apps
+Clic derecho en un usuario → Apps	Botão direito num usuário → Apps
+Client Secret	Client Secret
+Client Secret guardado (cifrado) y redirect añadido	Client Secret salvo (criptografado) e redirect adicionado
+Client Secret guardado y comprobado, cifrado con tu usuario de Windows.	Client Secret salvo e verificado, criptografado com seu usuário do Windows.
+Client Secret y redirect	Client Secret e redirect
+Colocar widgets	Posicionar widgets
+Colocar widgets del overlay (y salir)	Posicionar widgets do overlay (e sair)
+Color	Cor
+Color liso	Cor sólida
+Colores de rol en voz	Cores de cargo na voz
+Colores del panel y de todo lo que Horizon pinta sobre Discord: marcas, transiciones, listas y marco.	Cores do painel e de tudo o que o Horizon desenha sobre o Discord: marcas, transições, listas e moldura.
+Comando desconocido (¿versión antigua?).	Comando desconhecido (versão antiga?).
+Comandos	Comandos
+Comandos en cualquier DM	Comandos em qualquer DM
+Comandos en cualquier DM (opcional)	Comandos em qualquer DM (opcional)
+Comandos propios que puedes usar en cualquier DM, grupo o servidor.	Comandos próprios que você pode usar em qualquer DM, grupo ou servidor.
+Completo	Completo
+Comprobando con Discord	Verificando com o Discord
+Comprobar	Verificar
+Comprobar y guardar	Verificar e salvar
+Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.	Com um único aplicativo do Developer Portal você ativa a voz com cores de cargo, o Rich Presence e os comandos em qualquer DM. O assistente guia você e verifica cada dado.
+Con «Colores de rol en voz»: el nombre pasa del color del rol a uno más claro	Com «Cores de cargo na voz»: o nome passa da cor do cargo para uma mais clara
+Conecta los comandos al abrir Horizon dsOverlay	Conecta os comandos ao abrir o Horizon dsOverlay
+Conectando	Conectando
+Configura tu aplicación en «Aplicación de Discord»	Configure seu aplicativo em «Aplicativo do Discord»
+Configuración, registro e historial en {}	Configuração, registro e histórico em {}
+Confirmado en pantalla	Confirmado na tela
+Confirmar con la pantalla	Confirmar com a tela
+Contenido	Conteúdo
+Contraseña segura que solo ves tú	Senha segura que só você vê
+Convierte unidades (km, mi, kg, lb, °C, °F, GB, h…)	Converte unidades (km, mi, kg, lb, °C, °F, GB, h…)
+Copia terminada	Cópia concluída
+Copiado	Copiado
+Copiando	Copiando
+Copiar	Copiar
+Copiar JSON	Copiar JSON
+Copiar a otro servidor	Copiar para outro servidor
+Copiar texto	Copiar texto
+Copiar {} emojis	Copiar {} emojis
+Coreano	Coreano
+Correcto.	Correto.
+Crea la aplicación	Crie o aplicativo
+Crea una marca de tiempo que cada uno ve en su zona horaria	Cria uma marca de tempo que cada um vê no seu fuso horário
+Ctrl+Shift+O para escribir	Ctrl+Shift+O para escrever
+Ctrl+Shift+O para interactuar	Ctrl+Shift+O para interagir
+Cuenta creada	Conta criada
+Cuenta {}	Conta {}
+Cuentas: {}	Contas: {}
+Cuándo se creó una cuenta, su ID y su perfil	Quando uma conta foi criada, seu ID e seu perfil
+Cuánto dura (por defecto 24 h)	Quanto dura (padrão 24 h)
+Cómo transformarlo	Como transformar
+DM con {}	DM com {}
+DMs y grupos; ignora los servidores	DMs e grupos; ignora os servidores
+Dados, elección y moneda al azar	Dados, escolha e moeda ao acaso
+Dame al menos dos opciones separadas por comas.	Me dê pelo menos duas opções separadas por vírgulas.
+Datos	Dados
+Datos del mensaje	Dados da mensagem
+De	De
+De 2 a 10, separadas por comas o |	De 2 a 10, separadas por vírgulas ou |
+De dónde salen los datos y qué quieres que se avise.	De onde vêm os dados e do que você quer ser avisado.
+De tus amigos	Dos seus amigos
+Degradado del tema	Degradê do tema
+Degradado en movimiento	Degradê em movimento
+Degradado propio	Degradê próprio
+Desactívala si no la usas; la autorización se conserva	Desative se não usar; a autorização é mantida
+Descarga los emojis y stickers de un servidor, o copia sus emojis a otro servidor con tu bot.	Baixa os emojis e figurinhas de um servidor, ou copia os emojis para outro servidor com o seu bot.
+Descarga terminada	Download concluído
+Descargando	Baixando
+Descargar	Baixar
+Descargar todos	Baixar todos
+Descargar {} marcados	Baixar {} marcados
+Desmarcar todos	Desmarcar todos
+Destello	Lampejo
+Detalles	Detalhes
+Detección	Detecção
+Detener	Parar
+Detener comandos	Parar comandos
+Dice en voz alta quién entra y sale de tu canal de voz, con la voz de Windows.	Diz em voz alta quem entra e sai do seu canal de voz, com a voz do Windows.
+Discord a la vista	Discord à vista
+Discord cerró la conexión	O Discord fechou a conexão
+Discord detectado	Discord detectado
+Discord minimizado	Discord minimizado
+Discord muestra estas fechas en la zona horaria de cada persona.	O Discord mostra essas datas no fuso horário de cada pessoa.
+Discord no deja comprobarlo desde fuera; si falta, el paso 4 lo dirá	O Discord não deixa verificar isso de fora; se faltar, o passo 4 vai avisar
+Discord no devolvió código	O Discord não devolveu código
+Discord no dio datos de algún canal: {}	O Discord não deu dados de algum canal: {}
+Discord no dio la lista de servidores del bot: {}	O Discord não deu a lista de servidores do bot: {}
+Discord no está abierto	O Discord não está aberto
+Discord no está abierto (no hay conexión RPC local)	O Discord não está aberto (sem conexão RPC local)
+Discord no respondió al RPC	O Discord não respondeu ao RPC
+Discord no tiene guardada la lista de emojis de este servidor (solo la guarda de algunos). Si tiene emojis, abre el servidor en Discord y vuelve a elegirlo.	O Discord não guardou a lista de emojis deste servidor (só guarda a de alguns). Se ele tiver emojis, abra o servidor no Discord e escolha-o de novo.
+Discord no tiene guardado ningún emoji ni sticker de este servidor. Si los tiene, abre el servidor en Discord una vez y vuelve a elegirlo.	O Discord não guardou nenhum emoji nem figurinha deste servidor. Se ele tiver, abra o servidor no Discord uma vez e escolha-o de novo.
+Discord respondió {}: {}	O Discord respondeu {}: {}
+Discord sin marco.	Discord sem moldura.
+Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.	O Discord vai mostrar uma janela pedindo permissão para o seu aplicativo ler o estado de voz. Aceite. Como o aplicativo é seu, o Discord não precisa aprová-lo.
+Discord ya no manda su nombre: es el que tenía la última vez que llegó a tu cliente.	O Discord não manda mais o nome dele: é o que tinha da última vez que chegou ao seu cliente.
+Duración	Duração
+Dónde está cada cosa para pintar encima, y confirma borrados que la caché sola no distingue de una limpieza.	Onde está cada coisa para desenhar por cima, e confirma exclusões que só o cache não distingue de uma limpeza.
+Dónde se registran	Onde registrar
+Editado	Editada
+Editados	Editadas
+Editar overlay	Editar overlay
+Efectos que se pintan encima de la ventana de Discord.	Efeitos desenhados sobre a janela do Discord.
+El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	O destaque é escuro: o texto dos botões (escuro) mal vai ser lido. Escolha uma cor mais clara.
+El bot no está conectado.	O bot não está conectado.
+El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	O chat se abre por um losango que cresce a partir do centro, com a borda e um rastro na cor escolhida.
+El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	O nome que aparece depois de «Jogando» é o do seu aplicativo. As imagens são enviadas em «Rich Presence → Art Assets» do Developer Portal; aqui se usa a chave delas.
+El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets».	O overlay está desativado: os plugins não vão aparecer até você ativá-lo em «Overlay e widgets».
+El panel, lo que se pinta sobre Discord, los avisos y las respuestas del bot. Los comandos del bot salen en el idioma del Discord de cada persona.	O painel, o que é desenhado sobre o Discord, os avisos e as respostas do bot. Os comandos do bot aparecem no idioma do Discord de cada pessoa.
+El servidor de destino no tiene más huecos para emojis de este tipo: se ha parado la copia.	O servidor de destino não tem mais espaços para emojis deste tipo: a cópia parou.
+El texto	O texto
+Elegir imagen	Escolher imagem
+Elegir qué sitios en Utilidades	Escolher os sites em Utilidades
+Elige al azar entre varias opciones	Escolhe ao acaso entre várias opções
+Elige arriba el servidor de destino.	Escolha acima o servidor de destino.
+Eliminar recordatorio	Apagar lembrete
+Eliminar snippet	Apagar snippet
+Emojis y stickers	Emojis e figurinhas
+En el orden de tu barra de servidores de Discord, con sus carpetas; los DMs, del más reciente al más antiguo.	Na ordem da sua barra de servidores do Discord, com as pastas; as DMs, da mais recente à mais antiga.
+En el servidor desde	No servidor desde
+En la barra de título de Discord, junto a las flechas: así siempre ves que Horizon está activo. Un clic en ella abre este panel.	Na barra de título do Discord, ao lado das setas: assim você sempre vê que o Horizon está ativo. Um clique nela abre este painel.
+En modo edición (Ctrl+Shift+O) arrastra cada widget; se ancla a la esquina más cercana de Discord.	No modo de edição (Ctrl+Shift+O) arraste cada widget; ele se prende ao canto mais próximo do Discord.
+En movimiento	Em movimento
+En todas partes	Em todo lugar
+En todos menos estos	Em todos menos estes
+En tu aplicación, «General Information» → «Application ID» → «Copy».	No seu aplicativo, «General Information» → «Application ID» → «Copy».
+En {}	Em {}
+En «Client Secret» pulsa «Reset Secret», confirma y copia el valor.	Em «Client Secret» clique em «Reset Secret», confirme e copie o valor.
+En «OAuth2»:	Em «OAuth2»:
+Encima de Discord	Sobre o Discord
+Encuesta nativa de Discord	Enquete nativa do Discord
+Encuesta nativa de Discord (2 a 10 opciones)	Enquete nativa do Discord (2 a 10 opções)
+Enlace arreglado: {}	Link corrigido: {}
+Enlace de X, Instagram, TikTok, Reddit…	Link do X, Instagram, TikTok, Reddit…
+Enlaces	Links
+Ensordecido	Ensurdecido
+Entre {} opciones elijo **{}**	Entre {} opções eu escolho **{}**
+Envía un snippet (con autocompletado)	Envia um snippet (com preenchimento automático)
+Envía uno de tus snippets del panel	Envia um dos seus snippets do painel
+Equilibrado	Equilibrado
+Error	Erro
+Error de registro {}	Erro de registro {}
+Error: {}	Erro: {}
+Escenario oculto	Palco oculto
+Escribe algo	Escreva algo
+Ese Client Secret no es de esta aplicación (o lo has regenerado después de copiarlo).	Esse Client Secret não é deste aplicativo (ou você o gerou de novo depois de copiá-lo).
+Ese enlace ya está bien (o no lo reconozco).	Esse link já está bom (ou não o reconheço).
+Ese mensaje no tiene enlaces que arreglar.	Essa mensagem não tem links para corrigir.
+Ese mensaje no tiene texto (solo adjuntos o embeds).	Essa mensagem não tem texto (só anexos ou embeds).
+Ese mensaje no tiene texto.	Essa mensagem não tem texto.
+Eso no es un emoji de servidor. Escríbelo con `:` y elígelo de la lista, o pega uno de un mensaje.	Isso não é um emoji de servidor. Escreva com `:` e escolha na lista, ou cole um de uma mensagem.
+Español	Espanhol
+Esperando a Discord	Esperando o Discord
+Esquinas redondeadas	Cantos arredondados
+Esta app es privada.	Este app é privado.
+Estado	Estado
+Estado de servicios	Estado dos serviços
+Este enlace se queda igual.	Este link fica igual.
+Este mensaje no tiene texto que traducir.	Esta mensagem não tem texto para traduzir.
+Este mensaje ya no está en la caché local.	Esta mensagem não está mais no cache local.
+Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma.	Este token é de outro aplicativo, diferente do passo 2. Vai funcionar, mas o normal é usar o mesmo.
+Estilo	Estilo
+Estilo desconocido.	Estilo desconhecido.
+Etiqueta con el nombre del canal	Etiqueta com o nome do canal
+Falta el Client Secret	Falta o Client Secret
+Falta el token del bot (paso 5 del asistente).	Falta o token do bot (passo 5 do assistente).
+Fecha (24/12/2026)	Data (24/12/2026)
+Fecha corta	Data curta
+Fecha de creación de la cuenta, ID, avatar y banner	Data de criação da conta, ID, avatar e banner
+Fecha larga	Data longa
+Fecha que cada uno ve en su zona horaria	Data que cada um vê no seu fuso horário
+Fecha y hora	Data e hora
+Fila «Canales ocultos» encima de la lista de canales del servidor abierto. Un clic despliega los canales que tus roles no te dejan ver, con su tema y quién está en los de voz.	Linha «Canais ocultos» acima da lista de canais do servidor aberto. Um clique mostra os canais que seus cargos não deixam ver, com o tema e quem está nos de voz.
+Filtrar por nombre	Filtrar por nome
+Filtrar servidor o canal	Filtrar servidor ou canal
+Formato de texto	Formato de texto
+Formato: `#RRGGBB` o `#RGB`	Formato: `#RRGGBB` ou `#RGB`
+Foro oculto	Fórum oculto
+Francés	Francês
+Fuentes	Fontes
+Funcionando: Discord responde por {} canales de voz ocultos.	Funcionando: o Discord responde por {} canais de voz ocultos.
+Funciones al estilo Vencord que se dibujan encima de Discord. Ninguna modifica el cliente ni su tráfico de red.	Funções no estilo Vencord desenhadas sobre o Discord. Nenhuma modifica o cliente nem o tráfego de rede.
+Fundido	Esmaecer
+Genera una contraseña segura (solo la ves tú)	Gera uma senha segura (só você vê)
+Grupo con {}	Grupo com {}
+Grupo {}	Grupo {}
+Grupos	Grupos
+Guardado en Horizon dsOverlay (Utilidades → Guardados).	Salvo no Horizon dsOverlay (Utilidades → Salvos).
+Guardados	Salvos
+Guardar mensaje	Salvar mensagem
+HTTP {}	HTTP {}
+Hasta 24 caracteres. Vacío: «Horizon».	Até 24 caracteres. Vazio: «Horizon».
+Herramientas	Ferramentas
+Herramientas de mensaje con Alt	Ferramentas de mensagem com Alt
+Herramientas para escribir en Discord.	Ferramentas para escrever no Discord.
+Historial de cambios	Histórico de mudanças
+Hora (18:30)	Hora (18:30)
+Hora corta	Hora curta
+Hora larga	Hora longa
+Horizon dsOverlay sigue en la bandeja. Ctrl+Shift+P para abrir el panel.	O Horizon dsOverlay continua na bandeja. Ctrl+Shift+P para abrir o painel.
+Horizon guarda el nombre, la categoría y el tema de cada canal que llega a tu cliente, también de los ocultos, por si Discord deja de mandarlos. Llevas {} canales registrados; aquí salen los que ya no están y los renombrados.	O Horizon guarda o nome, a categoria e o tema de cada canal que chega ao seu cliente, também dos ocultos, caso o Discord deixe de mandá-los. Você tem {} canais registrados; aqui aparecem os que não existem mais e os renomeados.
+Horizon no intercepta el tráfico de red de Discord ni usa tu token: lee la caché que Discord guarda en tu disco y lo que se ve en pantalla. Por eso no puede bloquear ni alterar nada.	O Horizon não intercepta o tráfego de rede do Discord nem usa seu token: lê o cache que o Discord guarda no seu disco e o que aparece na tela. Por isso não pode bloquear nem alterar nada.
+Icono del botón de inicio	Ícone do botão de início
+Iconos de servidores	Ícones de servidores
+Idioma	Idioma
+Idioma (por defecto el de Ajustes)	Idioma (padrão: o das Configurações)
+Idioma del programa	Idioma do programa
+Idioma original: {}	Idioma original: {}
+Ignora a cualquiera que no seas tú	Ignora qualquer um que não seja você
+Ignorar bots	Ignorar bots
+Ignorar mis mensajes	Ignorar minhas mensagens
+Igual que el MessageLogger de Vencord, solo ve los canales que tu cliente tiene cargados: los que abres y tus DMs.	Como o MessageLogger do Vencord, só vê os canais que seu cliente tem carregados: os que você abre e suas DMs.
+Imagen de un emoji de servidor a tamaño completo	Imagem de um emoji de servidor em tamanho completo
+Imagen grande	Imagem grande
+Imagen pequeña	Imagem pequena
+Imagen: logo de Horizon	Imagem: logo do Horizon
+Imagen: {}	Imagem: {}
+Incluir símbolos (por defecto sí)	Incluir símbolos (padrão sim)
+Info de usuario	Info do usuário
+Inglés	Inglês
+Iniciar	Iniciar
+Iniciar comandos	Iniciar comandos
+Iniciar con Windows	Iniciar com o Windows
+Iniciar con la app	Iniciar com o app
+Inicio	Início
+Instalar en mi cuenta	Instalar na minha conta
+Intensidad	Intensidade
+Invertir	Inverter
+Ir a Aplicación de Discord	Ir para Aplicativo do Discord
+Ir a {}	Ir para {}
+Ir al canal	Ir para o canal
+Italiano	Italiano
+Japonés	Japonês
+Jugando a	Jogando
+La actividad que se ve en tu perfil, con el nombre de tu aplicación.	A atividade que aparece no seu perfil, com o nome do seu aplicativo.
+La autorización ya no es válida ({}). Pulsa «Conectar» otra vez.	A autorização não é mais válida ({}). Clique em «Conectar» de novo.
+La capa transparente encima de Discord. No modifica el cliente y deja pasar tus clics.	A camada transparente sobre o Discord. Não modifica o cliente e deixa seus cliques passarem.
+La línea con un resplandor suave hacia dentro.	A linha com um brilho suave para dentro.
+La moneda cae en **{}**	A moeda cai em **{}**
+La solicitud de amistad con {} ya no existe	O pedido de amizade com {} não existe mais
+Lamas horizontales que se abren en cascada de arriba abajo.	Lâminas horizontais que se abrem em cascata de cima para baixo.
+Lanza una moneda	Joga uma moeda
+Las animaciones de Windows están desactivadas: el marco se queda quieto.	As animações do Windows estão desativadas: a moldura fica parada.
+Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.	As animações do Windows estão desativadas: só a etiqueta vai aparecer, sem movimento.
+Las traducciones se piden a Google Translate solo cuando tú las usas.	As traduções são pedidas ao Google Tradutor só quando você as usa.
+Lecturas espaciadas: el mínimo de CPU, con las marcas algo más lentas en seguir al chat.	Leituras espaçadas: o mínimo de CPU, com as marcas um pouco mais lentas para seguir o chat.
+Leyendo el mensaje	Lendo a mensagem
+Leyendo la caché	Lendo o cache
+Leyendo la interfaz en {} ms	Lendo a interface em {} ms
+Leyendo sus emojis de la caché…	Lendo os emojis do cache…
+Leyendo tus servidores de la caché de Discord…	Lendo seus servidores do cache do Discord…
+Leyendo tus servidores y DMs de la caché de Discord…	Lendo seus servidores e DMs do cache do Discord…
+Lista de amigos	Lista de amigos
+Lista de miembros, canales de voz y llamadas	Lista de membros, canais de voz e chamadas
+Listo	Pronto
+Llamada	Chamada
+Lo detectado	O detectado
+Lo guarda en Utilidades → Guardados	Guarda em Utilidades → Salvos
+Lo que incluye	O que inclui
+Lo que pase con la app cerrada se detecta al volver a abrirla.	O que acontecer com o app fechado é detectado ao abri-lo de novo.
+Lo que quieres traducir	O que você quer traduzir
+Lo que se pinta pegado a Discord está en	O que é desenhado junto ao Discord está em
+Lo último que ha pasado	O que aconteceu por último
+Logo delante del texto	Logo antes do texto
+Los GIF se descargan una vez del CDN público de Discord y se guardan en memoria.	Os GIFs são baixados uma vez do CDN público do Discord e guardados na memória.
+Los colores de Horizon y los efectos que se pintan encima de Discord. Discord no se toca: todo va en el overlay.	As cores do Horizon e os efeitos desenhados sobre o Discord. O Discord não é alterado: tudo fica no overlay.
+Los colores recorren el borde despacio (una vuelta cada 8 s).	As cores percorrem a borda devagar (uma volta a cada 8 s).
+Los colores van y vuelven por el texto despacio (6 s); se queda quieto con las animaciones de Windows desactivadas	As cores vão e voltam pelo texto devagar (6 s); fica parado com as animações do Windows desativadas
+Los que tu Discord tiene guardados. Se leen de la caché: no hace falta entrar en el servidor.	Os que o seu Discord tem guardados. São lidos do cache: não é preciso entrar no servidor.
+Los sube tu bot (tu aplicación), nunca tu cuenta: el bot tiene que estar en ese servidor con permiso para crear emojis. Los stickers no se copian.	Quem os envia é o seu bot (o seu aplicativo), nunca a sua conta: o bot precisa estar nesse servidor com permissão para criar emojis. As figurinhas não são copiadas.
+Los usuarios de los canales de voz de la barra lateral con el color de su rol, aunque no estés en el canal ni hablen.	Os usuários dos canais de voz da barra lateral com a cor do cargo, mesmo que você não esteja no canal nem eles falem.
+Los últimos borrados y ediciones (30 min)	As últimas exclusões e edições (30 min)
+Línea	Linha
+Mantén Alt sobre un mensaje: Traducir, Copiar texto y Datos (el JSON del mensaje).	Segure Alt sobre uma mensagem: Traduzir, Copiar texto e Dados (o JSON da mensagem).
+Mantén Alt sobre un nombre: @usuario, cuenta creada, en el servidor desde, amigos desde, roles y servidores en común.	Segure Alt sobre um nome: @usuário, conta criada, no servidor desde, amigos desde, cargos e servidores em comum.
+Marca de Horizon	Marca do Horizon
+Marcar todos	Marcar todos
+Marcas de borrados	Marcas de exclusões
+Marcas de ediciones	Marcas de edições
+Marcas de tiempo	Marcas de tempo
+Marco de la ventana	Moldura da janela
+Maximizar	Maximizar
+Mensaje borrado	Mensagem apagada
+Mensaje de {} guardado	Mensagem de {} salva
+Mensaje de {}: {}\n{}	Mensagem de {}: {}\n{}
+Mensaje editado	Mensagem editada
+Mensajes	Mensagens
+Mensajes borrados y editados en el chat	Mensagens apagadas e editadas no chat
+Mensajes borrados y editados en los canales que tu cliente tiene cargados.	Mensagens apagadas e editadas nos canais que seu cliente tem carregados.
+Mensajes borrados y editados, amistades, servidores, grupos, cambios de nombre y canales ocultos.	Mensagens apagadas e editadas, amizades, servidores, grupos, mudanças de nome e canais ocultos.
+Mensajes directos	Mensagens diretas
+Mi avatar	Meu avatar
+Mientras usas Discord las marcas siguen al chat casi sin retraso. Usa algo más de CPU solo mientras interactúas.	Enquanto você usa o Discord as marcas seguem o chat quase sem atraso. Usa um pouco mais de CPU só enquanto você interage.
+Minimizar	Minimizar
+Mira la imagen de Discord fotograma a fotograma (~1 ms cada uno) y mueve marcas y avatares exactamente lo que se desplaza cada lista, a la vez que Discord. Si Windows no deja capturar su ventana, comprueba la posición por accesibilidad cada 2 ms (solo con Discord delante).	Olha a imagem do Discord quadro a quadro (~1 ms cada) e move marcas e avatares exatamente o quanto cada lista rola, junto com o Discord. Se o Windows não deixar capturar a janela, verifica a posição pela acessibilidade a cada 2 ms (só com o Discord na frente).
+Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar.	Modo de edição: arraste os widgets. Ctrl+Shift+O para terminar.
+Mostrar el tiempo transcurrido	Mostrar o tempo decorrido
+Mostrar en mi perfil	Mostrar no meu perfil
+Mostrar la marca	Mostrar a marca
+Mostrar overlay	Mostrar overlay
+Muestra un color	Mostra uma cor
+Muestra un color y sus valores	Mostra uma cor e seus valores
+Más abajo, en «Redirects», pulsa «Add Redirect», pega http://localhost y guarda los cambios.	Mais abaixo, em «Redirects», clique em «Add Redirect», cole http://localhost e salve as mudanças.
+Más antiguos	Mais antigos
+Más recientes	Mais recentes
+Nada coincide con el filtro.	Nada corresponde ao filtro.
+Nada coincide con la búsqueda.	Nada corresponde à busca.
+Nada del registro coincide con el filtro.	Nada do registro corresponde ao filtro.
+Nadie coincide con la búsqueda.	Ninguém corresponde à busca.
+Narrador de voz	Narrador de voz
+Necesita el token del bot	Precisa do token do bot
+Necesita la voz conectada (Aplicación de Discord, paso 4)	Precisa da voz conectada (Aplicativo do Discord, passo 4)
+Necesita la voz conectada en «Aplicación de Discord» (paso 4).	Precisa da voz conectada em «Aplicativo do Discord» (passo 4).
+Necesita tu aplicación	Precisa do seu aplicativo
+Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente).	Você precisa do seu aplicativo do Discord (passos 1 e 2 do assistente).
+Negrita	Negrito
+Ninguno	Nenhum
+Ningún canal ha desaparecido ni cambiado de nombre desde que se registran.	Nenhum canal sumiu nem mudou de nome desde que começaram a ser registrados.
+No encuentro la caché de Discord. ¿Está instalado el cliente nativo (Discord 2.0)?	Não encontro o cache do Discord. O cliente de desktop (Discord 2.0) está instalado?
+No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».	Não entendo essa data. Tente «em 2h», «18:30» ou «24/12 21:00».
+No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».	Não entendo esse momento. Tente «20m», «1h30m» ou «18:00».
+No entiendo «{}» (o ya ha pasado).	Não entendo «{}» (ou já passou).
+No entiendo «{}». Prueba con `en 2h`, `18:30` o `24/12 21:00`.	Não entendo «{}». Tente `em 2h`, `18:30` ou `24/12 21:00`.
+No existe ninguna aplicación con ese ID. Cópialo de «General Information → Application ID».	Não existe nenhum aplicativo com esse ID. Copie de «General Information → Application ID».
+No hay amigos en la caché todavía.	Ainda não há amigos no cache.
+No hay ningún snippet llamado «{}».	Não há nenhum snippet chamado «{}».
+No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Não há servidores no cache do Discord: abra o Discord com sua conta e volte a esta aba.
+No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Não há servidores nem DMs no cache do Discord: abra o Discord com sua conta e volte a esta aba.
+No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección.	O cache do Discord não foi encontrado, então nada pode ser registrado. Veja a aba Detecção.
+No se encuentra la caché de Discord. Mira la pestaña Detección.	O cache do Discord não foi encontrado. Veja a aba Detecção.
+No se encuentra «{}»: se usa el logo de Horizon.	«{}» não foi encontrado: usa-se o logo do Horizon.
+No se pudo activar «User Install» ({}): {}	Não foi possível ativar «User Install» ({}): {}
+No se pudo contactar con Discord ({})	Não foi possível contatar o Discord ({})
+No se pudo crear la carpeta: {}	Não foi possível criar a pasta: {}
+No se pudo traducir: {}	Não foi possível traduzir: {}
+No se puede: {}.	Não é possível: {}.
+No se registra en 1 sitio	Não é registrado em 1 lugar
+No se registra en {} sitios	Não é registrado em {} lugares
+No se registra en: ninguno marcado	Não é registrado em: nenhum marcado
+No tienes recordatorios pendientes.	Você não tem lembretes pendentes.
+Nombre	Nome
+Nombre del snippet	Nome do snippet
+Nombres de voz en degradado	Nomes de voz em degradê
+Notas	Notas
+Nuevo recordatorio	Novo lembrete
+Nuevo snippet	Novo snippet
+Ocultar / mostrar overlay	Ocultar / mostrar overlay
+Ocultar o mostrar el overlay	Ocultar ou mostrar o overlay
+Ocultar overlay	Ocultar overlay
+Ocultos ahora	Ocultos agora
+Olvidar la autorización	Esquecer a autorização
+Onda al hacer clic	Onda ao clicar
+Opacidad de los widgets	Opacidade dos widgets
+Original	Original
+Overlay activado	Overlay ativado
+Overlay y widgets	Overlay e widgets
+PNG, GIF o APNG; los animados se mueven. Se recorta con la misma forma que el botón de Discord.	PNG, GIF ou APNG; os animados se movem. É recortado com a mesma forma do botão do Discord.
+Paneles pequeños que puedes colocar donde quieras sobre Discord.	Painéis pequenos que você pode colocar onde quiser sobre o Discord.
+Pantalla (accesibilidad de Windows)	Tela (acessibilidade do Windows)
+Para que encaje con la ventana de Windows o con una pantalla de esquinas redondeadas.	Para combinar com a janela do Windows ou com uma tela de cantos arredondados.
+Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.	Para usar /timestamp, /calc, Traduzir com o botão direito… em qualquer DM. No seu aplicativo, «Bot» → «Reset Token» → copie o token.
+Para ver quién está en los canales de voz ocultos, conecta la voz en «Aplicación de Discord».	Para ver quem está nos canais de voz ocultos, conecte a voz em «Aplicativo do Discord».
+Parar	Parar
+Paso 5	Passo 5
+Pasos 1 a 4	Passos 1 a 4
+Pasos 1 y 2	Passos 1 e 2
+Pausar	Pausar
+Pega aquí un enlace	Cole um link aqui
+Pega el Application ID	Cole o Application ID
+Pega o escribe el emoji	Cole ou escreva o emoji
+Perfil	Perfil
+Persianas	Persianas
+Plugins	Plugins
+Ponle de nombre lo que quieras que salga en tu perfil tras «Jugando a» (por ejemplo, Horizon) y pulsa «Create».	Dê o nome que quiser que apareça no seu perfil depois de «Jogando» (por exemplo, Horizon) e clique em «Create».
+Por defecto, tú	Por padrão, você
+Portugués	Português
+Preguntando a Discord en qué servidores está tu bot…	Perguntando ao Discord em quais servidores está o seu bot…
+Primera línea	Primeira linha
+Prisma	Prisma
+Probar	Testar
+Probar la voz	Testar a voz
+Probar un aviso	Testar um aviso
+Propio	Próprio
+Puedes ver todos los canales de tus servidores.	Você pode ver todos os canais dos seus servidores.
+Pulsa «Conectar» para autorizar el acceso a la voz	Clique em «Conectar» para autorizar o acesso à voz
+Pulsa «New Application».	Clique em «New Application».
+Que lo vean todos (por defecto solo tú)	Que todos vejam (padrão só você)
+Queda demasiado largo para un mensaje (más de 2000 caracteres).	Fica longo demais para uma mensagem (mais de 2000 caracteres).
+Quitar de guardados	Tirar dos salvos
+Quitar rastreadores	Tirar rastreadores
+Quién está en los canales de voz ocultos	Quem está nos canais de voz ocultos
+Quién está en tu canal, quién habla y cuánto tiempo llevas, con el color de su rol (necesita tu aplicación)	Quem está no seu canal, quem fala e há quanto tempo você está, com a cor do cargo (precisa do seu aplicativo)
+Quién habla en tu canal de voz. Es la conexión oficial que usan StreamKit y OBS; requiere tu aplicación.	Quem fala no seu canal de voz. É a conexão oficial que o StreamKit e o OBS usam; precisa do seu aplicativo.
+Quién te quita de amigos, cambia de nombre o te saca de un servidor, y desde cuándo sois amigos.	Quem tira você dos amigos, muda de nome ou tira você de um servidor, e desde quando vocês são amigos.
+Qué está funcionando ahora y qué te falta por activar.	O que está funcionando agora e o que falta ativar.
+Qué preguntas	O que você pergunta
+Qué recordarte	Do que lembrar
+Qué se avisa	O que é avisado
+Qué se registra y qué se avisa se elige en «Detección».	O que é registrado e o que é avisado se escolhe em «Detecção».
+RPC local de Discord	RPC local do Discord
+Rapidez	Rapidez
+Recalcular	Recalcular
+Recibidas o retiradas	Recebidos ou retirados
+Recordar en 1h	Lembrar em 1h
+Recordatorio en el overlay y por DM	Lembrete no overlay e por DM
+Recordatorios	Lembretes
+Redondeo	Arredondamento
+Registrado el {} · último cambio el {}	Registrado em {} · última mudança em {}
+Registrar mensajes borrados y editados	Registrar mensagens apagadas e editadas
+Registro	Registro
+Registro de canales	Registro de canais
+Registro de mensajes vaciado	Registro de mensagens esvaziado
+Registro en vivo	Registro ao vivo
+Reintentar	Tentar de novo
+Relación	Relação
+Relativo	Relativo
+Relativo (dentro de 2 horas)	Relativo (daqui a 2 horas)
+Reloj	Relógio
+Reloj con segundos	Relógio com segundos
+Resplandor	Brilho
+Responde con los enlaces del mensaje ya arreglados	Responde com os links da mensagem já corrigidos
+Restablecer	Restaurar padrão
+Restaurar	Restaurar
+Retraso de alrededor de una décima de segundo mientras usas Discord.	Atraso de cerca de um décimo de segundo enquanto você usa o Discord.
+Ruso	Russo
+Rápido	Rápido
+Sales o te echan	Você sai ou é expulso
+Sales o te sacan	Você sai ou é removido
+Salir	Sair
+Salir de {}	Sair de {}
+Se abre en segundo plano al iniciar sesión	Abre em segundo plano ao iniciar a sessão
+Se acabó el temporizador	O temporizador acabou
+Se guardan en la pestaña Registro y en un archivo de tu carpeta de datos	São guardadas na aba Registro e num arquivo da sua pasta de dados
+Se pregunta al RPC local de Discord cada 8 segundos mientras el servidor está abierto. El número en verde de la fila es la gente conectada.	O RPC local do Discord é consultado a cada 8 segundos enquanto o servidor está aberto. O número verde da linha é o pessoal conectado.
+Se puede votar más de una	Dá para votar em mais de uma
+Se registra solo en 1 sitio	Registrado só em 1 lugar
+Se registra solo en {} sitios	Registrado só em {} lugares
+Se registra solo en: ninguno marcado	Registrado só em: nenhum marcado
+Se ve siempre que Discord esté a la vista, tenga o no el foco. Si pones otra ventana delante de Discord, también queda delante del overlay.	Aparece sempre que o Discord estiver à vista, com ou sem foco. Se você puser outra janela na frente do Discord, ela também fica na frente do overlay.
+Seguimiento ultrarrápido	Acompanhamento ultrarrápido
+Seguir	Continuar
+Segunda línea	Segunda linha
+Segundo color	Segunda cor
+Separadas por comas o |	Separadas por vírgulas ou |
+Servidor de origen	Servidor de origem
+Servidores	Servidores
+Servidores en común ({})	Servidores em comum ({})
+Si lo eliges, se publica directamente	Se você escolher, é publicado direto
+Si un mensaje desaparece de la caché sin estar claro si se borró, espera unos segundos a ver si desaparece también del chat	Se uma mensagem some do cache sem ficar claro se foi apagada, espera alguns segundos para ver se ela também some do chat
+Siempre se guardan en el historial de Amigos; aquí eliges cuáles te avisan.	Sempre ficam no histórico de Amigos; aqui você escolhe quais avisam.
+Siguiente paso: crea tu aplicación de Discord	Próximo passo: crie seu aplicativo do Discord
+Silenciado	Silenciado
+Sin abrir este panel; ábrelo con Ctrl+Shift+P	Sem abrir este painel; abra com Ctrl+Shift+P
+Sin borrados ni ediciones recientes	Sem exclusões nem edições recentes
+Sin caché de Discord	Sem cache do Discord
+Sin cambios desde que Horizon empezó a vigilar. Lo que pase con la app cerrada se detecta al abrirla.	Sem mudanças desde que o Horizon começou a vigiar. O que acontecer com o app fechado é detectado ao abri-lo.
+Sin categoría	Sem categoria
+Sin marco	Sem moldura
+Sin nada marcado no se registra nada: marca algún servidor o DM.	Sem nada marcado nada é registrado: marque algum servidor ou DM.
+Sin nada marcado se registra en todas partes.	Sem nada marcado registra em todo lugar.
+Sitios	Sites
+Snippets	Snippets
+Sobre Discord	Sobre o Discord
+Solicitudes	Pedidos
+Solo abajo	Só embaixo
+Solo en estos	Só nestes
+Solo lo ves tú	Só você vê
+Solo mensajes directos	Só mensagens diretas
+Solo para mí	Só para mim
+Spoiler por letra	Spoiler por letra
+Spoiler por palabra	Spoiler por palavra
+Spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs y otros estilos	Spoilers, aLtErNaDo, ᴠᴇʀsᴀᴛᴇɪs e outros estilos
+Suena y aparece en el overlay. Los creados con /remind también llegan por DM.	Toca um som e aparece no overlay. Os criados com /remind também chegam por DM.
+Tarjeta de usuario	Cartão de usuário
+Tarjeta de usuario con Alt	Cartão de usuário com Alt
+Te avisa de un mensaje dentro de una hora	Avisa você de uma mensagem daqui a uma hora
+Te lo recordaré <t:{}:R>: {}	Vou lembrar você <t:{}:R>: {}
+Te lo recuerdo <t:{}:R>.	Vou lembrar você <t:{}:R>.
+Te quitan o aceptan	Tiram ou aceitam você
+Te recuerda algo (aviso en el overlay y por DM)	Lembra você de algo (aviso no overlay e por DM)
+Telón	Cortina
+Tema	Tema
+Temporizador	Temporizador
+Texto	Texto
+Texto a traducir a «{}»	Texto para traduzir para «{}»
+Texto de la imagen grande	Texto da imagem grande
+Texto de la imagen pequeña	Texto da imagem pequena
+Texto del mensaje copiado	Texto da mensagem copiado
+Texto {}	Texto {}
+Textos guardados: pégalos desde el widget del overlay o envíalos con /snippet.	Textos salvos: cole-os pelo widget do overlay ou envie com /snippet.
+Tipo	Tipo
+Tira dados	Joga dados
+Tiñe Discord entero con el acento. Por encima del 10 % el texto de Discord pierde contraste.	Tinge o Discord inteiro com o destaque. Acima de 10 % o texto do Discord perde contraste.
+Todas	Todos
+Todavía no has guardado nada. Con los comandos activos, haz clic derecho en un mensaje → Apps → Guardar mensaje.	Você ainda não salvou nada. Com os comandos ativos, clique com o botão direito numa mensagem → Apps → Salvar mensagem.
+Todavía no hay nada. Cuando alguien borre o edite un mensaje en un canal que tengas abierto o en tus DMs, aparecerá aquí y marcado en el chat.	Ainda não há nada. Quando alguém apagar ou editar uma mensagem num canal que você tenha aberto ou nas suas DMs, vai aparecer aqui e marcada no chat.
+Todavía no se ha detectado nada. Cuando alguien borre o edite un mensaje, o cambie algo en tu lista de amigos, aparecerá aquí.	Ainda não foi detectado nada. Quando alguém apagar ou editar uma mensagem, ou mudar algo na sua lista de amigos, vai aparecer aqui.
+Todo	Tudo
+Todos	Todos
+Token del bot	Token do bot
+Token guardado (cifrado)	Token salvo (criptografado)
+Token no válido. En «Bot» pulsa «Reset Token» y copia el nuevo.	Token inválido. Em «Bot» clique em «Reset Token» e copie o novo.
+Traducción	Tradução
+Traduce un texto	Traduz um texto
+Traduce un texto, solo para ti o para todos	Traduz um texto, só para você ou para todos
+Traduciendo	Traduzindo
+Traducir	Traduzir
+Traducir a	Traduzir para
+Traducir al idioma	Traduzir para o idioma
+Traducir · Ver en bruto	Traduzir · Ver bruto
+Traducir, copiar y ver datos	Traduzir, copiar e ver dados
+Traductor	Tradutor
+Transforma un texto (spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)	Transforma um texto (spoilers, aLtErNaDo, ᴠᴇʀsᴀᴛᴇɪs…)
+Transiciones de canal	Transições de canal
+Tu ID de usuario	Seu ID de usuário
+Tu aplicación	Seu aplicativo
+Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.	Seu bot não está conectado. Ative-o em «Aplicativo do Discord» e volte aqui.
+Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.	Seu bot não está em nenhum outro servidor. Adicione-o ao servidor de destino com o botão abaixo.
+Un Application ID son 17 a 20 cifras, sin espacios.	Um Application ID tem de 17 a 20 dígitos, sem espaços.
+Un rombo que crece y se apaga donde haces clic dentro de Discord	Um losango que cresce e se apaga onde você clica dentro do Discord
+Un telón con el borde en diagonal se retira hacia la derecha.	Uma cortina com a borda na diagonal se recolhe para a direita.
+Un velo del color de fondo que se desvanece y una línea que se abre desde el centro.	Um véu da cor de fundo que desaparece e uma linha que se abre do centro.
+Una aplicación tuya del Developer Portal activa tres cosas: Rich Presence, la voz con colores de rol y los comandos en cualquier DM. Se hace una vez; cada dato se comprueba al pegarlo.	Um aplicativo seu do Developer Portal ativa três coisas: Rich Presence, a voz com cores de cargo e os comandos em qualquer DM. Faz-se uma vez; cada dado é verificado ao colar.
+Una encuesta lleva de 2 a 10 opciones (has puesto {}). Sepáralas con comas o con |.	Uma enquete tem de 2 a 10 opções (você pôs {}). Separe com vírgulas ou com |.
+Una franja de luz en diagonal cruza el chat mientras se aclara.	Uma faixa de luz na diagonal cruza o chat enquanto ele clareia.
+Una línea fina por el borde, del acento al segundo color.	Uma linha fina pela borda, do destaque à segunda cor.
+Unidad de destino	Unidade de destino
+Unidad de origen	Unidade de origem
+Unidades: longitud, peso, volumen, velocidad, datos, tiempo y temperatura	Unidades: comprimento, peso, volume, velocidade, dados, tempo e temperatura
+Usa los dos colores del tema elegido arriba, con el centro un poco más claro.	Usa as duas cores do tema escolhido acima, com o centro um pouco mais claro.
+Usuario	Usuário
+Usuario {}	Usuário {}
+Utilidades	Utilidades
+Vaciar el registro de mensajes	Esvaziar o registro de mensagens
+Velo de color	Véu de cor
+Velocidad	Velocidade
+Ver avatar	Ver avatar
+Ver avatar · Info de usuario	Ver avatar · Info do usuário
+Ver en bruto	Ver bruto
+Ver una vista previa sobre Discord	Ver uma prévia sobre o Discord
+Vigilando {} cuenta(s)	Vigiando {} conta(s)
+Violeta	Violeta
+Vista previa	Prévia
+Volumen	Volume
+Volver a las posiciones iniciales	Voltar às posições iniciais
+Volver al de Horizon	Voltar ao do Horizon
+Voz	Voz
+Voz activada	Voz ativada
+Voz con colores	Voz com cores
+Voz con colores de rol	Voz com cores de cargo
+Widgets	Widgets
+X / Twitter	X / Twitter
+Ya he añadido el redirect y guardado los cambios	Já adicionei o redirect e salvei as mudanças
+Ya no estás en el grupo {}	Você não está mais no grupo {}
+Ya no estás en el servidor {}	Você não está mais no servidor {}
+Ya no llega a tu cliente aunque el servidor sí: lo borraron o dejaste de recibirlo.	Não chega mais ao seu cliente, embora o servidor sim: foi apagado ou você deixou de recebê-lo.
+Ya tengo una	Já tenho um
+[adjunto]	[anexo]
+\nAdjuntos:\n{}	\nAnexos:\n{}
+```\n{}\n```-# Generada en tu PC con el generador seguro del sistema; no se guarda en ningún sitio.	```\n{}\n```-# Gerada no seu PC com o gerador seguro do sistema; não é guardada em lugar nenhum.
+aLtErNaDo	aLtErNaDo
+abril	abril
+agosto	agosto
+amigos	amigos
+apagado	desligado
+bloqueado	bloqueado
+borrado {}{}	apagada {}{}
+bot desconectado	bot desconectado
+bsky.app → bskx.app	bsky.app → bskx.app
+canal {}	canal {}
+caras inválidas	lados inválidos
+cerrado	fechado
+como {}	como {}
+código de dos letras: es, en, fr…	código de duas letras: es, en, fr…
+datos	dados
+dentro de {}	daqui a {}
+desconocido '{}'	desconhecido '{}'
+desde {} ({})	desde {} ({})
+diciembre	dezembro
+domingo	domingo
+editado {}{}	editada {}{}
+en 2h · 18:30 · mañana 10:00 · 24/12 21:00	em 2h · 18:30 · amanhã 10:00 · 24/12 21:00
+en {}	em {}
+enero	janeiro
+entre 1 y 100 dados de 2 a 1000 caras	entre 1 e 100 dados de 2 a 1000 lados
+enviado {}	enviada {}
+esquinas rectas	cantos retos
+expresión incompleta	expressão incompleta
+falta ')'	falta ')'
+febrero	fevereiro
+fecha desconocida	data desconhecida
+función desconocida '{}'	função desconhecida '{}'
+hace {}	há {}
+hace {} s	há {} s
+instagram.com → ddinstagram.com	instagram.com → ddinstagram.com
+jueves	quinta-feira
+julio	julho
+junio	junho
+longitud	comprimento
+lunes	segunda-feira
+martes	terça-feira
+marzo	março
+masa	massa
+mayo	maio
+mañana 18:00	amanhã 18:00
+mes:abr	abr
+mes:ago	ago
+mes:dic	dez
+mes:ene	jan
+mes:feb	fev
+mes:jul	jul
+mes:jun	jun
+mes:mar	mar
+mes:may	mai
+mes:nov	nov
+mes:oct	out
+mes:sep	set
+miércoles	quarta-feira
+modificador inválido	modificador inválido
+no conozco la unidad «{}»	não conheço a unidade «{}»
+no se pudo descargar (HTTP {})	não foi possível baixar (HTTP {})
+nombre	nome
+nombre recordado	nome lembrado
+noviembre	novembro
+número de dados inválido	número de dados inválido
+número inválido '{}'	número inválido '{}'
+octubre	outubro
+opción:a	para
+opción:cuando	quando
+opción:dados	dados
+opción:de	de
+opción:emoji	emoji
+opción:enlace	link
+opción:estilo	estilo
+opción:expresion	expressao
+opción:formato	formato
+opción:hex	hex
+opción:horas	horas
+opción:longitud	tamanho
+opción:nombre	nome
+opción:opciones	opcoes
+opción:pregunta	pergunta
+opción:privado	privado
+opción:publico	publico
+opción:simbolos	simbolos
+opción:texto	texto
+opción:usuario	usuario
+opción:valor	valor
+opción:varias	varias
+p. ej. #7c6cff	ex. #7c6cff
+p. ej. '20m', '1h30m', 'mañana 9:00'	ex. '20m', '1h30m', 'amanhã 9:00'
+p. ej. 'en 2h', '18:30', 'mañana 10:00', '24/12 21:00'	ex. 'em 2h', '18:30', 'amanhã 10:00', '24/12 21:00'
+p. ej. (2+3)^2 / 4	ex. (2+3)^2 / 4
+p. ej. 2d6+3 (por defecto 1d20)	ex. 2d6+3 (padrão 1d20)
+pesa {} KB y Discord admite como mucho 256 KB	pesa {} KB e o Discord aceita no máximo 256 KB
+reddit.com → rxddit.com	reddit.com → rxddit.com
+respuesta inesperada del traductor	resposta inesperada do tradutor
+septiembre	setembro
+sin datos	sem dados
+sin nombre	sem nome
+sin permiso para crear emojis	sem permissão para criar emojis
+sobra texto en la posición {}	texto sobrando na posição {}
+solicitud enviada	pedido enviado
+sábado	sábado
+te ha enviado solicitud	mandou um pedido para você
+temperatura	temperatura
+tiempo	tempo
+tiktok.com → tnktok.com	tiktok.com → tnktok.com
+todavía no	ainda não
+tuviste acceso	você teve acesso
+unos segundos	alguns segundos
+usa el formato NdM, p. ej. 2d6	use o formato NdM, ex. 2d6
+utm_*, si=, fbclid, igsh (como ClearURLs)	utm_*, si=, fbclid, igsh (como o ClearURLs)
+velocidad	velocidade
+ver original	ver original
+viernes	sexta-feira
+volumen	volume
+x.com → fixupx.com (vídeos e imágenes en el chat)	x.com → fixupx.com (vídeos e imagens no chat)
+y {} errores más	e mais {} erros
+ya no está	não existe mais
+{0} de {1} de {2}	{0} de {1} de {2}
+{0} de {1} de {2} {3}	{0} de {1} de {2} {3}
+{0}, {1} {2}	{0}, {1} de {2}
+{4}, {0} de {1} de {2} {3}	{4}, {0} de {1} de {2} {3}
+{:.0} px	{:.0} px
+{nombre} ha entrado	{nome} entrou
+{nombre} se ha ido	{nome} saiu
+{nombre} se sustituye por el nombre de la persona.	{nome} é substituído pelo nome da pessoa.
+{} (mientras estabas fuera)	{} (enquanto você estava fora)
+{} ahora se llama {}	{} agora se chama {}
+{} amigos · {} bloqueados · {} solicitudes recibidas	{} amigos · {} bloqueados · {} pedidos recebidos
+{} arreglados en esta sesión	{} corrigidos nesta sessão
+{} años	{} anos
+{} borró en {}: {}	{} apagou em {}: {}
+{} borró un mensaje en {}	{} apagou uma mensagem em {}
+{} canales ocultos en {} servidores	{} canais ocultos em {} servidores
+{} cuenta(s) · {} borrados en 24 h	{} conta(s) · {} apagadas em 24 h
+{} días	{} dias
+{} editó en {}: {}	{} editou em {}: {}
+{} editó un mensaje en {}	{} editou uma mensagem em {}
+{} emojis ({} animados) y {} stickers. Un clic marca o desmarca.	{} emojis ({} animados) e {} figurinhas. Um clique marca ou desmarca.
+{} en voz	{} na voz
+{} es {} y {} es {}: no se pueden convertir	{} é {} e {} é {}: não dá para converter
+{} está ahora bloqueado	{} agora está bloqueado
+{} horas	{} horas
+{} mensajes borrados	{} mensagens apagadas
+{} meses	{} meses
+{} minutos	{} minutos
+{} se ha silenciado	{} se silenciou
+{} te ha enviado una solicitud de amistad	{} mandou um pedido de amizade para você
+{} ya no está en tu lista de amigos	{} não está mais na sua lista de amigos
+{} ya no está silenciado	{} não está mais silenciado
+{} · suelta Alt para cerrar	{} · solte Alt para fechar
+{}: {} de {} hechos	{}: {} de {} concluídos
+{}… {} de {}	{}… {} de {}
+«Instalar en mi cuenta» abre Discord para añadir la aplicación a tu cuenta (una vez). Después escribe / en cualquier DM.	«Instalar na minha conta» abre o Discord para adicionar o aplicativo à sua conta (uma vez). Depois escreva / em qualquer DM.
+«Mensaje borrado» en el hueco donde estaba el mensaje y «ver original» en los editados. Un clic muestra el contenido.	«Mensagem apagada» no espaço onde estava a mensagem e «ver original» nas editadas. Um clique mostra o conteúdo.
+«User Install» activado en tu aplicación.	«User Install» ativado no seu aplicativo.
+«sin datos»: Discord no dice quién está en ese canal.	«sem dados»: o Discord não diz quem está nesse canal.
+«{}» es demasiado larga: cada opción admite 55 caracteres.	«{}» é longa demais: cada opção aceita 55 caracteres.
+· por DM	· por DM
+¿Discord abierto? {}	Discord aberto? {}
+¿No aparece lo que buscas? Quita el filtro o la búsqueda para ver todos los plugins.	Não aparece o que você procura? Tire o filtro ou a busca para ver todos os plugins.
+¿Qué te recuerdo?	Do que eu te lembro?
+Ámbar	Âmbar
+Índigo	Índigo
+Última lectura de la interfaz: {} ms	Última leitura da interface: {} ms
+Última lectura {} · {} ms. Solo se lee cuando Discord guarda algo nuevo.	Última leitura {} · {} ms. Só é lida quando o Discord guarda algo novo.
+Últimos arreglados	Últimos corrigidos
+ɐɹɹᴉqɐ ɐɾo	oxıɐqɐ ɐɯıɔ
+ᴠᴇʀsᴀʟɪᴛᴀs	ᴠᴇʀsᴀᴛᴇɪs
+Ｅｓｐａｃｉａｄｏ	Ｅｓｐａçａｄｏ
+🇪 🇲 🇴 🇯 🇮	🇪 🇲 🇴 🇯 🇮
+Al pasar el ratón por un servidor de la barra, las caras de quien está en voz y, aparte, de quien está en canales de voz ocultos.	Ao passar o mouse por um servidor da barra, os rostos de quem está em voz e, à parte, de quem está em canais de voz ocultos.
+Bloqueados	Bloqueados
+Colección	Coleção
+Conexiones	Conexões
+Desde el {}	Desde {}
+Efecto de perfil: {}	Efeito de perfil: {}
+Faltan las insignias y la biografía: abre tu perfil una vez en Discord (clic en tu avatar) y Discord lo guardará.	Faltam as insígnias e a biografia: abra seu perfil uma vez no Discord (clique no seu avatar) e o Discord vai salvá-lo.
+Insignias	Insígnias
+Leyendo tu perfil de la caché de Discord…	Lendo seu perfil do cache do Discord…
+Mejoras de servidor	Impulsos de servidor
+No encuentro tu cuenta en la caché de Discord.	Não encontro sua conta no cache do Discord.
+Placa de nombre: {}	Placa de nome: {}
+Sin Nitro	Sem Nitro
+Sin verificación en dos pasos · correo sin verificar	Sem verificação em duas etapas · e-mail não verificado
+Sin verificación en dos pasos · correo verificado	Sem verificação em duas etapas · e-mail verificado
+Verificación en dos pasos · correo sin verificar	Verificação em duas etapas · e-mail não verificado
+Verificación en dos pasos · correo verificado	Verificação em duas etapas · e-mail verificado
+Voz al pasar por un servidor	Voz ao passar por um servidor
+{} objetos	{} itens
+{} recibidas · {} enviadas	{} recebidas · {} enviadas
+Borrar del registro	Apagar do registro
+Borrar estas {} del registro	Apagar estas {} do registro
+Borrar	Apagar
+Cancelar	Cancelar
+¿Borrar esta entrada del registro? No se puede deshacer.	Apagar esta entrada do registro? Não dá para desfazer.
+¿Borrar {} entradas del registro? No se puede deshacer.	Apagar {} entradas do registro? Não dá para desfazer.
+Borrar {} seleccionadas	Apagar {} selecionadas
+En Discord desde el {}	No Discord desde {}
+Grosor	Espessura
+La línea con un resplandor suave hacia fuera.	A linha com um brilho suave para fora.
+Las animaciones de Windows están desactivadas: el reborde se queda quieto.	As animações do Windows estão desativadas: a borda fica parada.
+Los colores dan la vuelta al botón despacio (una vuelta cada 4 s).	As cores dão a volta ao botão devagar (uma volta a cada 4 s).
+Quedan {} · 200 con Nitro	Restam {} · 200 com Nitro
+Quedan {}	Restam {}
+Quitar la selección	Limpar a seleção
+Reborde del botón	Borda do botão
+Seleccionar lo que se ve	Selecionar o que aparece
+Seleccionar	Selecionar
+Sin reborde	Sem borda
+Sobre mí	Sobre mim
+Solo se borra de Horizon: en Discord no cambia nada.	Só é apagado do Horizon: no Discord nada muda.
+Suscripción	Assinatura
+Una línea alrededor del botón, de un color al otro.	Uma linha à volta do botão, de uma cor à outra.
+{} borradas del registro	{} apagadas do registro
+¿Vaciar todo el registro de mensajes? No se puede deshacer.	Esvaziar todo o registro de mensagens? Não dá para desfazer.
+Menos	Menos
+Ver las {} insignias	Ver as {} insígnias
+Al escribir y enviar	Ao escrever e enviar
+Efectos en el cuadro de mensaje de Discord: donde está el cursor cada vez que escribes y al enviar.	Efeitos na caixa de mensagem do Discord: no cursor sempre que escreves e ao enviar.
+Al escribir	Ao escrever
+Nada	Nada
+Chispas	Faíscas
+Rombos	Losangos
+Estela	Rasto
+Sin efecto al escribir.	Sem efeito ao escrever.
+Chispas que saltan desde el cursor con cada tecla.	Faíscas saltam do cursor a cada tecla.
+Un rombo pequeño sube desde el cursor y se apaga.	Um pequeno losango sobe do cursor e apaga-se.
+Una línea de luz bajo lo último que has escrito.	Uma linha de luz sob o que acabaste de escrever.
+Al enviar	Ao enviar
+Despegue	Descolagem
+Estallido	Explosão
+Barrido	Varrimento
+Sin efecto al enviar.	Sem efeito ao enviar.
+Un rombo sale disparado hacia el chat con una estela.	Um losango dispara para o chat com um rasto.
+Rombos y chispas estallan desde el final del mensaje.	Losangos e faíscas explodem a partir do fim da mensagem.
+Un reflejo de luz cruza el cuadro y su borde se ilumina.	Um reflexo de luz atravessa a caixa e a borda acende-se.
+Tamaño	Tamanho
+Las animaciones de Windows están desactivadas: estos efectos no se ven.	As animações do Windows estão desativadas: estes efeitos não se veem.
+Horizon mira cuántas letras tiene el cuadro y dónde está el cursor, con la accesibilidad de Windows, y si pulsas Intro, para saber que has enviado. No lee el resto del teclado ni guarda lo que escribes.	O Horizon vê quantas letras tem a caixa e onde está o cursor, através da acessibilidade do Windows, e se carregas em Enter, para saber que enviaste. Não lê o resto do teclado nem guarda o que escreves.
+Así se ve al escribir	Assim fica ao escrever
+Enviar mensaje	Enviar mensagem
+Repetir	Repetir
+Ambiente y ratón	Ambiente e rato
+Ambiente	Ambiente
+Borde mientras escribes	Borda ao escrever
+Cometa	Cometa
+Copos que caen despacio y se mecen; los cercanos, más grandes y rápidos.	Flocos caem devagar e balançam; os mais próximos são maiores e mais rápidos.
+El borde de la caja del mensaje se enciende mientras tiene el foco y se apaga al salir.	A borda da caixa de mensagem acende enquanto tem o foco e apaga ao sair.
+Estela del ratón	Rasto do rato
+Estrellas	Estrelas
+Nieve	Neve
+Partículas sobre Discord y una estela detrás del ratón, con los colores del tema.	Partículas sobre o Discord e um rasto atrás do rato, com as cores do tema.
+Pasa el ratón por aquí	Passa o rato por aqui
+Rombos diminutos que titilan y suben muy despacio.	Losangos minúsculos que cintilam e sobem muito devagar.
+Rombos pequeños que se quedan atrás y se apagan.	Pequenos losangos que ficam para trás e se apagam.
+Se pinta unas 30 veces por segundo mientras Discord está a la vista: usa algo más de procesador.	É desenhado cerca de 30 vezes por segundo enquanto o Discord está visível: usa um pouco mais de processador.
+Sin borde	Sem borda
+Sin estela.	Sem rasto.
+Sin partículas.	Sem partículas.
+Una cola de luz que se afina detrás del ratón.	Uma cauda de luz que afina atrás do rato.
+Solo cursores de Windows (.cur o .ani).	Apenas cursores do Windows (.cur ou .ani).
+Windows no reconoce ese archivo como cursor.	O Windows não reconhece esse arquivo como cursor.
+Al salir de Discord vuelve el tuyo de Windows.	Ao sair do Discord volta o seu cursor do Windows.
+Cursor en Discord	Cursor no Discord
+El de Windows	O do Windows
+Elegir archivo	Escolher arquivo
+Escribir texto	Escrever texto
+Flecha normal	Seta normal
+Mano (enlaces y botones)	Mão (links e botões)
+Quitar	Remover
+Sirven los .cur y .ani de las webs de cursores. Se guarda una copia en la carpeta de Horizon.	Servem os .cur e .ani dos sites de cursores. Uma cópia fica guardada na pasta do Horizon.
+Un cursor descargado (.cur o .ani) que solo se ve con el ratón encima de Discord.	Um cursor baixado (.cur ou .ani) que só aparece com o mouse sobre o Discord.
+Usar cursor propio	Usar cursor próprio
+Windows no deja cambiar el cursor de una sola ventana: se cambia el del sistema al entrar en Discord y se devuelve al salir. Si Horizon se cerrara de golpe, se devuelve al abrirlo otra vez.	O Windows não permite mudar o cursor de uma só janela: o do sistema muda ao entrar no Discord e volta ao sair. Se o Horizon fechar de repente, ele volta ao abri-lo de novo.
+Isla	Ilha
+Usar la isla	Usar a ilha
+Avisos dentro de la isla	Avisos dentro da ilha
+Borrados, recordatorios y demás avisos salen en la isla en vez de en la pila de arriba	Eliminações, lembretes e outros avisos aparecem na ilha em vez da pilha em cima
+Abrir al pasar el ratón	Abrir ao passar o rato
+{} avisos sin leer en Discord	{} avisos por ler no Discord
+Nadie habla ahora	Ninguém está a falar
+Hablando: {}	A falar: {}
+en pausa	em pausa
+A cero	Repor a zero
+Abajo	Em baixo
+Abajo queda encima del cuadro de mensaje mientras está abierta o con un aviso.	Em baixo fica por cima da caixa de mensagem enquanto está aberta ou com um aviso.
+Abierta	Aberta
+Activa la isla para ver aquí la música que suena.	Ativa a ilha para ver aqui a música que está a tocar.
+Al dejar el ratón encima un momento.	Ao deixar o rato em cima um momento.
+Alineación	Alinhamento
+Arriba	Em cima
+Así se ve un aviso en la isla	Assim fica um aviso na ilha
+Avisos sin leer	Avisos por ler
+Borde	Borda
+Cambiar con música sonando	Mudar com música a tocar
+Cambiar en llamada	Mudar em chamada
+Centro	Centro
+Color del borde	Cor da borda
+Colores	Cores
+Con colores claros el texto pasa a oscuro solo, para que se lea.	Com cores claras o texto passa a escuro sozinho, para se ler bem.
+Con un aviso	Com um aviso
+Degradado	Degradê
+Derecha	Direita
+Desactivada por defecto. Todo lo de esta página se ve aquí abajo aunque esté apagada.	Desativada por defeito. Tudo desta página vê-se aqui em baixo mesmo desligada.
+Desplazamiento	Deslocamento
+Dividida	Dividida
+El icono en una burbuja aparte y el resto al lado; al abrirse se juntan.	O ícone numa bolha à parte e o resto ao lado; ao abrir juntam-se.
+El icono pasa a ser unas barras que se mueven cuando alguien habla, y el lado, el tiempo de llamada	O ícone passa a ser barras que se mexem quando alguém fala, e o lado, o tempo de chamada
+El icono pasa al otro extremo y el resto se ordena al revés	O ícone passa para o outro extremo e o resto fica ao contrário
+En qué borde de Discord va y hacia qué lado.	Em que borda do Discord fica e para que lado.
+Fecha	Data
+Flotando, con las esquinas poco redondeadas.	A flutuar, com os cantos pouco arredondados.
+Flotando, con los extremos redondos.	A flutuar, com as pontas redondas.
+Forma	Forma
+Forma, colores y tamaño.	Forma, cores e tamanho.
+Hora	Hora
+Hora y fecha	Hora e data
+Icono	Ícone
+Icono a la derecha	Ícone à direita
+Imagen propia	Imagem própria
+Izquierda	Esquerda
+La canción ocupa el centro y su portada el icono mientras suena	A música ocupa o centro e a capa o ícone enquanto toca
+La forma Mac va siempre pegada al borde.	A forma Mac fica sempre colada à borda.
+La música sale cuando algo suena en Windows (Spotify, el navegador...).	A música aparece quando algo toca no Windows (Spotify, o navegador...).
+La música trae portada, progreso y botones para la canción anterior, pausar y la siguiente. Mientras la isla está abierta con la música, su zona recibe clics.	A música traz capa, progresso e botões para a anterior, pausar e a seguinte. Enquanto a ilha está aberta com a música, a sua zona recebe cliques.
+Lado	Lado
+Las animaciones de Windows están desactivadas: el borde se queda quieto.	As animações do Windows estão desativadas: a borda fica parada.
+Lo que se ve siempre, al lado del icono.	O que se vê sempre, ao lado do ícone.
+Lo que va en el extremo de la isla.	O que vai no extremo da ilha.
+Logo de Horizon	Logótipo do Horizon
+Mac	Mac
+Música	Música
+Música que suena	Música a tocar
+Negro	Preto
+Opacidad	Opacidade
+PNG, GIF o APNG; los animados se mueven.	PNG, GIF ou APNG; os animados mexem-se.
+Pastilla	Pílula
+Pegada al borde, con las esquinas de fuera curvadas hacia dentro, como el notch de un Mac.	Colada à borda, com os cantos de fora curvados para dentro, como o notch de um Mac.
+Posición	Posição
+Qué enseña abierta	O que mostra aberta
+Qué enseña recogida	O que mostra recolhida
+Recogida	Recolhida
+Relleno	Preenchimento
+Rombo	Losango
+Separación del borde	Distância da borda
+Servidor o conversación	Servidor ou conversa
+Servidor y canal	Servidor e canal
+Si algo no tiene nada que enseñar (sin música, sin temporizador...), su hueco desaparece. Los avisos sin leer salen solos en un globo rojo si no los has puesto en un hueco.	Se algo não tem nada para mostrar (sem música, sem temporizador...), o seu espaço desaparece. Os avisos por ler aparecem sozinhos num balão vermelho se não os puseste num espaço.
+Sin imagen elegida: se usa el logo de Horizon.	Sem imagem escolhida: usa-se o logótipo do Horizon.
+Tarjeta	Cartão
+Tema oscurecido	Tema escurecido
+Tu llamada	A tua chamada
+Un color	Uma cor
+Una pieza arriba o abajo de Discord, como el notch de un Mac, que enseña lo que elijas y crece cuando pasa algo. Solo recibe clics abierta y con los botones de la música; si no, lo de debajo se sigue usando.	Uma peça em cima ou em baixo do Discord, como o notch de um Mac, que mostra o que escolheres e cresce quando algo acontece. Só recebe cliques aberta e com os botões da música; se não, o que está por baixo continua a funcionar.
+Volver al estilo inicial	Voltar ao estilo inicial
+Conexión de voz activa: sale en cualquier llamada, de servidor o de MD.	Ligação de voz ativa: aparece em qualquer chamada, de servidor ou MD.
+Conectando con la voz de Discord…	A ligar à voz do Discord…
+está desactivada	está desativada
+Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}	As chamadas aparecem com a ligação de voz de «Aplicação do Discord», e agora não está ativa: {}
+17 a 20 cifras	17 a 20 dígitos
+Bajando la lista de juegos de Discord (solo la primera vez)…	A transferir a lista de jogos do Discord (só da primeira vez)…
+Busca entre los juegos que Discord sabe detectar.	Procura entre os jogos que o Discord sabe detetar.
+Cuenta desde que lo activas o cambias de juego	Conta desde que o ativas ou mudas de jogo
+Discord enseña en tu perfil «Jugando a …» con el juego que elijas, con su nombre y su icono, como si lo tuvieras abierto. No hace falta tu aplicación.	O Discord mostra «A jogar …» no teu perfil com o jogo que escolheres, com o nome e o ícone, como se o tivesses aberto. Não precisas da tua aplicação.
+Discord no tiene ningún juego ni aplicación con ese ID.	O Discord não tem nenhum jogo ou aplicação com esse ID.
+El ID de la aplicación del juego. Con el modo desarrollador de Discord: clic derecho en el juego de un perfil, «Copiar ID».	O ID da aplicação do jogo. Com o modo de programador do Discord: clique direito no jogo de um perfil, «Copiar ID».
+Elegido	Escolhido
+Escribe al menos dos letras.	Escreve pelo menos duas letras.
+ID {}	ID {}
+Juego simulado	Jogo simulado
+Mostrar el tiempo jugando	Mostrar o tempo a jogar
+No se pudo leer la lista de juegos ({})	Não foi possível ler a lista de jogos ({})
+Un ID son 17 a 20 cifras, sin espacios.	Um ID tem 17 a 20 dígitos, sem espaços.
+Ningún juego con ese nombre. Prueba con otra palabra o con su ID.	Nenhum jogo com esse nome. Experimenta outra palavra ou o ID.
+Nombre del juego	Nome do jogo
+Por su ID	Pelo ID
+Por su nombre	Pelo nome
+Preguntando a Discord…	A perguntar ao Discord…
+Quitar de recientes	Tirar dos recentes
+Recientes	Recentes
+Todavía no has elegido ningún juego: búscalo abajo por su ID o por su nombre.	Ainda não escolheste nenhum jogo: procura-o abaixo pelo ID ou pelo nome.
+Tus amigos ya lo ven. Desaparece al apagarlo o al cerrar Horizon.	Os teus amigos já o veem. Desaparece ao desligá-lo ou ao fechar o Horizon.
+Usar	Usar
+Cómo llega a Discord	Como chega ao Discord
+Solo en el perfil	Só no perfil
+Detectado de verdad	Detetado a sério
+Por Rich Presence: sale «Jugando a …», pero Discord no lo cuenta como jugado (ni racha ni tiempo).	Por Rich Presence: aparece «A jogar …», mas o Discord não o conta como jogado (nem sequência nem tempo).
+Horizon abre un programa vacío, sin nada a la vista, con el nombre del ejecutable del juego. Discord lo detecta como el juego de verdad: cuenta para la racha y el tiempo jugado. Se cierra al apagarlo o al cerrar Horizon.	O Horizon abre um programa vazio, sem nada à vista, com o nome do executável do jogo. O Discord deteta-o como o jogo a sério: conta para a sequência e o tempo jogado. Fecha-se ao desligá-lo ou ao fechar o Horizon.
+Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.	É enganar a deteção do Discord: para as missões vai contra as regras, e o risco com a tua conta é teu.
+Abierto «{}»: Discord lo detecta en unos segundos.	«{}» aberto: o Discord deteta-o em poucos segundos.
+Ninguno de los dos modos toca Discord ni usa tu cuenta.	Nenhum dos modos mexe no Discord nem usa a tua conta.
+Este juego no está en la lista de juegos que Discord detecta: usa el modo «Solo en el perfil».	Este jogo não está na lista de jogos que o Discord deteta: usa o modo «Só no perfil».
+Discord no detecta este juego en Windows: usa el modo «Solo en el perfil».	O Discord não deteta este jogo no Windows: usa o modo «Só no perfil».
+Nombre de ejecutable no válido	Nome de executável inválido
+Acerca de	Sobre
+· desarrollado por {}	· desenvolvido por {}
+Gratis y de código abierto. Si te resulta útil, puedes apoyar el proyecto en Ko-fi.	Gratuito e de código aberto. Se for útil para você, pode apoiar o projeto no Ko-fi.
+Apoyar en Ko-fi	Apoiar no Ko-fi
+Código en GitHub	Código no GitHub
+Abrir la página de descargas	Abrir a página de downloads
+Actualización {}	Atualização {}
+Actualizar ahora	Atualizar agora
+Buscando actualizaciones…	Procurando atualizações…
+Buscar actualizaciones al abrir Horizon	Procurar atualizações ao abrir o Horizon
+Buscar actualizaciones	Procurar atualizações
+Buscar ahora	Procurar agora
+Descargando la actualización… {}%	Baixando a atualização… {}%
+Descargar la nueva versión	Baixar a nova versão
+Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	Esta cópia não foi instalada com o instalador: a nova versão é baixada pela página de downloads.
+Hay una versión nueva: {}	Há uma versão nova: {}
+Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	Lê o arquivo version.txt do repositório do GitHub ao abrir e a cada 6 horas. Nada seu é enviado.
+No se pudo completar: {}	Não foi possível concluir: {}
+Tienes la última versión	Você tem a versão mais recente
+Ver en Ajustes	Ver em Ajustes
+El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	O instalador baixado não corresponde à sua impressão SHA-256: não foi aberto.
+Hay una versión nueva de Horizon: {}	Há uma versão nova do Horizon: {}
+No se pudo abrir el instalador: {}	Não foi possível abrir o instalador: {}
+el servidor respondió {}	o servidor respondeu {}
+version.txt no tiene un número de versión	version.txt não tem um número de versão

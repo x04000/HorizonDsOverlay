@@ -1,0 +1,1128 @@
+ ms	 ms
+ y {} más	 and {} more
+ · [Banner]({})	 · [Banner]({})
+ · bot	 · bot
+ · confirmado en pantalla	 · confirmed on screen
+(con la app cerrada)	(with the app closed)
+**Recordatorio:** {}	**Reminder:** {}
+/roll  /choose  /coin	/roll  /choose  /coin
+/userinfo  /avatar	/userinfo  /avatar
+00:12 transcurrido	00:12 elapsed
+1 año	1 year
+1 día	1 day
+1 hora	1 hour
+1 mes	1 month
+1 minuto	1 minute
+> Cita	> Quote
+Abajo a la izquierda y donde aparezcas	Bottom left and wherever you appear
+Abajo derecha	Bottom right
+Abajo izquierda	Bottom left
+Abre Discord para elegir el servidor; solo pide permiso para gestionar emojis y stickers	Opens Discord to pick the server; it only asks for permission to manage emojis and stickers
+Abre el Developer Portal e inicia sesión con tu cuenta de Discord.	Open the Developer Portal and sign in with your Discord account.
+Abrir carpeta	Open folder
+Abrir el Developer Portal	Open the Developer Portal
+Abrir el asistente	Open the wizard
+Abrir en Discord	Open in Discord
+Abrir este panel	Open this panel
+Abrir la carpeta	Open the folder
+Abrir panel	Open panel
+Abrir su perfil en Discord	Open their profile in Discord
+Acento	Accent
+Acepta la ventana de autorización en Discord…	Accept the authorization window in Discord…
+Activa «Quién está en los canales de voz ocultos» en Plugins para verlo aquí.	Turn on «Who is in hidden voice channels» in Plugins to see it here.
+Activados	On
+Activo	Active
+Actualizar lista	Refresh list
+Adjunto: {}	Attachment: {}
+Ahora	Now
+Ahora eres amigo de {}	You are now friends with {}
+Ahorro	Saver
+Ajustes	Settings
+Ajustes de Discord → Avanzado → Modo desarrollador; luego clic derecho en tu perfil → Copiar ID.	Discord Settings → Advanced → Developer Mode; then right-click your profile → Copy ID.
+Ajustes de detección	Detection settings
+Ajustes de {}	{} settings
+Al cambiar de canal o de servidor, una animación corta sobre la zona del chat y una etiqueta con el nombre del canal.	When you switch channel or server, a short animation over the chat area and a label with the channel name.
+Al copiar un enlace de X, Instagram, TikTok o Reddit lo cambia por uno que se ve bien en Discord y le quita los rastreadores.	When you copy a link from X, Instagram, TikTok or Reddit it swaps it for one that looks right in Discord and strips the trackers.
+Al copiar un enlace suelto, se cambia por uno que Discord incrusta bien	When you copy a single link, it is swapped for one Discord embeds properly
+Al entrar	On join
+Al entrar alguien	When someone joins
+Al iniciar	On startup
+Al irse	On leave
+Al irse alguien	When someone leaves
+Al silenciarse o activar el micro	When someone mutes or unmutes
+Alemán	German
+Alt sobre un mensaje	Alt over a message
+Alt sobre un nombre	Alt over a name
+Amigos	Friends
+Amigos desde	Friends since
+Amistades	Friendships
+Animar siempre	Always animate
+Antes	Before
+Antes: {}	Before: {}
+Apagado	Off
+Apagados	Off
+Aparece arriba del chat durante un segundo	Shows above the chat for one second
+Apariencia	Appearance
+Aplicación de Discord	Discord application
+Aplicación «{}» encontrada.	Application «{}» found.
+Application ID (solo cifras)	Application ID (digits only)
+Archivos originales del CDN público de Discord: PNG, GIF los animados y JSON los stickers vectoriales.	Original files from Discord's public CDN: PNG, GIF for animated ones and JSON for vector stickers.
+Arrancar en la bandeja	Start in the tray
+Arregla un enlace para que se incruste	Fixes a link so it embeds
+Arregla un enlace para que se incruste bien y sin rastreadores	Fixes a link so it embeds properly and without trackers
+Arreglar enlaces	Fix links
+Arreglar enlaces al copiarlos	Fix links when copying them
+Arreglo de enlaces	Link fixer
+Arriba derecha	Top right
+Arriba izquierda	Top left
+Así se ven los avisos de Horizon dsOverlay	This is how Horizon dsOverlay notifications look
+Atajos de teclado	Keyboard shortcuts
+Automático ({})	Automatic ({})
+Autoriza la voz	Authorize voice
+Autorización cancelada o rechazada: {}	Authorization cancelled or rejected: {}
+Autorizado	Authorized
+Autorizar en Discord	Authorize in Discord
+Avatar y banner a máxima resolución	Avatar and banner at full resolution
+Avatares de los demás	Other people's avatars
+Avatares, marcos de perfil e iconos de servidor animados todo el tiempo, no solo al pasar el ratón. Solo se animan los que ya son animados en Discord.	Avatars, profile frames and server icons animated all the time, not only on hover. Only those already animated in Discord are animated.
+Avisar de borrados	Notify deletions
+Avisar de ediciones	Notify edits
+Avisar en el overlay	Notify in the overlay
+Avisos	Notifications
+Avisos de cambios sociales	Social change notifications
+Añadir	Add
+Añadir el bot a un servidor	Add the bot to a server
+Añádelos en el panel	Add them in the panel
+Aún no hay nada registrado: se hace al leer la caché de Discord, unos segundos después de abrir Horizon.	Nothing recorded yet: it happens when Discord's cache is read, a few seconds after opening Horizon.
+Barra de servidores de la izquierda	Server bar on the left
+Blanco	White
+Bloque de código	Code block
+Bloqueos	Blocks
+Borrado	Deleted
+Borrados	Deleted
+Borrados registrados	Recorded deletions
+Borrados, cambios de amistad, recordatorios y enlaces arreglados	Deletions, friendship changes, reminders and fixed links
+Borrar token	Delete token
+Bot «{}» de la aplicación «{}».	Bot «{}» of the application «{}».
+Bot «{}» de «{}»	Bot «{}» of «{}»
+Botones (texto y URL)	Buttons (text and URL)
+Buscando…	Searching…
+Buscar	Search
+Buscar autor, canal o texto	Search author, channel or text
+Buscar plugin (nombre o el de Vencord)	Search plugin (name or the Vencord one)
+Buscar servidor	Search server
+Buscar servidor o DM	Search server or DM
+CPU y RAM	CPU and RAM
+Caché local de Discord	Discord local cache
+Cada cuánto se relee la interfaz de Discord. Al cambiar de canal o hacer clic se lee al momento en cualquier modo.	How often Discord's interface is read again. Switching channel or clicking reads it right away in any mode.
+Cada lectura tarda {} ms; más despacio con Discord en segundo plano.	Each read takes {} ms; slower with Discord in the background.
+Calculadora	Calculator
+Calculadora (+ - * / ^ %, sqrt, sin, log, pi…)	Calculator (+ - * / ^ %, sqrt, sin, log, pi…)
+Calculando permisos de cada canal	Working out each channel's permissions
+Cambia el logo de Discord de arriba a la izquierda (el botón de mensajes directos). El botón sigue funcionando igual.	Changes the Discord logo at the top left (the direct messages button). The button keeps working the same.
+Cambiar	Change
+Cambiar el icono	Change the icon
+Cambios de nombre	Name changes
+Cambios sociales	Social changes
+Canal de anuncios oculto	Hidden announcement channel
+Canal de texto oculto	Hidden text channel
+Canal de voz oculto	Hidden voice channel
+Canal multimedia oculto	Hidden media channel
+Canales cuyos datos recibe tu cliente pero que tus roles no te dejan ver. También aparecen junto al nombre del servidor en Discord.	Channels whose data your client receives but your roles don't let you see. They also show next to the server name in Discord.
+Canales ocultos	Hidden channels
+Cantidad	Amount
+Caracteres (por defecto 20)	Characters (default 20)
+Carpeta sin nombre	Unnamed folder
+Carpeta: {}	Folder: {}
+Catalán	Catalan
+Categoría oculta	Hidden category
+Cerrar	Close
+Cerrar (Esc)	Close (Esc)
+Cerrar el panel (sigue en la bandeja)	Close the panel (stays in the tray)
+Cerrar un popup del overlay	Close an overlay popup
+Chino	Chinese
+Clave de Art Asset o URL https://	Art Asset key or https:// URL
+Clave o URL	Key or URL
+Clic derecho en un mensaje → Apps	Right-click a message → Apps
+Clic derecho en un usuario → Apps	Right-click a user → Apps
+Client Secret	Client Secret
+Client Secret guardado (cifrado) y redirect añadido	Client Secret saved (encrypted) and redirect added
+Client Secret guardado y comprobado, cifrado con tu usuario de Windows.	Client Secret saved and checked, encrypted with your Windows user.
+Client Secret y redirect	Client Secret and redirect
+Colocar widgets	Place widgets
+Colocar widgets del overlay (y salir)	Place overlay widgets (and leave)
+Color	Colour
+Color liso	Solid colour
+Colores de rol en voz	Role colours in voice
+Colores del panel y de todo lo que Horizon pinta sobre Discord: marcas, transiciones, listas y marco.	Colours of the panel and of everything Horizon draws over Discord: marks, transitions, lists and frame.
+Comando desconocido (¿versión antigua?).	Unknown command (old version?).
+Comandos	Commands
+Comandos en cualquier DM	Commands in any DM
+Comandos en cualquier DM (opcional)	Commands in any DM (optional)
+Comandos propios que puedes usar en cualquier DM, grupo o servidor.	Your own commands that you can use in any DM, group or server.
+Completo	Full
+Comprobando con Discord	Checking with Discord
+Comprobar	Check
+Comprobar y guardar	Check and save
+Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.	With a single Developer Portal application you get voice with role colours, Rich Presence and commands in any DM. The wizard guides you and checks every value.
+Con «Colores de rol en voz»: el nombre pasa del color del rol a uno más claro	With «Role colours in voice»: the name goes from the role colour to a lighter one
+Conecta los comandos al abrir Horizon dsOverlay	Connects the commands when Horizon dsOverlay opens
+Conectando	Connecting
+Configura tu aplicación en «Aplicación de Discord»	Set up your application in «Discord application»
+Configuración, registro e historial en {}	Settings, log and history in {}
+Confirmado en pantalla	Confirmed on screen
+Confirmar con la pantalla	Confirm with the screen
+Contenido	Content
+Contraseña segura que solo ves tú	Secure password only you can see
+Convierte unidades (km, mi, kg, lb, °C, °F, GB, h…)	Converts units (km, mi, kg, lb, °C, °F, GB, h…)
+Copia terminada	Copy finished
+Copiado	Copied
+Copiando	Copying
+Copiar	Copy
+Copiar JSON	Copy JSON
+Copiar a otro servidor	Copy to another server
+Copiar texto	Copy text
+Copiar {} emojis	Copy {} emojis
+Coreano	Korean
+Correcto.	Correct.
+Crea la aplicación	Create the application
+Crea una marca de tiempo que cada uno ve en su zona horaria	Creates a timestamp that everyone sees in their own time zone
+Ctrl+Shift+O para escribir	Ctrl+Shift+O to type
+Ctrl+Shift+O para interactuar	Ctrl+Shift+O to interact
+Cuenta creada	Account created
+Cuenta {}	Account {}
+Cuentas: {}	Accounts: {}
+Cuándo se creó una cuenta, su ID y su perfil	When an account was created, its ID and its profile
+Cuánto dura (por defecto 24 h)	How long it lasts (default 24 h)
+Cómo transformarlo	How to transform it
+DM con {}	DM with {}
+DMs y grupos; ignora los servidores	DMs and groups; ignores servers
+Dados, elección y moneda al azar	Dice, choice and coin at random
+Dame al menos dos opciones separadas por comas.	Give me at least two options separated by commas.
+Datos	Data
+Datos del mensaje	Message data
+De	From
+De 2 a 10, separadas por comas o |	From 2 to 10, separated by commas or |
+De dónde salen los datos y qué quieres que se avise.	Where the data comes from and what you want to be notified about.
+De tus amigos	From your friends
+Degradado del tema	Theme gradient
+Degradado en movimiento	Moving gradient
+Degradado propio	Custom gradient
+Desactívala si no la usas; la autorización se conserva	Turn it off if you don't use it; the authorization is kept
+Descarga los emojis y stickers de un servidor, o copia sus emojis a otro servidor con tu bot.	Downloads a server's emojis and stickers, or copies its emojis to another server with your bot.
+Descarga terminada	Download finished
+Descargando	Downloading
+Descargar	Download
+Descargar todos	Download all
+Descargar {} marcados	Download {} selected
+Desmarcar todos	Unselect all
+Destello	Flash
+Detalles	Details
+Detección	Detection
+Detener	Stop
+Detener comandos	Stop commands
+Dice en voz alta quién entra y sale de tu canal de voz, con la voz de Windows.	Says out loud who joins and leaves your voice channel, with the Windows voice.
+Discord a la vista	Discord in view
+Discord cerró la conexión	Discord closed the connection
+Discord detectado	Discord detected
+Discord minimizado	Discord minimized
+Discord muestra estas fechas en la zona horaria de cada persona.	Discord shows these dates in each person's time zone.
+Discord no deja comprobarlo desde fuera; si falta, el paso 4 lo dirá	Discord doesn't let this be checked from outside; if it is missing, step 4 will say so
+Discord no devolvió código	Discord returned no code
+Discord no dio datos de algún canal: {}	Discord gave no data for some channel: {}
+Discord no dio la lista de servidores del bot: {}	Discord did not give the bot's server list: {}
+Discord no está abierto	Discord is not open
+Discord no está abierto (no hay conexión RPC local)	Discord is not open (no local RPC connection)
+Discord no respondió al RPC	Discord did not answer the RPC
+Discord no tiene guardada la lista de emojis de este servidor (solo la guarda de algunos). Si tiene emojis, abre el servidor en Discord y vuelve a elegirlo.	Discord hasn't stored this server's emoji list (it only stores it for some). If it has emojis, open the server in Discord and pick it again.
+Discord no tiene guardado ningún emoji ni sticker de este servidor. Si los tiene, abre el servidor en Discord una vez y vuelve a elegirlo.	Discord hasn't stored any emoji or sticker from this server. If it has them, open the server in Discord once and pick it again.
+Discord respondió {}: {}	Discord answered {}: {}
+Discord sin marco.	Discord without a frame.
+Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.	Discord will show you a window asking permission for your application to read the voice state. Accept. As the application is yours, Discord doesn't need to approve it.
+Discord ya no manda su nombre: es el que tenía la última vez que llegó a tu cliente.	Discord no longer sends its name: this is the one it had the last time it reached your client.
+Duración	Duration
+Dónde está cada cosa para pintar encima, y confirma borrados que la caché sola no distingue de una limpieza.	Where everything is, to draw on top, and it confirms deletions that the cache alone can't tell from a cleanup.
+Dónde se registran	Where they are logged
+Editado	Edited
+Editados	Edited
+Editar overlay	Edit overlay
+Efectos que se pintan encima de la ventana de Discord.	Effects drawn over the Discord window.
+El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	The accent is dark: button text (dark) will be hard to read. Pick a lighter colour.
+El bot no está conectado.	The bot is not connected.
+El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	The chat opens through a diamond that grows from the centre, with an edge and a trail in the chosen colour.
+El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	The name shown after «Playing» is your application's. Images are uploaded in «Rich Presence → Art Assets» in the Developer Portal; here you use their key.
+El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets».	The overlay is off: plugins won't show until you turn it on in «Overlay and widgets».
+El panel, lo que se pinta sobre Discord, los avisos y las respuestas del bot. Los comandos del bot salen en el idioma del Discord de cada persona.	The panel, what is drawn over Discord, notifications and the bot's replies. The bot's commands show in each person's Discord language.
+El servidor de destino no tiene más huecos para emojis de este tipo: se ha parado la copia.	The destination server has no more slots for emojis of this type: the copy has stopped.
+El texto	The text
+Elegir imagen	Choose image
+Elegir qué sitios en Utilidades	Choose which sites in Utilities
+Elige al azar entre varias opciones	Picks at random between several options
+Elige arriba el servidor de destino.	Pick the destination server above.
+Eliminar recordatorio	Delete reminder
+Eliminar snippet	Delete snippet
+Emojis y stickers	Emojis and stickers
+En el orden de tu barra de servidores de Discord, con sus carpetas; los DMs, del más reciente al más antiguo.	In the order of your Discord server bar, with its folders; DMs from newest to oldest.
+En el servidor desde	In the server since
+En la barra de título de Discord, junto a las flechas: así siempre ves que Horizon está activo. Un clic en ella abre este panel.	In Discord's title bar, next to the arrows: so you always see Horizon is active. A click on it opens this panel.
+En modo edición (Ctrl+Shift+O) arrastra cada widget; se ancla a la esquina más cercana de Discord.	In edit mode (Ctrl+Shift+O) drag each widget; it snaps to the nearest corner of Discord.
+En movimiento	Moving
+En todas partes	Everywhere
+En todos menos estos	Everywhere except these
+En tu aplicación, «General Information» → «Application ID» → «Copy».	In your application, «General Information» → «Application ID» → «Copy».
+En {}	In {}
+En «Client Secret» pulsa «Reset Secret», confirma y copia el valor.	In «Client Secret» press «Reset Secret», confirm and copy the value.
+En «OAuth2»:	In «OAuth2»:
+Encima de Discord	Over Discord
+Encuesta nativa de Discord	Native Discord poll
+Encuesta nativa de Discord (2 a 10 opciones)	Native Discord poll (2 to 10 options)
+Enlace arreglado: {}	Link fixed: {}
+Enlace de X, Instagram, TikTok, Reddit…	Link from X, Instagram, TikTok, Reddit…
+Enlaces	Links
+Ensordecido	Deafened
+Entre {} opciones elijo **{}**	Out of {} options I pick **{}**
+Envía un snippet (con autocompletado)	Sends a snippet (with autocomplete)
+Envía uno de tus snippets del panel	Sends one of your snippets from the panel
+Equilibrado	Balanced
+Error	Error
+Error de registro {}	Registry error {}
+Error: {}	Error: {}
+Escenario oculto	Hidden stage
+Escribe algo	Type something
+Ese Client Secret no es de esta aplicación (o lo has regenerado después de copiarlo).	That Client Secret isn't from this application (or you regenerated it after copying it).
+Ese enlace ya está bien (o no lo reconozco).	That link is already fine (or I don't recognise it).
+Ese mensaje no tiene enlaces que arreglar.	That message has no links to fix.
+Ese mensaje no tiene texto (solo adjuntos o embeds).	That message has no text (only attachments or embeds).
+Ese mensaje no tiene texto.	That message has no text.
+Eso no es un emoji de servidor. Escríbelo con `:` y elígelo de la lista, o pega uno de un mensaje.	That's not a server emoji. Type it with `:` and pick it from the list, or paste one from a message.
+Español	Spanish
+Esperando a Discord	Waiting for Discord
+Esquinas redondeadas	Rounded corners
+Esta app es privada.	This app is private.
+Estado	Status
+Estado de servicios	Service status
+Este enlace se queda igual.	This link stays the same.
+Este mensaje no tiene texto que traducir.	This message has no text to translate.
+Este mensaje ya no está en la caché local.	This message is no longer in the local cache.
+Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma.	This token belongs to a different application than step 2. It will work, but you'd normally use the same one.
+Estilo	Style
+Estilo desconocido.	Unknown style.
+Etiqueta con el nombre del canal	Label with the channel name
+Falta el Client Secret	The Client Secret is missing
+Falta el token del bot (paso 5 del asistente).	The bot token is missing (step 5 of the wizard).
+Fecha (24/12/2026)	Date (24/12/2026)
+Fecha corta	Short date
+Fecha de creación de la cuenta, ID, avatar y banner	Account creation date, ID, avatar and banner
+Fecha larga	Long date
+Fecha que cada uno ve en su zona horaria	A date everyone sees in their own time zone
+Fecha y hora	Date and time
+Fila «Canales ocultos» encima de la lista de canales del servidor abierto. Un clic despliega los canales que tus roles no te dejan ver, con su tema y quién está en los de voz.	A «Hidden channels» row above the channel list of the open server. A click unfolds the channels your roles don't let you see, with their topic and who is in the voice ones.
+Filtrar por nombre	Filter by name
+Filtrar servidor o canal	Filter server or channel
+Formato de texto	Text format
+Formato: `#RRGGBB` o `#RGB`	Format: `#RRGGBB` or `#RGB`
+Foro oculto	Hidden forum
+Francés	French
+Fuentes	Sources
+Funcionando: Discord responde por {} canales de voz ocultos.	Working: Discord answers for {} hidden voice channels.
+Funciones al estilo Vencord que se dibujan encima de Discord. Ninguna modifica el cliente ni su tráfico de red.	Vencord-style features drawn over Discord. None of them modifies the client or its network traffic.
+Fundido	Fade
+Genera una contraseña segura (solo la ves tú)	Generates a secure password (only you see it)
+Grupo con {}	Group with {}
+Grupo {}	Group {}
+Grupos	Groups
+Guardado en Horizon dsOverlay (Utilidades → Guardados).	Saved in Horizon dsOverlay (Utilities → Saved).
+Guardados	Saved
+Guardar mensaje	Save message
+HTTP {}	HTTP {}
+Hasta 24 caracteres. Vacío: «Horizon».	Up to 24 characters. Empty: «Horizon».
+Herramientas	Tools
+Herramientas de mensaje con Alt	Message tools with Alt
+Herramientas para escribir en Discord.	Tools for writing in Discord.
+Historial de cambios	Change history
+Hora (18:30)	Time (18:30)
+Hora corta	Short time
+Hora larga	Long time
+Horizon dsOverlay sigue en la bandeja. Ctrl+Shift+P para abrir el panel.	Horizon dsOverlay is still in the tray. Ctrl+Shift+P opens the panel.
+Horizon guarda el nombre, la categoría y el tema de cada canal que llega a tu cliente, también de los ocultos, por si Discord deja de mandarlos. Llevas {} canales registrados; aquí salen los que ya no están y los renombrados.	Horizon keeps the name, category and topic of every channel that reaches your client, hidden ones too, in case Discord stops sending them. You have {} channels recorded; here are the ones that are gone and the renamed ones.
+Horizon no intercepta el tráfico de red de Discord ni usa tu token: lee la caché que Discord guarda en tu disco y lo que se ve en pantalla. Por eso no puede bloquear ni alterar nada.	Horizon doesn't intercept Discord's network traffic or use your token: it reads the cache Discord keeps on your disk and what is on screen. That's why it can't block or change anything.
+Icono del botón de inicio	Home button icon
+Iconos de servidores	Server icons
+Idioma	Language
+Idioma (por defecto el de Ajustes)	Language (default: the one in Settings)
+Idioma del programa	Program language
+Idioma original: {}	Original language: {}
+Ignora a cualquiera que no seas tú	Ignores anyone who isn't you
+Ignorar bots	Ignore bots
+Ignorar mis mensajes	Ignore my messages
+Igual que el MessageLogger de Vencord, solo ve los canales que tu cliente tiene cargados: los que abres y tus DMs.	Like Vencord's MessageLogger, it only sees the channels your client has loaded: the ones you open and your DMs.
+Imagen de un emoji de servidor a tamaño completo	A server emoji's image at full size
+Imagen grande	Large image
+Imagen pequeña	Small image
+Imagen: logo de Horizon	Image: Horizon logo
+Imagen: {}	Image: {}
+Incluir símbolos (por defecto sí)	Include symbols (default yes)
+Info de usuario	User info
+Inglés	English
+Iniciar	Start
+Iniciar comandos	Start commands
+Iniciar con Windows	Start with Windows
+Iniciar con la app	Start with the app
+Inicio	Home
+Instalar en mi cuenta	Install on my account
+Intensidad	Intensity
+Invertir	Swap
+Ir a Aplicación de Discord	Go to Discord application
+Ir a {}	Go to {}
+Ir al canal	Go to the channel
+Italiano	Italian
+Japonés	Japanese
+Jugando a	Playing
+La actividad que se ve en tu perfil, con el nombre de tu aplicación.	The activity shown on your profile, with your application's name.
+La autorización ya no es válida ({}). Pulsa «Conectar» otra vez.	The authorization is no longer valid ({}). Press «Connect» again.
+La capa transparente encima de Discord. No modifica el cliente y deja pasar tus clics.	The transparent layer over Discord. It doesn't modify the client and lets your clicks through.
+La línea con un resplandor suave hacia dentro.	The line with a soft inward glow.
+La moneda cae en **{}**	The coin lands on **{}**
+La solicitud de amistad con {} ya no existe	The friend request with {} no longer exists
+Lamas horizontales que se abren en cascada de arriba abajo.	Horizontal slats that open in a cascade from top to bottom.
+Lanza una moneda	Flips a coin
+Las animaciones de Windows están desactivadas: el marco se queda quieto.	Windows animations are off: the frame stays still.
+Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.	Windows animations are off: only the label will show, without movement.
+Las traducciones se piden a Google Translate solo cuando tú las usas.	Translations are requested from Google Translate only when you use them.
+Lecturas espaciadas: el mínimo de CPU, con las marcas algo más lentas en seguir al chat.	Spaced-out reads: minimum CPU, with marks a little slower to follow the chat.
+Leyendo el mensaje	Reading the message
+Leyendo la caché	Reading the cache
+Leyendo la interfaz en {} ms	Reading the interface in {} ms
+Leyendo sus emojis de la caché…	Reading its emojis from the cache…
+Leyendo tus servidores de la caché de Discord…	Reading your servers from Discord's cache…
+Leyendo tus servidores y DMs de la caché de Discord…	Reading your servers and DMs from Discord's cache…
+Lista de amigos	Friend list
+Lista de miembros, canales de voz y llamadas	Member list, voice channels and calls
+Listo	Done
+Llamada	Call
+Lo detectado	What was detected
+Lo guarda en Utilidades → Guardados	Saves it in Utilities → Saved
+Lo que incluye	What it includes
+Lo que pase con la app cerrada se detecta al volver a abrirla.	Whatever happens while the app is closed is detected when you open it again.
+Lo que quieres traducir	What you want to translate
+Lo que se pinta pegado a Discord está en	What is drawn attached to Discord is in
+Lo último que ha pasado	Latest events
+Logo delante del texto	Logo before the text
+Los GIF se descargan una vez del CDN público de Discord y se guardan en memoria.	GIFs are downloaded once from Discord's public CDN and kept in memory.
+Los colores de Horizon y los efectos que se pintan encima de Discord. Discord no se toca: todo va en el overlay.	Horizon's colours and the effects drawn over Discord. Discord isn't touched: everything is in the overlay.
+Los colores recorren el borde despacio (una vuelta cada 8 s).	The colours run slowly along the edge (one lap every 8 s).
+Los colores van y vuelven por el texto despacio (6 s); se queda quieto con las animaciones de Windows desactivadas	The colours drift back and forth along the text slowly (6 s); it stays still with Windows animations off
+Los que tu Discord tiene guardados. Se leen de la caché: no hace falta entrar en el servidor.	The ones your Discord has stored. They are read from the cache: no need to enter the server.
+Los sube tu bot (tu aplicación), nunca tu cuenta: el bot tiene que estar en ese servidor con permiso para crear emojis. Los stickers no se copian.	Your bot (your application) uploads them, never your account: the bot has to be in that server with permission to create emojis. Stickers aren't copied.
+Los usuarios de los canales de voz de la barra lateral con el color de su rol, aunque no estés en el canal ni hablen.	Users in the sidebar's voice channels in their role colour, even if you're not in the channel and they aren't talking.
+Los últimos borrados y ediciones (30 min)	The latest deletions and edits (30 min)
+Línea	Line
+Mantén Alt sobre un mensaje: Traducir, Copiar texto y Datos (el JSON del mensaje).	Hold Alt over a message: Translate, Copy text and Data (the message JSON).
+Mantén Alt sobre un nombre: @usuario, cuenta creada, en el servidor desde, amigos desde, roles y servidores en común.	Hold Alt over a name: @username, account created, in the server since, friends since, roles and mutual servers.
+Marca de Horizon	Horizon badge
+Marcar todos	Select all
+Marcas de borrados	Deletion marks
+Marcas de ediciones	Edit marks
+Marcas de tiempo	Timestamps
+Marco de la ventana	Window frame
+Maximizar	Maximize
+Mensaje borrado	Message deleted
+Mensaje de {} guardado	Message from {} saved
+Mensaje de {}: {}\n{}	Message from {}: {}\n{}
+Mensaje editado	Message edited
+Mensajes	Messages
+Mensajes borrados y editados en el chat	Deleted and edited messages in the chat
+Mensajes borrados y editados en los canales que tu cliente tiene cargados.	Deleted and edited messages in the channels your client has loaded.
+Mensajes borrados y editados, amistades, servidores, grupos, cambios de nombre y canales ocultos.	Deleted and edited messages, friendships, servers, groups, name changes and hidden channels.
+Mensajes directos	Direct messages
+Mi avatar	My avatar
+Mientras usas Discord las marcas siguen al chat casi sin retraso. Usa algo más de CPU solo mientras interactúas.	While you use Discord the marks follow the chat with almost no delay. Uses a bit more CPU only while you interact.
+Minimizar	Minimize
+Mira la imagen de Discord fotograma a fotograma (~1 ms cada uno) y mueve marcas y avatares exactamente lo que se desplaza cada lista, a la vez que Discord. Si Windows no deja capturar su ventana, comprueba la posición por accesibilidad cada 2 ms (solo con Discord delante).	Looks at Discord's image frame by frame (~1 ms each) and moves marks and avatars exactly as far as each list scrolls, at the same time as Discord. If Windows doesn't allow capturing its window, it checks the position through accessibility every 2 ms (only with Discord in front).
+Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar.	Edit mode: drag the widgets. Ctrl+Shift+O to finish.
+Mostrar el tiempo transcurrido	Show elapsed time
+Mostrar en mi perfil	Show on my profile
+Mostrar la marca	Show the badge
+Mostrar overlay	Show overlay
+Muestra un color	Shows a colour
+Muestra un color y sus valores	Shows a colour and its values
+Más abajo, en «Redirects», pulsa «Add Redirect», pega http://localhost y guarda los cambios.	Further down, in «Redirects», press «Add Redirect», paste http://localhost and save the changes.
+Más antiguos	Oldest
+Más recientes	Newest
+Nada coincide con el filtro.	Nothing matches the filter.
+Nada coincide con la búsqueda.	Nothing matches the search.
+Nada del registro coincide con el filtro.	Nothing in the log matches the filter.
+Nadie coincide con la búsqueda.	Nobody matches the search.
+Narrador de voz	Voice narrator
+Necesita el token del bot	Needs the bot token
+Necesita la voz conectada (Aplicación de Discord, paso 4)	Needs voice connected (Discord application, step 4)
+Necesita la voz conectada en «Aplicación de Discord» (paso 4).	Needs voice connected in «Discord application» (step 4).
+Necesita tu aplicación	Needs your application
+Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente).	You need your Discord application (steps 1 and 2 of the wizard).
+Negrita	Bold
+Ninguno	None
+Ningún canal ha desaparecido ni cambiado de nombre desde que se registran.	No channel has disappeared or been renamed since recording started.
+No encuentro la caché de Discord. ¿Está instalado el cliente nativo (Discord 2.0)?	I can't find Discord's cache. Is the desktop client (Discord 2.0) installed?
+No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».	I don't understand that date. Try «in 2h», «18:30» or «24/12 21:00».
+No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».	I don't understand that time. Try «20m», «1h30m» or «18:00».
+No entiendo «{}» (o ya ha pasado).	I don't understand «{}» (or it has already passed).
+No entiendo «{}». Prueba con `en 2h`, `18:30` o `24/12 21:00`.	I don't understand «{}». Try `in 2h`, `18:30` or `24/12 21:00`.
+No existe ninguna aplicación con ese ID. Cópialo de «General Information → Application ID».	There is no application with that ID. Copy it from «General Information → Application ID».
+No hay amigos en la caché todavía.	No friends in the cache yet.
+No hay ningún snippet llamado «{}».	There is no snippet called «{}».
+No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	No servers in Discord's cache: open Discord with your account and come back to this tab.
+No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	No servers or DMs in Discord's cache: open Discord with your account and come back to this tab.
+No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección.	Discord's cache can't be found, so nothing can be recorded. Check the Detection tab.
+No se encuentra la caché de Discord. Mira la pestaña Detección.	Discord's cache can't be found. Check the Detection tab.
+No se encuentra «{}»: se usa el logo de Horizon.	«{}» can't be found: the Horizon logo is used.
+No se pudo activar «User Install» ({}): {}	Could not turn on «User Install» ({}): {}
+No se pudo contactar con Discord ({})	Could not reach Discord ({})
+No se pudo crear la carpeta: {}	Could not create the folder: {}
+No se pudo traducir: {}	Could not translate: {}
+No se puede: {}.	Can't do it: {}.
+No se registra en 1 sitio	Not logged in 1 place
+No se registra en {} sitios	Not logged in {} places
+No se registra en: ninguno marcado	Not logged in: none selected
+No tienes recordatorios pendientes.	You have no pending reminders.
+Nombre	Name
+Nombre del snippet	Snippet name
+Nombres de voz en degradado	Gradient voice names
+Notas	Notes
+Nuevo recordatorio	New reminder
+Nuevo snippet	New snippet
+Ocultar / mostrar overlay	Hide / show overlay
+Ocultar o mostrar el overlay	Hide or show the overlay
+Ocultar overlay	Hide overlay
+Ocultos ahora	Hidden now
+Olvidar la autorización	Forget the authorization
+Onda al hacer clic	Ripple on click
+Opacidad de los widgets	Widget opacity
+Original	Original
+Overlay activado	Overlay on
+Overlay y widgets	Overlay and widgets
+PNG, GIF o APNG; los animados se mueven. Se recorta con la misma forma que el botón de Discord.	PNG, GIF or APNG; animated ones move. It is cut to the same shape as the Discord button.
+Paneles pequeños que puedes colocar donde quieras sobre Discord.	Small panels you can place wherever you want over Discord.
+Pantalla (accesibilidad de Windows)	Screen (Windows accessibility)
+Para que encaje con la ventana de Windows o con una pantalla de esquinas redondeadas.	To match the Windows window or a screen with rounded corners.
+Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.	To use /timestamp, /calc, right-click Translate… in any DM. In your application, «Bot» → «Reset Token» → copy the token.
+Para ver quién está en los canales de voz ocultos, conecta la voz en «Aplicación de Discord».	To see who is in hidden voice channels, connect voice in «Discord application».
+Parar	Stop
+Paso 5	Step 5
+Pasos 1 a 4	Steps 1 to 4
+Pasos 1 y 2	Steps 1 and 2
+Pausar	Pause
+Pega aquí un enlace	Paste a link here
+Pega el Application ID	Paste the Application ID
+Pega o escribe el emoji	Paste or type the emoji
+Perfil	Profile
+Persianas	Blinds
+Plugins	Plugins
+Ponle de nombre lo que quieras que salga en tu perfil tras «Jugando a» (por ejemplo, Horizon) y pulsa «Create».	Name it whatever you want to show on your profile after «Playing» (for example, Horizon) and press «Create».
+Por defecto, tú	By default, you
+Portugués	Portuguese
+Preguntando a Discord en qué servidores está tu bot…	Asking Discord which servers your bot is in…
+Primera línea	First line
+Prisma	Prism
+Probar	Try
+Probar la voz	Test the voice
+Probar un aviso	Test a notification
+Propio	Custom
+Puedes ver todos los canales de tus servidores.	You can see every channel in your servers.
+Pulsa «Conectar» para autorizar el acceso a la voz	Press «Connect» to authorize voice access
+Pulsa «New Application».	Press «New Application».
+Que lo vean todos (por defecto solo tú)	Let everyone see it (default only you)
+Queda demasiado largo para un mensaje (más de 2000 caracteres).	Too long for one message (over 2000 characters).
+Quitar de guardados	Remove from saved
+Quitar rastreadores	Strip trackers
+Quién está en los canales de voz ocultos	Who is in hidden voice channels
+Quién está en tu canal, quién habla y cuánto tiempo llevas, con el color de su rol (necesita tu aplicación)	Who is in your channel, who is talking and how long you've been there, in their role colour (needs your application)
+Quién habla en tu canal de voz. Es la conexión oficial que usan StreamKit y OBS; requiere tu aplicación.	Who is talking in your voice channel. It's the official connection StreamKit and OBS use; it needs your application.
+Quién te quita de amigos, cambia de nombre o te saca de un servidor, y desde cuándo sois amigos.	Who unfriends you, changes their name or removes you from a server, and since when you've been friends.
+Qué está funcionando ahora y qué te falta por activar.	What is working now and what you still have to turn on.
+Qué preguntas	What you ask
+Qué recordarte	What to remind you of
+Qué se avisa	What gets notified
+Qué se registra y qué se avisa se elige en «Detección».	What is logged and what is notified is chosen in «Detection».
+RPC local de Discord	Discord local RPC
+Rapidez	Speed
+Recalcular	Recalculate
+Recibidas o retiradas	Received or withdrawn
+Recordar en 1h	Remind in 1h
+Recordatorio en el overlay y por DM	Reminder in the overlay and by DM
+Recordatorios	Reminders
+Redondeo	Rounding
+Registrado el {} · último cambio el {}	Recorded on {} · last change on {}
+Registrar mensajes borrados y editados	Log deleted and edited messages
+Registro	Log
+Registro de canales	Channel register
+Registro de mensajes vaciado	Message log cleared
+Registro en vivo	Live log
+Reintentar	Retry
+Relación	Relationship
+Relativo	Relative
+Relativo (dentro de 2 horas)	Relative (in 2 hours)
+Reloj	Clock
+Reloj con segundos	Clock with seconds
+Resplandor	Glow
+Responde con los enlaces del mensaje ya arreglados	Replies with the message's links already fixed
+Restablecer	Reset
+Restaurar	Restore
+Retraso de alrededor de una décima de segundo mientras usas Discord.	A delay of about a tenth of a second while you use Discord.
+Ruso	Russian
+Rápido	Fast
+Sales o te echan	You leave or get kicked
+Sales o te sacan	You leave or get removed
+Salir	Quit
+Salir de {}	Leave {}
+Se abre en segundo plano al iniciar sesión	Opens in the background when you sign in
+Se acabó el temporizador	The timer is up
+Se guardan en la pestaña Registro y en un archivo de tu carpeta de datos	They are kept in the Log tab and in a file in your data folder
+Se pregunta al RPC local de Discord cada 8 segundos mientras el servidor está abierto. El número en verde de la fila es la gente conectada.	Discord's local RPC is asked every 8 seconds while the server is open. The green number in the row is the people connected.
+Se puede votar más de una	More than one can be voted
+Se registra solo en 1 sitio	Logged only in 1 place
+Se registra solo en {} sitios	Logged only in {} places
+Se registra solo en: ninguno marcado	Logged only in: none selected
+Se ve siempre que Discord esté a la vista, tenga o no el foco. Si pones otra ventana delante de Discord, también queda delante del overlay.	Visible whenever Discord is in view, focused or not. If you put another window in front of Discord, it also stays in front of the overlay.
+Seguimiento ultrarrápido	Ultra-fast tracking
+Seguir	Resume
+Segunda línea	Second line
+Segundo color	Second colour
+Separadas por comas o |	Separated by commas or |
+Servidor de origen	Source server
+Servidores	Servers
+Servidores en común ({})	Mutual servers ({})
+Si lo eliges, se publica directamente	If you pick it, it is posted directly
+Si un mensaje desaparece de la caché sin estar claro si se borró, espera unos segundos a ver si desaparece también del chat	If a message disappears from the cache without it being clear whether it was deleted, wait a few seconds to see if it also disappears from the chat
+Siempre se guardan en el historial de Amigos; aquí eliges cuáles te avisan.	They are always kept in the Friends history; here you choose which ones notify you.
+Siguiente paso: crea tu aplicación de Discord	Next step: create your Discord application
+Silenciado	Muted
+Sin abrir este panel; ábrelo con Ctrl+Shift+P	Without opening this panel; open it with Ctrl+Shift+P
+Sin borrados ni ediciones recientes	No recent deletions or edits
+Sin caché de Discord	No Discord cache
+Sin cambios desde que Horizon empezó a vigilar. Lo que pase con la app cerrada se detecta al abrirla.	No changes since Horizon started watching. Whatever happens while the app is closed is detected when it opens.
+Sin categoría	No category
+Sin marco	No frame
+Sin nada marcado no se registra nada: marca algún servidor o DM.	With nothing selected nothing is logged: select some server or DM.
+Sin nada marcado se registra en todas partes.	With nothing selected it logs everywhere.
+Sitios	Sites
+Snippets	Snippets
+Sobre Discord	Over Discord
+Solicitudes	Requests
+Solo abajo	Bottom only
+Solo en estos	Only in these
+Solo lo ves tú	Only you see it
+Solo mensajes directos	Direct messages only
+Solo para mí	Just for me
+Spoiler por letra	Spoiler per letter
+Spoiler por palabra	Spoiler per word
+Spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs y otros estilos	Spoilers, aLtErNaTiNg, sᴍᴀʟʟ ᴄᴀᴘs and other styles
+Suena y aparece en el overlay. Los creados con /remind también llegan por DM.	Plays a sound and shows in the overlay. Those created with /remind also arrive by DM.
+Tarjeta de usuario	User card
+Tarjeta de usuario con Alt	User card with Alt
+Te avisa de un mensaje dentro de una hora	Reminds you of a message in one hour
+Te lo recordaré <t:{}:R>: {}	I'll remind you <t:{}:R>: {}
+Te lo recuerdo <t:{}:R>.	I'll remind you <t:{}:R>.
+Te quitan o aceptan	They remove or accept you
+Te recuerda algo (aviso en el overlay y por DM)	Reminds you of something (overlay notification and DM)
+Telón	Curtain
+Tema	Theme
+Temporizador	Timer
+Texto	Text
+Texto a traducir a «{}»	Text to translate into «{}»
+Texto de la imagen grande	Large image text
+Texto de la imagen pequeña	Small image text
+Texto del mensaje copiado	Message text copied
+Texto {}	Text {}
+Textos guardados: pégalos desde el widget del overlay o envíalos con /snippet.	Saved texts: paste them from the overlay widget or send them with /snippet.
+Tipo	Type
+Tira dados	Rolls dice
+Tiñe Discord entero con el acento. Por encima del 10 % el texto de Discord pierde contraste.	Tints all of Discord with the accent. Above 10 % Discord's text loses contrast.
+Todas	All
+Todavía no has guardado nada. Con los comandos activos, haz clic derecho en un mensaje → Apps → Guardar mensaje.	You haven't saved anything yet. With the commands on, right-click a message → Apps → Save message.
+Todavía no hay nada. Cuando alguien borre o edite un mensaje en un canal que tengas abierto o en tus DMs, aparecerá aquí y marcado en el chat.	Nothing yet. When someone deletes or edits a message in a channel you have open or in your DMs, it will appear here and marked in the chat.
+Todavía no se ha detectado nada. Cuando alguien borre o edite un mensaje, o cambie algo en tu lista de amigos, aparecerá aquí.	Nothing detected yet. When someone deletes or edits a message, or something changes in your friend list, it will appear here.
+Todo	All
+Todos	All
+Token del bot	Bot token
+Token guardado (cifrado)	Token saved (encrypted)
+Token no válido. En «Bot» pulsa «Reset Token» y copia el nuevo.	Invalid token. In «Bot» press «Reset Token» and copy the new one.
+Traducción	Translation
+Traduce un texto	Translates a text
+Traduce un texto, solo para ti o para todos	Translates a text, just for you or for everyone
+Traduciendo	Translating
+Traducir	Translate
+Traducir a	Translate into
+Traducir al idioma	Translate into
+Traducir · Ver en bruto	Translate · View raw
+Traducir, copiar y ver datos	Translate, copy and view data
+Traductor	Translator
+Transforma un texto (spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)	Transforms a text (spoilers, aLtErNaTiNg, sᴍᴀʟʟ ᴄᴀᴘs…)
+Transiciones de canal	Channel transitions
+Tu ID de usuario	Your user ID
+Tu aplicación	Your application
+Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.	Your bot is not connected. Turn it on in «Discord application» and come back here.
+Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.	Your bot isn't in any other server. Add it to the destination server with the button below.
+Un Application ID son 17 a 20 cifras, sin espacios.	An Application ID is 17 to 20 digits, without spaces.
+Un rombo que crece y se apaga donde haces clic dentro de Discord	A diamond that grows and fades where you click inside Discord
+Un telón con el borde en diagonal se retira hacia la derecha.	A curtain with a diagonal edge pulls back to the right.
+Un velo del color de fondo que se desvanece y una línea que se abre desde el centro.	A veil in the background colour that fades out and a line that opens from the centre.
+Una aplicación tuya del Developer Portal activa tres cosas: Rich Presence, la voz con colores de rol y los comandos en cualquier DM. Se hace una vez; cada dato se comprueba al pegarlo.	An application of yours in the Developer Portal turns on three things: Rich Presence, voice with role colours and commands in any DM. It's done once; every value is checked when you paste it.
+Una encuesta lleva de 2 a 10 opciones (has puesto {}). Sepáralas con comas o con |.	A poll takes 2 to 10 options (you gave {}). Separate them with commas or with |.
+Una franja de luz en diagonal cruza el chat mientras se aclara.	A diagonal strip of light crosses the chat as it brightens.
+Una línea fina por el borde, del acento al segundo color.	A thin line along the edge, from the accent to the second colour.
+Unidad de destino	Target unit
+Unidad de origen	Source unit
+Unidades: longitud, peso, volumen, velocidad, datos, tiempo y temperatura	Units: length, weight, volume, speed, data, time and temperature
+Usa los dos colores del tema elegido arriba, con el centro un poco más claro.	Uses the two colours of the theme chosen above, with the centre a little lighter.
+Usuario	User
+Usuario {}	User {}
+Utilidades	Utilities
+Vaciar el registro de mensajes	Clear the message log
+Velo de color	Colour veil
+Velocidad	Speed
+Ver avatar	View avatar
+Ver avatar · Info de usuario	View avatar · User info
+Ver en bruto	View raw
+Ver una vista previa sobre Discord	See a preview over Discord
+Vigilando {} cuenta(s)	Watching {} account(s)
+Violeta	Violet
+Vista previa	Preview
+Volumen	Volume
+Volver a las posiciones iniciales	Back to the starting positions
+Volver al de Horizon	Back to the Horizon one
+Voz	Voice
+Voz activada	Voice on
+Voz con colores	Voice with colours
+Voz con colores de rol	Voice with role colours
+Widgets	Widgets
+X / Twitter	X / Twitter
+Ya he añadido el redirect y guardado los cambios	I've added the redirect and saved the changes
+Ya no estás en el grupo {}	You are no longer in the group {}
+Ya no estás en el servidor {}	You are no longer in the server {}
+Ya no llega a tu cliente aunque el servidor sí: lo borraron o dejaste de recibirlo.	It no longer reaches your client although the server does: it was deleted or you stopped receiving it.
+Ya tengo una	I already have one
+[adjunto]	[attachment]
+\nAdjuntos:\n{}	\nAttachments:\n{}
+```\n{}\n```-# Generada en tu PC con el generador seguro del sistema; no se guarda en ningún sitio.	```\n{}\n```-# Generated on your PC with the system's secure generator; it isn't stored anywhere.
+aLtErNaDo	aLtErNaTiNg
+abril	April
+agosto	August
+amigos	friends
+apagado	off
+bloqueado	blocked
+borrado {}{}	deleted {}{}
+bot desconectado	bot disconnected
+bsky.app → bskx.app	bsky.app → bskx.app
+canal {}	channel {}
+caras inválidas	invalid sides
+cerrado	closed
+como {}	as {}
+código de dos letras: es, en, fr…	two-letter code: es, en, fr…
+datos	data
+dentro de {}	in {}
+desconocido '{}'	unknown '{}'
+desde {} ({})	since {} ({})
+diciembre	December
+domingo	Sunday
+editado {}{}	edited {}{}
+en 2h · 18:30 · mañana 10:00 · 24/12 21:00	in 2h · 18:30 · tomorrow 10:00 · 24/12 21:00
+en {}	in {}
+enero	January
+entre 1 y 100 dados de 2 a 1000 caras	between 1 and 100 dice of 2 to 1000 sides
+enviado {}	sent {}
+esquinas rectas	square corners
+expresión incompleta	incomplete expression
+falta ')'	missing ')'
+febrero	February
+fecha desconocida	unknown date
+función desconocida '{}'	unknown function '{}'
+hace {}	{} ago
+hace {} s	{} s ago
+instagram.com → ddinstagram.com	instagram.com → ddinstagram.com
+jueves	Thursday
+julio	July
+junio	June
+longitud	length
+lunes	Monday
+martes	Tuesday
+marzo	March
+masa	mass
+mayo	May
+mañana 18:00	tomorrow 18:00
+mes:abr	Apr
+mes:ago	Aug
+mes:dic	Dec
+mes:ene	Jan
+mes:feb	Feb
+mes:jul	Jul
+mes:jun	Jun
+mes:mar	Mar
+mes:may	May
+mes:nov	Nov
+mes:oct	Oct
+mes:sep	Sep
+miércoles	Wednesday
+modificador inválido	invalid modifier
+no conozco la unidad «{}»	I don't know the unit «{}»
+no se pudo descargar (HTTP {})	could not download (HTTP {})
+nombre	name
+nombre recordado	remembered name
+noviembre	November
+número de dados inválido	invalid number of dice
+número inválido '{}'	invalid number '{}'
+octubre	October
+opción:a	to
+opción:cuando	when
+opción:dados	dice
+opción:de	from
+opción:emoji	emoji
+opción:enlace	link
+opción:estilo	style
+opción:expresion	expression
+opción:formato	format
+opción:hex	hex
+opción:horas	hours
+opción:longitud	length
+opción:nombre	name
+opción:opciones	options
+opción:pregunta	question
+opción:privado	private
+opción:publico	public
+opción:simbolos	symbols
+opción:texto	text
+opción:usuario	user
+opción:valor	value
+opción:varias	multiple
+p. ej. #7c6cff	e.g. #7c6cff
+p. ej. '20m', '1h30m', 'mañana 9:00'	e.g. '20m', '1h30m', 'tomorrow 9:00'
+p. ej. 'en 2h', '18:30', 'mañana 10:00', '24/12 21:00'	e.g. 'in 2h', '18:30', 'tomorrow 10:00', '24/12 21:00'
+p. ej. (2+3)^2 / 4	e.g. (2+3)^2 / 4
+p. ej. 2d6+3 (por defecto 1d20)	e.g. 2d6+3 (default 1d20)
+pesa {} KB y Discord admite como mucho 256 KB	it weighs {} KB and Discord allows at most 256 KB
+reddit.com → rxddit.com	reddit.com → rxddit.com
+respuesta inesperada del traductor	unexpected answer from the translator
+septiembre	September
+sin datos	no data
+sin nombre	unnamed
+sin permiso para crear emojis	no permission to create emojis
+sobra texto en la posición {}	extra text at position {}
+solicitud enviada	request sent
+sábado	Saturday
+te ha enviado solicitud	sent you a request
+temperatura	temperature
+tiempo	time
+tiktok.com → tnktok.com	tiktok.com → tnktok.com
+todavía no	not yet
+tuviste acceso	you had access
+unos segundos	a few seconds
+usa el formato NdM, p. ej. 2d6	use the NdM format, e.g. 2d6
+utm_*, si=, fbclid, igsh (como ClearURLs)	utm_*, si=, fbclid, igsh (like ClearURLs)
+velocidad	speed
+ver original	see original
+viernes	Friday
+volumen	volume
+x.com → fixupx.com (vídeos e imágenes en el chat)	x.com → fixupx.com (videos and images in the chat)
+y {} errores más	and {} more errors
+ya no está	gone
+{0} de {1} de {2}	{1} {0}, {2}
+{0} de {1} de {2} {3}	{1} {0}, {2} {3}
+{0}, {1} {2}	{0}, {2} {1}
+{4}, {0} de {1} de {2} {3}	{4}, {1} {0}, {2} {3}
+{:.0} px	{:.0} px
+{nombre} ha entrado	{name} joined
+{nombre} se ha ido	{name} left
+{nombre} se sustituye por el nombre de la persona.	{name} is replaced by the person's name.
+{} (mientras estabas fuera)	{} (while you were away)
+{} ahora se llama {}	{} is now called {}
+{} amigos · {} bloqueados · {} solicitudes recibidas	{} friends · {} blocked · {} requests received
+{} arreglados en esta sesión	{} fixed this session
+{} años	{} years
+{} borró en {}: {}	{} deleted in {}: {}
+{} borró un mensaje en {}	{} deleted a message in {}
+{} canales ocultos en {} servidores	{} hidden channels in {} servers
+{} cuenta(s) · {} borrados en 24 h	{} account(s) · {} deleted in 24 h
+{} días	{} days
+{} editó en {}: {}	{} edited in {}: {}
+{} editó un mensaje en {}	{} edited a message in {}
+{} emojis ({} animados) y {} stickers. Un clic marca o desmarca.	{} emojis ({} animated) and {} stickers. A click selects or unselects.
+{} en voz	{} in voice
+{} es {} y {} es {}: no se pueden convertir	{} is {} and {} is {}: they can't be converted
+{} está ahora bloqueado	{} is now blocked
+{} horas	{} hours
+{} mensajes borrados	{} messages deleted
+{} meses	{} months
+{} minutos	{} minutes
+{} se ha silenciado	{} muted
+{} te ha enviado una solicitud de amistad	{} sent you a friend request
+{} ya no está en tu lista de amigos	{} is no longer in your friend list
+{} ya no está silenciado	{} unmuted
+{} · suelta Alt para cerrar	{} · release Alt to close
+{}: {} de {} hechos	{}: {} of {} done
+{}… {} de {}	{}… {} of {}
+«Instalar en mi cuenta» abre Discord para añadir la aplicación a tu cuenta (una vez). Después escribe / en cualquier DM.	«Install on my account» opens Discord to add the application to your account (once). Then type / in any DM.
+«Mensaje borrado» en el hueco donde estaba el mensaje y «ver original» en los editados. Un clic muestra el contenido.	«Message deleted» in the gap where the message was and «see original» on edited ones. A click shows the content.
+«User Install» activado en tu aplicación.	«User Install» is on in your application.
+«sin datos»: Discord no dice quién está en ese canal.	«no data»: Discord doesn't say who is in that channel.
+«{}» es demasiado larga: cada opción admite 55 caracteres.	«{}» is too long: each option allows 55 characters.
+· por DM	· by DM
+¿Discord abierto? {}	Discord open? {}
+¿No aparece lo que buscas? Quita el filtro o la búsqueda para ver todos los plugins.	Can't find what you're looking for? Clear the filter or the search to see every plugin.
+¿Qué te recuerdo?	What should I remind you of?
+Ámbar	Amber
+Índigo	Indigo
+Última lectura de la interfaz: {} ms	Last interface read: {} ms
+Última lectura {} · {} ms. Solo se lee cuando Discord guarda algo nuevo.	Last read {} · {} ms. It is only read when Discord saves something new.
+Últimos arreglados	Last fixed
+ɐɹɹᴉqɐ ɐɾo	uʍop ǝpᴉsdn
+ᴠᴇʀsᴀʟɪᴛᴀs	sᴍᴀʟʟ ᴄᴀᴘs
+Ｅｓｐａｃｉａｄｏ	Ｗｉｄｅ
+🇪 🇲 🇴 🇯 🇮	🇪 🇲 🇴 🇯 🇮
+Al pasar el ratón por un servidor de la barra, las caras de quien está en voz y, aparte, de quien está en canales de voz ocultos.	When you hover a server in the sidebar, the faces of who is in voice and, separately, of who is in hidden voice channels.
+Bloqueados	Blocked
+Colección	Collection
+Conexiones	Connections
+Desde el {}	Since {}
+Efecto de perfil: {}	Profile effect: {}
+Faltan las insignias y la biografía: abre tu perfil una vez en Discord (clic en tu avatar) y Discord lo guardará.	Badges and bio are missing: open your profile once in Discord (click your avatar) and Discord will save it.
+Insignias	Badges
+Leyendo tu perfil de la caché de Discord…	Reading your profile from the Discord cache…
+Mejoras de servidor	Server boosts
+No encuentro tu cuenta en la caché de Discord.	I can't find your account in the Discord cache.
+Placa de nombre: {}	Nameplate: {}
+Sin Nitro	No Nitro
+Sin verificación en dos pasos · correo sin verificar	No two-factor authentication · email not verified
+Sin verificación en dos pasos · correo verificado	No two-factor authentication · email verified
+Verificación en dos pasos · correo sin verificar	Two-factor authentication · email not verified
+Verificación en dos pasos · correo verificado	Two-factor authentication · email verified
+Voz al pasar por un servidor	Voice on server hover
+{} objetos	{} items
+{} recibidas · {} enviadas	{} received · {} sent
+Borrar del registro	Delete from the log
+Borrar estas {} del registro	Delete these {} from the log
+Borrar	Delete
+Cancelar	Cancel
+¿Borrar esta entrada del registro? No se puede deshacer.	Delete this entry from the log? This can't be undone.
+¿Borrar {} entradas del registro? No se puede deshacer.	Delete {} entries from the log? This can't be undone.
+Borrar {} seleccionadas	Delete {} selected
+En Discord desde el {}	On Discord since {}
+Grosor	Thickness
+La línea con un resplandor suave hacia fuera.	The line with a soft outward glow.
+Las animaciones de Windows están desactivadas: el reborde se queda quieto.	Windows animations are off: the border stays still.
+Los colores dan la vuelta al botón despacio (una vuelta cada 4 s).	The colours slowly go round the button (one lap every 4 s).
+Quedan {} · 200 con Nitro	{} left · 200 with Nitro
+Quedan {}	{} left
+Quitar la selección	Clear selection
+Reborde del botón	Button border
+Seleccionar lo que se ve	Select what's shown
+Seleccionar	Select
+Sin reborde	No border
+Sobre mí	About me
+Solo se borra de Horizon: en Discord no cambia nada.	It's only deleted from Horizon: nothing changes in Discord.
+Suscripción	Subscription
+Una línea alrededor del botón, de un color al otro.	A line around the button, from one colour to the other.
+{} borradas del registro	{} deleted from the log
+¿Vaciar todo el registro de mensajes? No se puede deshacer.	Empty the whole message log? This can't be undone.
+Menos	Less
+Ver las {} insignias	See all {} badges
+Al escribir y enviar	While typing and sending
+Efectos en el cuadro de mensaje de Discord: donde está el cursor cada vez que escribes y al enviar.	Effects on Discord's message box: at the text cursor every time you type, and when you send.
+Al escribir	While typing
+Nada	None
+Chispas	Sparks
+Rombos	Diamonds
+Estela	Trail
+Sin efecto al escribir.	No effect while typing.
+Chispas que saltan desde el cursor con cada tecla.	Sparks jump from the cursor with every key.
+Un rombo pequeño sube desde el cursor y se apaga.	A small diamond rises from the cursor and fades out.
+Una línea de luz bajo lo último que has escrito.	A line of light under what you just typed.
+Al enviar	When sending
+Despegue	Lift-off
+Estallido	Burst
+Barrido	Sweep
+Sin efecto al enviar.	No effect when sending.
+Un rombo sale disparado hacia el chat con una estela.	A diamond shoots up into the chat with a trail.
+Rombos y chispas estallan desde el final del mensaje.	Diamonds and sparks burst from the end of the message.
+Un reflejo de luz cruza el cuadro y su borde se ilumina.	A glint of light crosses the box and its border lights up.
+Tamaño	Size
+Las animaciones de Windows están desactivadas: estos efectos no se ven.	Windows animations are turned off: these effects are not shown.
+Horizon mira cuántas letras tiene el cuadro y dónde está el cursor, con la accesibilidad de Windows, y si pulsas Intro, para saber que has enviado. No lee el resto del teclado ni guarda lo que escribes.	Horizon checks how many characters the box has and where the cursor is, through Windows accessibility, and whether you press Enter, to know you sent it. It does not read the rest of the keyboard or keep what you type.
+Así se ve al escribir	This is how typing looks
+Enviar mensaje	Send a message
+Repetir	Replay
+Ambiente y ratón	Ambience and mouse
+Ambiente	Ambience
+Borde mientras escribes	Border while typing
+Cometa	Comet
+Copos que caen despacio y se mecen; los cercanos, más grandes y rápidos.	Flakes fall slowly and sway; the closer ones are bigger and faster.
+El borde de la caja del mensaje se enciende mientras tiene el foco y se apaga al salir.	The message box border lights up while it has focus and fades when you leave it.
+Estela del ratón	Mouse trail
+Estrellas	Stars
+Nieve	Snow
+Partículas sobre Discord y una estela detrás del ratón, con los colores del tema.	Particles over Discord and a trail behind the mouse, in the theme colours.
+Pasa el ratón por aquí	Move the mouse over here
+Rombos diminutos que titilan y suben muy despacio.	Tiny diamonds that twinkle and rise very slowly.
+Rombos pequeños que se quedan atrás y se apagan.	Small diamonds that fall behind and fade out.
+Se pinta unas 30 veces por segundo mientras Discord está a la vista: usa algo más de procesador.	It is drawn about 30 times per second while Discord is visible: it uses a bit more CPU.
+Sin borde	No border
+Sin estela.	No trail.
+Sin partículas.	No particles.
+Una cola de luz que se afina detrás del ratón.	A tail of light that thins out behind the mouse.
+Solo cursores de Windows (.cur o .ani).	Windows cursors only (.cur or .ani).
+Windows no reconoce ese archivo como cursor.	Windows does not recognise that file as a cursor.
+Al salir de Discord vuelve el tuyo de Windows.	Your Windows cursor comes back when you leave Discord.
+Cursor en Discord	Cursor in Discord
+El de Windows	The Windows one
+Elegir archivo	Choose file
+Escribir texto	Typing text
+Flecha normal	Normal arrow
+Mano (enlaces y botones)	Hand (links and buttons)
+Quitar	Remove
+Sirven los .cur y .ani de las webs de cursores. Se guarda una copia en la carpeta de Horizon.	.cur and .ani files from cursor websites work. A copy is kept in Horizon's folder.
+Un cursor descargado (.cur o .ani) que solo se ve con el ratón encima de Discord.	A downloaded cursor (.cur or .ani) that only shows with the mouse over Discord.
+Usar cursor propio	Use a custom cursor
+Windows no deja cambiar el cursor de una sola ventana: se cambia el del sistema al entrar en Discord y se devuelve al salir. Si Horizon se cerrara de golpe, se devuelve al abrirlo otra vez.	Windows cannot change the cursor of a single window: the system one is changed when you enter Discord and restored when you leave. If Horizon closed suddenly, it is restored when you open it again.
+Isla	Island
+Usar la isla	Use the island
+Avisos dentro de la isla	Notifications inside the island
+Borrados, recordatorios y demás avisos salen en la isla en vez de en la pila de arriba	Deletions, reminders and other notifications appear in the island instead of the stack at the top
+Abrir al pasar el ratón	Open on hover
+{} avisos sin leer en Discord	{} unread notifications in Discord
+Nadie habla ahora	Nobody is talking
+Hablando: {}	Talking: {}
+en pausa	paused
+A cero	Reset to zero
+Abajo	Bottom
+Abajo queda encima del cuadro de mensaje mientras está abierta o con un aviso.	At the bottom it covers the message box while it's open or showing a notification.
+Abierta	Open
+Activa la isla para ver aquí la música que suena.	Turn the island on to see the music that's playing here.
+Al dejar el ratón encima un momento.	When you rest the mouse on it for a moment.
+Alineación	Alignment
+Arriba	Top
+Así se ve un aviso en la isla	This is how a notification looks in the island
+Avisos sin leer	Unread notifications
+Borde	Border
+Cambiar con música sonando	Change while music plays
+Cambiar en llamada	Change during calls
+Centro	Centre
+Color del borde	Border colour
+Colores	Colours
+Con colores claros el texto pasa a oscuro solo, para que se lea.	With light colours the text turns dark on its own so it stays readable.
+Con un aviso	With a notification
+Degradado	Gradient
+Derecha	Right
+Desactivada por defecto. Todo lo de esta página se ve aquí abajo aunque esté apagada.	Off by default. Everything on this page shows in the preview below even while it's off.
+Desplazamiento	Offset
+Dividida	Split
+El icono en una burbuja aparte y el resto al lado; al abrirse se juntan.	The icon in its own bubble and the rest beside it; they join when it opens.
+El icono pasa a ser unas barras que se mueven cuando alguien habla, y el lado, el tiempo de llamada	The icon becomes bars that move when someone talks, and the side shows the call time
+El icono pasa al otro extremo y el resto se ordena al revés	The icon moves to the other end and the rest is reversed
+En qué borde de Discord va y hacia qué lado.	Which edge of Discord it sits on and towards which side.
+Fecha	Date
+Flotando, con las esquinas poco redondeadas.	Floating, with slightly rounded corners.
+Flotando, con los extremos redondos.	Floating, with round ends.
+Forma	Shape
+Forma, colores y tamaño.	Shape, colours and size.
+Hora	Time
+Hora y fecha	Time and date
+Icono	Icon
+Icono a la derecha	Icon on the right
+Imagen propia	Own image
+Izquierda	Left
+La canción ocupa el centro y su portada el icono mientras suena	The song takes the centre and its cover the icon while it plays
+La forma Mac va siempre pegada al borde.	The Mac shape always sits flush against the edge.
+La música sale cuando algo suena en Windows (Spotify, el navegador...).	Music shows up when something plays in Windows (Spotify, the browser...).
+La música trae portada, progreso y botones para la canción anterior, pausar y la siguiente. Mientras la isla está abierta con la música, su zona recibe clics.	Music comes with cover, progress and buttons for previous song, pause and next. While the island is open with music, its area takes clicks.
+Lado	Side
+Las animaciones de Windows están desactivadas: el borde se queda quieto.	Windows animations are off: the border stays still.
+Lo que se ve siempre, al lado del icono.	What's always visible next to the icon.
+Lo que va en el extremo de la isla.	What goes at the end of the island.
+Logo de Horizon	Horizon logo
+Mac	Mac
+Música	Music
+Música que suena	Music playing
+Negro	Black
+Opacidad	Opacity
+PNG, GIF o APNG; los animados se mueven.	PNG, GIF or APNG; animated ones move.
+Pastilla	Pill
+Pegada al borde, con las esquinas de fuera curvadas hacia dentro, como el notch de un Mac.	Flush against the edge, with the outer corners curving inwards, like a Mac notch.
+Posición	Position
+Qué enseña abierta	What it shows when open
+Qué enseña recogida	What it shows when collapsed
+Recogida	Collapsed
+Relleno	Fill
+Rombo	Diamond
+Separación del borde	Distance from edge
+Servidor o conversación	Server or conversation
+Servidor y canal	Server and channel
+Si algo no tiene nada que enseñar (sin música, sin temporizador...), su hueco desaparece. Los avisos sin leer salen solos en un globo rojo si no los has puesto en un hueco.	If something has nothing to show (no music, no timer...), its slot disappears. Unread notifications show up on their own in a red badge if you haven't put them in a slot.
+Sin imagen elegida: se usa el logo de Horizon.	No image chosen: the Horizon logo is used.
+Tarjeta	Card
+Tema oscurecido	Darkened theme
+Tu llamada	Your call
+Un color	One colour
+Una pieza arriba o abajo de Discord, como el notch de un Mac, que enseña lo que elijas y crece cuando pasa algo. Solo recibe clics abierta y con los botones de la música; si no, lo de debajo se sigue usando.	A piece at the top or bottom of Discord, like a Mac notch, that shows what you choose and grows when something happens. It only takes clicks when open with the music buttons; otherwise what's underneath still works.
+Volver al estilo inicial	Back to the default style
+Conexión de voz activa: sale en cualquier llamada, de servidor o de MD.	Voice connection active: it shows in any call, server or DM.
+Conectando con la voz de Discord…	Connecting to Discord voice…
+está desactivada	it's turned off
+Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}	Calls show up through the voice connection in «Discord application», and it isn't active right now: {}
+17 a 20 cifras	17 to 20 digits
+Bajando la lista de juegos de Discord (solo la primera vez)…	Downloading Discord's game list (first time only)…
+Busca entre los juegos que Discord sabe detectar.	Search the games Discord can detect.
+Cuenta desde que lo activas o cambias de juego	Counts from when you turn it on or switch games
+Discord enseña en tu perfil «Jugando a …» con el juego que elijas, con su nombre y su icono, como si lo tuvieras abierto. No hace falta tu aplicación.	Discord shows «Playing …» on your profile with the game you pick, with its name and icon, as if you had it open. Your application isn't needed.
+Discord no tiene ningún juego ni aplicación con ese ID.	Discord has no game or application with that ID.
+El ID de la aplicación del juego. Con el modo desarrollador de Discord: clic derecho en el juego de un perfil, «Copiar ID».	The game's application ID. With Discord's developer mode: right-click the game on a profile, «Copy ID».
+Elegido	Picked
+Escribe al menos dos letras.	Type at least two letters.
+ID {}	ID {}
+Juego simulado	Simulated game
+Mostrar el tiempo jugando	Show time played
+No se pudo leer la lista de juegos ({})	Couldn't read the game list ({})
+Un ID son 17 a 20 cifras, sin espacios.	An ID is 17 to 20 digits, no spaces.
+Ningún juego con ese nombre. Prueba con otra palabra o con su ID.	No game with that name. Try another word or its ID.
+Nombre del juego	Game name
+Por su ID	By its ID
+Por su nombre	By its name
+Preguntando a Discord…	Asking Discord…
+Quitar de recientes	Remove from recent
+Recientes	Recent
+Todavía no has elegido ningún juego: búscalo abajo por su ID o por su nombre.	You haven't picked a game yet: find it below by its ID or name.
+Tus amigos ya lo ven. Desaparece al apagarlo o al cerrar Horizon.	Your friends can see it now. It goes away when you turn it off or close Horizon.
+Usar	Use
+Cómo llega a Discord	How it reaches Discord
+Solo en el perfil	Profile only
+Detectado de verdad	Really detected
+Por Rich Presence: sale «Jugando a …», pero Discord no lo cuenta como jugado (ni racha ni tiempo).	Through Rich Presence: it shows «Playing …», but Discord doesn't count it as played (no streak or time).
+Horizon abre un programa vacío, sin nada a la vista, con el nombre del ejecutable del juego. Discord lo detecta como el juego de verdad: cuenta para la racha y el tiempo jugado. Se cierra al apagarlo o al cerrar Horizon.	Horizon opens an empty program, with nothing on screen, named like the game's executable. Discord detects it as the real game: it counts for the streak and time played. It closes when you turn it off or close Horizon.
+Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.	It fools Discord's detection: for Quests it's against their rules, and the risk to your account is yours.
+Abierto «{}»: Discord lo detecta en unos segundos.	«{}» is open: Discord detects it in a few seconds.
+Ninguno de los dos modos toca Discord ni usa tu cuenta.	Neither mode touches Discord or uses your account.
+Este juego no está en la lista de juegos que Discord detecta: usa el modo «Solo en el perfil».	This game isn't in the list of games Discord detects: use «Profile only» mode.
+Discord no detecta este juego en Windows: usa el modo «Solo en el perfil».	Discord doesn't detect this game on Windows: use «Profile only» mode.
+Nombre de ejecutable no válido	Invalid executable name
+Acerca de	About
+· desarrollado por {}	· developed by {}
+Gratis y de código abierto. Si te resulta útil, puedes apoyar el proyecto en Ko-fi.	Free and open source. If you find it useful, you can support the project on Ko-fi.
+Apoyar en Ko-fi	Support on Ko-fi
+Código en GitHub	Code on GitHub
+Abrir la página de descargas	Open the downloads page
+Actualización {}	Update {}
+Actualizar ahora	Update now
+Buscando actualizaciones…	Checking for updates…
+Buscar actualizaciones al abrir Horizon	Check for updates when Horizon opens
+Buscar actualizaciones	Check for updates
+Buscar ahora	Check now
+Descargando la actualización… {}%	Downloading the update… {}%
+Descargar la nueva versión	Download the new version
+Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	This copy was not installed with the installer: the new version is downloaded from the downloads page.
+Hay una versión nueva: {}	A new version is available: {}
+Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	Reads the version.txt file from the GitHub repository on start and every 6 hours. Nothing of yours is sent.
+No se pudo completar: {}	Could not finish: {}
+Tienes la última versión	You have the latest version
+Ver en Ajustes	See in Settings
+El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	The downloaded installer does not match its SHA-256 fingerprint: it was not opened.
+Hay una versión nueva de Horizon: {}	A new version of Horizon is available: {}
+No se pudo abrir el instalador: {}	Could not open the installer: {}
+el servidor respondió {}	the server answered {}
+version.txt no tiene un número de versión	version.txt has no version number

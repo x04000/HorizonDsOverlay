@@ -1,0 +1,1128 @@
+ ms	 ms
+ y {} más	 외 {}개
+ · [Banner]({})	 · [배너]({})
+ · bot	 · 봇
+ · confirmado en pantalla	 · 화면에서 확인됨
+(con la app cerrada)	(앱을 닫은 상태)
+**Recordatorio:** {}	**알림:** {}
+/roll  /choose  /coin	/roll  /choose  /coin
+/userinfo  /avatar	/userinfo  /avatar
+00:12 transcurrido	00:12 경과
+1 año	1년
+1 día	1일
+1 hora	1시간
+1 mes	1개월
+1 minuto	1분
+> Cita	> 인용
+Abajo a la izquierda y donde aparezcas	왼쪽 아래와 내가 표시되는 곳
+Abajo derecha	오른쪽 아래
+Abajo izquierda	왼쪽 아래
+Abre Discord para elegir el servidor; solo pide permiso para gestionar emojis y stickers	Discord를 열어 서버를 고릅니다. 이모지와 스티커 관리 권한만 요청합니다
+Abre el Developer Portal e inicia sesión con tu cuenta de Discord.	Developer Portal을 열고 Discord 계정으로 로그인하세요.
+Abrir carpeta	폴더 열기
+Abrir el Developer Portal	Developer Portal 열기
+Abrir el asistente	도우미 열기
+Abrir en Discord	Discord에서 열기
+Abrir este panel	이 패널 열기
+Abrir la carpeta	폴더 열기
+Abrir panel	패널 열기
+Abrir su perfil en Discord	Discord에서 프로필 열기
+Acento	강조 색
+Acepta la ventana de autorización en Discord…	Discord에서 인증 창을 수락하세요…
+Activa «Quién está en los canales de voz ocultos» en Plugins para verlo aquí.	여기서 보려면 플러그인에서 «숨겨진 음성 채널에 있는 사람»을 켜세요.
+Activados	켜짐
+Activo	켜짐
+Actualizar lista	목록 새로고침
+Adjunto: {}	첨부 파일: {}
+Ahora	지금
+Ahora eres amigo de {}	{} 님과 친구가 되었습니다
+Ahorro	절전
+Ajustes	설정
+Ajustes de Discord → Avanzado → Modo desarrollador; luego clic derecho en tu perfil → Copiar ID.	Discord 설정 → 고급 → 개발자 모드. 그다음 내 프로필을 우클릭 → ID 복사.
+Ajustes de detección	감지 설정
+Ajustes de {}	{} 설정
+Al cambiar de canal o de servidor, una animación corta sobre la zona del chat y una etiqueta con el nombre del canal.	채널이나 서버를 바꾸면 채팅 영역에 짧은 애니메이션과 채널 이름 표시가 나옵니다.
+Al copiar un enlace de X, Instagram, TikTok o Reddit lo cambia por uno que se ve bien en Discord y le quita los rastreadores.	X, Instagram, TikTok, Reddit 링크를 복사하면 Discord에서 잘 보이는 링크로 바꾸고 추적 정보를 없앱니다.
+Al copiar un enlace suelto, se cambia por uno que Discord incrusta bien	단독 링크를 복사하면 Discord에서 잘 임베드되는 링크로 바뀝니다
+Al entrar	입장 시
+Al entrar alguien	누군가 들어올 때
+Al iniciar	시작할 때
+Al irse	나갈 때
+Al irse alguien	누군가 나갈 때
+Al silenciarse o activar el micro	음소거하거나 마이크를 켤 때
+Alemán	독일어
+Alt sobre un mensaje	메시지 위에서 Alt
+Alt sobre un nombre	이름 위에서 Alt
+Amigos	친구
+Amigos desde	친구가 된 날
+Amistades	친구 관계
+Animar siempre	항상 애니메이션
+Antes	이전
+Antes: {}	이전: {}
+Apagado	꺼짐
+Apagados	꺼짐
+Aparece arriba del chat durante un segundo	채팅 위에 1초 동안 나타납니다
+Apariencia	모양
+Aplicación de Discord	Discord 애플리케이션
+Aplicación «{}» encontrada.	애플리케이션 «{}»을(를) 찾았습니다.
+Application ID (solo cifras)	Application ID (숫자만)
+Archivos originales del CDN público de Discord: PNG, GIF los animados y JSON los stickers vectoriales.	Discord 공개 CDN의 원본 파일: PNG, 움직이는 것은 GIF, 벡터 스티커는 JSON.
+Arrancar en la bandeja	트레이에서 시작
+Arregla un enlace para que se incruste	링크가 임베드되도록 고치기
+Arregla un enlace para que se incruste bien y sin rastreadores	링크가 잘 임베드되고 추적 정보가 없도록 고치기
+Arreglar enlaces	링크 고치기
+Arreglar enlaces al copiarlos	복사할 때 링크 고치기
+Arreglo de enlaces	링크 수정
+Arriba derecha	오른쪽 위
+Arriba izquierda	왼쪽 위
+Así se ven los avisos de Horizon dsOverlay	Horizon dsOverlay 알림은 이렇게 보입니다
+Atajos de teclado	키보드 단축키
+Automático ({})	자동 ({})
+Autoriza la voz	음성 권한 부여
+Autorización cancelada o rechazada: {}	인증이 취소되었거나 거부되었습니다: {}
+Autorizado	인증됨
+Autorizar en Discord	Discord에서 인증
+Avatar y banner a máxima resolución	최고 해상도 아바타와 배너
+Avatares de los demás	다른 사람의 아바타
+Avatares, marcos de perfil e iconos de servidor animados todo el tiempo, no solo al pasar el ratón. Solo se animan los que ya son animados en Discord.	아바타, 프로필 장식, 서버 아이콘을 마우스를 올릴 때만이 아니라 항상 움직이게 합니다. Discord에서 원래 움직이는 것만 움직입니다.
+Avisar de borrados	삭제 알림
+Avisar de ediciones	수정 알림
+Avisar en el overlay	오버레이에 알림
+Avisos	알림
+Avisos de cambios sociales	관계 변화 알림
+Añadir	추가
+Añadir el bot a un servidor	서버에 봇 추가
+Añádelos en el panel	패널에서 추가하세요
+Aún no hay nada registrado: se hace al leer la caché de Discord, unos segundos después de abrir Horizon.	아직 기록이 없습니다. Horizon을 연 뒤 몇 초 후 Discord 캐시를 읽을 때 기록됩니다.
+Barra de servidores de la izquierda	왼쪽 서버 바
+Blanco	흰색
+Bloque de código	코드 블록
+Bloqueos	차단
+Borrado	삭제됨
+Borrados	삭제
+Borrados registrados	기록된 삭제
+Borrados, cambios de amistad, recordatorios y enlaces arreglados	삭제, 친구 변화, 알림, 고친 링크
+Borrar token	토큰 삭제
+Bot «{}» de la aplicación «{}».	애플리케이션 «{1}»의 봇 «{0}».
+Bot «{}» de «{}»	«{1}»의 봇 «{0}»
+Botones (texto y URL)	버튼 (텍스트와 URL)
+Buscando…	검색 중…
+Buscar	검색
+Buscar autor, canal o texto	작성자, 채널 또는 텍스트 검색
+Buscar plugin (nombre o el de Vencord)	플러그인 검색 (이름 또는 Vencord 이름)
+Buscar servidor	서버 검색
+Buscar servidor o DM	서버 또는 DM 검색
+CPU y RAM	CPU와 RAM
+Caché local de Discord	Discord 로컬 캐시
+Cada cuánto se relee la interfaz de Discord. Al cambiar de canal o hacer clic se lee al momento en cualquier modo.	Discord 화면을 다시 읽는 간격. 채널을 바꾸거나 클릭하면 어떤 모드에서도 바로 읽습니다.
+Cada lectura tarda {} ms; más despacio con Discord en segundo plano.	한 번 읽는 데 {} ms. Discord가 백그라운드일 때는 더 느립니다.
+Calculadora	계산기
+Calculadora (+ - * / ^ %, sqrt, sin, log, pi…)	계산기 (+ - * / ^ %, sqrt, sin, log, pi…)
+Calculando permisos de cada canal	채널별 권한 계산 중
+Cambia el logo de Discord de arriba a la izquierda (el botón de mensajes directos). El botón sigue funcionando igual.	왼쪽 위 Discord 로고(다이렉트 메시지 버튼)를 바꿉니다. 버튼은 그대로 작동합니다.
+Cambiar	변경
+Cambiar el icono	아이콘 변경
+Cambios de nombre	이름 변경
+Cambios sociales	관계 변화
+Canal de anuncios oculto	숨겨진 공지 채널
+Canal de texto oculto	숨겨진 텍스트 채널
+Canal de voz oculto	숨겨진 음성 채널
+Canal multimedia oculto	숨겨진 미디어 채널
+Canales cuyos datos recibe tu cliente pero que tus roles no te dejan ver. También aparecen junto al nombre del servidor en Discord.	클라이언트가 데이터를 받지만 역할 때문에 볼 수 없는 채널. Discord에서 서버 이름 옆에도 표시됩니다.
+Canales ocultos	숨겨진 채널
+Cantidad	수량
+Caracteres (por defecto 20)	글자 수 (기본 20)
+Carpeta sin nombre	이름 없는 폴더
+Carpeta: {}	폴더: {}
+Catalán	카탈루냐어
+Categoría oculta	숨겨진 카테고리
+Cerrar	닫기
+Cerrar (Esc)	닫기 (Esc)
+Cerrar el panel (sigue en la bandeja)	패널 닫기 (트레이에 남음)
+Cerrar un popup del overlay	오버레이 팝업 닫기
+Chino	중국어
+Clave de Art Asset o URL https://	Art Asset 키 또는 URL https://
+Clave o URL	키 또는 URL
+Clic derecho en un mensaje → Apps	메시지 우클릭 → 앱
+Clic derecho en un usuario → Apps	사용자 우클릭 → 앱
+Client Secret	Client Secret
+Client Secret guardado (cifrado) y redirect añadido	Client Secret 저장(암호화) 및 리디렉션 추가 완료
+Client Secret guardado y comprobado, cifrado con tu usuario de Windows.	Client Secret을 저장하고 확인했습니다. Windows 사용자로 암호화됩니다.
+Client Secret y redirect	Client Secret과 리디렉션
+Colocar widgets	위젯 배치
+Colocar widgets del overlay (y salir)	오버레이 위젯 배치 (후 종료)
+Color	색
+Color liso	단색
+Colores de rol en voz	음성 역할 색
+Colores del panel y de todo lo que Horizon pinta sobre Discord: marcas, transiciones, listas y marco.	패널과 Horizon이 Discord 위에 그리는 모든 것의 색: 표시, 전환, 목록, 테두리.
+Comando desconocido (¿versión antigua?).	알 수 없는 명령어 (이전 버전?).
+Comandos	명령어
+Comandos en cualquier DM	모든 DM에서 명령어
+Comandos en cualquier DM (opcional)	모든 DM에서 명령어 (선택)
+Comandos propios que puedes usar en cualquier DM, grupo o servidor.	모든 DM, 그룹, 서버에서 쓸 수 있는 나만의 명령어.
+Completo	전체
+Comprobando con Discord	Discord에서 확인 중
+Comprobar	확인
+Comprobar y guardar	확인 후 저장
+Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.	Developer Portal 애플리케이션 하나로 역할 색 음성, Rich Presence, 모든 DM 명령어가 켜집니다. 도우미가 안내하고 항목마다 확인합니다.
+Con «Colores de rol en voz»: el nombre pasa del color del rol a uno más claro	«음성 역할 색» 사용 시: 이름이 역할 색에서 더 밝은 색으로 바뀝니다
+Conecta los comandos al abrir Horizon dsOverlay	Horizon dsOverlay를 열 때 명령어 연결
+Conectando	연결 중
+Configura tu aplicación en «Aplicación de Discord»	«Discord 애플리케이션»에서 애플리케이션을 설정하세요
+Configuración, registro e historial en {}	설정, 기록, 내역 위치: {}
+Confirmado en pantalla	화면에서 확인됨
+Confirmar con la pantalla	화면으로 확인
+Contenido	내용
+Contraseña segura que solo ves tú	나만 보는 안전한 비밀번호
+Convierte unidades (km, mi, kg, lb, °C, °F, GB, h…)	단위 변환 (km, mi, kg, lb, °C, °F, GB, h…)
+Copia terminada	복사 완료
+Copiado	복사됨
+Copiando	복사 중
+Copiar	복사
+Copiar JSON	JSON 복사
+Copiar a otro servidor	다른 서버로 복사
+Copiar texto	텍스트 복사
+Copiar {} emojis	이모지 {}개 복사
+Coreano	한국어
+Correcto.	맞습니다.
+Crea la aplicación	애플리케이션 만들기
+Crea una marca de tiempo que cada uno ve en su zona horaria	각자 자기 시간대로 보는 타임스탬프 만들기
+Ctrl+Shift+O para escribir	Ctrl+Shift+O로 입력
+Ctrl+Shift+O para interactuar	Ctrl+Shift+O로 조작
+Cuenta creada	계정 생성일
+Cuenta {}	계정 {}
+Cuentas: {}	계정: {}
+Cuándo se creó una cuenta, su ID y su perfil	계정 생성일, ID, 프로필
+Cuánto dura (por defecto 24 h)	지속 시간 (기본 24시간)
+Cómo transformarlo	변환 방법
+DM con {}	{} 님과의 DM
+DMs y grupos; ignora los servidores	DM과 그룹, 서버는 무시
+Dados, elección y moneda al azar	주사위, 무작위 선택, 동전
+Dame al menos dos opciones separadas por comas.	쉼표로 구분해 선택지를 두 개 이상 주세요.
+Datos	데이터
+Datos del mensaje	메시지 데이터
+De	부터
+De 2 a 10, separadas por comas o |	2~10개, 쉼표나 |로 구분
+De dónde salen los datos y qué quieres que se avise.	데이터를 어디서 가져오고 무엇을 알릴지.
+De tus amigos	친구에게서
+Degradado del tema	테마 그라데이션
+Degradado en movimiento	움직이는 그라데이션
+Degradado propio	직접 만든 그라데이션
+Desactívala si no la usas; la autorización se conserva	쓰지 않으면 끄세요. 인증은 유지됩니다
+Descarga los emojis y stickers de un servidor, o copia sus emojis a otro servidor con tu bot.	서버의 이모지와 스티커를 내려받거나, 봇으로 이모지를 다른 서버에 복사합니다.
+Descarga terminada	다운로드 완료
+Descargando	다운로드 중
+Descargar	다운로드
+Descargar todos	모두 다운로드
+Descargar {} marcados	선택한 {}개 다운로드
+Desmarcar todos	모두 선택 해제
+Destello	번쩍임
+Detalles	세부 정보
+Detección	감지
+Detener	중지
+Detener comandos	명령어 중지
+Dice en voz alta quién entra y sale de tu canal de voz, con la voz de Windows.	음성 채널에 누가 들어오고 나가는지 Windows 음성으로 읽어 줍니다.
+Discord a la vista	Discord 표시 중
+Discord cerró la conexión	Discord가 연결을 끊었습니다
+Discord detectado	Discord 감지됨
+Discord minimizado	Discord 최소화됨
+Discord muestra estas fechas en la zona horaria de cada persona.	Discord는 이 날짜를 각자의 시간대로 보여 줍니다.
+Discord no deja comprobarlo desde fuera; si falta, el paso 4 lo dirá	Discord는 외부에서 확인할 수 없습니다. 부족하면 4단계에서 알려 줍니다
+Discord no devolvió código	Discord가 코드를 돌려주지 않았습니다
+Discord no dio datos de algún canal: {}	Discord가 일부 채널의 데이터를 주지 않았습니다: {}
+Discord no dio la lista de servidores del bot: {}	Discord가 봇의 서버 목록을 주지 않았습니다: {}
+Discord no está abierto	Discord가 열려 있지 않습니다
+Discord no está abierto (no hay conexión RPC local)	Discord가 열려 있지 않습니다 (로컬 RPC 연결 없음)
+Discord no respondió al RPC	Discord가 RPC에 응답하지 않았습니다
+Discord no tiene guardada la lista de emojis de este servidor (solo la guarda de algunos). Si tiene emojis, abre el servidor en Discord y vuelve a elegirlo.	Discord가 이 서버의 이모지 목록을 저장하지 않았습니다(일부 서버만 저장합니다). 이모지가 있다면 Discord에서 서버를 연 뒤 다시 고르세요.
+Discord no tiene guardado ningún emoji ni sticker de este servidor. Si los tiene, abre el servidor en Discord una vez y vuelve a elegirlo.	Discord가 이 서버의 이모지나 스티커를 하나도 저장하지 않았습니다. 있다면 Discord에서 서버를 한 번 연 뒤 다시 고르세요.
+Discord respondió {}: {}	Discord 응답 {}: {}
+Discord sin marco.	테두리 없는 Discord.
+Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.	Discord가 애플리케이션이 음성 상태를 읽도록 허락할지 묻는 창을 띄웁니다. 수락하세요. 내 애플리케이션이라 Discord 승인이 필요 없습니다.
+Discord ya no manda su nombre: es el que tenía la última vez que llegó a tu cliente.	Discord가 더 이상 이름을 보내지 않습니다: 마지막으로 클라이언트에 왔을 때의 이름입니다.
+Duración	길이
+Dónde está cada cosa para pintar encima, y confirma borrados que la caché sola no distingue de una limpieza.	위에 그리기 위해 각 요소의 위치를 파악하고, 캐시만으로는 정리와 구분할 수 없는 삭제를 확인합니다.
+Dónde se registran	기록 위치
+Editado	수정됨
+Editados	수정됨
+Editar overlay	오버레이 편집
+Efectos que se pintan encima de la ventana de Discord.	Discord 창 위에 그리는 효과.
+El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	강조 색이 어둡습니다: 버튼의 (어두운) 글자가 거의 안 보입니다. 더 밝은 색을 고르세요.
+El bot no está conectado.	봇이 연결되어 있지 않습니다.
+El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	채팅이 가운데에서 커지는 마름모로 열리고, 고른 색의 테두리와 잔상이 생깁니다.
+El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	«플레이 중» 뒤에 나오는 이름은 내 애플리케이션 이름입니다. 이미지는 Developer Portal의 «Rich Presence → Art Assets»에 올리고, 여기서는 그 키를 씁니다.
+El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets».	오버레이가 꺼져 있습니다: «오버레이와 위젯»에서 켜기 전까지 플러그인이 보이지 않습니다.
+El panel, lo que se pinta sobre Discord, los avisos y las respuestas del bot. Los comandos del bot salen en el idioma del Discord de cada persona.	패널, Discord 위에 그리는 것, 알림, 봇의 답장. 봇 명령어는 각자의 Discord 언어로 나옵니다.
+El servidor de destino no tiene más huecos para emojis de este tipo: se ha parado la copia.	대상 서버에 이 종류의 이모지 자리가 없습니다: 복사를 멈췄습니다.
+El texto	텍스트
+Elegir imagen	이미지 고르기
+Elegir qué sitios en Utilidades	«유틸리티»에서 사이트 고르기
+Elige al azar entre varias opciones	여러 선택지 중 무작위로 고르기
+Elige arriba el servidor de destino.	위에서 대상 서버를 고르세요.
+Eliminar recordatorio	알림 삭제
+Eliminar snippet	스니펫 삭제
+Emojis y stickers	이모지와 스티커
+En el orden de tu barra de servidores de Discord, con sus carpetas; los DMs, del más reciente al más antiguo.	Discord 서버 바 순서대로 폴더와 함께. DM은 최신순.
+En el servidor desde	서버 가입일
+En la barra de título de Discord, junto a las flechas: así siempre ves que Horizon está activo. Un clic en ella abre este panel.	Discord 제목 표시줄의 화살표 옆에: Horizon이 켜져 있는지 항상 보입니다. 클릭하면 이 패널이 열립니다.
+En modo edición (Ctrl+Shift+O) arrastra cada widget; se ancla a la esquina más cercana de Discord.	편집 모드(Ctrl+Shift+O)에서 위젯을 끌어 놓으세요. Discord의 가장 가까운 모서리에 고정됩니다.
+En movimiento	움직임
+En todas partes	모든 곳
+En todos menos estos	이것들 빼고 모두
+En tu aplicación, «General Information» → «Application ID» → «Copy».	내 애플리케이션에서 «General Information» → «Application ID» → «Copy».
+En {}	{}에서
+En «Client Secret» pulsa «Reset Secret», confirma y copia el valor.	«Client Secret»에서 «Reset Secret»을 누르고 확인한 뒤 값을 복사하세요.
+En «OAuth2»:	«OAuth2»에서:
+Encima de Discord	Discord 위
+Encuesta nativa de Discord	Discord 기본 투표
+Encuesta nativa de Discord (2 a 10 opciones)	Discord 기본 투표 (선택지 2~10개)
+Enlace arreglado: {}	링크를 고쳤습니다: {}
+Enlace de X, Instagram, TikTok, Reddit…	X, Instagram, TikTok, Reddit 등의 링크
+Enlaces	링크
+Ensordecido	헤드셋 음소거
+Entre {} opciones elijo **{}**	{}개 중에서 **{}**을(를) 골랐습니다
+Envía un snippet (con autocompletado)	스니펫 보내기 (자동 완성)
+Envía uno de tus snippets del panel	패널의 스니펫 하나 보내기
+Equilibrado	균형
+Error	오류
+Error de registro {}	기록 오류 {}
+Error: {}	오류: {}
+Escenario oculto	숨겨진 스테이지
+Escribe algo	무언가 입력하세요
+Ese Client Secret no es de esta aplicación (o lo has regenerado después de copiarlo).	그 Client Secret은 이 애플리케이션 것이 아닙니다(또는 복사한 뒤 다시 생성했습니다).
+Ese enlace ya está bien (o no lo reconozco).	그 링크는 이미 괜찮습니다(또는 알아볼 수 없습니다).
+Ese mensaje no tiene enlaces que arreglar.	그 메시지에는 고칠 링크가 없습니다.
+Ese mensaje no tiene texto (solo adjuntos o embeds).	그 메시지에는 텍스트가 없습니다(첨부 파일이나 임베드만).
+Ese mensaje no tiene texto.	그 메시지에는 텍스트가 없습니다.
+Eso no es un emoji de servidor. Escríbelo con `:` y elígelo de la lista, o pega uno de un mensaje.	서버 이모지가 아닙니다. `:`로 입력해 목록에서 고르거나 메시지에서 붙여 넣으세요.
+Español	스페인어
+Esperando a Discord	Discord를 기다리는 중
+Esquinas redondeadas	둥근 모서리
+Esta app es privada.	이 앱은 비공개입니다.
+Estado	상태
+Estado de servicios	서비스 상태
+Este enlace se queda igual.	이 링크는 그대로 둡니다.
+Este mensaje no tiene texto que traducir.	이 메시지에는 번역할 텍스트가 없습니다.
+Este mensaje ya no está en la caché local.	이 메시지는 더 이상 로컬 캐시에 없습니다.
+Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma.	이 토큰은 2단계와 다른 애플리케이션 것입니다. 작동은 하지만 보통 같은 것을 씁니다.
+Estilo	스타일
+Estilo desconocido.	알 수 없는 스타일입니다.
+Etiqueta con el nombre del canal	채널 이름 표시
+Falta el Client Secret	Client Secret이 없습니다
+Falta el token del bot (paso 5 del asistente).	봇 토큰이 없습니다 (도우미 5단계).
+Fecha (24/12/2026)	날짜 (24/12/2026)
+Fecha corta	짧은 날짜
+Fecha de creación de la cuenta, ID, avatar y banner	계정 생성일, ID, 아바타, 배너
+Fecha larga	긴 날짜
+Fecha que cada uno ve en su zona horaria	각자의 시간대로 보이는 날짜
+Fecha y hora	날짜와 시간
+Fila «Canales ocultos» encima de la lista de canales del servidor abierto. Un clic despliega los canales que tus roles no te dejan ver, con su tema y quién está en los de voz.	열린 서버의 채널 목록 위에 «숨겨진 채널» 줄. 클릭하면 역할 때문에 볼 수 없는 채널이 주제, 음성 채널에 있는 사람과 함께 펼쳐집니다.
+Filtrar por nombre	이름으로 거르기
+Filtrar servidor o canal	서버나 채널로 거르기
+Formato de texto	텍스트 서식
+Formato: `#RRGGBB` o `#RGB`	형식: `#RRGGBB` 또는 `#RGB`
+Foro oculto	숨겨진 포럼
+Francés	프랑스어
+Fuentes	글꼴
+Funcionando: Discord responde por {} canales de voz ocultos.	작동 중: Discord가 숨겨진 음성 채널 {}개에 응답하고 있습니다.
+Funciones al estilo Vencord que se dibujan encima de Discord. Ninguna modifica el cliente ni su tráfico de red.	Discord 위에 그리는 Vencord 스타일 기능. 어떤 것도 클라이언트나 네트워크 통신을 바꾸지 않습니다.
+Fundido	페이드
+Genera una contraseña segura (solo la ves tú)	안전한 비밀번호 생성 (나만 봄)
+Grupo con {}	{} 님과의 그룹
+Grupo {}	그룹 {}
+Grupos	그룹
+Guardado en Horizon dsOverlay (Utilidades → Guardados).	Horizon dsOverlay에 저장했습니다 (유틸리티 → 저장됨).
+Guardados	저장됨
+Guardar mensaje	메시지 저장
+HTTP {}	HTTP {}
+Hasta 24 caracteres. Vacío: «Horizon».	최대 24자. 비우면 «Horizon».
+Herramientas	도구
+Herramientas de mensaje con Alt	Alt로 메시지 도구
+Herramientas para escribir en Discord.	Discord에서 글을 쓰기 위한 도구.
+Historial de cambios	변경 기록
+Hora (18:30)	시간 (18:30)
+Hora corta	짧은 시간
+Hora larga	긴 시간
+Horizon dsOverlay sigue en la bandeja. Ctrl+Shift+P para abrir el panel.	Horizon dsOverlay가 트레이에 남아 있습니다. Ctrl+Shift+P로 패널을 여세요.
+Horizon guarda el nombre, la categoría y el tema de cada canal que llega a tu cliente, también de los ocultos, por si Discord deja de mandarlos. Llevas {} canales registrados; aquí salen los que ya no están y los renombrados.	Horizon은 클라이언트에 도착한 모든 채널(숨겨진 것 포함)의 이름, 카테고리, 주제를 Discord가 보내지 않게 될 때를 대비해 저장합니다. 기록한 채널은 {}개이며, 여기에는 사라진 것과 이름이 바뀐 것이 나옵니다.
+Horizon no intercepta el tráfico de red de Discord ni usa tu token: lee la caché que Discord guarda en tu disco y lo que se ve en pantalla. Por eso no puede bloquear ni alterar nada.	Horizon은 Discord의 네트워크 통신을 가로채지 않고 토큰도 쓰지 않습니다. Discord가 디스크에 저장한 캐시와 화면에 보이는 것을 읽을 뿐입니다. 그래서 아무것도 막거나 바꿀 수 없습니다.
+Icono del botón de inicio	홈 버튼 아이콘
+Iconos de servidores	서버 아이콘
+Idioma	언어
+Idioma (por defecto el de Ajustes)	언어 (기본은 설정의 언어)
+Idioma del programa	프로그램 언어
+Idioma original: {}	원래 언어: {}
+Ignora a cualquiera que no seas tú	나 말고는 모두 무시
+Ignorar bots	봇 무시
+Ignorar mis mensajes	내 메시지 무시
+Igual que el MessageLogger de Vencord, solo ve los canales que tu cliente tiene cargados: los que abres y tus DMs.	Vencord의 MessageLogger처럼 클라이언트가 불러온 채널(연 채널과 DM)만 볼 수 있습니다.
+Imagen de un emoji de servidor a tamaño completo	서버 이모지 이미지를 원래 크기로
+Imagen grande	큰 이미지
+Imagen pequeña	작은 이미지
+Imagen: logo de Horizon	이미지: Horizon 로고
+Imagen: {}	이미지: {}
+Incluir símbolos (por defecto sí)	기호 포함 (기본은 예)
+Info de usuario	사용자 정보
+Inglés	영어
+Iniciar	시작
+Iniciar comandos	명령어 시작
+Iniciar con Windows	Windows와 함께 시작
+Iniciar con la app	앱과 함께 시작
+Inicio	홈
+Instalar en mi cuenta	내 계정에 설치
+Intensidad	강도
+Invertir	반전
+Ir a Aplicación de Discord	Discord 애플리케이션으로 이동
+Ir a {}	{}(으)로 이동
+Ir al canal	채널로 이동
+Italiano	이탈리아어
+Japonés	일본어
+Jugando a	플레이 중
+La actividad que se ve en tu perfil, con el nombre de tu aplicación.	내 애플리케이션 이름으로 프로필에 보이는 활동.
+La autorización ya no es válida ({}). Pulsa «Conectar» otra vez.	인증이 더 이상 유효하지 않습니다 ({}). «연결»을 다시 누르세요.
+La capa transparente encima de Discord. No modifica el cliente y deja pasar tus clics.	Discord 위의 투명한 층. 클라이언트를 바꾸지 않고 클릭은 그대로 통과합니다.
+La línea con un resplandor suave hacia dentro.	안쪽으로 부드럽게 빛나는 선.
+La moneda cae en **{}**	동전은 **{}**
+La solicitud de amistad con {} ya no existe	{} 님의 친구 요청이 더 이상 없습니다
+Lamas horizontales que se abren en cascada de arriba abajo.	위에서 아래로 차례로 열리는 가로 블라인드.
+Lanza una moneda	동전 던지기
+Las animaciones de Windows están desactivadas: el marco se queda quieto.	Windows 애니메이션이 꺼져 있습니다: 테두리가 움직이지 않습니다.
+Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.	Windows 애니메이션이 꺼져 있습니다: 움직임 없이 표시만 나옵니다.
+Las traducciones se piden a Google Translate solo cuando tú las usas.	번역은 내가 사용할 때만 Google 번역에 요청합니다.
+Lecturas espaciadas: el mínimo de CPU, con las marcas algo más lentas en seguir al chat.	간격을 둔 읽기: CPU 최소, 표시가 채팅을 조금 늦게 따라옵니다.
+Leyendo el mensaje	메시지 읽는 중
+Leyendo la caché	캐시 읽는 중
+Leyendo la interfaz en {} ms	화면을 {} ms에 읽는 중
+Leyendo sus emojis de la caché…	캐시에서 이모지 읽는 중…
+Leyendo tus servidores de la caché de Discord…	Discord 캐시에서 서버 읽는 중…
+Leyendo tus servidores y DMs de la caché de Discord…	Discord 캐시에서 서버와 DM 읽는 중…
+Lista de amigos	친구 목록
+Lista de miembros, canales de voz y llamadas	멤버 목록, 음성 채널, 통화
+Listo	완료
+Llamada	통화
+Lo detectado	감지한 것
+Lo guarda en Utilidades → Guardados	유틸리티 → 저장됨에 저장합니다
+Lo que incluye	포함 내용
+Lo que pase con la app cerrada se detecta al volver a abrirla.	앱을 닫은 동안 일어난 일은 다시 열 때 감지됩니다.
+Lo que quieres traducir	번역할 내용
+Lo que se pinta pegado a Discord está en	Discord에 붙여 그리는 것은 여기에 있습니다
+Lo último que ha pasado	최근에 일어난 일
+Logo delante del texto	글자 앞에 로고
+Los GIF se descargan una vez del CDN público de Discord y se guardan en memoria.	GIF는 Discord 공개 CDN에서 한 번만 내려받아 메모리에 보관합니다.
+Los colores de Horizon y los efectos que se pintan encima de Discord. Discord no se toca: todo va en el overlay.	Horizon의 색과 Discord 위에 그리는 효과. Discord는 건드리지 않고 모두 오버레이에서 합니다.
+Los colores recorren el borde despacio (una vuelta cada 8 s).	색이 테두리를 천천히 돕니다 (8초에 한 바퀴).
+Los colores van y vuelven por el texto despacio (6 s); se queda quieto con las animaciones de Windows desactivadas	색이 글자를 천천히 오갑니다 (6초). Windows 애니메이션이 꺼져 있으면 멈춥니다
+Los que tu Discord tiene guardados. Se leen de la caché: no hace falta entrar en el servidor.	내 Discord가 저장해 둔 것. 캐시에서 읽으므로 서버에 들어갈 필요가 없습니다.
+Los sube tu bot (tu aplicación), nunca tu cuenta: el bot tiene que estar en ese servidor con permiso para crear emojis. Los stickers no se copian.	올리는 것은 내 계정이 아니라 봇(내 애플리케이션)입니다. 봇이 그 서버에 있고 이모지 만들기 권한이 있어야 합니다. 스티커는 복사되지 않습니다.
+Los usuarios de los canales de voz de la barra lateral con el color de su rol, aunque no estés en el canal ni hablen.	사이드바 음성 채널의 사용자를 역할 색으로 표시합니다. 내가 채널에 없거나 그들이 말하지 않아도요.
+Los últimos borrados y ediciones (30 min)	최근 삭제와 수정 (30분)
+Línea	선
+Mantén Alt sobre un mensaje: Traducir, Copiar texto y Datos (el JSON del mensaje).	메시지 위에서 Alt를 누르고 있기: 번역, 텍스트 복사, 데이터(메시지 JSON).
+Mantén Alt sobre un nombre: @usuario, cuenta creada, en el servidor desde, amigos desde, roles y servidores en común.	이름 위에서 Alt를 누르고 있기: @사용자, 계정 생성일, 서버 가입일, 친구가 된 날, 역할, 함께 있는 서버.
+Marca de Horizon	Horizon 표시
+Marcar todos	모두 선택
+Marcas de borrados	삭제 표시
+Marcas de ediciones	수정 표시
+Marcas de tiempo	타임스탬프
+Marco de la ventana	창 테두리
+Maximizar	최대화
+Mensaje borrado	삭제된 메시지
+Mensaje de {} guardado	{} 님의 메시지를 저장했습니다
+Mensaje de {}: {}\n{}	{} 님의 메시지: {}\n{}
+Mensaje editado	수정된 메시지
+Mensajes	메시지
+Mensajes borrados y editados en el chat	채팅에서 삭제·수정된 메시지
+Mensajes borrados y editados en los canales que tu cliente tiene cargados.	클라이언트가 불러온 채널에서 삭제·수정된 메시지.
+Mensajes borrados y editados, amistades, servidores, grupos, cambios de nombre y canales ocultos.	삭제·수정된 메시지, 친구 관계, 서버, 그룹, 이름 변경, 숨겨진 채널.
+Mensajes directos	다이렉트 메시지
+Mi avatar	내 아바타
+Mientras usas Discord las marcas siguen al chat casi sin retraso. Usa algo más de CPU solo mientras interactúas.	Discord를 쓰는 동안 표시가 거의 지연 없이 채팅을 따라갑니다. 조작하는 동안만 CPU를 조금 더 씁니다.
+Minimizar	최소화
+Mira la imagen de Discord fotograma a fotograma (~1 ms cada uno) y mueve marcas y avatares exactamente lo que se desplaza cada lista, a la vez que Discord. Si Windows no deja capturar su ventana, comprueba la posición por accesibilidad cada 2 ms (solo con Discord delante).	Discord 화면을 프레임마다(각 약 1 ms) 보고, Discord와 동시에 각 목록이 스크롤된 만큼 표시와 아바타를 움직입니다. Windows가 창 캡처를 허용하지 않으면 2 ms마다 접근성으로 위치를 확인합니다(Discord가 앞에 있을 때만).
+Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar.	편집 모드: 위젯을 끄세요. Ctrl+Shift+O로 끝냅니다.
+Mostrar el tiempo transcurrido	경과 시간 표시
+Mostrar en mi perfil	내 프로필에 표시
+Mostrar la marca	표시 보이기
+Mostrar overlay	오버레이 보이기
+Muestra un color	색 보여 주기
+Muestra un color y sus valores	색과 그 값 보여 주기
+Más abajo, en «Redirects», pulsa «Add Redirect», pega http://localhost y guarda los cambios.	아래 «Redirects»에서 «Add Redirect»를 누르고 http://localhost를 붙여 넣은 뒤 변경 사항을 저장하세요.
+Más antiguos	오래된 순
+Más recientes	최신 순
+Nada coincide con el filtro.	필터와 일치하는 것이 없습니다.
+Nada coincide con la búsqueda.	검색과 일치하는 것이 없습니다.
+Nada del registro coincide con el filtro.	기록에 필터와 일치하는 것이 없습니다.
+Nadie coincide con la búsqueda.	검색과 일치하는 사람이 없습니다.
+Narrador de voz	음성 내레이터
+Necesita el token del bot	봇 토큰 필요
+Necesita la voz conectada (Aplicación de Discord, paso 4)	음성 연결 필요 (Discord 애플리케이션, 4단계)
+Necesita la voz conectada en «Aplicación de Discord» (paso 4).	«Discord 애플리케이션»에서 음성 연결이 필요합니다 (4단계).
+Necesita tu aplicación	애플리케이션 필요
+Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente).	Discord 애플리케이션이 필요합니다 (도우미 1, 2단계).
+Negrita	굵게
+Ninguno	없음
+Ningún canal ha desaparecido ni cambiado de nombre desde que se registran.	기록을 시작한 뒤로 사라지거나 이름이 바뀐 채널이 없습니다.
+No encuentro la caché de Discord. ¿Está instalado el cliente nativo (Discord 2.0)?	Discord 캐시를 찾을 수 없습니다. 네이티브 클라이언트(Discord 2.0)가 설치되어 있나요?
+No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».	그 날짜를 이해하지 못했습니다. «2h», «18:30», «24/12 21:00»을 써 보세요.
+No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».	그 시간을 이해하지 못했습니다. «20m», «1h30m», «18:00»을 써 보세요.
+No entiendo «{}» (o ya ha pasado).	«{}»을(를) 이해하지 못했습니다 (또는 이미 지났습니다).
+No entiendo «{}». Prueba con `en 2h`, `18:30` o `24/12 21:00`.	«{}»을(를) 이해하지 못했습니다. `2h`, `18:30`, `24/12 21:00`을 써 보세요.
+No existe ninguna aplicación con ese ID. Cópialo de «General Information → Application ID».	그 ID의 애플리케이션이 없습니다. «General Information → Application ID»에서 복사하세요.
+No hay amigos en la caché todavía.	캐시에 아직 친구가 없습니다.
+No hay ningún snippet llamado «{}».	«{}»라는 스니펫이 없습니다.
+No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Discord 캐시에 서버가 없습니다: 내 계정으로 Discord를 연 뒤 이 탭으로 돌아오세요.
+No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Discord 캐시에 서버도 DM도 없습니다: 내 계정으로 Discord를 연 뒤 이 탭으로 돌아오세요.
+No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección.	Discord 캐시를 찾을 수 없어 아무것도 기록할 수 없습니다. «감지» 탭을 보세요.
+No se encuentra la caché de Discord. Mira la pestaña Detección.	Discord 캐시를 찾을 수 없습니다. «감지» 탭을 보세요.
+No se encuentra «{}»: se usa el logo de Horizon.	«{}»을(를) 찾을 수 없습니다: Horizon 로고를 씁니다.
+No se pudo activar «User Install» ({}): {}	«User Install»을 켤 수 없었습니다 ({}): {}
+No se pudo contactar con Discord ({})	Discord에 연결할 수 없었습니다 ({})
+No se pudo crear la carpeta: {}	폴더를 만들 수 없었습니다: {}
+No se pudo traducir: {}	번역할 수 없었습니다: {}
+No se puede: {}.	할 수 없습니다: {}.
+No se registra en 1 sitio	1곳에서 기록 안 함
+No se registra en {} sitios	{}곳에서 기록 안 함
+No se registra en: ninguno marcado	기록 안 함: 선택 없음
+No tienes recordatorios pendientes.	대기 중인 알림이 없습니다.
+Nombre	이름
+Nombre del snippet	스니펫 이름
+Nombres de voz en degradado	음성 이름 그라데이션
+Notas	메모
+Nuevo recordatorio	새 알림
+Nuevo snippet	새 스니펫
+Ocultar / mostrar overlay	오버레이 숨기기 / 보이기
+Ocultar o mostrar el overlay	오버레이 숨기거나 보이기
+Ocultar overlay	오버레이 숨기기
+Ocultos ahora	현재 숨겨짐
+Olvidar la autorización	인증 잊기
+Onda al hacer clic	클릭 물결
+Opacidad de los widgets	위젯 불투명도
+Original	원본
+Overlay activado	오버레이 켜짐
+Overlay y widgets	오버레이와 위젯
+PNG, GIF o APNG; los animados se mueven. Se recorta con la misma forma que el botón de Discord.	PNG, GIF, APNG. 움직이는 것은 움직입니다. Discord 버튼과 같은 모양으로 잘립니다.
+Paneles pequeños que puedes colocar donde quieras sobre Discord.	Discord 위 원하는 곳에 둘 수 있는 작은 패널.
+Pantalla (accesibilidad de Windows)	화면 (Windows 접근성)
+Para que encaje con la ventana de Windows o con una pantalla de esquinas redondeadas.	Windows 창이나 모서리가 둥근 화면에 맞추기 위해.
+Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.	모든 DM에서 /timestamp, /calc, 우클릭 번역… 을 쓰기 위해. 내 애플리케이션에서 «Bot» → «Reset Token» → 토큰 복사.
+Para ver quién está en los canales de voz ocultos, conecta la voz en «Aplicación de Discord».	숨겨진 음성 채널에 누가 있는지 보려면 «Discord 애플리케이션»에서 음성을 연결하세요.
+Parar	멈추기
+Paso 5	5단계
+Pasos 1 a 4	1~4단계
+Pasos 1 y 2	1, 2단계
+Pausar	일시 정지
+Pega aquí un enlace	여기에 링크 붙여 넣기
+Pega el Application ID	Application ID 붙여 넣기
+Pega o escribe el emoji	이모지를 붙여 넣거나 입력
+Perfil	프로필
+Persianas	블라인드
+Plugins	플러그인
+Ponle de nombre lo que quieras que salga en tu perfil tras «Jugando a» (por ejemplo, Horizon) y pulsa «Create».	프로필의 «플레이 중» 뒤에 보일 이름(예: Horizon)을 붙이고 «Create»를 누르세요.
+Por defecto, tú	기본은 나
+Portugués	포르투갈어
+Preguntando a Discord en qué servidores está tu bot…	봇이 어느 서버에 있는지 Discord에 묻는 중…
+Primera línea	첫째 줄
+Prisma	프리즘
+Probar	시험
+Probar la voz	음성 시험
+Probar un aviso	알림 시험
+Propio	직접 설정
+Puedes ver todos los canales de tus servidores.	내 서버의 모든 채널을 볼 수 있습니다.
+Pulsa «Conectar» para autorizar el acceso a la voz	«연결»을 눌러 음성 접근을 인증하세요
+Pulsa «New Application».	«New Application»을 누르세요.
+Que lo vean todos (por defecto solo tú)	모두에게 보이기 (기본은 나만)
+Queda demasiado largo para un mensaje (más de 2000 caracteres).	메시지 하나로는 너무 깁니다 (2000자 초과).
+Quitar de guardados	저장됨에서 빼기
+Quitar rastreadores	추적 정보 제거
+Quién está en los canales de voz ocultos	숨겨진 음성 채널에 있는 사람
+Quién está en tu canal, quién habla y cuánto tiempo llevas, con el color de su rol (necesita tu aplicación)	채널에 누가 있고 누가 말하며 얼마나 있었는지 역할 색으로 (애플리케이션 필요)
+Quién habla en tu canal de voz. Es la conexión oficial que usan StreamKit y OBS; requiere tu aplicación.	음성 채널에서 말하는 사람. StreamKit과 OBS가 쓰는 공식 연결이며 애플리케이션이 필요합니다.
+Quién te quita de amigos, cambia de nombre o te saca de un servidor, y desde cuándo sois amigos.	누가 친구를 끊었는지, 이름을 바꿨는지, 서버에서 내보냈는지, 언제부터 친구인지.
+Qué está funcionando ahora y qué te falta por activar.	지금 작동 중인 것과 아직 켜야 할 것.
+Qué preguntas	질문
+Qué recordarte	무엇을 알려 줄지
+Qué se avisa	무엇을 알릴지
+Qué se registra y qué se avisa se elige en «Detección».	무엇을 기록하고 알릴지는 «감지»에서 고릅니다.
+RPC local de Discord	Discord 로컬 RPC
+Rapidez	속도
+Recalcular	다시 계산
+Recibidas o retiradas	받음 또는 취소됨
+Recordar en 1h	1시간 뒤 알림
+Recordatorio en el overlay y por DM	오버레이와 DM으로 알림
+Recordatorios	알림
+Redondeo	둥글기
+Registrado el {} · último cambio el {}	기록 {} · 마지막 변경 {}
+Registrar mensajes borrados y editados	삭제·수정된 메시지 기록
+Registro	기록
+Registro de canales	채널 기록
+Registro de mensajes vaciado	메시지 기록을 비웠습니다
+Registro en vivo	실시간 기록
+Reintentar	다시 시도
+Relación	관계
+Relativo	상대
+Relativo (dentro de 2 horas)	상대 (2시간 후)
+Reloj	시계
+Reloj con segundos	초까지 나오는 시계
+Resplandor	광채
+Responde con los enlaces del mensaje ya arreglados	메시지의 링크를 고쳐서 답장합니다
+Restablecer	초기화
+Restaurar	복원
+Retraso de alrededor de una décima de segundo mientras usas Discord.	Discord를 쓰는 동안 약 0.1초 지연.
+Ruso	러시아어
+Rápido	빠름
+Sales o te echan	나가거나 추방됨
+Sales o te sacan	나가거나 내보내짐
+Salir	나가기
+Salir de {}	{}에서 나가기
+Se abre en segundo plano al iniciar sesión	로그인할 때 백그라운드로 열림
+Se acabó el temporizador	타이머가 끝났습니다
+Se guardan en la pestaña Registro y en un archivo de tu carpeta de datos	기록 탭과 데이터 폴더의 파일에 저장됩니다
+Se pregunta al RPC local de Discord cada 8 segundos mientras el servidor está abierto. El número en verde de la fila es la gente conectada.	서버가 열려 있는 동안 8초마다 Discord 로컬 RPC에 묻습니다. 줄의 초록 숫자는 접속 중인 사람 수입니다.
+Se puede votar más de una	여러 개에 투표 가능
+Se registra solo en 1 sitio	1곳에서만 기록
+Se registra solo en {} sitios	{}곳에서만 기록
+Se registra solo en: ninguno marcado	기록할 곳: 선택 없음
+Se ve siempre que Discord esté a la vista, tenga o no el foco. Si pones otra ventana delante de Discord, también queda delante del overlay.	Discord가 보이는 동안은 포커스와 상관없이 항상 보입니다. 다른 창을 Discord 앞에 두면 오버레이 앞에도 옵니다.
+Seguimiento ultrarrápido	초고속 추적
+Seguir	계속
+Segunda línea	둘째 줄
+Segundo color	두 번째 색
+Separadas por comas o |	쉼표나 |로 구분
+Servidor de origen	원본 서버
+Servidores	서버
+Servidores en común ({})	함께 있는 서버 ({})
+Si lo eliges, se publica directamente	고르면 바로 게시됩니다
+Si un mensaje desaparece de la caché sin estar claro si se borró, espera unos segundos a ver si desaparece también del chat	삭제됐는지 확실하지 않은 채 메시지가 캐시에서 사라지면, 채팅에서도 사라지는지 몇 초 기다립니다
+Siempre se guardan en el historial de Amigos; aquí eliges cuáles te avisan.	친구 기록에는 항상 저장됩니다. 여기서는 어떤 것을 알릴지 고릅니다.
+Siguiente paso: crea tu aplicación de Discord	다음 단계: Discord 애플리케이션 만들기
+Silenciado	음소거됨
+Sin abrir este panel; ábrelo con Ctrl+Shift+P	이 패널을 열지 않고. Ctrl+Shift+P로 여세요
+Sin borrados ni ediciones recientes	최근 삭제·수정 없음
+Sin caché de Discord	Discord 캐시 없음
+Sin cambios desde que Horizon empezó a vigilar. Lo que pase con la app cerrada se detecta al abrirla.	Horizon이 지켜보기 시작한 뒤로 변화가 없습니다. 앱을 닫은 동안 일어난 일은 열 때 감지됩니다.
+Sin categoría	카테고리 없음
+Sin marco	테두리 없음
+Sin nada marcado no se registra nada: marca algún servidor o DM.	아무것도 선택하지 않으면 아무것도 기록하지 않습니다: 서버나 DM을 선택하세요.
+Sin nada marcado se registra en todas partes.	아무것도 선택하지 않으면 모든 곳에서 기록합니다.
+Sitios	사이트
+Snippets	스니펫
+Sobre Discord	Discord 위
+Solicitudes	요청
+Solo abajo	아래만
+Solo en estos	이것들만
+Solo lo ves tú	나만 보기
+Solo mensajes directos	다이렉트 메시지만
+Solo para mí	나만
+Spoiler por letra	글자별 스포일러
+Spoiler por palabra	단어별 스포일러
+Spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs y otros estilos	스포일러, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs 등 스타일
+Suena y aparece en el overlay. Los creados con /remind también llegan por DM.	소리가 나고 오버레이에 나타납니다. /remind로 만든 것은 DM으로도 옵니다.
+Tarjeta de usuario	사용자 카드
+Tarjeta de usuario con Alt	Alt로 사용자 카드
+Te avisa de un mensaje dentro de una hora	한 시간 안에 메시지를 알려 줍니다
+Te lo recordaré <t:{}:R>: {}	<t:{}:R>에 알려 드릴게요: {}
+Te lo recuerdo <t:{}:R>.	<t:{}:R>에 알려 드릴게요.
+Te quitan o aceptan	친구 삭제 또는 수락됨
+Te recuerda algo (aviso en el overlay y por DM)	무언가를 알려 줍니다 (오버레이와 DM 알림)
+Telón	커튼
+Tema	테마
+Temporizador	타이머
+Texto	텍스트
+Texto a traducir a «{}»	«{}»(으)로 번역할 텍스트
+Texto de la imagen grande	큰 이미지 텍스트
+Texto de la imagen pequeña	작은 이미지 텍스트
+Texto del mensaje copiado	메시지 텍스트를 복사했습니다
+Texto {}	텍스트 {}
+Textos guardados: pégalos desde el widget del overlay o envíalos con /snippet.	저장한 텍스트: 오버레이 위젯에서 붙여 넣거나 /snippet으로 보내세요.
+Tipo	종류
+Tira dados	주사위 굴리기
+Tiñe Discord entero con el acento. Por encima del 10 % el texto de Discord pierde contraste.	Discord 전체를 강조 색으로 물들입니다. 10%를 넘으면 Discord 글자의 대비가 떨어집니다.
+Todas	모두
+Todavía no has guardado nada. Con los comandos activos, haz clic derecho en un mensaje → Apps → Guardar mensaje.	아직 저장한 것이 없습니다. 명령어를 켠 상태에서 메시지 우클릭 → 앱 → 메시지 저장.
+Todavía no hay nada. Cuando alguien borre o edite un mensaje en un canal que tengas abierto o en tus DMs, aparecerá aquí y marcado en el chat.	아직 아무것도 없습니다. 열어 둔 채널이나 DM에서 누군가 메시지를 삭제하거나 수정하면 여기에 나오고 채팅에도 표시됩니다.
+Todavía no se ha detectado nada. Cuando alguien borre o edite un mensaje, o cambie algo en tu lista de amigos, aparecerá aquí.	아직 감지된 것이 없습니다. 누군가 메시지를 삭제·수정하거나 친구 목록에 변화가 생기면 여기에 나옵니다.
+Todo	전체
+Todos	모두
+Token del bot	봇 토큰
+Token guardado (cifrado)	토큰 저장됨 (암호화)
+Token no válido. En «Bot» pulsa «Reset Token» y copia el nuevo.	유효하지 않은 토큰입니다. «Bot»에서 «Reset Token»을 누르고 새 토큰을 복사하세요.
+Traducción	번역
+Traduce un texto	텍스트 번역
+Traduce un texto, solo para ti o para todos	텍스트 번역 (나만 또는 모두에게)
+Traduciendo	번역 중
+Traducir	번역
+Traducir a	번역할 언어
+Traducir al idioma	언어로 번역
+Traducir · Ver en bruto	번역 · 원본 보기
+Traducir, copiar y ver datos	번역, 복사, 데이터 보기
+Traductor	번역기
+Transforma un texto (spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)	텍스트 변환 (스포일러, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)
+Transiciones de canal	채널 전환 효과
+Tu ID de usuario	내 사용자 ID
+Tu aplicación	내 애플리케이션
+Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.	봇이 연결되어 있지 않습니다. «Discord 애플리케이션»에서 켠 뒤 돌아오세요.
+Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.	봇이 다른 서버에 없습니다. 아래 버튼으로 대상 서버에 추가하세요.
+Un Application ID son 17 a 20 cifras, sin espacios.	Application ID는 공백 없는 17~20자리 숫자입니다.
+Un rombo que crece y se apaga donde haces clic dentro de Discord	Discord 안에서 클릭한 곳에 커졌다 사라지는 마름모
+Un telón con el borde en diagonal se retira hacia la derecha.	대각선 가장자리의 커튼이 오른쪽으로 걷힙니다.
+Un velo del color de fondo que se desvanece y una línea que se abre desde el centro.	배경색 베일이 사라지고 가운데에서 선이 펼쳐집니다.
+Una aplicación tuya del Developer Portal activa tres cosas: Rich Presence, la voz con colores de rol y los comandos en cualquier DM. Se hace una vez; cada dato se comprueba al pegarlo.	Developer Portal의 내 애플리케이션 하나로 Rich Presence, 역할 색 음성, 모든 DM 명령어 세 가지가 켜집니다. 한 번만 하면 되고, 각 항목은 붙여 넣을 때 확인합니다.
+Una encuesta lleva de 2 a 10 opciones (has puesto {}). Sepáralas con comas o con |.	투표 선택지는 2~10개입니다 ({}개를 넣었습니다). 쉼표나 |로 구분하세요.
+Una franja de luz en diagonal cruza el chat mientras se aclara.	채팅이 밝아지는 동안 대각선 빛줄기가 지나갑니다.
+Una línea fina por el borde, del acento al segundo color.	강조 색에서 두 번째 색으로 이어지는 테두리의 가는 선.
+Unidad de destino	변환할 단위
+Unidad de origen	원래 단위
+Unidades: longitud, peso, volumen, velocidad, datos, tiempo y temperatura	단위: 길이, 무게, 부피, 속도, 데이터, 시간, 온도
+Usa los dos colores del tema elegido arriba, con el centro un poco más claro.	위에서 고른 테마의 두 색을 쓰고 가운데를 조금 밝게 합니다.
+Usuario	사용자
+Usuario {}	사용자 {}
+Utilidades	유틸리티
+Vaciar el registro de mensajes	메시지 기록 비우기
+Velo de color	색 베일
+Velocidad	속도
+Ver avatar	아바타 보기
+Ver avatar · Info de usuario	아바타 보기 · 사용자 정보
+Ver en bruto	원본 보기
+Ver una vista previa sobre Discord	Discord 위에서 미리 보기
+Vigilando {} cuenta(s)	계정 {}개 지켜보는 중
+Violeta	보라
+Vista previa	미리 보기
+Volumen	음량
+Volver a las posiciones iniciales	처음 위치로 되돌리기
+Volver al de Horizon	Horizon 것으로 되돌리기
+Voz	음성
+Voz activada	음성 켜짐
+Voz con colores	색 음성
+Voz con colores de rol	역할 색 음성
+Widgets	위젯
+X / Twitter	X / Twitter
+Ya he añadido el redirect y guardado los cambios	리디렉션을 추가하고 변경 사항을 저장했습니다
+Ya no estás en el grupo {}	그룹 {}에서 나갔습니다
+Ya no estás en el servidor {}	서버 {}에서 나갔습니다
+Ya no llega a tu cliente aunque el servidor sí: lo borraron o dejaste de recibirlo.	서버는 있지만 더 이상 클라이언트에 오지 않습니다: 삭제됐거나 더 이상 받지 않습니다.
+Ya tengo una	이미 있어요
+[adjunto]	[첨부 파일]
+\nAdjuntos:\n{}	\n첨부 파일:\n{}
+```\n{}\n```-# Generada en tu PC con el generador seguro del sistema; no se guarda en ningún sitio.	```\n{}\n```-# 시스템의 안전한 생성기로 내 PC에서 만들었습니다. 어디에도 저장되지 않습니다.
+aLtErNaDo	aLtErNaDo
+abril	4월
+agosto	8월
+amigos	친구
+apagado	꺼짐
+bloqueado	차단됨
+borrado {}{}	삭제됨 {}{}
+bot desconectado	봇 연결 끊김
+bsky.app → bskx.app	bsky.app → bskx.app
+canal {}	채널 {}
+caras inválidas	잘못된 면 수
+cerrado	닫힘
+como {}	{}(으)로
+código de dos letras: es, en, fr…	두 글자 코드: es, en, fr…
+datos	데이터
+dentro de {}	{} 후
+desconocido '{}'	알 수 없음 '{}'
+desde {} ({})	{}부터 ({})
+diciembre	12월
+domingo	일요일
+editado {}{}	수정됨 {}{}
+en 2h · 18:30 · mañana 10:00 · 24/12 21:00	2h · 18:30 · 내일 10:00 · 24/12 21:00
+en {}	{}에서
+enero	1월
+entre 1 y 100 dados de 2 a 1000 caras	2~1000면 주사위 1~100개
+enviado {}	보냄 {}
+esquinas rectas	직각 모서리
+expresión incompleta	식이 완전하지 않습니다
+falta ')'	')'가 없습니다
+febrero	2월
+fecha desconocida	알 수 없는 날짜
+función desconocida '{}'	알 수 없는 함수 '{}'
+hace {}	{} 전
+hace {} s	{}초 전
+instagram.com → ddinstagram.com	instagram.com → ddinstagram.com
+jueves	목요일
+julio	7월
+junio	6월
+longitud	길이
+lunes	월요일
+martes	화요일
+marzo	3월
+masa	질량
+mayo	5월
+mañana 18:00	내일 18:00
+mes:abr	4월
+mes:ago	8월
+mes:dic	12월
+mes:ene	1월
+mes:feb	2월
+mes:jul	7월
+mes:jun	6월
+mes:mar	3월
+mes:may	5월
+mes:nov	11월
+mes:oct	10월
+mes:sep	9월
+miércoles	수요일
+modificador inválido	잘못된 수정자
+no conozco la unidad «{}»	«{}» 단위를 모릅니다
+no se pudo descargar (HTTP {})	다운로드할 수 없었습니다 (HTTP {})
+nombre	이름
+nombre recordado	기억한 이름
+noviembre	11월
+número de dados inválido	잘못된 주사위 수
+número inválido '{}'	잘못된 숫자 '{}'
+octubre	10월
+opción:a	대상
+opción:cuando	언제
+opción:dados	주사위
+opción:de	원래
+opción:emoji	이모지
+opción:enlace	링크
+opción:estilo	스타일
+opción:expresion	식
+opción:formato	형식
+opción:hex	16진수
+opción:horas	시간
+opción:longitud	길이
+opción:nombre	이름
+opción:opciones	선택지
+opción:pregunta	질문
+opción:privado	비공개
+opción:publico	공개
+opción:simbolos	기호
+opción:texto	텍스트
+opción:usuario	사용자
+opción:valor	값
+opción:varias	여러개
+p. ej. #7c6cff	예: #7c6cff
+p. ej. '20m', '1h30m', 'mañana 9:00'	예: '20m', '1h30m', '내일 9:00'
+p. ej. 'en 2h', '18:30', 'mañana 10:00', '24/12 21:00'	예: '2h', '18:30', '내일 10:00', '24/12 21:00'
+p. ej. (2+3)^2 / 4	예: (2+3)^2 / 4
+p. ej. 2d6+3 (por defecto 1d20)	예: 2d6+3 (기본 1d20)
+pesa {} KB y Discord admite como mucho 256 KB	{} KB이며 Discord는 최대 256 KB까지 받습니다
+reddit.com → rxddit.com	reddit.com → rxddit.com
+respuesta inesperada del traductor	번역기에서 예상치 못한 응답
+septiembre	9월
+sin datos	데이터 없음
+sin nombre	이름 없음
+sin permiso para crear emojis	이모지를 만들 권한이 없습니다
+sobra texto en la posición {}	{} 위치에 남는 글자가 있습니다
+solicitud enviada	요청 보냄
+sábado	토요일
+te ha enviado solicitud	요청을 보냈습니다
+temperatura	온도
+tiempo	시간
+tiktok.com → tnktok.com	tiktok.com → tnktok.com
+todavía no	아직
+tuviste acceso	접근할 수 있었음
+unos segundos	몇 초
+usa el formato NdM, p. ej. 2d6	NdM 형식을 쓰세요, 예: 2d6
+utm_*, si=, fbclid, igsh (como ClearURLs)	utm_*, si=, fbclid, igsh (ClearURLs처럼)
+velocidad	속도
+ver original	원본 보기
+viernes	금요일
+volumen	부피
+x.com → fixupx.com (vídeos e imágenes en el chat)	x.com → fixupx.com (채팅에서 동영상과 이미지)
+y {} errores más	오류 {}개 더
+ya no está	더 이상 없음
+{0} de {1} de {2}	{2}년 {1} {0}일
+{0} de {1} de {2} {3}	{2}년 {1} {0}일 {3}
+{0}, {1} {2}	{2} {1}일 ({0})
+{4}, {0} de {1} de {2} {3}	{2}년 {1} {0}일 ({4}) {3}
+{:.0} px	{:.0} px
+{nombre} ha entrado	{name} 님이 들어왔습니다
+{nombre} se ha ido	{name} 님이 나갔습니다
+{nombre} se sustituye por el nombre de la persona.	{name}은(는) 그 사람의 이름으로 바뀝니다.
+{} (mientras estabas fuera)	{} (자리를 비운 사이)
+{} ahora se llama {}	{} 님이 이제 {}(이)라는 이름입니다
+{} amigos · {} bloqueados · {} solicitudes recibidas	친구 {} · 차단 {} · 받은 요청 {}
+{} arreglados en esta sesión	이번 세션에서 {}개 고침
+{} años	{}년
+{} borró en {}: {}	{} 님이 {}에서 삭제: {}
+{} borró un mensaje en {}	{} 님이 {}에서 메시지를 삭제했습니다
+{} canales ocultos en {} servidores	서버 {1}개에 숨겨진 채널 {0}개
+{} cuenta(s) · {} borrados en 24 h	계정 {}개 · 24시간 동안 삭제 {}개
+{} días	{}일
+{} editó en {}: {}	{} 님이 {}에서 수정: {}
+{} editó un mensaje en {}	{} 님이 {}에서 메시지를 수정했습니다
+{} emojis ({} animados) y {} stickers. Un clic marca o desmarca.	이모지 {}개 (움직이는 것 {}개), 스티커 {}개. 클릭하면 선택/해제됩니다.
+{} en voz	음성에 {}명
+{} es {} y {} es {}: no se pueden convertir	{}은(는) {}, {}은(는) {}: 변환할 수 없습니다
+{} está ahora bloqueado	{} 님을 차단했습니다
+{} horas	{}시간
+{} mensajes borrados	삭제된 메시지 {}개
+{} meses	{}개월
+{} minutos	{}분
+{} se ha silenciado	{} 님이 음소거했습니다
+{} te ha enviado una solicitud de amistad	{} 님이 친구 요청을 보냈습니다
+{} ya no está en tu lista de amigos	{} 님이 더 이상 친구 목록에 없습니다
+{} ya no está silenciado	{} 님이 음소거를 해제했습니다
+{} · suelta Alt para cerrar	{} · Alt를 떼면 닫힙니다
+{}: {} de {} hechos	{}: {}/{} 완료
+{}… {} de {}	{}… {}/{}
+«Instalar en mi cuenta» abre Discord para añadir la aplicación a tu cuenta (una vez). Después escribe / en cualquier DM.	«내 계정에 설치»를 누르면 Discord가 열려 애플리케이션을 계정에 추가합니다 (한 번). 그다음 아무 DM에서 /를 입력하세요.
+«Mensaje borrado» en el hueco donde estaba el mensaje y «ver original» en los editados. Un clic muestra el contenido.	메시지가 있던 자리에 «삭제된 메시지», 수정된 메시지에 «원본 보기». 클릭하면 내용이 보입니다.
+«User Install» activado en tu aplicación.	애플리케이션의 «User Install»을 켰습니다.
+«sin datos»: Discord no dice quién está en ese canal.	«데이터 없음»: Discord가 그 채널에 누가 있는지 알려 주지 않습니다.
+«{}» es demasiado larga: cada opción admite 55 caracteres.	«{}»이(가) 너무 깁니다: 선택지마다 55자까지입니다.
+· por DM	· DM으로
+¿Discord abierto? {}	Discord가 열려 있나요? {}
+¿No aparece lo que buscas? Quita el filtro o la búsqueda para ver todos los plugins.	찾는 것이 안 보이나요? 필터나 검색을 지우면 모든 플러그인이 보입니다.
+¿Qué te recuerdo?	무엇을 알려 드릴까요?
+Ámbar	호박색
+Índigo	남색
+Última lectura de la interfaz: {} ms	마지막 화면 읽기: {} ms
+Última lectura {} · {} ms. Solo se lee cuando Discord guarda algo nuevo.	마지막 읽기 {} · {} ms. Discord가 새것을 저장할 때만 읽습니다.
+Últimos arreglados	최근 고친 것
+ɐɹɹᴉqɐ ɐɾo	ɐɹɹᴉqɐ ɐɾo
+ᴠᴇʀsᴀʟɪᴛᴀs	ᴠᴇʀsᴀʟɪᴛᴀs
+Ｅｓｐａｃｉａｄｏ	Ｗｉｄｅ
+🇪 🇲 🇴 🇯 🇮	🇪 🇲 🇴 🇯 🇮
+Al pasar el ratón por un servidor de la barra, las caras de quien está en voz y, aparte, de quien está en canales de voz ocultos.	서버 바의 서버에 마우스를 올리면 음성에 있는 사람의 얼굴과, 따로 숨겨진 음성 채널에 있는 사람의 얼굴.
+Bloqueados	차단됨
+Colección	컬렉션
+Conexiones	연결
+Desde el {}	{}부터
+Efecto de perfil: {}	프로필 효과: {}
+Faltan las insignias y la biografía: abre tu perfil una vez en Discord (clic en tu avatar) y Discord lo guardará.	배지와 자기소개가 없습니다: Discord에서 내 프로필을 한 번 열면(아바타 클릭) Discord가 저장합니다.
+Insignias	배지
+Leyendo tu perfil de la caché de Discord…	Discord 캐시에서 프로필 읽는 중…
+Mejoras de servidor	서버 부스트
+No encuentro tu cuenta en la caché de Discord.	Discord 캐시에서 내 계정을 찾을 수 없습니다.
+Placa de nombre: {}	이름표: {}
+Sin Nitro	Nitro 없음
+Sin verificación en dos pasos · correo sin verificar	2단계 인증 없음 · 이메일 미인증
+Sin verificación en dos pasos · correo verificado	2단계 인증 없음 · 이메일 인증됨
+Verificación en dos pasos · correo sin verificar	2단계 인증 · 이메일 미인증
+Verificación en dos pasos · correo verificado	2단계 인증 · 이메일 인증됨
+Voz al pasar por un servidor	서버에 마우스를 올리면 음성
+{} objetos	아이템 {}개
+{} recibidas · {} enviadas	받음 {} · 보냄 {}
+Borrar del registro	기록에서 삭제
+Borrar estas {} del registro	이 {}개를 기록에서 삭제
+Borrar	삭제
+Cancelar	취소
+¿Borrar esta entrada del registro? No se puede deshacer.	이 항목을 기록에서 삭제할까요? 되돌릴 수 없습니다.
+¿Borrar {} entradas del registro? No se puede deshacer.	{}개 항목을 기록에서 삭제할까요? 되돌릴 수 없습니다.
+Borrar {} seleccionadas	선택한 {}개 삭제
+En Discord desde el {}	Discord 가입 {}
+Grosor	두께
+La línea con un resplandor suave hacia fuera.	바깥으로 부드럽게 빛나는 선.
+Las animaciones de Windows están desactivadas: el reborde se queda quieto.	Windows 애니메이션이 꺼져 있습니다: 테두리가 움직이지 않습니다.
+Los colores dan la vuelta al botón despacio (una vuelta cada 4 s).	색이 버튼을 천천히 돕니다 (4초에 한 바퀴).
+Quedan {} · 200 con Nitro	{}개 남음 · Nitro는 200
+Quedan {}	{}개 남음
+Quitar la selección	선택 해제
+Reborde del botón	버튼 테두리
+Seleccionar lo que se ve	보이는 것 선택
+Seleccionar	선택
+Sin reborde	테두리 없음
+Sobre mí	자기소개
+Solo se borra de Horizon: en Discord no cambia nada.	Horizon에서만 삭제됩니다: Discord에서는 아무것도 바뀌지 않습니다.
+Suscripción	구독
+Una línea alrededor del botón, de un color al otro.	버튼을 두르는, 한 색에서 다른 색으로 이어지는 선.
+{} borradas del registro	기록에서 {}개를 삭제했습니다
+¿Vaciar todo el registro de mensajes? No se puede deshacer.	메시지 기록을 모두 비울까요? 되돌릴 수 없습니다.
+Menos	접기
+Ver las {} insignias	배지 {}개 보기
+Al escribir y enviar	입력하고 보낼 때
+Efectos en el cuadro de mensaje de Discord: donde está el cursor cada vez que escribes y al enviar.	Discord 메시지 입력란의 효과: 입력할 때마다 커서가 있는 곳, 그리고 보낼 때.
+Al escribir	입력할 때
+Nada	없음
+Chispas	불꽃
+Rombos	마름모
+Estela	잔상
+Sin efecto al escribir.	입력 효과 없음.
+Chispas que saltan desde el cursor con cada tecla.	키를 누를 때마다 커서에서 불꽃이 튑니다.
+Un rombo pequeño sube desde el cursor y se apaga.	작은 마름모가 커서에서 올라가며 사라집니다.
+Una línea de luz bajo lo último que has escrito.	마지막으로 입력한 글자 아래에 빛줄기.
+Al enviar	보낼 때
+Despegue	이륙
+Estallido	폭발
+Barrido	쓸기
+Sin efecto al enviar.	전송 효과 없음.
+Un rombo sale disparado hacia el chat con una estela.	마름모가 잔상을 남기며 채팅으로 날아갑니다.
+Rombos y chispas estallan desde el final del mensaje.	메시지 끝에서 마름모와 불꽃이 터집니다.
+Un reflejo de luz cruza el cuadro y su borde se ilumina.	빛 반사가 입력란을 가로지르고 테두리가 빛납니다.
+Tamaño	크기
+Las animaciones de Windows están desactivadas: estos efectos no se ven.	Windows 애니메이션이 꺼져 있습니다: 이 효과들은 보이지 않습니다.
+Horizon mira cuántas letras tiene el cuadro y dónde está el cursor, con la accesibilidad de Windows, y si pulsas Intro, para saber que has enviado. No lee el resto del teclado ni guarda lo que escribes.	Horizon은 Windows 접근성으로 입력란의 글자 수와 커서 위치를 보고, 보냈는지 알기 위해 Enter를 눌렀는지 봅니다. 다른 키는 읽지 않고 입력한 내용도 저장하지 않습니다.
+Así se ve al escribir	입력할 때는 이렇게 보입니다
+Enviar mensaje	메시지 보내기
+Repetir	다시 보기
+Ambiente y ratón	분위기와 마우스
+Ambiente	분위기
+Borde mientras escribes	입력 중 테두리
+Cometa	혜성
+Copos que caen despacio y se mecen; los cercanos, más grandes y rápidos.	천천히 흔들리며 내리는 눈송이. 가까운 것일수록 크고 빠릅니다.
+El borde de la caja del mensaje se enciende mientras tiene el foco y se apaga al salir.	메시지 입력란에 포커스가 있는 동안 테두리가 켜지고 벗어나면 꺼집니다.
+Estela del ratón	마우스 잔상
+Estrellas	별
+Nieve	눈
+Partículas sobre Discord y una estela detrás del ratón, con los colores del tema.	Discord 위의 입자와 마우스 뒤의 잔상, 테마 색으로.
+Pasa el ratón por aquí	여기에 마우스를 올려 보세요
+Rombos diminutos que titilan y suben muy despacio.	반짝이며 아주 천천히 올라가는 작은 마름모.
+Rombos pequeños que se quedan atrás y se apagan.	뒤에 남아 사라지는 작은 마름모.
+Se pinta unas 30 veces por segundo mientras Discord está a la vista: usa algo más de procesador.	Discord가 보이는 동안 초당 약 30번 그립니다: CPU를 조금 더 씁니다.
+Sin borde	테두리 없음
+Sin estela.	잔상 없음.
+Sin partículas.	입자 없음.
+Una cola de luz que se afina detrás del ratón.	마우스 뒤에서 가늘어지는 빛의 꼬리.
+Solo cursores de Windows (.cur o .ani).	Windows 커서(.cur 또는 .ani)만.
+Windows no reconoce ese archivo como cursor.	Windows가 그 파일을 커서로 인식하지 못합니다.
+Al salir de Discord vuelve el tuyo de Windows.	Discord에서 나가면 Windows 커서로 돌아갑니다.
+Cursor en Discord	Discord의 커서
+El de Windows	Windows 기본
+Elegir archivo	파일 고르기
+Escribir texto	텍스트 입력
+Flecha normal	일반 화살표
+Mano (enlaces y botones)	손 (링크와 버튼)
+Quitar	제거
+Sirven los .cur y .ani de las webs de cursores. Se guarda una copia en la carpeta de Horizon.	커서 사이트의 .cur와 .ani를 쓸 수 있습니다. Horizon 폴더에 사본을 저장합니다.
+Un cursor descargado (.cur o .ani) que solo se ve con el ratón encima de Discord.	내려받은 커서(.cur 또는 .ani). 마우스가 Discord 위에 있을 때만 보입니다.
+Usar cursor propio	내 커서 쓰기
+Windows no deja cambiar el cursor de una sola ventana: se cambia el del sistema al entrar en Discord y se devuelve al salir. Si Horizon se cerrara de golpe, se devuelve al abrirlo otra vez.	Windows는 창 하나의 커서만 바꾸게 해 주지 않습니다: Discord에 들어가면 시스템 커서를 바꾸고 나가면 되돌립니다. Horizon이 갑자기 닫히면 다시 열 때 되돌립니다.
+Isla	아일랜드
+Usar la isla	아일랜드 쓰기
+Avisos dentro de la isla	아일랜드 안의 알림
+Borrados, recordatorios y demás avisos salen en la isla en vez de en la pila de arriba	삭제, 알림 등의 알림을 위쪽 쌓임 대신 아일랜드에 표시합니다
+Abrir al pasar el ratón	마우스를 올리면 열기
+{} avisos sin leer en Discord	Discord에 읽지 않은 알림 {}개
+Nadie habla ahora	지금은 아무도 말하지 않습니다
+Hablando: {}	말하는 중: {}
+en pausa	일시 정지됨
+A cero	0으로
+Abajo	아래
+Abajo queda encima del cuadro de mensaje mientras está abierta o con un aviso.	아래에 있으면 열려 있거나 알림이 있을 때 메시지 입력란 위에 겹칩니다.
+Abierta	열림
+Activa la isla para ver aquí la música que suena.	재생 중인 음악을 여기서 보려면 아일랜드를 켜세요.
+Al dejar el ratón encima un momento.	마우스를 잠시 올려 두었을 때.
+Alineación	정렬
+Arriba	위
+Así se ve un aviso en la isla	아일랜드 알림은 이렇게 보입니다
+Avisos sin leer	읽지 않은 알림
+Borde	테두리
+Cambiar con música sonando	음악이 재생 중일 때 바꾸기
+Cambiar en llamada	통화 중에 바꾸기
+Centro	가운데
+Color del borde	테두리 색
+Colores	색
+Con colores claros el texto pasa a oscuro solo, para que se lea.	밝은 색에서는 읽기 쉽도록 글자가 자동으로 어두워집니다.
+Con un aviso	알림 있음
+Degradado	그라데이션
+Derecha	오른쪽
+Desactivada por defecto. Todo lo de esta página se ve aquí abajo aunque esté apagada.	기본은 꺼짐. 꺼져 있어도 이 페이지의 모든 것을 아래에서 볼 수 있습니다.
+Desplazamiento	오프셋
+Dividida	분리
+El icono en una burbuja aparte y el resto al lado; al abrirse se juntan.	아이콘은 따로 말풍선에, 나머지는 옆에. 열리면 하나로 합쳐집니다.
+El icono pasa a ser unas barras que se mueven cuando alguien habla, y el lado, el tiempo de llamada	아이콘이 누군가 말하면 움직이는 막대가 되고, 옆에는 통화 시간이 나옵니다
+El icono pasa al otro extremo y el resto se ordena al revés	아이콘이 반대쪽 끝으로 가고 나머지는 거꾸로 정렬됩니다
+En qué borde de Discord va y hacia qué lado.	Discord의 어느 가장자리에, 어느 쪽으로 둘지.
+Fecha	날짜
+Flotando, con las esquinas poco redondeadas.	떠 있고, 모서리는 살짝 둥글게.
+Flotando, con los extremos redondos.	떠 있고, 양 끝은 둥글게.
+Forma	모양
+Forma, colores y tamaño.	모양, 색, 크기.
+Hora	시간
+Hora y fecha	시간과 날짜
+Icono	아이콘
+Icono a la derecha	아이콘을 오른쪽에
+Imagen propia	내 이미지
+Izquierda	왼쪽
+La canción ocupa el centro y su portada el icono mientras suena	재생 중에는 곡이 가운데를, 앨범 아트가 아이콘을 차지합니다
+La forma Mac va siempre pegada al borde.	Mac 모양은 항상 가장자리에 붙습니다.
+La música sale cuando algo suena en Windows (Spotify, el navegador...).	Windows에서 무언가 재생되면 음악이 나옵니다 (Spotify, 브라우저...).
+La música trae portada, progreso y botones para la canción anterior, pausar y la siguiente. Mientras la isla está abierta con la música, su zona recibe clics.	음악에는 앨범 아트, 진행 상황, 이전 곡·일시 정지·다음 곡 버튼이 있습니다. 아일랜드가 음악과 함께 열려 있는 동안 그 영역은 클릭을 받습니다.
+Lado	옆
+Las animaciones de Windows están desactivadas: el borde se queda quieto.	Windows 애니메이션이 꺼져 있습니다: 테두리가 움직이지 않습니다.
+Lo que se ve siempre, al lado del icono.	아이콘 옆에 항상 보이는 것.
+Lo que va en el extremo de la isla.	아일랜드 끝에 들어가는 것.
+Logo de Horizon	Horizon 로고
+Mac	Mac
+Música	음악
+Música que suena	재생 중인 음악
+Negro	검정
+Opacidad	불투명도
+PNG, GIF o APNG; los animados se mueven.	PNG, GIF, APNG. 움직이는 것은 움직입니다.
+Pastilla	알약
+Pegada al borde, con las esquinas de fuera curvadas hacia dentro, como el notch de un Mac.	가장자리에 붙고 바깥 모서리가 안쪽으로 휘어진, Mac 노치 같은 모양.
+Posición	위치
+Qué enseña abierta	열렸을 때 보여 줄 것
+Qué enseña recogida	접혔을 때 보여 줄 것
+Recogida	접힘
+Relleno	채우기
+Rombo	마름모
+Separación del borde	가장자리와의 간격
+Servidor o conversación	서버 또는 대화
+Servidor y canal	서버와 채널
+Si algo no tiene nada que enseñar (sin música, sin temporizador...), su hueco desaparece. Los avisos sin leer salen solos en un globo rojo si no los has puesto en un hueco.	보여 줄 것이 없는 항목(음악 없음, 타이머 없음...)은 자리가 사라집니다. 읽지 않은 알림은 어느 자리에 넣지 않았다면 빨간 말풍선으로 따로 나옵니다.
+Sin imagen elegida: se usa el logo de Horizon.	고른 이미지 없음: Horizon 로고를 씁니다.
+Tarjeta	카드
+Tema oscurecido	어둡게 한 테마
+Tu llamada	내 통화
+Un color	단색
+Una pieza arriba o abajo de Discord, como el notch de un Mac, que enseña lo que elijas y crece cuando pasa algo. Solo recibe clics abierta y con los botones de la música; si no, lo de debajo se sigue usando.	Discord 위나 아래에 놓이는 조각으로, Mac 노치처럼 고른 것을 보여 주고 무슨 일이 있으면 커집니다. 열려 있고 음악 버튼이 있을 때만 클릭을 받으며, 그 외에는 아래에 있는 것을 그대로 쓸 수 있습니다.
+Volver al estilo inicial	처음 스타일로 되돌리기
+Conexión de voz activa: sale en cualquier llamada, de servidor o de MD.	음성 연결 켜짐: 서버든 DM이든 모든 통화에서 보입니다.
+Conectando con la voz de Discord…	Discord 음성에 연결 중…
+está desactivada	꺼져 있습니다
+Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}	통화는 «Discord 애플리케이션»의 음성 연결로 나오는데, 지금은 켜져 있지 않습니다: {}
+17 a 20 cifras	17~20자리
+Bajando la lista de juegos de Discord (solo la primera vez)…	Discord 게임 목록 내려받는 중 (처음 한 번만)…
+Busca entre los juegos que Discord sabe detectar.	Discord가 감지할 수 있는 게임에서 찾습니다.
+Cuenta desde que lo activas o cambias de juego	켜거나 게임을 바꾼 때부터 셉니다
+Discord enseña en tu perfil «Jugando a …» con el juego que elijas, con su nombre y su icono, como si lo tuvieras abierto. No hace falta tu aplicación.	Discord가 내 프로필에 고른 게임을 이름과 아이콘과 함께 «플레이 중»으로 보여 줍니다. 마치 열어 둔 것처럼요. 내 애플리케이션은 필요 없습니다.
+Discord no tiene ningún juego ni aplicación con ese ID.	Discord에 그 ID의 게임이나 애플리케이션이 없습니다.
+El ID de la aplicación del juego. Con el modo desarrollador de Discord: clic derecho en el juego de un perfil, «Copiar ID».	게임의 애플리케이션 ID. Discord 개발자 모드에서: 프로필의 게임을 우클릭, «ID 복사».
+Elegido	선택됨
+Escribe al menos dos letras.	두 글자 이상 입력하세요.
+ID {}	ID {}
+Juego simulado	가상 게임
+Mostrar el tiempo jugando	플레이 시간 표시
+No se pudo leer la lista de juegos ({})	게임 목록을 읽을 수 없었습니다 ({})
+Un ID son 17 a 20 cifras, sin espacios.	ID는 공백 없는 17~20자리 숫자입니다.
+Ningún juego con ese nombre. Prueba con otra palabra o con su ID.	그 이름의 게임이 없습니다. 다른 단어나 ID로 해 보세요.
+Nombre del juego	게임 이름
+Por su ID	ID로
+Por su nombre	이름으로
+Preguntando a Discord…	Discord에 묻는 중…
+Quitar de recientes	최근에서 빼기
+Recientes	최근
+Todavía no has elegido ningún juego: búscalo abajo por su ID o por su nombre.	아직 게임을 고르지 않았습니다: 아래에서 ID나 이름으로 찾으세요.
+Tus amigos ya lo ven. Desaparece al apagarlo o al cerrar Horizon.	이제 친구들이 볼 수 있습니다. 끄거나 Horizon을 닫으면 사라집니다.
+Usar	쓰기
+Cómo llega a Discord	Discord에 전달하는 방법
+Solo en el perfil	프로필에만
+Detectado de verdad	진짜로 감지
+Por Rich Presence: sale «Jugando a …», pero Discord no lo cuenta como jugado (ni racha ni tiempo).	Rich Presence로: «플레이 중»이 나오지만 Discord는 플레이한 것으로 세지 않습니다 (연속 기록도 시간도).
+Horizon abre un programa vacío, sin nada a la vista, con el nombre del ejecutable del juego. Discord lo detecta como el juego de verdad: cuenta para la racha y el tiempo jugado. Se cierra al apagarlo o al cerrar Horizon.	Horizon이 게임 실행 파일 이름으로, 화면에 아무것도 없는 빈 프로그램을 엽니다. Discord는 진짜 게임으로 감지해 연속 기록과 플레이 시간에 셉니다. 끄거나 Horizon을 닫으면 닫힙니다.
+Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.	Discord의 감지를 속이는 것입니다: 퀘스트에 쓰면 규칙 위반이며, 계정 위험은 본인 책임입니다.
+Abierto «{}»: Discord lo detecta en unos segundos.	«{}» 실행됨: Discord가 몇 초 안에 감지합니다.
+Ninguno de los dos modos toca Discord ni usa tu cuenta.	두 모드 모두 Discord를 건드리지 않고 계정도 쓰지 않습니다.
+Este juego no está en la lista de juegos que Discord detecta: usa el modo «Solo en el perfil».	이 게임은 Discord가 감지하는 게임 목록에 없습니다: «프로필에만» 모드를 쓰세요.
+Discord no detecta este juego en Windows: usa el modo «Solo en el perfil».	Discord는 Windows에서 이 게임을 감지하지 않습니다: «프로필에만» 모드를 쓰세요.
+Nombre de ejecutable no válido	잘못된 실행 파일 이름
+Acerca de	정보
+· desarrollado por {}	· 개발: {}
+Gratis y de código abierto. Si te resulta útil, puedes apoyar el proyecto en Ko-fi.	무료 오픈 소스입니다. 도움이 되었다면 Ko-fi에서 프로젝트를 후원할 수 있습니다.
+Apoyar en Ko-fi	Ko-fi에서 후원
+Código en GitHub	GitHub 코드
+Abrir la página de descargas	다운로드 페이지 열기
+Actualización {}	업데이트 {}
+Actualizar ahora	지금 업데이트
+Buscando actualizaciones…	업데이트 확인 중…
+Buscar actualizaciones al abrir Horizon	Horizon을 열 때 업데이트 확인
+Buscar actualizaciones	업데이트 확인
+Buscar ahora	지금 확인
+Descargando la actualización… {}%	업데이트 다운로드 중… {}%
+Descargar la nueva versión	새 버전 다운로드
+Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	이 사본은 설치 프로그램으로 설치되지 않았습니다. 새 버전은 다운로드 페이지에서 받으세요.
+Hay una versión nueva: {}	새 버전이 있습니다: {}
+Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	시작할 때와 6시간마다 GitHub 저장소의 version.txt 파일을 읽습니다. 사용자 정보는 보내지 않습니다.
+No se pudo completar: {}	완료하지 못했습니다: {}
+Tienes la última versión	최신 버전입니다
+Ver en Ajustes	설정에서 보기
+El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	다운로드한 설치 프로그램이 SHA-256 지문과 일치하지 않아 열지 않았습니다.
+Hay una versión nueva de Horizon: {}	Horizon의 새 버전이 있습니다: {}
+No se pudo abrir el instalador: {}	설치 프로그램을 열 수 없습니다: {}
+el servidor respondió {}	서버 응답 {}
+version.txt no tiene un número de versión	version.txt에 버전 번호가 없습니다

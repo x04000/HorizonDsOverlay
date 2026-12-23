@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizon dsOverlay: more Discord, without touching Discord</title>
+<meta name="description" content="Horizon dsOverlay draws on top of the Discord desktop app on Windows: an island with your music and call, hidden channels, deleted messages, animated avatars and effects. No code injection, no token, no traffic changes.">
+<meta name="theme-color" content="#0A0E18">
+<meta property="og:title" content="Horizon dsOverlay">
+<meta property="og:description" content="Vencord-style features drawn on top of Discord for Windows, without modifying the client.">
+<meta property="og:image" content="https://x04000.github.io/HorizonDsOverlay/img/en/home.png">
+<link rel="icon" type="image/png" href="img/horizon-64.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Idioma antes de pintar: el guardado, o español si el navegador lo está; si no, inglés.
+  (function () {
+    var l = null;
+    try { l = localStorage.getItem("hz-lang"); } catch (e) {}
+    l = l || ((navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en");
+    document.documentElement.setAttribute("data-lang", l);
+    document.documentElement.setAttribute("lang", l);
+  })();
+</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="es">Saltar al contenido</span></a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#main" aria-label="Horizon dsOverlay">
+      <img src="img/horizon-64.png" width="32" height="32" alt="">
+      <span>Horizon <em>dsOverlay</em></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li class="hide-sm"><a href="#features"><span lang="en">Features</span><span lang="es">Funciones</span></a></li>
+        <li class="hide-sm"><a href="#safety"><span lang="en">Safety</span><span lang="es">Seguridad</span></a></li>
+        <li class="hide-sm"><a href="#install"><span lang="en">Install</span><span lang="es">Instalar</span></a></li>
+        <li><button type="button" class="lang" id="lang" aria-label="Español / English"><span lang="en">ES</span><span lang="es">EN</span></button></li>
+        <li><a class="btn btn-small" href="https://github.com/x04000/HorizonDsOverlay/releases/latest"><span lang="en">Download</span><span lang="es">Descargar</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <h1>
+        <span lang="en">More Discord, without touching Discord.</span>
+        <span lang="es">Más Discord, sin tocar Discord.</span>
+      </h1>
+      <p class="lead">
+        <span lang="en">Horizon dsOverlay draws on top of the Discord desktop app on Windows: an island with your music and your call, hidden channels, deleted messages, avatars that are always animated, effects and much more. The client stays exactly as Discord ships it.</span>
+        <span lang="es">Horizon dsOverlay dibuja encima de Discord para escritorio en Windows: una isla con tu música y tu llamada, canales ocultos, mensajes borrados, avatares siempre animados, efectos y mucho más. El cliente se queda tal como lo publica Discord.</span>
+      </p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/x04000/HorizonDsOverlay/releases/latest">
+          <span lang="en">Download for Windows</span><span lang="es">Descargar para Windows</span>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/x04000/HorizonDsOverlay">
+          <span lang="en">See the code on GitHub</span><span lang="es">Ver el código en GitHub</span>
+        </a>
+      </div>
+      <p class="fine">
+        <span lang="en">Windows 10 and 11 · Free · Open source (MIT) · Version 1.0.0</span>
+        <span lang="es">Windows 10 y 11 · Gratis · Código abierto (MIT) · Versión 1.0.0</span>
+      </p>
+    </div>
+    <figure class="shot hero-shot">
+      <img data-shot="home" src="img/en/home.png" width="1060" height="820" fetchpriority="high" alt="Horizon panel, Home tab: your Discord profile drawn as Discord shows it">
+    </figure>
+  </section>
+
+  <section id="features" class="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 id="features-title" class="mark">
+        <span lang="en">What it adds</span><span lang="es">Qué añade</span>
+      </h2>
+      <p class="section-lead">
+        <span lang="en">Horizon reads Discord's interface through the Windows accessibility API, the one screen readers use, and paints a transparent layer over it. Clicks pass through to Discord except on what Horizon draws.</span>
+        <span lang="es">Horizon lee la interfaz de Discord con la API de accesibilidad de Windows, la misma que usan los lectores de pantalla, y pinta una capa transparente encima. Los clics pasan a Discord salvo en lo que dibuja Horizon.</span>
+      </p>
+    </div>
+
+    <article class="feature wrap">
+      <div class="feature-text">
+        <h3><span lang="en">An island on top of Discord</span><span lang="es">Una isla encima de Discord</span></h3>
+        <p>
+          <span lang="en">A piece at the top or bottom of the window, like a Mac notch, that grows when something happens.</span>
+          <span lang="es">Una pieza arriba o abajo de la ventana, como el notch de un Mac, que crece cuando pasa algo.</span>
+        </p>
+        <ul class="ticks">
+          <li><span lang="en">The music playing in Windows, with cover, progress and buttons</span><span lang="es">La música que suena en Windows, con portada, progreso y botones</span></li>
+          <li><span lang="en">Your call: who is in it, who is talking and for how long</span><span lang="es">Tu llamada: quién está, quién habla y cuánto lleváis</span></li>
+          <li><span lang="en">Notices, time, date, server and channel</span><span lang="es">Avisos, hora, fecha, servidor y canal</span></li>
+          <li><span lang="en">Mac, pill, card or split shape; your colours and your icon</span><span lang="es">Forma Mac, pastilla, tarjeta o dividida; tus colores y tu icono</span></li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img data-shot="island" src="img/en/island.png" width="1060" height="820" loading="lazy" alt="Island page with a live preview showing a notice">
+      </figure>
+    </article>
+
+    <article class="feature feature-flip wrap">
+      <div class="feature-text">
+        <h3><span lang="en">Vencord-style plugins, without modifying anything</span><span lang="es">Plugins tipo Vencord, sin modificar nada</span></h3>
+        <p>
+          <span lang="en">The tab is searchable, also by the name of the Vencord plugin you already know.</span>
+          <span lang="es">La pestaña tiene buscador, también por el nombre del plugin de Vencord que ya conoces.</span>
+        </p>
+        <ul class="ticks">
+          <li><span lang="en"><b>Hidden channels</b> of the open server, with their topic and who is in the voice ones</span><span lang="es"><b>Canales ocultos</b> del servidor abierto, con su tema y quién está en los de voz</span></li>
+          <li><span lang="en"><b>Deleted and edited messages</b> marked right where they were in the chat</span><span lang="es"><b>Mensajes borrados y editados</b> marcados en el sitio donde estaban</span></li>
+          <li><span lang="en"><b>Always animate</b> avatars, profile frames and server icons</span><span lang="es"><b>Animar siempre</b> avatares, marcos de perfil e iconos de servidor</span></li>
+          <li><span lang="en"><b>Role colours</b> in the voice channels of the sidebar</span><span lang="es"><b>Colores de rol</b> en los canales de voz de la barra lateral</span></li>
+          <li><span lang="en"><b>Alt</b> over a name for a user card, over a message to translate or copy it</span><span lang="es"><b>Alt</b> sobre un nombre para su tarjeta, sobre un mensaje para traducirlo o copiarlo</span></li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img data-shot="plugins" src="img/en/plugins.png" width="1060" height="820" loading="lazy" alt="Plugins tab with search and the list of features">
+      </figure>
+    </article>
+
+    <article class="feature wrap">
+      <div class="feature-text">
+        <h3><span lang="en">Your Discord, your look</span><span lang="es">Tu Discord, a tu estilo</span></h3>
+        <ul class="ticks">
+          <li><span lang="en">Themes: Horizon, Aurora, Sakura, Amber, Violet or two colours of your own</span><span lang="es">Temas: Horizon, Aurora, Sakura, Ámbar, Violeta o dos colores tuyos</span></li>
+          <li><span lang="en">Window frame, click ripple and short transitions when you change channel</span><span lang="es">Marco de la ventana, onda al hacer clic y transiciones cortas al cambiar de canal</span></li>
+          <li><span lang="en">Sparks or trails while you type, and an effect when you send</span><span lang="es">Chispas o estelas al escribir, y un efecto al enviar</span></li>
+          <li><span lang="en">Snow or stars over Discord, a mouse trail and your own cursor</span><span lang="es">Nieve o estrellas sobre Discord, estela del ratón y tu propio cursor</span></li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img data-shot="appearance" src="img/en/appearance.png" width="1060" height="820" loading="lazy" alt="Appearance tab with the colour themes">
+      </figure>
+    </article>
+
+    <article class="feature feature-flip wrap">
+      <div class="feature-text">
+        <h3><span lang="en">Simulated game</span><span lang="es">Juego simulado</span></h3>
+        <p>
+          <span lang="en">Pick any game Discord knows, by its ID or by name. <b>Profile only</b> shows «Playing» through Rich Presence. <b>Really detected</b> opens an empty program named like the game, so it counts for streaks and time played.</span>
+          <span lang="es">Elige cualquier juego que conozca Discord, por su ID o por su nombre. <b>Solo en el perfil</b> enseña «Jugando a» con Rich Presence. <b>Detectado de verdad</b> abre un programa vacío con el nombre del juego, así cuenta para la racha y el tiempo jugado.</span>
+        </p>
+        <p class="note">
+          <span lang="en">Using it for Discord Quests goes against their rules: the risk to your account is yours.</span>
+          <span lang="es">Usarlo para las misiones de Discord va contra sus normas: el riesgo para tu cuenta es tuyo.</span>
+        </p>
+      </div>
+      <figure class="shot">
+        <img data-shot="game" src="img/en/game.png" width="1060" height="820" loading="lazy" alt="Simulated game tab with VALORANT picked">
+      </figure>
+    </article>
+
+    <div class="wrap more">
+      <h3 class="mark"><span lang="en">And also</span><span lang="es">Y además</span></h3>
+      <dl class="more-list">
+        <div><dt><span lang="en">Home</span><span lang="es">Inicio</span></dt><dd><span lang="en">Your profile as Discord paints it, with friend and server limits.</span><span lang="es">Tu perfil como lo pinta Discord, con el límite de amigos y servidores.</span></dd></div>
+        <div><dt><span lang="en">Friends</span><span lang="es">Amigos</span></dt><dd><span lang="en">Notices when a friend leaves your list, a request arrives or someone changes their name.</span><span lang="es">Avisos cuando un amigo sale de tu lista, llega una solicitud o alguien cambia de nombre.</span></dd></div>
+        <div><dt><span lang="en">Widgets</span><span lang="es">Widgets</span></dt><dd><span lang="en">Voice, live log, clock, CPU and RAM, timer, notes and snippets.</span><span lang="es">Voz, registro en vivo, reloj, CPU y RAM, temporizador, notas y snippets.</span></dd></div>
+        <div><dt><span lang="en">Commands in any DM</span><span lang="es">Comandos en cualquier DM</span></dt><dd><span lang="en">With your own Discord application: /timestamp, /remind, /poll, /translate, /convert and more.</span><span lang="es">Con tu propia aplicación de Discord: /timestamp, /remind, /poll, /translate, /convert y más.</span></dd></div>
+        <div><dt><span lang="en">Emojis and stickers</span><span lang="es">Emojis y stickers</span></dt><dd><span lang="en">Download a server's emojis, or copy them to another server with your bot.</span><span lang="es">Descarga los emojis de un servidor, o cópialos a otro con tu bot.</span></dd></div>
+        <div><dt><span lang="en">Clean links</span><span lang="es">Enlaces limpios</span></dt><dd><span lang="en">Copied links lose trackers and get a domain that embeds (X, Instagram, TikTok, Reddit).</span><span lang="es">Los enlaces copiados pierden rastreadores y cambian a un dominio que se incrusta (X, Instagram, TikTok, Reddit).</span></dd></div>
+        <div><dt><span lang="en">Narrator</span><span lang="es">Narrador</span></dt><dd><span lang="en">A Windows voice says who joins, leaves or mutes in your channel.</span><span lang="es">Una voz de Windows dice quién entra, sale o se silencia en tu canal.</span></dd></div>
+        <div><dt><span lang="en">10 languages</span><span lang="es">10 idiomas</span></dt><dd><span lang="en">Spanish, English, Portuguese, French, German, Italian, Japanese, Chinese, Korean and Russian.</span><span lang="es">Español, inglés, portugués, francés, alemán, italiano, japonés, chino, coreano y ruso.</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="safety" class="safety" aria-labelledby="safety-title">
+    <div class="wrap safety-grid">
+      <div>
+        <h2 id="safety-title" class="mark"><span lang="en">What it does not do</span><span lang="es">Lo que no hace</span></h2>
+        <p class="section-lead">
+          <span lang="en">Client mods, self-bots and using your token go against Discord's terms and can cost you the account. Horizon avoids all three on purpose.</span>
+          <span lang="es">Los mods del cliente, los self-bots y usar tu token van contra las normas de Discord y pueden costarte la cuenta. Horizon evita las tres cosas a propósito.</span>
+        </p>
+      </div>
+      <ul class="crosses">
+        <li><span lang="en">It does not inject code or modify the Discord client.</span><span lang="es">No inyecta código ni modifica el cliente de Discord.</span></li>
+        <li><span lang="en">It is not a self-bot and never uses your account token.</span><span lang="es">No es un self-bot y nunca usa el token de tu cuenta.</span></li>
+        <li><span lang="en">It does not modify or drop network traffic.</span><span lang="es">No modifica ni descarta el tráfico de red.</span></li>
+        <li><span lang="en">It does not send your data anywhere: settings stay in <code>%APPDATA%</code>, and your bot's secrets are encrypted with Windows DPAPI.</span><span lang="es">No envía tus datos a ningún sitio: los ajustes se quedan en <code>%APPDATA%</code> y los secretos de tu bot van cifrados con DPAPI de Windows.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="install" aria-labelledby="install-title">
+    <div class="wrap install-grid">
+      <div>
+        <h2 id="install-title" class="mark"><span lang="en">Install</span><span lang="es">Instalar</span></h2>
+        <ol class="steps">
+          <li>
+            <span lang="en">Download <code>HorizonDsOverlay-Setup.exe</code> from <a href="https://github.com/x04000/HorizonDsOverlay/releases/latest">Releases</a>.</span>
+            <span lang="es">Descarga <code>HorizonDsOverlay-Setup.exe</code> de <a href="https://github.com/x04000/HorizonDsOverlay/releases/latest">Releases</a>.</span>
+          </li>
+          <li>
+            <span lang="en">Open it and pick your language at the top right. The installer is not signed, so Windows SmartScreen may warn you: «More info», then «Run anyway».</span>
+            <span lang="es">Ábrelo y elige tu idioma arriba a la derecha. El instalador no está firmado, así que SmartScreen puede avisarte: «Más información» y luego «Ejecutar de todas formas».</span>
+          </li>
+          <li>
+            <span lang="en">Open Discord and Horizon. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> opens the panel at any time.</span>
+            <span lang="es">Abre Discord y Horizon. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> abre el panel cuando quieras.</span>
+          </li>
+          <li>
+            <span lang="en">Optional: the wizard on Home helps you create your own Discord application, for role colours in voice, Rich Presence and commands.</span>
+            <span lang="es">Opcional: el asistente de Inicio te ayuda a crear tu aplicación de Discord, para los colores de rol en voz, Rich Presence y los comandos.</span>
+          </li>
+        </ol>
+        <p class="fine">
+          <span lang="en">Horizon tells you when there is a new version and updates itself from Settings, keeping your settings. To uninstall, open the installer again or go to Windows Settings, Apps, Horizon dsOverlay. Your settings stay unless you tick the box to delete them.</span>
+          <span lang="es">Horizon te avisa cuando hay una versión nueva y se actualiza desde Ajustes, conservando tus ajustes. Para desinstalar, abre otra vez el instalador o ve a Configuración de Windows, Aplicaciones, Horizon dsOverlay. Tus ajustes se conservan salvo que marques la casilla para borrarlos.</span>
+        </p>
+      </div>
+      <figure class="shot shot-small">
+        <img data-shot="setup-welcome" src="img/en/setup-welcome.png" width="600" height="440" loading="lazy" alt="The Horizon installer">
+      </figure>
+    </div>
+  </section>
+
+  <section class="support wrap" aria-labelledby="support-title">
+    <h2 id="support-title">
+      <span lang="en">Made by x04000</span><span lang="es">Hecho por x04000</span>
+    </h2>
+    <p>
+      <span lang="en">Horizon is free and will stay free. If it is useful to you, you can support its development on Ko-fi.</span>
+      <span lang="es">Horizon es gratis y lo seguirá siendo. Si te resulta útil, puedes apoyar su desarrollo en Ko-fi.</span>
+    </p>
+    <a class="btn" href="https://ko-fi.com/x04000"><span lang="en">Support on Ko-fi</span><span lang="es">Apoyar en Ko-fi</span></a>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p>© 2026 x04000 · <a href="https://github.com/x04000/HorizonDsOverlay/blob/main/LICENSE">MIT</a> · <a href="https://github.com/x04000/HorizonDsOverlay">GitHub</a> · <a href="https://ko-fi.com/x04000">Ko-fi</a></p>
+    <p class="fine">
+      <span lang="en">Unofficial project, not affiliated with or endorsed by Discord Inc.</span>
+      <span lang="es">Proyecto no oficial, sin relación con Discord Inc. ni respaldado por ella.</span>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

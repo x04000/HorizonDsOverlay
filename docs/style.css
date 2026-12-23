@@ -1,0 +1,317 @@
+/* Horizon dsOverlay: la web usa los colores y la letra del panel del programa.
+   Fondo oscuro porque Horizon vive encima del Discord oscuro y su panel también lo es: así las
+   capturas casan con la página. Un solo acento (cian) para lo que se puede pulsar y para el
+   motivo de la marca: el rombo y la línea del horizonte bajo cada título de sección. */
+
+:root {
+  --bg: #0a0e18;
+  --sidebar: #0d121e;
+  --card: #121827;
+  --card-hi: #1a2236;
+  --border: #222c45;
+  --text: #e6ebf5;
+  --muted: #95a2bc;
+  --accent: #1fc8ff;
+  --on-accent: #04121e;
+  --warn: #f2b544;
+  --ok: #3dd68c;
+  --err: #f25c70;
+  --radius: 10px;
+  /* Segoe UI: la misma letra que el panel de Horizon, que es un programa de Windows. */
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Idioma: cada texto va dos veces; se enseña el del idioma activo. */
+html[data-lang="en"] [lang="es"],
+html[data-lang="es"] [lang="en"] { display: none; }
+
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: #7fdfff; }
+
+a, button, summary, label[for] { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+code, kbd {
+  font-family: "Cascadia Mono", Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--card-hi);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.05em 0.35em;
+}
+
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 8px 14px;
+  border-radius: 6px;
+  z-index: 10;
+  font-weight: 600;
+}
+.skip:focus { top: 12px; }
+
+/* ---- Cabecera */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: rgba(10, 14, 24, 0.94);
+  border-bottom: 1px solid var(--border);
+}
+.top-row { display: flex; align-items: center; justify-content: space-between; min-height: 60px; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 17px; }
+.brand em { font-style: normal; font-weight: 400; color: var(--muted); }
+.brand:hover { color: var(--text); }
+nav ul { display: flex; align-items: center; gap: 6px; list-style: none; margin: 0; padding: 0; }
+nav a:not(.btn) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 6px;
+}
+nav a:not(.btn):hover { color: var(--text); background: var(--card); }
+
+.lang {
+  min-width: 44px;
+  min-height: 44px;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  font: 600 13px var(--font);
+}
+.lang:hover { border-color: var(--accent); }
+.lang:active { background: var(--card-hi); }
+
+/* ---- Botones */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 1px solid var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s, transform 0.15s;
+}
+.btn:hover { background: #63d9ff; color: var(--on-accent); }
+.btn:active { transform: translateY(1px); background: #17a9d9; }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-ghost:hover { background: var(--card); color: var(--text); border-color: var(--muted); }
+.btn-ghost:active { background: var(--card-hi); }
+.btn-small { min-height: 44px; padding: 0 16px; font-size: 14px; }
+
+/* ---- Portada */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 56px;
+  align-items: center;
+  padding: 72px 0 88px;
+}
+h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.6vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 20px;
+  font-weight: 700;
+}
+.lead { font-size: 1.12rem; color: var(--text); margin: 0 0 28px; max-width: 34em; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.fine { color: var(--muted); font-size: 0.9rem; margin: 0; }
+
+/* Capturas reales del programa: un marco fino, sin sombras que las hagan flotar. */
+.shot { margin: 0; }
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+/* La de la portada es la única que se eleva: es el foco de la primera pantalla. */
+.hero-shot img { box-shadow: 0 24px 60px -24px rgba(31, 200, 255, 0.28); }
+
+/* ---- Títulos de sección: rombo + línea del horizonte, como en el panel. */
+h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 14px; line-height: 1.2; }
+h3 { font-size: 1.4rem; margin: 0 0 12px; line-height: 1.25; }
+.mark { position: relative; padding-left: 26px; }
+.mark::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.5em;
+  width: 11px;
+  height: 11px;
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+.mark::after {
+  content: "";
+  display: block;
+  height: 1px;
+  margin-top: 14px;
+  margin-left: -26px;
+  max-width: 420px;
+  background: linear-gradient(90deg, var(--accent), rgba(31, 200, 255, 0));
+}
+.section-lead { color: var(--muted); max-width: 44em; margin: 0; font-size: 1.05rem; }
+
+/* ---- Funciones: filas alternas texto / captura. */
+.features { padding: 24px 0 64px; }
+.features > .wrap:first-child { margin-bottom: 40px; }
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  gap: 56px;
+  align-items: center;
+  padding: 44px 0;
+  border-top: 1px solid var(--border);
+}
+.feature-flip { grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); }
+.feature-flip .feature-text { order: 2; }
+.feature p { margin: 0 0 14px; }
+.ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.ticks li { position: relative; padding-left: 22px; }
+.ticks li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--accent);
+  transform: rotate(45deg);
+}
+.note {
+  color: var(--warn);
+  font-size: 0.95rem;
+  border: 1px solid rgba(242, 181, 68, 0.35);
+  background: rgba(242, 181, 68, 0.07);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.more { padding-top: 48px; border-top: 1px solid var(--border); }
+.more-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 48px;
+  margin: 28px 0 0;
+}
+.more-list div { padding-left: 2px; }
+.more-list dt { font-weight: 600; margin-bottom: 2px; }
+.more-list dd { margin: 0; color: var(--muted); }
+
+/* ---- Seguridad: bloque distinto (fondo de la barra lateral del panel). */
+.safety { background: var(--sidebar); border-block: 1px solid var(--border); padding: 72px 0; }
+.safety-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 56px; align-items: start; }
+.crosses { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.crosses li {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px 14px 46px;
+  position: relative;
+}
+/* Una raya: «esto no lo hace». */
+.crosses li::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  width: 14px;
+  height: 2px;
+  background: var(--err);
+  border-radius: 1px;
+}
+
+/* ---- Instalar */
+.install { padding: 80px 0; }
+.install-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 56px; align-items: center; }
+.steps { margin: 24px 0 20px; padding-left: 0; list-style: none; counter-reset: step; display: grid; gap: 16px; }
+.steps li { counter-increment: step; position: relative; padding-left: 44px; }
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.shot-small { max-width: 520px; justify-self: end; }
+
+/* ---- Apoyo */
+.support {
+  text-align: center;
+  padding: 64px 24px 80px;
+  border-top: 1px solid var(--border);
+}
+.support p { color: var(--muted); max-width: 34em; margin: 0 auto 24px; }
+
+/* ---- Pie */
+.foot { border-top: 1px solid var(--border); padding: 28px 0 40px; }
+.foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+.foot p { margin: 0; color: var(--muted); }
+.foot a { display: inline-block; padding: 10px 2px; }
+
+/* ---- Pantallas estrechas */
+@media (max-width: 900px) {
+  .hero, .feature, .feature-flip, .safety-grid, .install-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .feature-flip .feature-text { order: 0; }
+  .hero { padding: 48px 0 56px; }
+  .shot-small { justify-self: start; }
+}
+@media (max-width: 720px) {
+  .hide-sm { display: none; }
+  .more-list { grid-template-columns: minmax(0, 1fr); }
+  .brand em { display: none; }
+}
+@media (max-width: 380px) {
+  .cta .btn { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

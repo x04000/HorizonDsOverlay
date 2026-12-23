@@ -1,0 +1,12 @@
+# Compilación
+/target
+# Instaladores generados por scripts/build-installer.ps1 (se suben a Releases, no al repo)
+/dist
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+# Ajustes locales de herramientas
+.claude/settings.local.json

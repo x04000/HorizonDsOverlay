@@ -1,0 +1,1128 @@
+ ms	 毫秒
+ y {} más	 及另外 {} 个
+ · [Banner]({})	 · [横幅]({})
+ · bot	 · 机器人
+ · confirmado en pantalla	 · 已在屏幕上确认
+(con la app cerrada)	(应用关闭时)
+**Recordatorio:** {}	**提醒:** {}
+/roll  /choose  /coin	/roll  /choose  /coin
+/userinfo  /avatar	/userinfo  /avatar
+00:12 transcurrido	已过 00:12
+1 año	1 年
+1 día	1 天
+1 hora	1 小时
+1 mes	1 个月
+1 minuto	1 分钟
+> Cita	> 引用
+Abajo a la izquierda y donde aparezcas	左下角以及你出现的位置
+Abajo derecha	右下
+Abajo izquierda	左下
+Abre Discord para elegir el servidor; solo pide permiso para gestionar emojis y stickers	打开 Discord 选择服务器;只请求管理表情和贴图的权限
+Abre el Developer Portal e inicia sesión con tu cuenta de Discord.	打开 Developer Portal 并用你的 Discord 账号登录。
+Abrir carpeta	打开文件夹
+Abrir el Developer Portal	打开 Developer Portal
+Abrir el asistente	打开向导
+Abrir en Discord	在 Discord 中打开
+Abrir este panel	打开此面板
+Abrir la carpeta	打开文件夹
+Abrir panel	打开面板
+Abrir su perfil en Discord	在 Discord 中打开其个人资料
+Acento	强调色
+Acepta la ventana de autorización en Discord…	请在 Discord 中接受授权窗口…
+Activa «Quién está en los canales de voz ocultos» en Plugins para verlo aquí.	在插件中开启“隐藏语音频道里有谁”即可在这里看到。
+Activados	已开启
+Activo	已开启
+Actualizar lista	刷新列表
+Adjunto: {}	附件: {}
+Ahora	现在
+Ahora eres amigo de {}	你和 {} 成为了好友
+Ahorro	省电
+Ajustes	设置
+Ajustes de Discord → Avanzado → Modo desarrollador; luego clic derecho en tu perfil → Copiar ID.	Discord 设置 → 高级 → 开发者模式;然后右键你的个人资料 → 复制 ID。
+Ajustes de detección	检测设置
+Ajustes de {}	{} 的设置
+Al cambiar de canal o de servidor, una animación corta sobre la zona del chat y una etiqueta con el nombre del canal.	切换频道或服务器时,在聊天区播放一段短动画并显示频道名称标签。
+Al copiar un enlace de X, Instagram, TikTok o Reddit lo cambia por uno que se ve bien en Discord y le quita los rastreadores.	复制 X、Instagram、TikTok 或 Reddit 链接时,会换成在 Discord 中显示良好的链接并去掉跟踪参数。
+Al copiar un enlace suelto, se cambia por uno que Discord incrusta bien	复制单独的链接时,会换成 Discord 能正常嵌入的链接
+Al entrar	进入时
+Al entrar alguien	有人进入时
+Al iniciar	启动时
+Al irse	离开时
+Al irse alguien	有人离开时
+Al silenciarse o activar el micro	静音或开麦时
+Alemán	德语
+Alt sobre un mensaje	Alt 悬停在消息上
+Alt sobre un nombre	Alt 悬停在名字上
+Amigos	好友
+Amigos desde	成为好友于
+Amistades	好友关系
+Animar siempre	始终播放动画
+Antes	之前
+Antes: {}	之前: {}
+Apagado	已关闭
+Apagados	已关闭
+Aparece arriba del chat durante un segundo	在聊天上方显示一秒
+Apariencia	外观
+Aplicación de Discord	Discord 应用
+Aplicación «{}» encontrada.	已找到应用“{}”。
+Application ID (solo cifras)	Application ID(仅数字)
+Archivos originales del CDN público de Discord: PNG, GIF los animados y JSON los stickers vectoriales.	Discord 公共 CDN 的原始文件:PNG,动图为 GIF,矢量贴图为 JSON。
+Arrancar en la bandeja	启动到托盘
+Arregla un enlace para que se incruste	修复链接以便嵌入
+Arregla un enlace para que se incruste bien y sin rastreadores	修复链接,使其正常嵌入且不带跟踪参数
+Arreglar enlaces	修复链接
+Arreglar enlaces al copiarlos	复制时修复链接
+Arreglo de enlaces	链接修复
+Arriba derecha	右上
+Arriba izquierda	左上
+Así se ven los avisos de Horizon dsOverlay	Horizon dsOverlay 的通知看起来是这样的
+Atajos de teclado	键盘快捷键
+Automático ({})	自动({})
+Autoriza la voz	授权语音
+Autorización cancelada o rechazada: {}	授权已取消或被拒绝: {}
+Autorizado	已授权
+Autorizar en Discord	在 Discord 中授权
+Avatar y banner a máxima resolución	最高分辨率的头像和横幅
+Avatares de los demás	其他人的头像
+Avatares, marcos de perfil e iconos de servidor animados todo el tiempo, no solo al pasar el ratón. Solo se animan los que ya son animados en Discord.	头像、个人资料装饰和服务器图标始终播放动画,而不只是在鼠标悬停时。只有在 Discord 中本来就是动图的才会动。
+Avisar de borrados	删除时通知
+Avisar de ediciones	编辑时通知
+Avisar en el overlay	在叠加层中通知
+Avisos	通知
+Avisos de cambios sociales	社交变化通知
+Añadir	添加
+Añadir el bot a un servidor	把机器人添加到服务器
+Añádelos en el panel	在面板中添加
+Aún no hay nada registrado: se hace al leer la caché de Discord, unos segundos después de abrir Horizon.	还没有任何记录:打开 Horizon 几秒后读取 Discord 缓存时才会记录。
+Barra de servidores de la izquierda	左侧服务器栏
+Blanco	白色
+Bloque de código	代码块
+Bloqueos	屏蔽
+Borrado	已删除
+Borrados	删除
+Borrados registrados	已记录的删除
+Borrados, cambios de amistad, recordatorios y enlaces arreglados	删除、好友变化、提醒和修复的链接
+Borrar token	删除令牌
+Bot «{}» de la aplicación «{}».	应用“{1}”的机器人“{0}”。
+Bot «{}» de «{}»	“{1}”的机器人“{0}”
+Botones (texto y URL)	按钮(文字和 URL)
+Buscando…	搜索中…
+Buscar	搜索
+Buscar autor, canal o texto	搜索作者、频道或文本
+Buscar plugin (nombre o el de Vencord)	搜索插件(名称或 Vencord 中的名称)
+Buscar servidor	搜索服务器
+Buscar servidor o DM	搜索服务器或私信
+CPU y RAM	CPU 和内存
+Caché local de Discord	Discord 本地缓存
+Cada cuánto se relee la interfaz de Discord. Al cambiar de canal o hacer clic se lee al momento en cualquier modo.	多久重新读取一次 Discord 界面。切换频道或点击时,任何模式下都会立即读取。
+Cada lectura tarda {} ms; más despacio con Discord en segundo plano.	每次读取耗时 {} 毫秒;Discord 在后台时会更慢。
+Calculadora	计算器
+Calculadora (+ - * / ^ %, sqrt, sin, log, pi…)	计算器(+ - * / ^ %、sqrt、sin、log、pi…)
+Calculando permisos de cada canal	正在计算每个频道的权限
+Cambia el logo de Discord de arriba a la izquierda (el botón de mensajes directos). El botón sigue funcionando igual.	更换左上角的 Discord 标志(私信按钮)。按钮功能不变。
+Cambiar	更改
+Cambiar el icono	更换图标
+Cambios de nombre	改名
+Cambios sociales	社交变化
+Canal de anuncios oculto	隐藏的公告频道
+Canal de texto oculto	隐藏的文字频道
+Canal de voz oculto	隐藏的语音频道
+Canal multimedia oculto	隐藏的媒体频道
+Canales cuyos datos recibe tu cliente pero que tus roles no te dejan ver. También aparecen junto al nombre del servidor en Discord.	你的客户端收到了数据但你的身份组不允许你查看的频道。在 Discord 中也会显示在服务器名称旁边。
+Canales ocultos	隐藏频道
+Cantidad	数量
+Caracteres (por defecto 20)	字符数(默认 20)
+Carpeta sin nombre	未命名文件夹
+Carpeta: {}	文件夹: {}
+Catalán	加泰罗尼亚语
+Categoría oculta	隐藏的分类
+Cerrar	关闭
+Cerrar (Esc)	关闭(Esc)
+Cerrar el panel (sigue en la bandeja)	关闭面板(仍在托盘中)
+Cerrar un popup del overlay	关闭叠加层弹窗
+Chino	中文
+Clave de Art Asset o URL https://	Art Asset 键名或 URL https://
+Clave o URL	键名或 URL
+Clic derecho en un mensaje → Apps	右键消息 → 应用
+Clic derecho en un usuario → Apps	右键用户 → 应用
+Client Secret	Client Secret
+Client Secret guardado (cifrado) y redirect añadido	Client Secret 已保存(加密)并已添加重定向
+Client Secret guardado y comprobado, cifrado con tu usuario de Windows.	Client Secret 已保存并验证,已用你的 Windows 用户加密。
+Client Secret y redirect	Client Secret 和重定向
+Colocar widgets	摆放小组件
+Colocar widgets del overlay (y salir)	摆放叠加层小组件(然后退出)
+Color	颜色
+Color liso	纯色
+Colores de rol en voz	语音中的身份组颜色
+Colores del panel y de todo lo que Horizon pinta sobre Discord: marcas, transiciones, listas y marco.	面板以及 Horizon 在 Discord 上绘制的所有内容的颜色:标记、过渡、列表和边框。
+Comando desconocido (¿versión antigua?).	未知命令(旧版本?)。
+Comandos	命令
+Comandos en cualquier DM	任意私信中的命令
+Comandos en cualquier DM (opcional)	任意私信中的命令(可选)
+Comandos propios que puedes usar en cualquier DM, grupo o servidor.	可以在任意私信、群组或服务器中使用的自定义命令。
+Completo	完整
+Comprobando con Discord	正在向 Discord 验证
+Comprobar	检查
+Comprobar y guardar	检查并保存
+Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.	只需一个 Developer Portal 应用,即可开启带身份组颜色的语音、Rich Presence 和任意私信中的命令。向导会一步步引导并检查每项数据。
+Con «Colores de rol en voz»: el nombre pasa del color del rol a uno más claro	开启“语音中的身份组颜色”时:名字从身份组颜色变为更亮的颜色
+Conecta los comandos al abrir Horizon dsOverlay	打开 Horizon dsOverlay 时连接命令
+Conectando	连接中
+Configura tu aplicación en «Aplicación de Discord»	请在“Discord 应用”中设置你的应用
+Configuración, registro e historial en {}	设置、记录和历史保存在 {}
+Confirmado en pantalla	已在屏幕上确认
+Confirmar con la pantalla	用屏幕确认
+Contenido	内容
+Contraseña segura que solo ves tú	只有你能看到的安全密码
+Convierte unidades (km, mi, kg, lb, °C, °F, GB, h…)	换算单位(km、mi、kg、lb、°C、°F、GB、h…)
+Copia terminada	复制完成
+Copiado	已复制
+Copiando	正在复制
+Copiar	复制
+Copiar JSON	复制 JSON
+Copiar a otro servidor	复制到另一个服务器
+Copiar texto	复制文本
+Copiar {} emojis	复制 {} 个表情
+Coreano	韩语
+Correcto.	正确。
+Crea la aplicación	创建应用
+Crea una marca de tiempo que cada uno ve en su zona horaria	创建一个每个人按自己时区查看的时间戳
+Ctrl+Shift+O para escribir	按 Ctrl+Shift+O 输入
+Ctrl+Shift+O para interactuar	按 Ctrl+Shift+O 交互
+Cuenta creada	账号创建于
+Cuenta {}	账号 {}
+Cuentas: {}	账号: {}
+Cuándo se creó una cuenta, su ID y su perfil	账号的创建时间、ID 和个人资料
+Cuánto dura (por defecto 24 h)	持续时间(默认 24 小时)
+Cómo transformarlo	如何转换
+DM con {}	与 {} 的私信
+DMs y grupos; ignora los servidores	私信和群组;忽略服务器
+Dados, elección y moneda al azar	骰子、随机选择和抛硬币
+Dame al menos dos opciones separadas por comas.	请至少给出两个用逗号分隔的选项。
+Datos	数据
+Datos del mensaje	消息数据
+De	从
+De 2 a 10, separadas por comas o |	2 到 10 个,用逗号或 | 分隔
+De dónde salen los datos y qué quieres que se avise.	数据从哪里来,以及你想收到哪些通知。
+De tus amigos	来自你的好友
+Degradado del tema	主题渐变
+Degradado en movimiento	动态渐变
+Degradado propio	自定义渐变
+Desactívala si no la usas; la autorización se conserva	不用就关掉;授权会保留
+Descarga los emojis y stickers de un servidor, o copia sus emojis a otro servidor con tu bot.	下载服务器的表情和贴图,或用你的机器人把表情复制到另一个服务器。
+Descarga terminada	下载完成
+Descargando	正在下载
+Descargar	下载
+Descargar todos	全部下载
+Descargar {} marcados	下载已勾选的 {} 个
+Desmarcar todos	全部取消勾选
+Destello	闪光
+Detalles	详情
+Detección	检测
+Detener	停止
+Detener comandos	停止命令
+Dice en voz alta quién entra y sale de tu canal de voz, con la voz de Windows.	用 Windows 语音朗读谁进出了你的语音频道。
+Discord a la vista	Discord 可见
+Discord cerró la conexión	Discord 关闭了连接
+Discord detectado	已检测到 Discord
+Discord minimizado	Discord 已最小化
+Discord muestra estas fechas en la zona horaria de cada persona.	Discord 会按每个人的时区显示这些日期。
+Discord no deja comprobarlo desde fuera; si falta, el paso 4 lo dirá	Discord 不允许从外部检查;如果缺少,第 4 步会提示
+Discord no devolvió código	Discord 没有返回代码
+Discord no dio datos de algún canal: {}	Discord 没有给出某些频道的数据: {}
+Discord no dio la lista de servidores del bot: {}	Discord 没有给出机器人的服务器列表: {}
+Discord no está abierto	Discord 未打开
+Discord no está abierto (no hay conexión RPC local)	Discord 未打开(没有本地 RPC 连接)
+Discord no respondió al RPC	Discord 没有响应 RPC
+Discord no tiene guardada la lista de emojis de este servidor (solo la guarda de algunos). Si tiene emojis, abre el servidor en Discord y vuelve a elegirlo.	Discord 没有保存这个服务器的表情列表(只保存部分服务器的)。如果它有表情,请在 Discord 中打开该服务器后再选一次。
+Discord no tiene guardado ningún emoji ni sticker de este servidor. Si los tiene, abre el servidor en Discord una vez y vuelve a elegirlo.	Discord 没有保存这个服务器的任何表情或贴图。如果有,请在 Discord 中打开一次该服务器后再选。
+Discord respondió {}: {}	Discord 返回 {}: {}
+Discord sin marco.	无边框的 Discord。
+Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.	Discord 会弹出窗口,请求允许你的应用读取语音状态。请接受。因为应用是你自己的,不需要 Discord 审核。
+Discord ya no manda su nombre: es el que tenía la última vez que llegó a tu cliente.	Discord 已不再发送它的名称:这是它最后一次到达你客户端时的名称。
+Duración	时长
+Dónde está cada cosa para pintar encima, y confirma borrados que la caché sola no distingue de una limpieza.	弄清每样东西的位置以便在上面绘制,并确认仅靠缓存无法与清理区分的删除。
+Dónde se registran	记录位置
+Editado	已编辑
+Editados	已编辑
+Editar overlay	编辑叠加层
+Efectos que se pintan encima de la ventana de Discord.	在 Discord 窗口上方绘制的效果。
+El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	强调色太暗:按钮上的(深色)文字几乎看不清。请选更亮的颜色。
+El bot no está conectado.	机器人未连接。
+El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	聊天以一个从中心扩大的菱形打开,带有所选颜色的边框和拖尾。
+El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	“正在玩”后面显示的名称是你的应用名称。图片在 Developer Portal 的“Rich Presence → Art Assets”中上传;这里用它的键名。
+El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets».	叠加层已关闭:在“叠加层和小组件”中开启前,插件不会显示。
+El panel, lo que se pinta sobre Discord, los avisos y las respuestas del bot. Los comandos del bot salen en el idioma del Discord de cada persona.	面板、在 Discord 上绘制的内容、通知和机器人的回复。机器人的命令会以每个人 Discord 的语言显示。
+El servidor de destino no tiene más huecos para emojis de este tipo: se ha parado la copia.	目标服务器已没有此类表情的空位:已停止复制。
+El texto	文本
+Elegir imagen	选择图片
+Elegir qué sitios en Utilidades	在“工具”中选择网站
+Elige al azar entre varias opciones	从多个选项中随机选一个
+Elige arriba el servidor de destino.	请在上方选择目标服务器。
+Eliminar recordatorio	删除提醒
+Eliminar snippet	删除片段
+Emojis y stickers	表情和贴图
+En el orden de tu barra de servidores de Discord, con sus carpetas; los DMs, del más reciente al más antiguo.	按你 Discord 服务器栏的顺序,带文件夹;私信从新到旧。
+En el servidor desde	加入服务器于
+En la barra de título de Discord, junto a las flechas: así siempre ves que Horizon está activo. Un clic en ella abre este panel.	在 Discord 标题栏的箭头旁:这样你总能看到 Horizon 在运行。点击它打开此面板。
+En modo edición (Ctrl+Shift+O) arrastra cada widget; se ancla a la esquina más cercana de Discord.	在编辑模式(Ctrl+Shift+O)下拖动每个小组件;它会吸附到 Discord 最近的角落。
+En movimiento	动态
+En todas partes	所有地方
+En todos menos estos	除这些以外的所有
+En tu aplicación, «General Information» → «Application ID» → «Copy».	在你的应用中,“General Information”→“Application ID”→“Copy”。
+En {}	在 {}
+En «Client Secret» pulsa «Reset Secret», confirma y copia el valor.	在“Client Secret”中点击“Reset Secret”,确认并复制值。
+En «OAuth2»:	在“OAuth2”中:
+Encima de Discord	Discord 之上
+Encuesta nativa de Discord	Discord 原生投票
+Encuesta nativa de Discord (2 a 10 opciones)	Discord 原生投票(2 到 10 个选项)
+Enlace arreglado: {}	链接已修复: {}
+Enlace de X, Instagram, TikTok, Reddit…	X、Instagram、TikTok、Reddit 等链接
+Enlaces	链接
+Ensordecido	已闭麦闭听
+Entre {} opciones elijo **{}**	在 {} 个选项中我选 **{}**
+Envía un snippet (con autocompletado)	发送片段(带自动补全)
+Envía uno de tus snippets del panel	发送面板中的一个片段
+Equilibrado	平衡
+Error	错误
+Error de registro {}	记录错误 {}
+Error: {}	错误: {}
+Escenario oculto	隐藏的舞台
+Escribe algo	写点什么
+Ese Client Secret no es de esta aplicación (o lo has regenerado después de copiarlo).	这个 Client Secret 不属于此应用(或你复制后又重新生成了)。
+Ese enlace ya está bien (o no lo reconozco).	这个链接已经没问题了(或我无法识别)。
+Ese mensaje no tiene enlaces que arreglar.	这条消息没有需要修复的链接。
+Ese mensaje no tiene texto (solo adjuntos o embeds).	这条消息没有文字(只有附件或嵌入)。
+Ese mensaje no tiene texto.	这条消息没有文字。
+Eso no es un emoji de servidor. Escríbelo con `:` y elígelo de la lista, o pega uno de un mensaje.	这不是服务器表情。用 `:` 输入并从列表中选择,或从消息中粘贴一个。
+Español	西班牙语
+Esperando a Discord	等待 Discord
+Esquinas redondeadas	圆角
+Esta app es privada.	此应用是私有的。
+Estado	状态
+Estado de servicios	服务状态
+Este enlace se queda igual.	这个链接保持不变。
+Este mensaje no tiene texto que traducir.	这条消息没有可翻译的文字。
+Este mensaje ya no está en la caché local.	这条消息已不在本地缓存中。
+Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma.	这个令牌属于与第 2 步不同的应用。可以用,但通常用同一个。
+Estilo	样式
+Estilo desconocido.	未知样式。
+Etiqueta con el nombre del canal	频道名称标签
+Falta el Client Secret	缺少 Client Secret
+Falta el token del bot (paso 5 del asistente).	缺少机器人令牌(向导第 5 步)。
+Fecha (24/12/2026)	日期 (24/12/2026)
+Fecha corta	短日期
+Fecha de creación de la cuenta, ID, avatar y banner	账号创建日期、ID、头像和横幅
+Fecha larga	长日期
+Fecha que cada uno ve en su zona horaria	每个人按自己时区看到的日期
+Fecha y hora	日期和时间
+Fila «Canales ocultos» encima de la lista de canales del servidor abierto. Un clic despliega los canales que tus roles no te dejan ver, con su tema y quién está en los de voz.	在已打开服务器的频道列表上方显示“隐藏频道”一行。点击即可展开你的身份组不允许查看的频道,附带主题和语音频道里的人。
+Filtrar por nombre	按名称筛选
+Filtrar servidor o canal	筛选服务器或频道
+Formato de texto	文本格式
+Formato: `#RRGGBB` o `#RGB`	格式:`#RRGGBB` 或 `#RGB`
+Foro oculto	隐藏的论坛
+Francés	法语
+Fuentes	字体
+Funcionando: Discord responde por {} canales de voz ocultos.	运行中:Discord 正在响应 {} 个隐藏语音频道。
+Funciones al estilo Vencord que se dibujan encima de Discord. Ninguna modifica el cliente ni su tráfico de red.	在 Discord 上方绘制的 Vencord 风格功能。都不会修改客户端或其网络流量。
+Fundido	淡入淡出
+Genera una contraseña segura (solo la ves tú)	生成安全密码(只有你能看到)
+Grupo con {}	与 {} 的群组
+Grupo {}	群组 {}
+Grupos	群组
+Guardado en Horizon dsOverlay (Utilidades → Guardados).	已保存到 Horizon dsOverlay(工具 → 已保存)。
+Guardados	已保存
+Guardar mensaje	保存消息
+HTTP {}	HTTP {}
+Hasta 24 caracteres. Vacío: «Horizon».	最多 24 个字符。留空:“Horizon”。
+Herramientas	工具
+Herramientas de mensaje con Alt	用 Alt 打开消息工具
+Herramientas para escribir en Discord.	在 Discord 中写字的工具。
+Historial de cambios	更改历史
+Hora (18:30)	时间 (18:30)
+Hora corta	短时间
+Hora larga	长时间
+Horizon dsOverlay sigue en la bandeja. Ctrl+Shift+P para abrir el panel.	Horizon dsOverlay 仍在托盘中。按 Ctrl+Shift+P 打开面板。
+Horizon guarda el nombre, la categoría y el tema de cada canal que llega a tu cliente, también de los ocultos, por si Discord deja de mandarlos. Llevas {} canales registrados; aquí salen los que ya no están y los renombrados.	Horizon 会保存到达你客户端的每个频道(包括隐藏的)的名称、分类和主题,以防 Discord 不再发送。你已记录 {} 个频道;这里显示已经不在的和改了名的。
+Horizon no intercepta el tráfico de red de Discord ni usa tu token: lee la caché que Discord guarda en tu disco y lo que se ve en pantalla. Por eso no puede bloquear ni alterar nada.	Horizon 不拦截 Discord 的网络流量,也不使用你的令牌:它读取 Discord 存在你硬盘上的缓存以及屏幕上可见的内容。因此它无法屏蔽或更改任何东西。
+Icono del botón de inicio	主页按钮图标
+Iconos de servidores	服务器图标
+Idioma	语言
+Idioma (por defecto el de Ajustes)	语言(默认为设置中的语言)
+Idioma del programa	程序语言
+Idioma original: {}	原始语言: {}
+Ignora a cualquiera que no seas tú	忽略除你以外的所有人
+Ignorar bots	忽略机器人
+Ignorar mis mensajes	忽略我的消息
+Igual que el MessageLogger de Vencord, solo ve los canales que tu cliente tiene cargados: los que abres y tus DMs.	和 Vencord 的 MessageLogger 一样,只能看到你客户端已加载的频道:你打开的频道和私信。
+Imagen de un emoji de servidor a tamaño completo	服务器表情的全尺寸图片
+Imagen grande	大图
+Imagen pequeña	小图
+Imagen: logo de Horizon	图片:Horizon 标志
+Imagen: {}	图片: {}
+Incluir símbolos (por defecto sí)	包含符号(默认是)
+Info de usuario	用户信息
+Inglés	英语
+Iniciar	启动
+Iniciar comandos	启动命令
+Iniciar con Windows	随 Windows 启动
+Iniciar con la app	随应用启动
+Inicio	主页
+Instalar en mi cuenta	安装到我的账号
+Intensidad	强度
+Invertir	反转
+Ir a Aplicación de Discord	前往 Discord 应用
+Ir a {}	前往 {}
+Ir al canal	前往频道
+Italiano	意大利语
+Japonés	日语
+Jugando a	正在玩
+La actividad que se ve en tu perfil, con el nombre de tu aplicación.	显示在你个人资料上的活动,带有你应用的名称。
+La autorización ya no es válida ({}). Pulsa «Conectar» otra vez.	授权已失效({})。请再次点击“连接”。
+La capa transparente encima de Discord. No modifica el cliente y deja pasar tus clics.	Discord 上方的透明层。不修改客户端,点击会穿透。
+La línea con un resplandor suave hacia dentro.	向内带柔和光晕的线条。
+La moneda cae en **{}**	硬币落在 **{}**
+La solicitud de amistad con {} ya no existe	来自 {} 的好友请求已不存在
+Lamas horizontales que se abren en cascada de arriba abajo.	从上到下依次展开的水平百叶窗。
+Lanza una moneda	抛硬币
+Las animaciones de Windows están desactivadas: el marco se queda quieto.	Windows 动画已关闭:边框保持静止。
+Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.	Windows 动画已关闭:只显示标签,不带动画。
+Las traducciones se piden a Google Translate solo cuando tú las usas.	只有在你使用时才会把翻译请求发送到 Google 翻译。
+Lecturas espaciadas: el mínimo de CPU, con las marcas algo más lentas en seguir al chat.	间隔读取:CPU 占用最低,标记跟随聊天稍慢。
+Leyendo el mensaje	正在读取消息
+Leyendo la caché	正在读取缓存
+Leyendo la interfaz en {} ms	正在以 {} 毫秒读取界面
+Leyendo sus emojis de la caché…	正在从缓存读取表情…
+Leyendo tus servidores de la caché de Discord…	正在从 Discord 缓存读取你的服务器…
+Leyendo tus servidores y DMs de la caché de Discord…	正在从 Discord 缓存读取你的服务器和私信…
+Lista de amigos	好友列表
+Lista de miembros, canales de voz y llamadas	成员列表、语音频道和通话
+Listo	完成
+Llamada	通话
+Lo detectado	检测到的内容
+Lo guarda en Utilidades → Guardados	保存到 工具 → 已保存
+Lo que incluye	包含内容
+Lo que pase con la app cerrada se detecta al volver a abrirla.	应用关闭期间发生的事,会在重新打开时检测到。
+Lo que quieres traducir	你想翻译的内容
+Lo que se pinta pegado a Discord está en	贴着 Discord 绘制的内容位于
+Lo último que ha pasado	最近发生的事
+Logo delante del texto	文字前的标志
+Los GIF se descargan una vez del CDN público de Discord y se guardan en memoria.	GIF 只从 Discord 公共 CDN 下载一次并保存在内存中。
+Los colores de Horizon y los efectos que se pintan encima de Discord. Discord no se toca: todo va en el overlay.	Horizon 的颜色以及在 Discord 上方绘制的效果。不改动 Discord:全部在叠加层中完成。
+Los colores recorren el borde despacio (una vuelta cada 8 s).	颜色沿边框缓慢流动(每 8 秒一圈)。
+Los colores van y vuelven por el texto despacio (6 s); se queda quieto con las animaciones de Windows desactivadas	颜色在文字上缓慢来回(6 秒);关闭 Windows 动画时保持静止
+Los que tu Discord tiene guardados. Se leen de la caché: no hace falta entrar en el servidor.	你的 Discord 已保存的内容。从缓存读取:不需要进入服务器。
+Los sube tu bot (tu aplicación), nunca tu cuenta: el bot tiene que estar en ese servidor con permiso para crear emojis. Los stickers no se copian.	由你的机器人(你的应用)上传,而不是你的账号:机器人必须在该服务器中并有创建表情的权限。贴图不会被复制。
+Los usuarios de los canales de voz de la barra lateral con el color de su rol, aunque no estés en el canal ni hablen.	侧边栏语音频道中的用户以其身份组颜色显示,即使你不在频道里、他们也没说话。
+Los últimos borrados y ediciones (30 min)	最近的删除和编辑(30 分钟)
+Línea	线条
+Mantén Alt sobre un mensaje: Traducir, Copiar texto y Datos (el JSON del mensaje).	在消息上按住 Alt:翻译、复制文本和数据(消息的 JSON)。
+Mantén Alt sobre un nombre: @usuario, cuenta creada, en el servidor desde, amigos desde, roles y servidores en común.	在名字上按住 Alt:@用户、账号创建时间、加入服务器时间、成为好友时间、身份组和共同服务器。
+Marca de Horizon	Horizon 标记
+Marcar todos	全部勾选
+Marcas de borrados	删除标记
+Marcas de ediciones	编辑标记
+Marcas de tiempo	时间戳
+Marco de la ventana	窗口边框
+Maximizar	最大化
+Mensaje borrado	已删除的消息
+Mensaje de {} guardado	已保存 {} 的消息
+Mensaje de {}: {}\n{}	{} 的消息: {}\n{}
+Mensaje editado	已编辑的消息
+Mensajes	消息
+Mensajes borrados y editados en el chat	聊天中被删除和编辑的消息
+Mensajes borrados y editados en los canales que tu cliente tiene cargados.	你客户端已加载频道中被删除和编辑的消息。
+Mensajes borrados y editados, amistades, servidores, grupos, cambios de nombre y canales ocultos.	被删除和编辑的消息、好友关系、服务器、群组、改名和隐藏频道。
+Mensajes directos	私信
+Mi avatar	我的头像
+Mientras usas Discord las marcas siguen al chat casi sin retraso. Usa algo más de CPU solo mientras interactúas.	你使用 Discord 时,标记几乎无延迟地跟随聊天。只在你交互时多用一点 CPU。
+Minimizar	最小化
+Mira la imagen de Discord fotograma a fotograma (~1 ms cada uno) y mueve marcas y avatares exactamente lo que se desplaza cada lista, a la vez que Discord. Si Windows no deja capturar su ventana, comprueba la posición por accesibilidad cada 2 ms (solo con Discord delante).	逐帧查看 Discord 的画面(每帧约 1 毫秒),与 Discord 同步地按每个列表的滚动量移动标记和头像。如果 Windows 不允许捕获其窗口,则每 2 毫秒通过辅助功能检查位置(仅当 Discord 在前台时)。
+Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar.	编辑模式:拖动小组件。按 Ctrl+Shift+O 结束。
+Mostrar el tiempo transcurrido	显示已用时间
+Mostrar en mi perfil	在我的个人资料中显示
+Mostrar la marca	显示标记
+Mostrar overlay	显示叠加层
+Muestra un color	显示颜色
+Muestra un color y sus valores	显示颜色及其数值
+Más abajo, en «Redirects», pulsa «Add Redirect», pega http://localhost y guarda los cambios.	在下方“Redirects”中点击“Add Redirect”,粘贴 http://localhost 并保存更改。
+Más antiguos	最早
+Más recientes	最新
+Nada coincide con el filtro.	没有符合筛选条件的内容。
+Nada coincide con la búsqueda.	没有符合搜索的内容。
+Nada del registro coincide con el filtro.	记录中没有符合筛选条件的内容。
+Nadie coincide con la búsqueda.	没有人符合搜索。
+Narrador de voz	语音朗读
+Necesita el token del bot	需要机器人令牌
+Necesita la voz conectada (Aplicación de Discord, paso 4)	需要连接语音(Discord 应用,第 4 步)
+Necesita la voz conectada en «Aplicación de Discord» (paso 4).	需要在“Discord 应用”中连接语音(第 4 步)。
+Necesita tu aplicación	需要你的应用
+Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente).	你需要你的 Discord 应用(向导第 1 和第 2 步)。
+Negrita	粗体
+Ninguno	无
+Ningún canal ha desaparecido ni cambiado de nombre desde que se registran.	自开始记录以来,没有频道消失或改名。
+No encuentro la caché de Discord. ¿Está instalado el cliente nativo (Discord 2.0)?	找不到 Discord 缓存。是否安装了原生客户端(Discord 2.0)?
+No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».	看不懂这个日期。试试“2h”、“18:30”或“24/12 21:00”。
+No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».	看不懂这个时间。试试“20m”、“1h30m”或“18:00”。
+No entiendo «{}» (o ya ha pasado).	看不懂“{}”(或已经过去了)。
+No entiendo «{}». Prueba con `en 2h`, `18:30` o `24/12 21:00`.	看不懂“{}”。试试 `2h`、`18:30` 或 `24/12 21:00`。
+No existe ninguna aplicación con ese ID. Cópialo de «General Information → Application ID».	没有该 ID 的应用。请从“General Information → Application ID”复制。
+No hay amigos en la caché todavía.	缓存中还没有好友。
+No hay ningún snippet llamado «{}».	没有名为“{}”的片段。
+No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Discord 缓存中没有服务器:请用你的账号打开 Discord,然后回到此页。
+No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Discord 缓存中没有服务器或私信:请用你的账号打开 Discord,然后回到此页。
+No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección.	找不到 Discord 缓存,因此无法记录任何内容。请查看“检测”页。
+No se encuentra la caché de Discord. Mira la pestaña Detección.	找不到 Discord 缓存。请查看“检测”页。
+No se encuentra «{}»: se usa el logo de Horizon.	找不到“{}”:改用 Horizon 标志。
+No se pudo activar «User Install» ({}): {}	无法开启“User Install”({}): {}
+No se pudo contactar con Discord ({})	无法连接 Discord({})
+No se pudo crear la carpeta: {}	无法创建文件夹: {}
+No se pudo traducir: {}	无法翻译: {}
+No se puede: {}.	无法执行: {}。
+No se registra en 1 sitio	在 1 个地方不记录
+No se registra en {} sitios	在 {} 个地方不记录
+No se registra en: ninguno marcado	不记录:未勾选任何项
+No tienes recordatorios pendientes.	你没有待办提醒。
+Nombre	名称
+Nombre del snippet	片段名称
+Nombres de voz en degradado	语音名字渐变
+Notas	笔记
+Nuevo recordatorio	新提醒
+Nuevo snippet	新片段
+Ocultar / mostrar overlay	隐藏 / 显示叠加层
+Ocultar o mostrar el overlay	隐藏或显示叠加层
+Ocultar overlay	隐藏叠加层
+Ocultos ahora	当前隐藏
+Olvidar la autorización	忘记授权
+Onda al hacer clic	点击波纹
+Opacidad de los widgets	小组件不透明度
+Original	原样
+Overlay activado	叠加层已开启
+Overlay y widgets	叠加层和小组件
+PNG, GIF o APNG; los animados se mueven. Se recorta con la misma forma que el botón de Discord.	PNG、GIF 或 APNG;动图会动。按与 Discord 按钮相同的形状裁剪。
+Paneles pequeños que puedes colocar donde quieras sobre Discord.	可以放在 Discord 上任意位置的小面板。
+Pantalla (accesibilidad de Windows)	屏幕(Windows 辅助功能)
+Para que encaje con la ventana de Windows o con una pantalla de esquinas redondeadas.	为了贴合 Windows 窗口或圆角屏幕。
+Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.	用于在任意私信中使用 /timestamp、/calc、右键翻译…… 在你的应用中,“Bot”→“Reset Token”→复制令牌。
+Para ver quién está en los canales de voz ocultos, conecta la voz en «Aplicación de Discord».	要查看谁在隐藏语音频道中,请在“Discord 应用”中连接语音。
+Parar	停止
+Paso 5	第 5 步
+Pasos 1 a 4	第 1 到 4 步
+Pasos 1 y 2	第 1 和 2 步
+Pausar	暂停
+Pega aquí un enlace	在此粘贴链接
+Pega el Application ID	粘贴 Application ID
+Pega o escribe el emoji	粘贴或输入表情
+Perfil	个人资料
+Persianas	百叶窗
+Plugins	插件
+Ponle de nombre lo que quieras que salga en tu perfil tras «Jugando a» (por ejemplo, Horizon) y pulsa «Create».	给它起一个你想在个人资料“正在玩”后面显示的名字(例如 Horizon),然后点击“Create”。
+Por defecto, tú	默认是你
+Portugués	葡萄牙语
+Preguntando a Discord en qué servidores está tu bot…	正在询问 Discord 你的机器人在哪些服务器中…
+Primera línea	第一行
+Prisma	棱镜
+Probar	试试
+Probar la voz	试听语音
+Probar un aviso	试发通知
+Propio	自定义
+Puedes ver todos los canales de tus servidores.	你可以看到你服务器中的所有频道。
+Pulsa «Conectar» para autorizar el acceso a la voz	点击“连接”授权访问语音
+Pulsa «New Application».	点击“New Application”。
+Que lo vean todos (por defecto solo tú)	让所有人看到(默认只有你)
+Queda demasiado largo para un mensaje (más de 2000 caracteres).	对一条消息来说太长了(超过 2000 个字符)。
+Quitar de guardados	从已保存中移除
+Quitar rastreadores	去除跟踪参数
+Quién está en los canales de voz ocultos	谁在隐藏语音频道中
+Quién está en tu canal, quién habla y cuánto tiempo llevas, con el color de su rol (necesita tu aplicación)	谁在你的频道里、谁在说话、你待了多久,带身份组颜色(需要你的应用)
+Quién habla en tu canal de voz. Es la conexión oficial que usan StreamKit y OBS; requiere tu aplicación.	谁在你的语音频道中说话。这是 StreamKit 和 OBS 使用的官方连接;需要你的应用。
+Quién te quita de amigos, cambia de nombre o te saca de un servidor, y desde cuándo sois amigos.	谁删了你好友、改了名或把你移出服务器,以及你们从何时成为好友。
+Qué está funcionando ahora y qué te falta por activar.	现在有什么在运行,还有什么待开启。
+Qué preguntas	你问什么
+Qué recordarte	提醒你什么
+Qué se avisa	通知哪些内容
+Qué se registra y qué se avisa se elige en «Detección».	记录和通知哪些内容在“检测”中选择。
+RPC local de Discord	Discord 本地 RPC
+Rapidez	速度
+Recalcular	重新计算
+Recibidas o retiradas	收到或撤回
+Recordar en 1h	1 小时后提醒
+Recordatorio en el overlay y por DM	在叠加层和私信中提醒
+Recordatorios	提醒
+Redondeo	圆角程度
+Registrado el {} · último cambio el {}	记录于 {} · 最后更改于 {}
+Registrar mensajes borrados y editados	记录被删除和编辑的消息
+Registro	记录
+Registro de canales	频道记录
+Registro de mensajes vaciado	消息记录已清空
+Registro en vivo	实时记录
+Reintentar	重试
+Relación	关系
+Relativo	相对
+Relativo (dentro de 2 horas)	相对(2 小时后)
+Reloj	时钟
+Reloj con segundos	带秒的时钟
+Resplandor	光晕
+Responde con los enlaces del mensaje ya arreglados	回复已修复的消息链接
+Restablecer	重置
+Restaurar	还原
+Retraso de alrededor de una décima de segundo mientras usas Discord.	使用 Discord 时约有十分之一秒的延迟。
+Ruso	俄语
+Rápido	快速
+Sales o te echan	你离开或被踢出
+Sales o te sacan	你离开或被移出
+Salir	退出
+Salir de {}	离开 {}
+Se abre en segundo plano al iniciar sesión	登录时在后台打开
+Se acabó el temporizador	计时器结束了
+Se guardan en la pestaña Registro y en un archivo de tu carpeta de datos	保存在“记录”页和数据文件夹中的文件里
+Se pregunta al RPC local de Discord cada 8 segundos mientras el servidor está abierto. El número en verde de la fila es la gente conectada.	服务器打开期间每 8 秒询问一次 Discord 本地 RPC。行中的绿色数字是在线人数。
+Se puede votar más de una	可以投多个
+Se registra solo en 1 sitio	只在 1 个地方记录
+Se registra solo en {} sitios	只在 {} 个地方记录
+Se registra solo en: ninguno marcado	只记录:未勾选任何项
+Se ve siempre que Discord esté a la vista, tenga o no el foco. Si pones otra ventana delante de Discord, también queda delante del overlay.	只要 Discord 可见,无论是否有焦点都会显示。如果你把其他窗口放到 Discord 前面,它也会在叠加层前面。
+Seguimiento ultrarrápido	超快跟随
+Seguir	继续
+Segunda línea	第二行
+Segundo color	第二种颜色
+Separadas por comas o |	用逗号或 | 分隔
+Servidor de origen	源服务器
+Servidores	服务器
+Servidores en común ({})	共同服务器({})
+Si lo eliges, se publica directamente	选中后会直接发布
+Si un mensaje desaparece de la caché sin estar claro si se borró, espera unos segundos a ver si desaparece también del chat	如果消息从缓存中消失但不确定是否被删除,等几秒看它是否也从聊天中消失
+Siempre se guardan en el historial de Amigos; aquí eliges cuáles te avisan.	始终保存在好友历史中;这里选择哪些要通知你。
+Siguiente paso: crea tu aplicación de Discord	下一步:创建你的 Discord 应用
+Silenciado	已静音
+Sin abrir este panel; ábrelo con Ctrl+Shift+P	不打开此面板;用 Ctrl+Shift+P 打开
+Sin borrados ni ediciones recientes	最近没有删除或编辑
+Sin caché de Discord	没有 Discord 缓存
+Sin cambios desde que Horizon empezó a vigilar. Lo que pase con la app cerrada se detecta al abrirla.	自 Horizon 开始监视以来没有变化。应用关闭期间发生的事会在打开时检测到。
+Sin categoría	无分类
+Sin marco	无边框
+Sin nada marcado no se registra nada: marca algún servidor o DM.	什么都不勾选就什么都不记录:请勾选某个服务器或私信。
+Sin nada marcado se registra en todas partes.	什么都不勾选就在所有地方记录。
+Sitios	网站
+Snippets	片段
+Sobre Discord	Discord 之上
+Solicitudes	请求
+Solo abajo	仅底部
+Solo en estos	仅这些
+Solo lo ves tú	只有你能看到
+Solo mensajes directos	仅私信
+Solo para mí	仅自己
+Spoiler por letra	逐字剧透
+Spoiler por palabra	逐词剧透
+Spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs y otros estilos	剧透、aLtErNaDo、ᴠᴇʀsᴀʟɪᴛᴀs 等样式
+Suena y aparece en el overlay. Los creados con /remind también llegan por DM.	会发出声音并显示在叠加层中。用 /remind 创建的也会通过私信送达。
+Tarjeta de usuario	用户卡片
+Tarjeta de usuario con Alt	用 Alt 打开用户卡片
+Te avisa de un mensaje dentro de una hora	一小时内提醒你某条消息
+Te lo recordaré <t:{}:R>: {}	我会在 <t:{}:R> 提醒你: {}
+Te lo recuerdo <t:{}:R>.	我会在 <t:{}:R> 提醒你。
+Te quitan o aceptan	被删除或接受好友
+Te recuerda algo (aviso en el overlay y por DM)	提醒你某事(叠加层和私信通知)
+Telón	幕布
+Tema	主题
+Temporizador	计时器
+Texto	文本
+Texto a traducir a «{}»	要翻译成“{}”的文本
+Texto de la imagen grande	大图文字
+Texto de la imagen pequeña	小图文字
+Texto del mensaje copiado	已复制消息文本
+Texto {}	文本 {}
+Textos guardados: pégalos desde el widget del overlay o envíalos con /snippet.	已保存的文本:从叠加层小组件粘贴,或用 /snippet 发送。
+Tipo	类型
+Tira dados	掷骰子
+Tiñe Discord entero con el acento. Por encima del 10 % el texto de Discord pierde contraste.	用强调色给整个 Discord 染色。超过 10% 时 Discord 的文字会失去对比度。
+Todas	全部
+Todavía no has guardado nada. Con los comandos activos, haz clic derecho en un mensaje → Apps → Guardar mensaje.	你还没有保存任何东西。开启命令后,右键消息 → 应用 → 保存消息。
+Todavía no hay nada. Cuando alguien borre o edite un mensaje en un canal que tengas abierto o en tus DMs, aparecerá aquí y marcado en el chat.	还没有内容。当有人在你打开的频道或私信中删除或编辑消息时,会显示在这里并在聊天中标记。
+Todavía no se ha detectado nada. Cuando alguien borre o edite un mensaje, o cambie algo en tu lista de amigos, aparecerá aquí.	还没有检测到任何东西。当有人删除或编辑消息,或你的好友列表发生变化时,会显示在这里。
+Todo	全部
+Todos	所有人
+Token del bot	机器人令牌
+Token guardado (cifrado)	令牌已保存(加密)
+Token no válido. En «Bot» pulsa «Reset Token» y copia el nuevo.	令牌无效。在“Bot”中点击“Reset Token”并复制新的。
+Traducción	翻译
+Traduce un texto	翻译文本
+Traduce un texto, solo para ti o para todos	翻译文本,仅自己可见或所有人可见
+Traduciendo	正在翻译
+Traducir	翻译
+Traducir a	翻译成
+Traducir al idioma	翻译成语言
+Traducir · Ver en bruto	翻译 · 查看原始数据
+Traducir, copiar y ver datos	翻译、复制和查看数据
+Traductor	翻译器
+Transforma un texto (spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)	转换文本(剧透、aLtErNaDo、ᴠᴇʀsᴀʟɪᴛᴀs…)
+Transiciones de canal	频道过渡
+Tu ID de usuario	你的用户 ID
+Tu aplicación	你的应用
+Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.	你的机器人未连接。请在“Discord 应用”中开启后回到这里。
+Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.	你的机器人不在其他任何服务器中。用下面的按钮把它添加到目标服务器。
+Un Application ID son 17 a 20 cifras, sin espacios.	Application ID 是 17 到 20 位数字,没有空格。
+Un rombo que crece y se apaga donde haces clic dentro de Discord	在 Discord 中点击处出现并逐渐消失的菱形
+Un telón con el borde en diagonal se retira hacia la derecha.	一块斜边幕布向右收起。
+Un velo del color de fondo que se desvanece y una línea que se abre desde el centro.	背景色的薄纱渐隐,一条线从中心展开。
+Una aplicación tuya del Developer Portal activa tres cosas: Rich Presence, la voz con colores de rol y los comandos en cualquier DM. Se hace una vez; cada dato se comprueba al pegarlo.	Developer Portal 中的一个应用即可开启三项功能:Rich Presence、带身份组颜色的语音,以及任意私信中的命令。只需设置一次;每项数据粘贴时都会检查。
+Una encuesta lleva de 2 a 10 opciones (has puesto {}). Sepáralas con comas o con |.	投票需要 2 到 10 个选项(你给了 {} 个)。用逗号或 | 分隔。
+Una franja de luz en diagonal cruza el chat mientras se aclara.	聊天变亮时,一道斜向光带划过。
+Una línea fina por el borde, del acento al segundo color.	沿边框的一条细线,从强调色到第二种颜色。
+Unidad de destino	目标单位
+Unidad de origen	源单位
+Unidades: longitud, peso, volumen, velocidad, datos, tiempo y temperatura	单位:长度、重量、体积、速度、数据、时间和温度
+Usa los dos colores del tema elegido arriba, con el centro un poco más claro.	使用上方所选主题的两种颜色,中心稍亮。
+Usuario	用户
+Usuario {}	用户 {}
+Utilidades	工具
+Vaciar el registro de mensajes	清空消息记录
+Velo de color	彩色薄纱
+Velocidad	速度
+Ver avatar	查看头像
+Ver avatar · Info de usuario	查看头像 · 用户信息
+Ver en bruto	查看原始数据
+Ver una vista previa sobre Discord	在 Discord 上预览
+Vigilando {} cuenta(s)	正在监视 {} 个账号
+Violeta	紫罗兰
+Vista previa	预览
+Volumen	音量
+Volver a las posiciones iniciales	恢复初始位置
+Volver al de Horizon	恢复为 Horizon 的
+Voz	语音
+Voz activada	语音已开启
+Voz con colores	彩色语音
+Voz con colores de rol	带身份组颜色的语音
+Widgets	小组件
+X / Twitter	X / Twitter
+Ya he añadido el redirect y guardado los cambios	我已添加重定向并保存更改
+Ya no estás en el grupo {}	你已不在群组 {} 中
+Ya no estás en el servidor {}	你已不在服务器 {} 中
+Ya no llega a tu cliente aunque el servidor sí: lo borraron o dejaste de recibirlo.	服务器还在,但它已不再到达你的客户端:被删除了,或你不再接收它。
+Ya tengo una	我已经有了
+[adjunto]	[附件]
+\nAdjuntos:\n{}	\n附件:\n{}
+```\n{}\n```-# Generada en tu PC con el generador seguro del sistema; no se guarda en ningún sitio.	```\n{}\n```-# 在你的电脑上用系统安全生成器生成;不会保存在任何地方。
+aLtErNaDo	aLtErNaDo
+abril	4月
+agosto	8月
+amigos	好友
+apagado	已关闭
+bloqueado	已屏蔽
+borrado {}{}	已删除 {}{}
+bot desconectado	机器人已断开
+bsky.app → bskx.app	bsky.app → bskx.app
+canal {}	频道 {}
+caras inválidas	面数无效
+cerrado	已关闭
+como {}	作为 {}
+código de dos letras: es, en, fr…	两个字母的代码:es、en、fr…
+datos	数据
+dentro de {}	{}后
+desconocido '{}'	未知 '{}'
+desde {} ({})	自 {}({})
+diciembre	12月
+domingo	星期日
+editado {}{}	已编辑 {}{}
+en 2h · 18:30 · mañana 10:00 · 24/12 21:00	2h · 18:30 · 明天 10:00 · 24/12 21:00
+en {}	在 {}
+enero	1月
+entre 1 y 100 dados de 2 a 1000 caras	1 到 100 个 2 到 1000 面的骰子
+enviado {}	已发送 {}
+esquinas rectas	直角
+expresión incompleta	表达式不完整
+falta ')'	缺少 ')'
+febrero	2月
+fecha desconocida	未知日期
+función desconocida '{}'	未知函数 '{}'
+hace {}	{}前
+hace {} s	{} 秒前
+instagram.com → ddinstagram.com	instagram.com → ddinstagram.com
+jueves	星期四
+julio	7月
+junio	6月
+longitud	长度
+lunes	星期一
+martes	星期二
+marzo	3月
+masa	质量
+mayo	5月
+mañana 18:00	明天 18:00
+mes:abr	4月
+mes:ago	8月
+mes:dic	12月
+mes:ene	1月
+mes:feb	2月
+mes:jul	7月
+mes:jun	6月
+mes:mar	3月
+mes:may	5月
+mes:nov	11月
+mes:oct	10月
+mes:sep	9月
+miércoles	星期三
+modificador inválido	无效的修饰符
+no conozco la unidad «{}»	不认识单位“{}”
+no se pudo descargar (HTTP {})	无法下载(HTTP {})
+nombre	名称
+nombre recordado	记住的名称
+noviembre	11月
+número de dados inválido	骰子数量无效
+número inválido '{}'	无效的数字 '{}'
+octubre	10月
+opción:a	到
+opción:cuando	时间
+opción:dados	骰子
+opción:de	从
+opción:emoji	表情
+opción:enlace	链接
+opción:estilo	样式
+opción:expresion	表达式
+opción:formato	格式
+opción:hex	十六进制
+opción:horas	小时
+opción:longitud	长度
+opción:nombre	名称
+opción:opciones	选项
+opción:pregunta	问题
+opción:privado	私密
+opción:publico	公开
+opción:simbolos	符号
+opción:texto	文本
+opción:usuario	用户
+opción:valor	值
+opción:varias	多选
+p. ej. #7c6cff	例如 #7c6cff
+p. ej. '20m', '1h30m', 'mañana 9:00'	例如 '20m'、'1h30m'、'明天 9:00'
+p. ej. 'en 2h', '18:30', 'mañana 10:00', '24/12 21:00'	例如 '2h'、'18:30'、'明天 10:00'、'24/12 21:00'
+p. ej. (2+3)^2 / 4	例如 (2+3)^2 / 4
+p. ej. 2d6+3 (por defecto 1d20)	例如 2d6+3(默认 1d20)
+pesa {} KB y Discord admite como mucho 256 KB	大小为 {} KB,而 Discord 最多支持 256 KB
+reddit.com → rxddit.com	reddit.com → rxddit.com
+respuesta inesperada del traductor	翻译服务返回了意外的响应
+septiembre	9月
+sin datos	无数据
+sin nombre	未命名
+sin permiso para crear emojis	没有创建表情的权限
+sobra texto en la posición {}	位置 {} 处有多余的文字
+solicitud enviada	已发送请求
+sábado	星期六
+te ha enviado solicitud	向你发送了请求
+temperatura	温度
+tiempo	时间
+tiktok.com → tnktok.com	tiktok.com → tnktok.com
+todavía no	还没有
+tuviste acceso	你曾有访问权限
+unos segundos	几秒
+usa el formato NdM, p. ej. 2d6	请使用 NdM 格式,例如 2d6
+utm_*, si=, fbclid, igsh (como ClearURLs)	utm_*、si=、fbclid、igsh(同 ClearURLs)
+velocidad	速度
+ver original	查看原文
+viernes	星期五
+volumen	体积
+x.com → fixupx.com (vídeos e imágenes en el chat)	x.com → fixupx.com(在聊天中显示视频和图片)
+y {} errores más	还有 {} 个错误
+ya no está	已不存在
+{0} de {1} de {2}	{2}年{1}{0}日
+{0} de {1} de {2} {3}	{2}年{1}{0}日 {3}
+{0}, {1} {2}	{2}{1}日({0})
+{4}, {0} de {1} de {2} {3}	{2}年{1}{0}日({4}){3}
+{:.0} px	{:.0} px
+{nombre} ha entrado	{name} 进来了
+{nombre} se ha ido	{name} 离开了
+{nombre} se sustituye por el nombre de la persona.	{name} 会被替换为对方的名字。
+{} (mientras estabas fuera)	{}(你不在的时候)
+{} ahora se llama {}	{} 现在叫 {}
+{} amigos · {} bloqueados · {} solicitudes recibidas	{} 个好友 · {} 个已屏蔽 · 收到 {} 个请求
+{} arreglados en esta sesión	本次会话修复了 {} 个
+{} años	{} 年
+{} borró en {}: {}	{} 在 {} 删除了: {}
+{} borró un mensaje en {}	{} 在 {} 删除了一条消息
+{} canales ocultos en {} servidores	{1} 个服务器中有 {0} 个隐藏频道
+{} cuenta(s) · {} borrados en 24 h	{} 个账号 · 24 小时内删除 {} 条
+{} días	{} 天
+{} editó en {}: {}	{} 在 {} 编辑了: {}
+{} editó un mensaje en {}	{} 在 {} 编辑了一条消息
+{} emojis ({} animados) y {} stickers. Un clic marca o desmarca.	{} 个表情({} 个动图)和 {} 个贴图。点击勾选或取消。
+{} en voz	语音中 {} 人
+{} es {} y {} es {}: no se pueden convertir	{} 是{},{} 是{}:无法换算
+{} está ahora bloqueado	{} 已被屏蔽
+{} horas	{} 小时
+{} mensajes borrados	{} 条已删除的消息
+{} meses	{} 个月
+{} minutos	{} 分钟
+{} se ha silenciado	{} 静音了
+{} te ha enviado una solicitud de amistad	{} 向你发送了好友请求
+{} ya no está en tu lista de amigos	{} 已不在你的好友列表中
+{} ya no está silenciado	{} 取消了静音
+{} · suelta Alt para cerrar	{} · 松开 Alt 关闭
+{}: {} de {} hechos	{}:已完成 {}/{}
+{}… {} de {}	{}… {}/{}
+«Instalar en mi cuenta» abre Discord para añadir la aplicación a tu cuenta (una vez). Después escribe / en cualquier DM.	“安装到我的账号”会打开 Discord 把应用添加到你的账号(一次)。之后在任意私信中输入 /。
+«Mensaje borrado» en el hueco donde estaba el mensaje y «ver original» en los editados. Un clic muestra el contenido.	在消息原来的位置显示“已删除的消息”,在被编辑的消息上显示“查看原文”。点击即可显示内容。
+«User Install» activado en tu aplicación.	已在你的应用中开启“User Install”。
+«sin datos»: Discord no dice quién está en ese canal.	“无数据”:Discord 没有告诉谁在那个频道里。
+«{}» es demasiado larga: cada opción admite 55 caracteres.	“{}”太长了:每个选项最多 55 个字符。
+· por DM	· 通过私信
+¿Discord abierto? {}	Discord 打开了吗? {}
+¿No aparece lo que buscas? Quita el filtro o la búsqueda para ver todos los plugins.	没有找到你要的?去掉筛选或搜索即可看到所有插件。
+¿Qué te recuerdo?	要提醒你什么?
+Ámbar	琥珀色
+Índigo	靛蓝
+Última lectura de la interfaz: {} ms	最近一次读取界面: {} 毫秒
+Última lectura {} · {} ms. Solo se lee cuando Discord guarda algo nuevo.	最近一次读取 {} · {} 毫秒。只在 Discord 保存新内容时读取。
+Últimos arreglados	最近修复的
+ɐɹɹᴉqɐ ɐɾo	ɐɹɹᴉqɐ ɐɾo
+ᴠᴇʀsᴀʟɪᴛᴀs	ᴠᴇʀsᴀʟɪᴛᴀs
+Ｅｓｐａｃｉａｄｏ	Ｗｉｄｅ
+🇪 🇲 🇴 🇯 🇮	🇪 🇲 🇴 🇯 🇮
+Al pasar el ratón por un servidor de la barra, las caras de quien está en voz y, aparte, de quien está en canales de voz ocultos.	鼠标悬停在服务器栏中的服务器上时,显示语音中的人的头像,另外显示隐藏语音频道中的人。
+Bloqueados	已屏蔽
+Colección	收藏
+Conexiones	关联账号
+Desde el {}	自 {}
+Efecto de perfil: {}	个人资料特效: {}
+Faltan las insignias y la biografía: abre tu perfil una vez en Discord (clic en tu avatar) y Discord lo guardará.	缺少徽章和简介:在 Discord 中打开一次你的个人资料(点击头像),Discord 就会保存。
+Insignias	徽章
+Leyendo tu perfil de la caché de Discord…	正在从 Discord 缓存读取你的个人资料…
+Mejoras de servidor	服务器助力
+No encuentro tu cuenta en la caché de Discord.	在 Discord 缓存中找不到你的账号。
+Placa de nombre: {}	名牌: {}
+Sin Nitro	没有 Nitro
+Sin verificación en dos pasos · correo sin verificar	未开启两步验证 · 邮箱未验证
+Sin verificación en dos pasos · correo verificado	未开启两步验证 · 邮箱已验证
+Verificación en dos pasos · correo sin verificar	已开启两步验证 · 邮箱未验证
+Verificación en dos pasos · correo verificado	已开启两步验证 · 邮箱已验证
+Voz al pasar por un servidor	悬停服务器时显示语音
+{} objetos	{} 个物品
+{} recibidas · {} enviadas	收到 {} · 发出 {}
+Borrar del registro	从记录中删除
+Borrar estas {} del registro	从记录中删除这 {} 条
+Borrar	删除
+Cancelar	取消
+¿Borrar esta entrada del registro? No se puede deshacer.	从记录中删除这一条?无法撤销。
+¿Borrar {} entradas del registro? No se puede deshacer.	从记录中删除 {} 条?无法撤销。
+Borrar {} seleccionadas	删除选中的 {} 条
+En Discord desde el {}	{} 加入 Discord
+Grosor	粗细
+La línea con un resplandor suave hacia fuera.	向外带柔和光晕的线条。
+Las animaciones de Windows están desactivadas: el reborde se queda quieto.	Windows 动画已关闭:描边保持静止。
+Los colores dan la vuelta al botón despacio (una vuelta cada 4 s).	颜色缓慢绕按钮旋转(每 4 秒一圈)。
+Quedan {} · 200 con Nitro	剩余 {} · Nitro 可用 200
+Quedan {}	剩余 {}
+Quitar la selección	取消选择
+Reborde del botón	按钮描边
+Seleccionar lo que se ve	选择可见的项
+Seleccionar	选择
+Sin reborde	无描边
+Sobre mí	关于我
+Solo se borra de Horizon: en Discord no cambia nada.	只从 Horizon 中删除:Discord 中不会有任何变化。
+Suscripción	订阅
+Una línea alrededor del botón, de un color al otro.	围绕按钮的一条线,从一种颜色渐变到另一种。
+{} borradas del registro	已从记录中删除 {} 条
+¿Vaciar todo el registro de mensajes? No se puede deshacer.	清空全部消息记录?无法撤销。
+Menos	收起
+Ver las {} insignias	查看 {} 个徽章
+Al escribir y enviar	输入和发送时
+Efectos en el cuadro de mensaje de Discord: donde está el cursor cada vez que escribes y al enviar.	Discord 消息框中的效果:每次输入时光标所在处,以及发送时。
+Al escribir	输入时
+Nada	无
+Chispas	火花
+Rombos	菱形
+Estela	拖尾
+Sin efecto al escribir.	输入时无效果。
+Chispas que saltan desde el cursor con cada tecla.	每次按键都有火花从光标处迸出。
+Un rombo pequeño sube desde el cursor y se apaga.	一个小菱形从光标处升起并消失。
+Una línea de luz bajo lo último que has escrito.	最后输入的文字下方出现一道光线。
+Al enviar	发送时
+Despegue	起飞
+Estallido	爆裂
+Barrido	扫光
+Sin efecto al enviar.	发送时无效果。
+Un rombo sale disparado hacia el chat con una estela.	一个菱形带着拖尾飞向聊天。
+Rombos y chispas estallan desde el final del mensaje.	菱形和火花从消息末尾炸开。
+Un reflejo de luz cruza el cuadro y su borde se ilumina.	一道反光划过输入框,边框随之亮起。
+Tamaño	大小
+Las animaciones de Windows están desactivadas: estos efectos no se ven.	Windows 动画已关闭:这些效果不会显示。
+Horizon mira cuántas letras tiene el cuadro y dónde está el cursor, con la accesibilidad de Windows, y si pulsas Intro, para saber que has enviado. No lee el resto del teclado ni guarda lo que escribes.	Horizon 通过 Windows 辅助功能查看输入框里有多少字和光标位置,以及你是否按了回车,以便知道你已发送。它不读取其他按键,也不保存你输入的内容。
+Así se ve al escribir	输入时的效果
+Enviar mensaje	发送消息
+Repetir	重播
+Ambiente y ratón	氛围和鼠标
+Ambiente	氛围
+Borde mientras escribes	输入时的边框
+Cometa	彗星
+Copos que caen despacio y se mecen; los cercanos, más grandes y rápidos.	缓缓飘落摇曳的雪花;近处的更大更快。
+El borde de la caja del mensaje se enciende mientras tiene el foco y se apaga al salir.	消息框获得焦点时边框亮起,离开时熄灭。
+Estela del ratón	鼠标拖尾
+Estrellas	星星
+Nieve	雪
+Partículas sobre Discord y una estela detrás del ratón, con los colores del tema.	Discord 上方的粒子和鼠标后的拖尾,使用主题颜色。
+Pasa el ratón por aquí	把鼠标移到这里
+Rombos diminutos que titilan y suben muy despacio.	闪烁并缓缓上升的小菱形。
+Rombos pequeños que se quedan atrás y se apagan.	留在后面逐渐熄灭的小菱形。
+Se pinta unas 30 veces por segundo mientras Discord está a la vista: usa algo más de procesador.	Discord 可见时每秒绘制约 30 次:会多用一些处理器。
+Sin borde	无边框
+Sin estela.	无拖尾。
+Sin partículas.	无粒子。
+Una cola de luz que se afina detrás del ratón.	在鼠标后逐渐变细的光尾。
+Solo cursores de Windows (.cur o .ani).	仅限 Windows 光标(.cur 或 .ani)。
+Windows no reconoce ese archivo como cursor.	Windows 无法将该文件识别为光标。
+Al salir de Discord vuelve el tuyo de Windows.	离开 Discord 时恢复为你的 Windows 光标。
+Cursor en Discord	Discord 中的光标
+El de Windows	Windows 的
+Elegir archivo	选择文件
+Escribir texto	文本输入
+Flecha normal	普通箭头
+Mano (enlaces y botones)	手形(链接和按钮)
+Quitar	移除
+Sirven los .cur y .ani de las webs de cursores. Se guarda una copia en la carpeta de Horizon.	可以使用光标网站上的 .cur 和 .ani。会在 Horizon 文件夹中保存一份副本。
+Un cursor descargado (.cur o .ani) que solo se ve con el ratón encima de Discord.	下载的光标(.cur 或 .ani),只在鼠标位于 Discord 上方时显示。
+Usar cursor propio	使用自定义光标
+Windows no deja cambiar el cursor de una sola ventana: se cambia el del sistema al entrar en Discord y se devuelve al salir. Si Horizon se cerrara de golpe, se devuelve al abrirlo otra vez.	Windows 不允许只改变一个窗口的光标:进入 Discord 时更改系统光标,离开时恢复。如果 Horizon 意外关闭,下次打开时会恢复。
+Isla	灵动岛
+Usar la isla	使用灵动岛
+Avisos dentro de la isla	在灵动岛中显示通知
+Borrados, recordatorios y demás avisos salen en la isla en vez de en la pila de arriba	删除、提醒和其他通知显示在灵动岛中,而不是上方的堆叠中
+Abrir al pasar el ratón	鼠标悬停时展开
+{} avisos sin leer en Discord	Discord 中有 {} 条未读通知
+Nadie habla ahora	现在没人说话
+Hablando: {}	正在说话: {}
+en pausa	已暂停
+A cero	归零
+Abajo	底部
+Abajo queda encima del cuadro de mensaje mientras está abierta o con un aviso.	在底部时,展开或有通知时会盖在消息框上方。
+Abierta	展开
+Activa la isla para ver aquí la música que suena.	开启灵动岛即可在这里看到正在播放的音乐。
+Al dejar el ratón encima un momento.	鼠标停留片刻时。
+Alineación	对齐
+Arriba	顶部
+Así se ve un aviso en la isla	灵动岛中的通知看起来是这样的
+Avisos sin leer	未读通知
+Borde	边框
+Cambiar con música sonando	有音乐播放时切换
+Cambiar en llamada	通话中切换
+Centro	居中
+Color del borde	边框颜色
+Colores	颜色
+Con colores claros el texto pasa a oscuro solo, para que se lea.	浅色时文字会自动变深,以便阅读。
+Con un aviso	有通知
+Degradado	渐变
+Derecha	右
+Desactivada por defecto. Todo lo de esta página se ve aquí abajo aunque esté apagada.	默认关闭。即使关闭,本页的所有设置也能在下方预览。
+Desplazamiento	偏移
+Dividida	分离
+El icono en una burbuja aparte y el resto al lado; al abrirse se juntan.	图标在单独的气泡中,其余在旁边;展开时合在一起。
+El icono pasa a ser unas barras que se mueven cuando alguien habla, y el lado, el tiempo de llamada	图标变成有人说话时会跳动的竖条,侧边显示通话时长
+El icono pasa al otro extremo y el resto se ordena al revés	图标移到另一端,其余按相反顺序排列
+En qué borde de Discord va y hacia qué lado.	放在 Discord 的哪条边上,靠哪一侧。
+Fecha	日期
+Flotando, con las esquinas poco redondeadas.	悬浮,圆角较小。
+Flotando, con los extremos redondos.	悬浮,两端为圆形。
+Forma	形状
+Forma, colores y tamaño.	形状、颜色和大小。
+Hora	时间
+Hora y fecha	时间和日期
+Icono	图标
+Icono a la derecha	图标在右侧
+Imagen propia	自定义图片
+Izquierda	左
+La canción ocupa el centro y su portada el icono mientras suena	播放时歌曲占据中间,封面占据图标
+La forma Mac va siempre pegada al borde.	Mac 形状总是贴着边缘。
+La música sale cuando algo suena en Windows (Spotify, el navegador...).	Windows 中有声音播放时显示音乐(Spotify、浏览器……)。
+La música trae portada, progreso y botones para la canción anterior, pausar y la siguiente. Mientras la isla está abierta con la música, su zona recibe clics.	音乐带有封面、进度以及上一首、暂停和下一首按钮。灵动岛展开显示音乐时,该区域可以点击。
+Lado	侧边
+Las animaciones de Windows están desactivadas: el borde se queda quieto.	Windows 动画已关闭:边框保持静止。
+Lo que se ve siempre, al lado del icono.	始终显示在图标旁边的内容。
+Lo que va en el extremo de la isla.	放在灵动岛末端的内容。
+Logo de Horizon	Horizon 标志
+Mac	Mac
+Música	音乐
+Música que suena	正在播放的音乐
+Negro	黑色
+Opacidad	不透明度
+PNG, GIF o APNG; los animados se mueven.	PNG、GIF 或 APNG;动图会动。
+Pastilla	胶囊
+Pegada al borde, con las esquinas de fuera curvadas hacia dentro, como el notch de un Mac.	贴着边缘,外侧角向内弯曲,像 Mac 的刘海。
+Posición	位置
+Qué enseña abierta	展开时显示什么
+Qué enseña recogida	收起时显示什么
+Recogida	收起
+Relleno	填充
+Rombo	菱形
+Separación del borde	与边缘的距离
+Servidor o conversación	服务器或会话
+Servidor y canal	服务器和频道
+Si algo no tiene nada que enseñar (sin música, sin temporizador...), su hueco desaparece. Los avisos sin leer salen solos en un globo rojo si no los has puesto en un hueco.	没有内容可显示的项(没有音乐、没有计时器……)会让出位置。如果你没有把未读通知放进某个位置,它会单独以红色气泡显示。
+Sin imagen elegida: se usa el logo de Horizon.	未选择图片:使用 Horizon 标志。
+Tarjeta	卡片
+Tema oscurecido	暗化主题
+Tu llamada	你的通话
+Un color	单色
+Una pieza arriba o abajo de Discord, como el notch de un Mac, que enseña lo que elijas y crece cuando pasa algo. Solo recibe clics abierta y con los botones de la música; si no, lo de debajo se sigue usando.	Discord 顶部或底部的一个部件,像 Mac 的刘海,显示你选择的内容,有事发生时会变大。只有展开且有音乐按钮时才接收点击;否则下方的内容照常可用。
+Volver al estilo inicial	恢复初始样式
+Conexión de voz activa: sale en cualquier llamada, de servidor o de MD.	语音连接已开启:任何通话都会显示,无论是服务器还是私信。
+Conectando con la voz de Discord…	正在连接 Discord 语音…
+está desactivada	已关闭
+Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}	通话通过“Discord 应用”的语音连接显示,而它现在未开启: {}
+17 a 20 cifras	17 到 20 位数字
+Bajando la lista de juegos de Discord (solo la primera vez)…	正在下载 Discord 的游戏列表(仅第一次)…
+Busca entre los juegos que Discord sabe detectar.	在 Discord 能检测的游戏中搜索。
+Cuenta desde que lo activas o cambias de juego	从你开启或更换游戏时开始计时
+Discord enseña en tu perfil «Jugando a …» con el juego que elijas, con su nombre y su icono, como si lo tuvieras abierto. No hace falta tu aplicación.	Discord 会在你的个人资料上显示“正在玩……”你选择的游戏,带有它的名称和图标,就像你打开了它一样。不需要你的应用。
+Discord no tiene ningún juego ni aplicación con ese ID.	Discord 没有该 ID 的游戏或应用。
+El ID de la aplicación del juego. Con el modo desarrollador de Discord: clic derecho en el juego de un perfil, «Copiar ID».	游戏的应用 ID。在 Discord 开发者模式下:右键个人资料中的游戏,“复制 ID”。
+Elegido	已选择
+Escribe al menos dos letras.	至少输入两个字。
+ID {}	ID {}
+Juego simulado	模拟游戏
+Mostrar el tiempo jugando	显示游戏时长
+No se pudo leer la lista de juegos ({})	无法读取游戏列表({})
+Un ID son 17 a 20 cifras, sin espacios.	ID 是 17 到 20 位数字,没有空格。
+Ningún juego con ese nombre. Prueba con otra palabra o con su ID.	没有这个名字的游戏。试试别的词或它的 ID。
+Nombre del juego	游戏名称
+Por su ID	按 ID
+Por su nombre	按名称
+Preguntando a Discord…	正在询问 Discord…
+Quitar de recientes	从最近中移除
+Recientes	最近
+Todavía no has elegido ningún juego: búscalo abajo por su ID o por su nombre.	你还没有选择游戏:在下方按 ID 或名称搜索。
+Tus amigos ya lo ven. Desaparece al apagarlo o al cerrar Horizon.	你的好友现在已经能看到。关闭它或关闭 Horizon 时消失。
+Usar	使用
+Cómo llega a Discord	如何告诉 Discord
+Solo en el perfil	仅在个人资料
+Detectado de verdad	真正检测
+Por Rich Presence: sale «Jugando a …», pero Discord no lo cuenta como jugado (ni racha ni tiempo).	通过 Rich Presence:会显示“正在玩……”,但 Discord 不会算作玩过(没有连续记录也没有时长)。
+Horizon abre un programa vacío, sin nada a la vista, con el nombre del ejecutable del juego. Discord lo detecta como el juego de verdad: cuenta para la racha y el tiempo jugado. Se cierra al apagarlo o al cerrar Horizon.	Horizon 会打开一个看不见的空程序,名称与游戏的可执行文件相同。Discord 会把它检测为真正的游戏:计入连续记录和游戏时长。关闭它或关闭 Horizon 时结束。
+Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.	这是在欺骗 Discord 的检测:用于任务违反其规则,账号风险由你自己承担。
+Abierto «{}»: Discord lo detecta en unos segundos.	已打开“{}”:Discord 几秒内会检测到。
+Ninguno de los dos modos toca Discord ni usa tu cuenta.	两种模式都不会改动 Discord,也不会使用你的账号。
+Este juego no está en la lista de juegos que Discord detecta: usa el modo «Solo en el perfil».	这个游戏不在 Discord 能检测的游戏列表中:请使用“仅在个人资料”模式。
+Discord no detecta este juego en Windows: usa el modo «Solo en el perfil».	Discord 在 Windows 上不检测这个游戏:请使用“仅在个人资料”模式。
+Nombre de ejecutable no válido	无效的可执行文件名
+Acerca de	关于
+· desarrollado por {}	· 开发者:{}
+Gratis y de código abierto. Si te resulta útil, puedes apoyar el proyecto en Ko-fi.	免费且开源。如果觉得有用,可以在 Ko-fi 上支持这个项目。
+Apoyar en Ko-fi	在 Ko-fi 上支持
+Código en GitHub	GitHub 上的代码
+Abrir la página de descargas	打开下载页面
+Actualización {}	更新 {}
+Actualizar ahora	立即更新
+Buscando actualizaciones…	正在检查更新…
+Buscar actualizaciones al abrir Horizon	打开 Horizon 时检查更新
+Buscar actualizaciones	检查更新
+Buscar ahora	立即检查
+Descargando la actualización… {}%	正在下载更新… {}%
+Descargar la nueva versión	下载新版本
+Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	此副本不是用安装程序安装的：请从下载页面获取新版本。
+Hay una versión nueva: {}	有新版本：{}
+Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	启动时以及每 6 小时读取一次 GitHub 仓库中的 version.txt 文件。不会发送你的任何信息。
+No se pudo completar: {}	无法完成：{}
+Tienes la última versión	你已是最新版本
+Ver en Ajustes	在设置中查看
+El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	下载的安装程序与其 SHA-256 指纹不符：未打开。
+Hay una versión nueva de Horizon: {}	Horizon 有新版本：{}
+No se pudo abrir el instalador: {}	无法打开安装程序：{}
+el servidor respondió {}	服务器返回 {}
+version.txt no tiene un número de versión	version.txt 中没有版本号

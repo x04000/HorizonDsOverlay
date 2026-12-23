@@ -1,0 +1,1129 @@
+ ms	 ms
+ y {} más	 ほか {} 件
+ · [Banner]({})	 · [バナー]({})
+ · bot	 · ボット
+ · confirmado en pantalla	 · 画面で確認済み
+(con la app cerrada)	(アプリを閉じた状態)
+**Recordatorio:** {}	**リマインダー:** {}
+/roll  /choose  /coin	/roll  /choose  /coin
+/userinfo  /avatar	/userinfo  /avatar
+00:12 transcurrido	00:12 経過
+1 año	1年
+1 día	1日
+1 hora	1時間
+1 mes	1か月
+1 minuto	1分
+> Cita	> 引用
+Abajo a la izquierda y donde aparezcas	左下と自分が表示される場所
+Abajo derecha	右下
+Abajo izquierda	左下
+Abre Discord para elegir el servidor; solo pide permiso para gestionar emojis y stickers	Discord を開いてサーバーを選びます。絵文字とスタンプの管理権限だけを求めます
+Abre el Developer Portal e inicia sesión con tu cuenta de Discord.	Developer Portal を開き、Discord アカウントでログインします。
+Abrir carpeta	フォルダーを開く
+Abrir el Developer Portal	Developer Portal を開く
+Abrir el asistente	アシスタントを開く
+Abrir en Discord	Discord で開く
+Abrir este panel	このパネルを開く
+Abrir la carpeta	フォルダーを開く
+Abrir panel	パネルを開く
+Abrir su perfil en Discord	Discord でプロフィールを開く
+Acento	アクセント
+Acepta la ventana de autorización en Discord…	Discord の認証ウィンドウで承認してください…
+Activa «Quién está en los canales de voz ocultos» en Plugins para verlo aquí.	ここに表示するには、プラグインで「非表示のボイスチャンネルにいる人」を有効にしてください。
+Activados	有効
+Activo	有効
+Actualizar lista	リストを更新
+Adjunto: {}	添付ファイル: {}
+Ahora	今
+Ahora eres amigo de {}	{} とフレンドになりました
+Ahorro	省電力
+Ajustes	設定
+Ajustes de Discord → Avanzado → Modo desarrollador; luego clic derecho en tu perfil → Copiar ID.	Discord の設定 → 詳細設定 → 開発者モード。次に自分のプロフィールを右クリック → ID をコピー。
+Ajustes de detección	検出の設定
+Ajustes de {}	{} の設定
+Al cambiar de canal o de servidor, una animación corta sobre la zona del chat y una etiqueta con el nombre del canal.	チャンネルやサーバーを切り替えると、チャット欄に短いアニメーションとチャンネル名のラベルが出ます。
+Al copiar un enlace de X, Instagram, TikTok o Reddit lo cambia por uno que se ve bien en Discord y le quita los rastreadores.	X、Instagram、TikTok、Reddit のリンクをコピーすると、Discord できれいに表示されるリンクに変え、トラッカーを取り除きます。
+Al copiar un enlace suelto, se cambia por uno que Discord incrusta bien	単独のリンクをコピーすると、Discord できれいに埋め込まれるリンクに変わります
+Al entrar	入室時
+Al entrar alguien	誰かが入ったとき
+Al iniciar	起動時
+Al irse	退出時
+Al irse alguien	誰かが抜けたとき
+Al silenciarse o activar el micro	ミュートやマイクオンのとき
+Alemán	ドイツ語
+Alt sobre un mensaje	メッセージの上で Alt
+Alt sobre un nombre	名前の上で Alt
+Amigos	フレンド
+Amigos desde	フレンドになった日
+Amistades	フレンド関係
+Animar siempre	常にアニメーション
+Antes	以前
+Antes: {}	以前: {}
+Apagado	オフ
+Apagados	オフ
+Aparece arriba del chat durante un segundo	チャットの上に1秒間表示されます
+Apariencia	外観
+Aplicación de Discord	Discord アプリ
+Aplicación «{}» encontrada.	アプリケーション「{}」が見つかりました。
+Application ID (solo cifras)	Application ID(数字のみ)
+Archivos originales del CDN público de Discord: PNG, GIF los animados y JSON los stickers vectoriales.	Discord の公開 CDN の元ファイル: PNG、アニメーションは GIF、ベクタースタンプは JSON。
+Arrancar en la bandeja	トレイで起動
+Arregla un enlace para que se incruste	リンクを埋め込めるように直す
+Arregla un enlace para que se incruste bien y sin rastreadores	リンクをきれいに埋め込めるように直し、トラッカーを取り除く
+Arreglar enlaces	リンクを直す
+Arreglar enlaces al copiarlos	コピー時にリンクを直す
+Arreglo de enlaces	リンク修正
+Arriba derecha	右上
+Arriba izquierda	左上
+Así se ven los avisos de Horizon dsOverlay	Horizon dsOverlay の通知はこう見えます
+Atajos de teclado	キーボードショートカット
+Automático ({})	自動({})
+Autoriza la voz	ボイスを承認
+Autorización cancelada o rechazada: {}	承認がキャンセルまたは拒否されました: {}
+Autorizado	承認済み
+Autorizar en Discord	Discord で承認
+Avatar y banner a máxima resolución	最大解像度のアバターとバナー
+Avatares de los demás	他の人のアバター
+Avatares, marcos de perfil e iconos de servidor animados todo el tiempo, no solo al pasar el ratón. Solo se animan los que ya son animados en Discord.	アバター、プロフィールフレーム、サーバーアイコンを、マウスを乗せたときだけでなく常にアニメーションさせます。Discord で元からアニメーションのものだけが動きます。
+Avisar de borrados	削除を通知
+Avisar de ediciones	編集を通知
+Avisar en el overlay	オーバーレイで通知
+Avisos	通知
+Avisos de cambios sociales	人間関係の変化の通知
+Añadir	追加
+Añadir el bot a un servidor	サーバーにボットを追加
+Añádelos en el panel	パネルで追加してください
+Aún no hay nada registrado: se hace al leer la caché de Discord, unos segundos después de abrir Horizon.	まだ何も記録されていません。Horizon を開いて数秒後に Discord のキャッシュを読むと記録されます。
+Barra de servidores de la izquierda	左のサーバーバー
+Blanco	白
+Bloque de código	コードブロック
+Bloqueos	ブロック
+Borrado	削除
+Borrados	削除
+Borrados registrados	記録された削除
+Borrados, cambios de amistad, recordatorios y enlaces arreglados	削除、フレンドの変化、リマインダー、修正したリンク
+Borrar token	トークンを削除
+Bot «{}» de la aplicación «{}».	アプリケーション「{1}」のボット「{0}」。
+Bot «{}» de «{}»	「{1}」のボット「{0}」
+Botones (texto y URL)	ボタン(テキストと URL)
+Buscando…	検索中…
+Buscar	検索
+Buscar autor, canal o texto	投稿者、チャンネル、テキストを検索
+Buscar plugin (nombre o el de Vencord)	プラグインを検索(名前または Vencord での名前)
+Buscar servidor	サーバーを検索
+Buscar servidor o DM	サーバーまたは DM を検索
+CPU y RAM	CPU と RAM
+Caché local de Discord	Discord のローカルキャッシュ
+Cada cuánto se relee la interfaz de Discord. Al cambiar de canal o hacer clic se lee al momento en cualquier modo.	Discord の画面を読み直す間隔。チャンネルを変えたりクリックしたりすると、どのモードでもすぐ読みます。
+Cada lectura tarda {} ms; más despacio con Discord en segundo plano.	1回の読み取りに {} ms。Discord がバックグラウンドのときはゆっくりになります。
+Calculadora	電卓
+Calculadora (+ - * / ^ %, sqrt, sin, log, pi…)	電卓(+ - * / ^ %、sqrt、sin、log、pi…)
+Calculando permisos de cada canal	各チャンネルの権限を計算中
+Cambia el logo de Discord de arriba a la izquierda (el botón de mensajes directos). El botón sigue funcionando igual.	左上の Discord ロゴ(ダイレクトメッセージのボタン)を変えます。ボタンの動作はそのままです。
+Cambiar	変更
+Cambiar el icono	アイコンを変更
+Cambios de nombre	名前の変更
+Cambios sociales	人間関係の変化
+Canal de anuncios oculto	非表示のアナウンスチャンネル
+Canal de texto oculto	非表示のテキストチャンネル
+Canal de voz oculto	非表示のボイスチャンネル
+Canal multimedia oculto	非表示のメディアチャンネル
+Canales cuyos datos recibe tu cliente pero que tus roles no te dejan ver. También aparecen junto al nombre del servidor en Discord.	クライアントがデータを受け取っているが、ロールのせいで見られないチャンネル。Discord ではサーバー名の横にも表示されます。
+Canales ocultos	非表示チャンネル
+Cantidad	数量
+Caracteres (por defecto 20)	文字数(初期値 20)
+Carpeta sin nombre	名前のないフォルダー
+Carpeta: {}	フォルダー: {}
+Catalán	カタルーニャ語
+Categoría oculta	非表示のカテゴリー
+Cerrar	閉じる
+Cerrar (Esc)	閉じる(Esc)
+Cerrar el panel (sigue en la bandeja)	パネルを閉じる(トレイには残ります)
+Cerrar un popup del overlay	オーバーレイのポップアップを閉じる
+Chino	中国語
+Clave de Art Asset o URL https://	Art Asset のキーまたは URL https://
+Clave o URL	キーまたは URL
+Clic derecho en un mensaje → Apps	メッセージを右クリック → アプリ
+Clic derecho en un usuario → Apps	ユーザーを右クリック → アプリ
+Client Secret	Client Secret
+Client Secret guardado (cifrado) y redirect añadido	Client Secret を保存(暗号化)し、リダイレクトを追加しました
+Client Secret guardado y comprobado, cifrado con tu usuario de Windows.	Client Secret を保存して確認しました。Windows ユーザーで暗号化されています。
+Client Secret y redirect	Client Secret とリダイレクト
+Colocar widgets	ウィジェットを配置
+Colocar widgets del overlay (y salir)	オーバーレイのウィジェットを配置(して終了)
+Color	色
+Color liso	単色
+Colores de rol en voz	ボイスのロール色
+Colores del panel y de todo lo que Horizon pinta sobre Discord: marcas, transiciones, listas y marco.	パネルと、Horizon が Discord の上に描くすべての色: マーク、トランジション、リスト、枠。
+Comando desconocido (¿versión antigua?).	不明なコマンドです(古いバージョン?)。
+Comandos	コマンド
+Comandos en cualquier DM	どの DM でもコマンド
+Comandos en cualquier DM (opcional)	どの DM でもコマンド(任意)
+Comandos propios que puedes usar en cualquier DM, grupo o servidor.	どの DM、グループ、サーバーでも使える自分専用のコマンド。
+Completo	完全
+Comprobando con Discord	Discord で確認中
+Comprobar	確認
+Comprobar y guardar	確認して保存
+Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.	Developer Portal のアプリケーション1つで、ロール色付きボイス、Rich Presence、どの DM でも使えるコマンドが有効になります。アシスタントが案内し、各項目を確認します。
+Con «Colores de rol en voz»: el nombre pasa del color del rol a uno más claro	「ボイスのロール色」有効時: 名前がロールの色から明るい色に変わります
+Conecta los comandos al abrir Horizon dsOverlay	Horizon dsOverlay を開いたときにコマンドを接続
+Conectando	接続中
+Configura tu aplicación en «Aplicación de Discord»	「Discord アプリ」でアプリケーションを設定してください
+Configuración, registro e historial en {}	設定、記録、履歴の保存先: {}
+Confirmado en pantalla	画面で確認済み
+Confirmar con la pantalla	画面で確認する
+Contenido	内容
+Contraseña segura que solo ves tú	自分だけが見られる安全なパスワード
+Convierte unidades (km, mi, kg, lb, °C, °F, GB, h…)	単位を変換(km、mi、kg、lb、°C、°F、GB、h…)
+Copia terminada	コピー完了
+Copiado	コピーしました
+Copiando	コピー中
+Copiar	コピー
+Copiar JSON	JSON をコピー
+Copiar a otro servidor	別のサーバーにコピー
+Copiar texto	テキストをコピー
+Copiar {} emojis	絵文字 {} 個をコピー
+Coreano	韓国語
+Correcto.	正しいです。
+Crea la aplicación	アプリケーションを作成
+Crea una marca de tiempo que cada uno ve en su zona horaria	各自のタイムゾーンで表示されるタイムスタンプを作成
+Ctrl+Shift+O para escribir	Ctrl+Shift+O で入力
+Ctrl+Shift+O para interactuar	Ctrl+Shift+O で操作
+Cuenta creada	アカウント作成日
+Cuenta {}	アカウント {}
+Cuentas: {}	アカウント: {}
+Cuándo se creó una cuenta, su ID y su perfil	アカウントの作成日、ID、プロフィール
+Cuánto dura (por defecto 24 h)	長さ(初期値 24 時間)
+Cómo transformarlo	変換方法
+DM con {}	{} との DM
+DMs y grupos; ignora los servidores	DM とグループ。サーバーは無視します
+Dados, elección y moneda al azar	サイコロ、ランダム選択、コイン
+Dame al menos dos opciones separadas por comas.	カンマで区切って、選択肢を2つ以上ください。
+Datos	データ
+Datos del mensaje	メッセージのデータ
+De	から
+De 2 a 10, separadas por comas o |	2〜10個、カンマまたは | で区切る
+De dónde salen los datos y qué quieres que se avise.	データの取得元と、通知してほしいこと。
+De tus amigos	フレンドから
+Degradado del tema	テーマのグラデーション
+Degradado en movimiento	動くグラデーション
+Degradado propio	自分のグラデーション
+Desactívala si no la usas; la autorización se conserva	使わないならオフに。承認は保持されます
+Descarga los emojis y stickers de un servidor, o copia sus emojis a otro servidor con tu bot.	サーバーの絵文字とスタンプをダウンロード、またはボットで別のサーバーに絵文字をコピーします。
+Descarga terminada	ダウンロード完了
+Descargando	ダウンロード中
+Descargar	ダウンロード
+Descargar todos	すべてダウンロード
+Descargar {} marcados	選択した {} 個をダウンロード
+Desmarcar todos	すべての選択を解除
+Destello	フラッシュ
+Detalles	詳細
+Detección	検出
+Detener	停止
+Detener comandos	コマンドを停止
+Dice en voz alta quién entra y sale de tu canal de voz, con la voz de Windows.	ボイスチャンネルに出入りした人を Windows の音声で読み上げます。
+Discord a la vista	Discord 表示中
+Discord cerró la conexión	Discord が接続を閉じました
+Discord detectado	Discord を検出
+Discord minimizado	Discord 最小化
+Discord muestra estas fechas en la zona horaria de cada persona.	Discord はこれらの日時を各自のタイムゾーンで表示します。
+Discord no deja comprobarlo desde fuera; si falta, el paso 4 lo dirá	Discord は外部から確認できません。足りなければ手順 4 で分かります
+Discord no devolvió código	Discord がコードを返しませんでした
+Discord no dio datos de algún canal: {}	Discord が一部のチャンネルのデータを返しませんでした: {}
+Discord no dio la lista de servidores del bot: {}	Discord がボットのサーバー一覧を返しませんでした: {}
+Discord no está abierto	Discord が開いていません
+Discord no está abierto (no hay conexión RPC local)	Discord が開いていません(ローカル RPC 接続なし)
+Discord no respondió al RPC	Discord が RPC に応答しませんでした
+Discord no tiene guardada la lista de emojis de este servidor (solo la guarda de algunos). Si tiene emojis, abre el servidor en Discord y vuelve a elegirlo.	Discord はこのサーバーの絵文字一覧を保存していません(一部のサーバーだけ保存します)。絵文字があるなら、Discord でサーバーを開いてからもう一度選んでください。
+Discord no tiene guardado ningún emoji ni sticker de este servidor. Si los tiene, abre el servidor en Discord una vez y vuelve a elegirlo.	Discord はこのサーバーの絵文字もスタンプも保存していません。あるなら、Discord でサーバーを一度開いてからもう一度選んでください。
+Discord respondió {}: {}	Discord の応答 {}: {}
+Discord sin marco.	Discord を枠なしで。
+Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.	Discord がアプリケーションにボイス状態の読み取りを許可するか尋ねるウィンドウを出します。承認してください。自分のアプリケーションなので Discord の審査は不要です。
+Discord ya no manda su nombre: es el que tenía la última vez que llegó a tu cliente.	Discord はもう名前を送ってきません: 最後にクライアントに届いたときの名前です。
+Duración	長さ
+Dónde está cada cosa para pintar encima, y confirma borrados que la caché sola no distingue de una limpieza.	上に描くための各要素の位置を把握し、キャッシュだけでは整理と区別できない削除を確認します。
+Dónde se registran	記録する場所
+Editado	編集済み
+Editados	編集
+Editar overlay	オーバーレイを編集
+Efectos que se pintan encima de la ventana de Discord.	Discord のウィンドウの上に描くエフェクト。
+El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	アクセントが暗すぎます: ボタンの(暗い)文字がほとんど読めません。明るい色を選んでください。
+El bot no está conectado.	ボットが接続されていません。
+El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	チャットが中央から広がるひし形で開き、選んだ色の枠と軌跡が出ます。
+El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	「プレイ中」の後に出る名前はあなたのアプリケーション名です。画像は Developer Portal の「Rich Presence → Art Assets」でアップロードし、ここではそのキーを使います。
+El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets».	オーバーレイが無効です: 「オーバーレイ」で有効にするまでプラグインは表示されません。
+El panel, lo que se pinta sobre Discord, los avisos y las respuestas del bot. Los comandos del bot salen en el idioma del Discord de cada persona.	パネル、Discord の上に描くもの、通知、ボットの返信。ボットのコマンドは各自の Discord の言語で表示されます。
+El servidor de destino no tiene más huecos para emojis de este tipo: se ha parado la copia.	コピー先のサーバーにこの種類の絵文字の空きがありません: コピーを中止しました。
+El texto	テキスト
+Elegir imagen	画像を選ぶ
+Elegir qué sitios en Utilidades	「ユーティリティ」で対象サイトを選ぶ
+Elige al azar entre varias opciones	複数の選択肢からランダムに選ぶ
+Elige arriba el servidor de destino.	上でコピー先のサーバーを選んでください。
+Eliminar recordatorio	リマインダーを削除
+Eliminar snippet	スニペットを削除
+Emojis y stickers	絵文字とスタンプ
+En el orden de tu barra de servidores de Discord, con sus carpetas; los DMs, del más reciente al más antiguo.	Discord のサーバーバーの順番でフォルダーごと。DM は新しい順。
+En el servidor desde	サーバー参加日
+En la barra de título de Discord, junto a las flechas: así siempre ves que Horizon está activo. Un clic en ella abre este panel.	Discord のタイトルバー、矢印の横に。Horizon が動いているのが常に分かります。クリックするとこのパネルが開きます。
+En modo edición (Ctrl+Shift+O) arrastra cada widget; se ancla a la esquina más cercana de Discord.	編集モード(Ctrl+Shift+O)で各ウィジェットをドラッグ。Discord の一番近い角に固定されます。
+En movimiento	動き
+En todas partes	すべての場所
+En todos menos estos	これら以外のすべて
+En tu aplicación, «General Information» → «Application ID» → «Copy».	アプリケーションで「General Information」→「Application ID」→「Copy」。
+En {}	{} で
+En «Client Secret» pulsa «Reset Secret», confirma y copia el valor.	「Client Secret」で「Reset Secret」を押し、確認して値をコピー。
+En «OAuth2»:	「OAuth2」で:
+Encima de Discord	Discord の上
+Encuesta nativa de Discord	Discord のネイティブ投票
+Encuesta nativa de Discord (2 a 10 opciones)	Discord のネイティブ投票(選択肢 2〜10)
+Enlace arreglado: {}	リンクを修正しました: {}
+Enlace de X, Instagram, TikTok, Reddit…	X、Instagram、TikTok、Reddit などのリンク
+Enlaces	リンク
+Ensordecido	スピーカーミュート
+Entre {} opciones elijo **{}**	{} 個の選択肢から **{}** を選びました
+Envía un snippet (con autocompletado)	スニペットを送信(自動補完あり)
+Envía uno de tus snippets del panel	パネルのスニペットを1つ送信
+Equilibrado	バランス
+Error	エラー
+Error de registro {}	記録エラー {}
+Error: {}	エラー: {}
+Escenario oculto	非表示のステージ
+Escribe algo	何か入力してください
+Ese Client Secret no es de esta aplicación (o lo has regenerado después de copiarlo).	その Client Secret はこのアプリケーションのものではありません(またはコピー後に再生成しました)。
+Ese enlace ya está bien (o no lo reconozco).	そのリンクはすでに問題ありません(または認識できません)。
+Ese mensaje no tiene enlaces que arreglar.	そのメッセージには直すリンクがありません。
+Ese mensaje no tiene texto (solo adjuntos o embeds).	そのメッセージにはテキストがありません(添付ファイルか埋め込みのみ)。
+Ese mensaje no tiene texto.	そのメッセージにはテキストがありません。
+Eso no es un emoji de servidor. Escríbelo con `:` y elígelo de la lista, o pega uno de un mensaje.	それはサーバー絵文字ではありません。`:` で入力して一覧から選ぶか、メッセージから貼り付けてください。
+Español	スペイン語
+Esperando a Discord	Discord を待っています
+Esquinas redondeadas	角を丸く
+Esta app es privada.	このアプリは非公開です。
+Estado	状態
+Estado de servicios	サービスの状態
+Este enlace se queda igual.	このリンクはそのままです。
+Este mensaje no tiene texto que traducir.	このメッセージには翻訳するテキストがありません。
+Este mensaje ya no está en la caché local.	このメッセージはもうローカルキャッシュにありません。
+Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma.	このトークンは手順 2 とは別のアプリケーションのものです。動きますが、普通は同じものを使います。
+Estilo	スタイル
+Estilo desconocido.	不明なスタイルです。
+Etiqueta con el nombre del canal	チャンネル名のラベル
+Falta el Client Secret	Client Secret がありません
+Falta el token del bot (paso 5 del asistente).	ボットのトークンがありません(アシスタントの手順 5)。
+Fecha (24/12/2026)	日付 (24/12/2026)
+Fecha corta	短い日付
+Fecha de creación de la cuenta, ID, avatar y banner	アカウント作成日、ID、アバター、バナー
+Fecha larga	長い日付
+Fecha que cada uno ve en su zona horaria	各自のタイムゾーンで見える日付
+Fecha y hora	日付と時刻
+Fila «Canales ocultos» encima de la lista de canales del servidor abierto. Un clic despliega los canales que tus roles no te dejan ver, con su tema y quién está en los de voz.	開いているサーバーのチャンネル一覧の上に「非表示チャンネル」の行。クリックすると、ロールのせいで見られないチャンネルがトピックとボイスにいる人と一緒に展開されます。
+Filtrar por nombre	名前で絞り込む
+Filtrar servidor o canal	サーバーまたはチャンネルで絞り込む
+Formato de texto	テキストの書式
+Formato: `#RRGGBB` o `#RGB`	形式: `#RRGGBB` または `#RGB`
+Foro oculto	非表示のフォーラム
+Francés	フランス語
+Fuentes	フォント
+Funcionando: Discord responde por {} canales de voz ocultos.	動作中: Discord は非表示のボイスチャンネル {} 個に応答しています。
+Funciones al estilo Vencord que se dibujan encima de Discord. Ninguna modifica el cliente ni su tráfico de red.	Discord の上に描く Vencord 風の機能。どれもクライアントやネットワーク通信を変更しません。
+Fundido	フェード
+Genera una contraseña segura (solo la ves tú)	安全なパスワードを生成(見られるのはあなただけ)
+Grupo con {}	{} とのグループ
+Grupo {}	グループ {}
+Grupos	グループ
+Guardado en Horizon dsOverlay (Utilidades → Guardados).	Horizon dsOverlay に保存しました(ユーティリティ → 保存済み)。
+Guardados	保存済み
+Guardar mensaje	メッセージを保存
+HTTP {}	HTTP {}
+Hasta 24 caracteres. Vacío: «Horizon».	最大 24 文字。空欄なら「Horizon」。
+Herramientas	ツール
+Herramientas de mensaje con Alt	Alt でメッセージツール
+Herramientas para escribir en Discord.	Discord で文字を書くためのツール。
+Historial de cambios	変更履歴
+Hora (18:30)	時刻 (18:30)
+Hora corta	短い時刻
+Hora larga	長い時刻
+Horizon dsOverlay sigue en la bandeja. Ctrl+Shift+P para abrir el panel.	Horizon dsOverlay はトレイに残っています。Ctrl+Shift+P でパネルを開けます。
+Horizon guarda el nombre, la categoría y el tema de cada canal que llega a tu cliente, también de los ocultos, por si Discord deja de mandarlos. Llevas {} canales registrados; aquí salen los que ya no están y los renombrados.	Horizon は、クライアントに届いたすべてのチャンネル(非表示のものも含む)の名前、カテゴリー、トピックを、Discord が送らなくなったときのために保存します。記録済みのチャンネルは {} 個。ここにはもう無いものと名前が変わったものが出ます。
+Horizon no intercepta el tráfico de red de Discord ni usa tu token: lee la caché que Discord guarda en tu disco y lo que se ve en pantalla. Por eso no puede bloquear ni alterar nada.	Horizon は Discord のネットワーク通信を傍受せず、トークンも使いません。Discord がディスクに保存するキャッシュと画面に見えるものを読むだけです。だから何かをブロックしたり変えたりはできません。
+Icono del botón de inicio	ホームボタンのアイコン
+Iconos de servidores	サーバーアイコン
+Idioma	言語
+Idioma (por defecto el de Ajustes)	言語(初期値は設定の言語)
+Idioma del programa	プログラムの言語
+Idioma original: {}	元の言語: {}
+Ignora a cualquiera que no seas tú	自分以外は無視
+Ignorar bots	ボットを無視
+Ignorar mis mensajes	自分のメッセージを無視
+Igual que el MessageLogger de Vencord, solo ve los canales que tu cliente tiene cargados: los que abres y tus DMs.	Vencord の MessageLogger と同じく、クライアントが読み込んだチャンネル(開いたチャンネルと DM)だけが見えます。
+Imagen de un emoji de servidor a tamaño completo	サーバー絵文字の画像をフルサイズで
+Imagen grande	大きい画像
+Imagen pequeña	小さい画像
+Imagen: logo de Horizon	画像: Horizon のロゴ
+Imagen: {}	画像: {}
+Incluir símbolos (por defecto sí)	記号を含める(初期値はオン)
+Info de usuario	ユーザー情報
+Inglés	英語
+Iniciar	開始
+Iniciar comandos	コマンドを開始
+Iniciar con Windows	Windows と一緒に起動
+Iniciar con la app	アプリと一緒に開始
+Inicio	ホーム
+Instalar en mi cuenta	自分のアカウントにインストール
+Intensidad	強さ
+Invertir	反転
+Ir a Aplicación de Discord	Discord アプリへ
+Ir a {}	{} へ
+Ir al canal	チャンネルへ
+Italiano	イタリア語
+Japonés	日本語
+Jugando a	プレイ中
+La actividad que se ve en tu perfil, con el nombre de tu aplicación.	あなたのプロフィールに表示されるアクティビティ。アプリケーション名付き。
+La autorización ya no es válida ({}). Pulsa «Conectar» otra vez.	承認が無効になりました({})。もう一度「接続」を押してください。
+La capa transparente encima de Discord. No modifica el cliente y deja pasar tus clics.	Discord の上の透明なレイヤー。クライアントを変更せず、クリックは下に通ります。
+La línea con un resplandor suave hacia dentro.	内側にやわらかく光る線。
+La moneda cae en **{}**	コインは **{}**
+La solicitud de amistad con {} ya no existe	{} からのフレンド申請はもうありません
+Lamas horizontales que se abren en cascada de arriba abajo.	上から下へ順に開く横のブラインド。
+Lanza una moneda	コインを投げる
+Las animaciones de Windows están desactivadas: el marco se queda quieto.	Windows のアニメーションが無効です: 枠は動きません。
+Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.	Windows のアニメーションが無効です: 動きなしでラベルだけ表示します。
+Las traducciones se piden a Google Translate solo cuando tú las usas.	翻訳は、あなたが使ったときだけ Google 翻訳に送られます。
+Lecturas espaciadas: el mínimo de CPU, con las marcas algo más lentas en seguir al chat.	読み取り間隔を広く: CPU は最小、マークがチャットに追いつくのが少し遅くなります。
+Leyendo el mensaje	メッセージを読み取り中
+Leyendo la caché	キャッシュを読み取り中
+Leyendo la interfaz en {} ms	画面を {} ms で読み取り中
+Leyendo sus emojis de la caché…	キャッシュから絵文字を読み取り中…
+Leyendo tus servidores de la caché de Discord…	Discord のキャッシュからサーバーを読み取り中…
+Leyendo tus servidores y DMs de la caché de Discord…	Discord のキャッシュからサーバーと DM を読み取り中…
+Lista de amigos	フレンドリスト
+Lista de miembros, canales de voz y llamadas	メンバーリスト、ボイスチャンネル、通話
+Listo	完了
+Llamada	通話
+Lo detectado	検出したもの
+Lo guarda en Utilidades → Guardados	ユーティリティ → 保存済み に保存します
+Lo que incluye	含まれるもの
+Lo que pase con la app cerrada se detecta al volver a abrirla.	アプリを閉じている間のことは、次に開いたときに検出されます。
+Lo que quieres traducir	翻訳したいもの
+Lo que se pinta pegado a Discord está en	Discord に貼り付いて描かれるものは次の場所にあります
+Lo último que ha pasado	最近の出来事
+Logo delante del texto	テキストの前にロゴ
+Los GIF se descargan una vez del CDN público de Discord y se guardan en memoria.	GIF は Discord の公開 CDN から一度だけダウンロードし、メモリに保存します。
+Los colores de Horizon y los efectos que se pintan encima de Discord. Discord no se toca: todo va en el overlay.	Horizon の色と、Discord の上に描くエフェクト。Discord には触れません: すべてオーバーレイで行います。
+Los colores recorren el borde despacio (una vuelta cada 8 s).	色がゆっくり枠を回ります(8 秒で1周)。
+Los colores van y vuelven por el texto despacio (6 s); se queda quieto con las animaciones de Windows desactivadas	色がテキストをゆっくり行き来します(6 秒)。Windows のアニメーションが無効なら止まります
+Los que tu Discord tiene guardados. Se leen de la caché: no hace falta entrar en el servidor.	あなたの Discord が保存しているもの。キャッシュから読むので、サーバーに入る必要はありません。
+Los sube tu bot (tu aplicación), nunca tu cuenta: el bot tiene que estar en ese servidor con permiso para crear emojis. Los stickers no se copian.	アップロードするのはボット(あなたのアプリケーション)で、アカウントではありません。ボットはそのサーバーにいて絵文字作成の権限が必要です。スタンプはコピーされません。
+Los usuarios de los canales de voz de la barra lateral con el color de su rol, aunque no estés en el canal ni hablen.	サイドバーのボイスチャンネルのユーザーをロールの色で表示します。チャンネルにいなくても、話していなくても。
+Los últimos borrados y ediciones (30 min)	最近の削除と編集(30 分)
+Línea	線
+Mantén Alt sobre un mensaje: Traducir, Copiar texto y Datos (el JSON del mensaje).	メッセージの上で Alt を押し続ける: 翻訳、テキストをコピー、データ(メッセージの JSON)。
+Mantén Alt sobre un nombre: @usuario, cuenta creada, en el servidor desde, amigos desde, roles y servidores en común.	名前の上で Alt を押し続ける: @ユーザー、アカウント作成日、サーバー参加日、フレンドになった日、ロール、共通のサーバー。
+Marca de Horizon	Horizon のマーク
+Marcar todos	すべて選択
+Marcas de borrados	削除のマーク
+Marcas de ediciones	編集のマーク
+Marcas de tiempo	タイムスタンプ
+Marco de la ventana	ウィンドウの枠
+Maximizar	最大化
+Mensaje borrado	削除されたメッセージ
+Mensaje de {} guardado	{} のメッセージを保存しました
+Mensaje de {}: {}\n{}	{} のメッセージ: {}\n{}
+Mensaje editado	編集されたメッセージ
+Mensajes	メッセージ
+Mensajes borrados y editados en el chat	チャット内の削除・編集されたメッセージ
+Mensajes borrados y editados en los canales que tu cliente tiene cargados.	クライアントが読み込んだチャンネルで削除・編集されたメッセージ。
+Mensajes borrados y editados, amistades, servidores, grupos, cambios de nombre y canales ocultos.	削除・編集されたメッセージ、フレンド関係、サーバー、グループ、名前の変更、非表示チャンネル。
+Mensajes directos	ダイレクトメッセージ
+Mi avatar	自分のアバター
+Mientras usas Discord las marcas siguen al chat casi sin retraso. Usa algo más de CPU solo mientras interactúas.	Discord を使っている間、マークはほぼ遅れなくチャットに追従します。操作中だけ CPU を少し多く使います。
+Minimizar	最小化
+Mira la imagen de Discord fotograma a fotograma (~1 ms cada uno) y mueve marcas y avatares exactamente lo que se desplaza cada lista, a la vez que Discord. Si Windows no deja capturar su ventana, comprueba la posición por accesibilidad cada 2 ms (solo con Discord delante).	Discord の画面を1フレームずつ(各約 1 ms)見て、Discord と同時に、各リストのスクロール量どおりにマークとアバターを動かします。Windows がウィンドウのキャプチャを許さない場合は、2 ms ごとにアクセシビリティで位置を確認します(Discord が前面のときのみ)。
+Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar.	編集モード: ウィジェットをドラッグ。Ctrl+Shift+O で終了。
+Mostrar el tiempo transcurrido	経過時間を表示
+Mostrar en mi perfil	プロフィールに表示
+Mostrar la marca	マークを表示
+Mostrar overlay	オーバーレイを表示
+Muestra un color	色を表示
+Muestra un color y sus valores	色とその値を表示
+Más abajo, en «Redirects», pulsa «Add Redirect», pega http://localhost y guarda los cambios.	その下の「Redirects」で「Add Redirect」を押し、http://localhost を貼り付けて変更を保存します。
+Más antiguos	古い順
+Más recientes	新しい順
+Nada coincide con el filtro.	フィルターに一致するものがありません。
+Nada coincide con la búsqueda.	検索に一致するものがありません。
+Nada del registro coincide con el filtro.	記録にフィルターと一致するものがありません。
+Nadie coincide con la búsqueda.	検索に一致する人がいません。
+Narrador de voz	音声ナレーター
+Necesita el token del bot	ボットのトークンが必要
+Necesita la voz conectada (Aplicación de Discord, paso 4)	ボイスの接続が必要(Discord アプリ、手順 4)
+Necesita la voz conectada en «Aplicación de Discord» (paso 4).	「Discord アプリ」でボイスの接続が必要です(手順 4)。
+Necesita tu aplicación	アプリケーションが必要
+Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente).	Discord アプリが必要です(アシスタントの手順 1 と 2)。
+Negrita	太字
+Ninguno	なし
+Ningún canal ha desaparecido ni cambiado de nombre desde que se registran.	記録を始めてから、消えたり名前が変わったりしたチャンネルはありません。
+No encuentro la caché de Discord. ¿Está instalado el cliente nativo (Discord 2.0)?	Discord のキャッシュが見つかりません。ネイティブクライアント(Discord 2.0)はインストールされていますか?
+No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».	その日付が分かりません。「2h」「18:30」「24/12 21:00」を試してください。
+No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».	その時間が分かりません。「20m」「1h30m」「18:00」を試してください。
+No entiendo «{}» (o ya ha pasado).	「{}」が分かりません(またはもう過ぎています)。
+No entiendo «{}». Prueba con `en 2h`, `18:30` o `24/12 21:00`.	「{}」が分かりません。`2h`、`18:30`、`24/12 21:00` を試してください。
+No existe ninguna aplicación con ese ID. Cópialo de «General Information → Application ID».	その ID のアプリケーションはありません。「General Information → Application ID」からコピーしてください。
+No hay amigos en la caché todavía.	キャッシュにまだフレンドがいません。
+No hay ningún snippet llamado «{}».	「{}」という名前のスニペットはありません。
+No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Discord のキャッシュにサーバーがありません: Discord を自分のアカウントで開いて、このタブに戻ってください。
+No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	Discord のキャッシュにサーバーも DM もありません: Discord を自分のアカウントで開いて、このタブに戻ってください。
+No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección.	Discord のキャッシュが見つからないため、何も記録できません。「検出」タブを見てください。
+No se encuentra la caché de Discord. Mira la pestaña Detección.	Discord のキャッシュが見つかりません。「検出」タブを見てください。
+No se encuentra «{}»: se usa el logo de Horizon.	「{}」が見つかりません: Horizon のロゴを使います。
+No se pudo activar «User Install» ({}): {}	「User Install」を有効にできませんでした({}): {}
+No se pudo contactar con Discord ({})	Discord に接続できませんでした({})
+No se pudo crear la carpeta: {}	フォルダーを作成できませんでした: {}
+No se pudo traducir: {}	翻訳できませんでした: {}
+No se puede: {}.	できません: {}。
+No se registra en 1 sitio	1 か所で記録しない
+No se registra en {} sitios	{} か所で記録しない
+No se registra en: ninguno marcado	記録しない場所: 選択なし
+No tienes recordatorios pendientes.	保留中のリマインダーはありません。
+Nombre	名前
+Nombre del snippet	スニペット名
+Nombres de voz en degradado	ボイスの名前をグラデーションに
+Notas	メモ
+Nuevo recordatorio	新しいリマインダー
+Nuevo snippet	新しいスニペット
+Ocultar / mostrar overlay	オーバーレイを隠す / 表示
+Ocultar o mostrar el overlay	オーバーレイを隠すか表示する
+Ocultar overlay	オーバーレイを隠す
+Ocultos ahora	現在非表示
+Olvidar la autorización	承認を削除
+Onda al hacer clic	クリックで波紋
+Opacidad de los widgets	ウィジェットの不透明度
+Original	元のまま
+Overlay activado	オーバーレイ有効
+Overlay y widgets	オーバーレイ
+PNG, GIF o APNG; los animados se mueven. Se recorta con la misma forma que el botón de Discord.	PNG、GIF、APNG。アニメーションは動きます。Discord のボタンと同じ形に切り抜かれます。
+Paneles pequeños que puedes colocar donde quieras sobre Discord.	Discord の上の好きな場所に置ける小さなパネル。
+Pantalla (accesibilidad de Windows)	画面(Windows のアクセシビリティ)
+Para que encaje con la ventana de Windows o con una pantalla de esquinas redondeadas.	Windows のウィンドウや角の丸い画面に合わせるため。
+Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.	どの DM でも /timestamp、/calc、右クリックで翻訳… を使うため。アプリケーションで「Bot」→「Reset Token」→ トークンをコピー。
+Para ver quién está en los canales de voz ocultos, conecta la voz en «Aplicación de Discord».	非表示のボイスチャンネルにいる人を見るには、「Discord アプリ」でボイスを接続してください。
+Parar	止める
+Paso 5	手順 5
+Pasos 1 a 4	手順 1〜4
+Pasos 1 y 2	手順 1 と 2
+Pausar	一時停止
+Pega aquí un enlace	ここにリンクを貼り付け
+Pega el Application ID	Application ID を貼り付け
+Pega o escribe el emoji	絵文字を貼り付けるか入力
+Perfil	プロフィール
+Persianas	ブラインド
+Plugins	プラグイン
+Ponle de nombre lo que quieras que salga en tu perfil tras «Jugando a» (por ejemplo, Horizon) y pulsa «Create».	プロフィールの「プレイ中」の後に出したい名前(例: Horizon)を付けて「Create」を押します。
+Por defecto, tú	初期値はあなた
+Portugués	ポルトガル語
+Preguntando a Discord en qué servidores está tu bot…	ボットがどのサーバーにいるか Discord に問い合わせ中…
+Primera línea	1 行目
+Prisma	プリズム
+Probar	試す
+Probar la voz	音声を試す
+Probar un aviso	通知を試す
+Propio	カスタム
+Puedes ver todos los canales de tus servidores.	サーバーのすべてのチャンネルを見られます。
+Pulsa «Conectar» para autorizar el acceso a la voz	「接続」を押してボイスへのアクセスを承認してください
+Pulsa «New Application».	「New Application」を押します。
+Que lo vean todos (por defecto solo tú)	全員に見せる(初期値は自分だけ)
+Queda demasiado largo para un mensaje (más de 2000 caracteres).	1 つのメッセージには長すぎます(2000 文字超)。
+Quitar de guardados	保存済みから外す
+Quitar rastreadores	トラッカーを除去
+Quién está en los canales de voz ocultos	非表示のボイスチャンネルにいる人
+Quién está en tu canal, quién habla y cuánto tiempo llevas, con el color de su rol (necesita tu aplicación)	チャンネルにいる人、話している人、経過時間をロールの色で(アプリケーションが必要)
+Quién habla en tu canal de voz. Es la conexión oficial que usan StreamKit y OBS; requiere tu aplicación.	ボイスチャンネルで話している人。StreamKit や OBS が使う公式の接続で、アプリケーションが必要です。
+Quién te quita de amigos, cambia de nombre o te saca de un servidor, y desde cuándo sois amigos.	誰がフレンドを解除したか、名前を変えたか、サーバーから外したか、いつからフレンドか。
+Qué está funcionando ahora y qué te falta por activar.	今動いているものと、まだ有効にしていないもの。
+Qué preguntas	質問
+Qué recordarte	何を通知するか
+Qué se avisa	何を知らせるか
+Qué se registra y qué se avisa se elige en «Detección».	何を記録し何を通知するかは「検出」で選びます。
+RPC local de Discord	Discord のローカル RPC
+Rapidez	速さ
+Recalcular	再計算
+Recibidas o retiradas	受信または取り消し
+Recordar en 1h	1 時間後に通知
+Recordatorio en el overlay y por DM	オーバーレイと DM でリマインダー
+Recordatorios	リマインダー
+Redondeo	丸み
+Registrado el {} · último cambio el {}	記録日 {} · 最終変更 {}
+Registrar mensajes borrados y editados	削除・編集されたメッセージを記録
+Registro	記録
+Registro de canales	チャンネルの記録
+Registro de mensajes vaciado	メッセージの記録を消去しました
+Registro en vivo	リアルタイム記録
+Reintentar	再試行
+Relación	関係
+Relativo	相対
+Relativo (dentro de 2 horas)	相対(2 時間後)
+Reloj	時計
+Reloj con segundos	秒付きの時計
+Resplandor	グロー
+Responde con los enlaces del mensaje ya arreglados	メッセージのリンクを直して返信します
+Restablecer	リセット
+Restaurar	元に戻す
+Retraso de alrededor de una décima de segundo mientras usas Discord.	Discord を使っている間、約 0.1 秒の遅れ。
+Ruso	ロシア語
+Rápido	速い
+Sales o te echan	抜けたか追い出された
+Sales o te sacan	抜けたか外された
+Salir	終了
+Salir de {}	{} から抜ける
+Se abre en segundo plano al iniciar sesión	ログイン時にバックグラウンドで起動
+Se acabó el temporizador	タイマーが終了しました
+Se guardan en la pestaña Registro y en un archivo de tu carpeta de datos	記録タブとデータフォルダーのファイルに保存されます
+Se pregunta al RPC local de Discord cada 8 segundos mientras el servidor está abierto. El número en verde de la fila es la gente conectada.	サーバーを開いている間、8 秒ごとに Discord のローカル RPC に問い合わせます。行の緑の数字は接続中の人数です。
+Se puede votar más de una	複数に投票できる
+Se registra solo en 1 sitio	1 か所でのみ記録
+Se registra solo en {} sitios	{} か所でのみ記録
+Se registra solo en: ninguno marcado	記録する場所: 選択なし
+Se ve siempre que Discord esté a la vista, tenga o no el foco. Si pones otra ventana delante de Discord, también queda delante del overlay.	Discord が見えている間は、フォーカスがなくても常に表示されます。Discord の前に別のウィンドウを置くと、オーバーレイの前にも来ます。
+Seguimiento ultrarrápido	超高速追従
+Seguir	続ける
+Segunda línea	2 行目
+Segundo color	2 つ目の色
+Separadas por comas o |	カンマまたは | で区切る
+Servidor de origen	コピー元サーバー
+Servidores	サーバー
+Servidores en común ({})	共通のサーバー({})
+Si lo eliges, se publica directamente	選ぶとそのまま投稿されます
+Si un mensaje desaparece de la caché sin estar claro si se borró, espera unos segundos a ver si desaparece también del chat	削除されたか分からないままメッセージがキャッシュから消えたら、チャットからも消えるか数秒待ちます
+Siempre se guardan en el historial de Amigos; aquí eliges cuáles te avisan.	フレンドの履歴には常に保存されます。ここでは通知するものを選びます。
+Siguiente paso: crea tu aplicación de Discord	次の手順: Discord アプリを作成
+Silenciado	ミュート
+Sin abrir este panel; ábrelo con Ctrl+Shift+P	このパネルを開かずに。Ctrl+Shift+P で開けます
+Sin borrados ni ediciones recientes	最近の削除・編集なし
+Sin caché de Discord	Discord のキャッシュなし
+Sin cambios desde que Horizon empezó a vigilar. Lo que pase con la app cerrada se detecta al abrirla.	Horizon が監視を始めてから変化はありません。アプリを閉じている間のことは開いたときに検出されます。
+Sin categoría	カテゴリーなし
+Sin marco	枠なし
+Sin nada marcado no se registra nada: marca algún servidor o DM.	何も選択しないと何も記録しません: サーバーか DM を選んでください。
+Sin nada marcado se registra en todas partes.	何も選択しないとすべての場所で記録します。
+Sitios	サイト
+Snippets	スニペット
+Sobre Discord	Discord の上
+Solicitudes	申請
+Solo abajo	下だけ
+Solo en estos	これらだけ
+Solo lo ves tú	自分だけに見える
+Solo mensajes directos	ダイレクトメッセージのみ
+Solo para mí	自分だけ
+Spoiler por letra	1文字ずつスポイラー
+Spoiler por palabra	1単語ずつスポイラー
+Spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs y otros estilos	スポイラー、aLtErNaDo、ᴠᴇʀsᴀʟɪᴛᴀs などのスタイル
+Suena y aparece en el overlay. Los creados con /remind también llegan por DM.	音が鳴り、オーバーレイに表示されます。/remind で作ったものは DM でも届きます。
+Tarjeta de usuario	ユーザーカード
+Tarjeta de usuario con Alt	Alt でユーザーカード
+Te avisa de un mensaje dentro de una hora	1時間以内にメッセージをお知らせします
+Te lo recordaré <t:{}:R>: {}	<t:{}:R> にお知らせします: {}
+Te lo recuerdo <t:{}:R>.	<t:{}:R> にお知らせします。
+Te quitan o aceptan	フレンドを解除・承認された
+Te recuerda algo (aviso en el overlay y por DM)	何かを思い出させます(オーバーレイと DM で通知)
+Telón	カーテン
+Tema	テーマ
+Temporizador	タイマー
+Texto	テキスト
+Texto a traducir a «{}»	「{}」に翻訳するテキスト
+Texto de la imagen grande	大きい画像のテキスト
+Texto de la imagen pequeña	小さい画像のテキスト
+Texto del mensaje copiado	メッセージのテキストをコピーしました
+Texto {}	テキスト {}
+Textos guardados: pégalos desde el widget del overlay o envíalos con /snippet.	保存したテキスト: オーバーレイのウィジェットから貼り付けるか、/snippet で送信します。
+Tipo	種類
+Tira dados	サイコロを振る
+Tiñe Discord entero con el acento. Por encima del 10 % el texto de Discord pierde contraste.	Discord 全体をアクセントで色付けします。10 % を超えると Discord の文字のコントラストが落ちます。
+Todas	すべて
+Todavía no has guardado nada. Con los comandos activos, haz clic derecho en un mensaje → Apps → Guardar mensaje.	まだ何も保存していません。コマンドを有効にして、メッセージを右クリック → アプリ → メッセージを保存。
+Todavía no hay nada. Cuando alguien borre o edite un mensaje en un canal que tengas abierto o en tus DMs, aparecerá aquí y marcado en el chat.	まだ何もありません。開いているチャンネルや DM で誰かがメッセージを削除・編集すると、ここに出てチャットにも印が付きます。
+Todavía no se ha detectado nada. Cuando alguien borre o edite un mensaje, o cambie algo en tu lista de amigos, aparecerá aquí.	まだ何も検出されていません。誰かがメッセージを削除・編集したり、フレンドリストに変化があったりすると、ここに表示されます。
+Todo	すべて
+Todos	全員
+Token del bot	ボットのトークン
+Token guardado (cifrado)	トークンを保存しました(暗号化)
+Token no válido. En «Bot» pulsa «Reset Token» y copia el nuevo.	無効なトークンです。「Bot」で「Reset Token」を押し、新しいものをコピーしてください。
+Traducción	翻訳
+Traduce un texto	テキストを翻訳
+Traduce un texto, solo para ti o para todos	テキストを翻訳(自分だけ、または全員に)
+Traduciendo	翻訳中
+Traducir	翻訳
+Traducir a	翻訳先
+Traducir al idioma	言語に翻訳
+Traducir · Ver en bruto	翻訳 · 生データを見る
+Traducir, copiar y ver datos	翻訳、コピー、データ表示
+Traductor	翻訳機
+Transforma un texto (spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)	テキストを変換(スポイラー、aLtErNaDo、ᴠᴇʀsᴀʟɪᴛᴀs…)
+Transiciones de canal	チャンネルのトランジション
+Tu ID de usuario	あなたのユーザー ID
+Tu aplicación	あなたのアプリケーション
+Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.	ボットが接続されていません。「Discord アプリ」で有効にしてから戻ってください。
+Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.	ボットはほかのサーバーにいません。下のボタンでコピー先のサーバーに追加してください。
+Un Application ID son 17 a 20 cifras, sin espacios.	Application ID は 17〜20 桁の数字で、空白は入りません。
+Un rombo que crece y se apaga donde haces clic dentro de Discord	Discord の中でクリックした場所に、広がって消えるひし形
+Un telón con el borde en diagonal se retira hacia la derecha.	斜めの縁のカーテンが右へ引かれます。
+Un velo del color de fondo que se desvanece y una línea que se abre desde el centro.	背景色のベールが消え、中央から線が開きます。
+Una aplicación tuya del Developer Portal activa tres cosas: Rich Presence, la voz con colores de rol y los comandos en cualquier DM. Se hace una vez; cada dato se comprueba al pegarlo.	Developer Portal の自分のアプリケーション1つで、Rich Presence、ロール色付きボイス、どの DM でも使えるコマンドの3つが有効になります。一度だけの作業で、各項目は貼り付けた時点で確認されます。
+Una encuesta lleva de 2 a 10 opciones (has puesto {}). Sepáralas con comas o con |.	投票の選択肢は 2〜10 個です({} 個指定されました)。カンマか | で区切ってください。
+Una franja de luz en diagonal cruza el chat mientras se aclara.	チャットが明るくなる間、斜めの光の帯が横切ります。
+Una línea fina por el borde, del acento al segundo color.	アクセントから2つ目の色へ、縁に沿った細い線。
+Unidad de destino	変換先の単位
+Unidad de origen	変換元の単位
+Unidades: longitud, peso, volumen, velocidad, datos, tiempo y temperatura	単位: 長さ、重さ、体積、速度、データ、時間、温度
+Usa los dos colores del tema elegido arriba, con el centro un poco más claro.	上で選んだテーマの2色を使い、中央を少し明るくします。
+Usuario	ユーザー
+Usuario {}	ユーザー {}
+Utilidades	ユーティリティ
+Vaciar el registro de mensajes	メッセージの記録を消去
+Velo de color	色のベール
+Velocidad	速度
+Ver avatar	アバターを見る
+Ver avatar · Info de usuario	アバターを見る · ユーザー情報
+Ver en bruto	生データを見る
+Ver una vista previa sobre Discord	Discord の上でプレビュー
+Vigilando {} cuenta(s)	{} 個のアカウントを監視中
+Violeta	バイオレット
+Vista previa	プレビュー
+Volumen	音量
+Volver a las posiciones iniciales	初期位置に戻す
+Volver al de Horizon	Horizon のものに戻す
+Voz	ボイス
+Voz activada	ボイス有効
+Voz con colores	色付きボイス
+Voz con colores de rol	ロール色付きボイス
+Widgets	ウィジェット
+X / Twitter	X / Twitter
+Ya he añadido el redirect y guardado los cambios	リダイレクトを追加して変更を保存しました
+Ya no estás en el grupo {}	グループ {} から抜けました
+Ya no estás en el servidor {}	サーバー {} から抜けました
+Ya no llega a tu cliente aunque el servidor sí: lo borraron o dejaste de recibirlo.	サーバーはあっても、もうクライアントに届いていません: 削除されたか、受信しなくなりました。
+Ya tengo una	もう持っている
+[adjunto]	[添付ファイル]
+\nAdjuntos:\n{}	\n添付ファイル:\n{}
+```\n{}\n```-# Generada en tu PC con el generador seguro del sistema; no se guarda en ningún sitio.	```\n{}\n```-# システムの安全な生成器であなたの PC で生成しました。どこにも保存されません。
+aLtErNaDo	aLtErNaDo
+abril	4月
+agosto	8月
+amigos	フレンド
+apagado	オフ
+bloqueado	ブロック中
+borrado {}{}	削除 {}{}
+bot desconectado	ボット切断
+bsky.app → bskx.app	bsky.app → bskx.app
+canal {}	チャンネル {}
+caras inválidas	無効な面数
+cerrado	閉じた
+como {}	{} として
+código de dos letras: es, en, fr…	2文字のコード: es、en、fr…
+datos	データ
+dentro de {}	{}後
+desconocido '{}'	不明 '{}'
+desde {} ({})	{} から({})
+diciembre	12月
+domingo	日曜日
+editado {}{}	編集 {}{}
+en 2h · 18:30 · mañana 10:00 · 24/12 21:00	2h · 18:30 · 明日 10:00 · 24/12 21:00
+en {}	{} で
+enero	1月
+entre 1 y 100 dados de 2 a 1000 caras	2〜1000 面のサイコロを 1〜100 個
+enviado {}	送信 {}
+esquinas rectas	角を直角に
+expresión incompleta	式が不完全です
+falta ')'	')' がありません
+febrero	2月
+fecha desconocida	不明な日付
+función desconocida '{}'	不明な関数 '{}'
+hace {}	{}前
+hace {} s	{} 秒前
+instagram.com → ddinstagram.com	instagram.com → ddinstagram.com
+jueves	木曜日
+julio	7月
+junio	6月
+longitud	長さ
+lunes	月曜日
+martes	火曜日
+marzo	3月
+masa	質量
+mayo	5月
+mañana 18:00	明日 18:00
+mes:abr	4月
+mes:ago	8月
+mes:dic	12月
+mes:ene	1月
+mes:feb	2月
+mes:jul	7月
+mes:jun	6月
+mes:mar	3月
+mes:may	5月
+mes:nov	11月
+mes:oct	10月
+mes:sep	9月
+miércoles	水曜日
+modificador inválido	無効な修飾子
+no conozco la unidad «{}»	単位「{}」が分かりません
+no se pudo descargar (HTTP {})	ダウンロードできませんでした(HTTP {})
+nombre	名前
+nombre recordado	記憶した名前
+noviembre	11月
+número de dados inválido	無効なサイコロの数
+número inválido '{}'	無効な数値 '{}'
+octubre	10月
+opción:a	先
+opción:cuando	いつ
+opción:dados	サイコロ
+opción:de	元
+opción:emoji	絵文字
+opción:enlace	リンク
+opción:estilo	スタイル
+opción:expresion	式
+opción:formato	形式
+opción:hex	16進
+opción:horas	時間
+opción:longitud	長さ
+opción:nombre	名前
+opción:opciones	選択肢
+opción:pregunta	質問
+opción:privado	非公開
+opción:publico	公開
+opción:simbolos	記号
+opción:texto	テキスト
+opción:usuario	ユーザー
+opción:valor	値
+opción:varias	複数
+p. ej. #7c6cff	例: #7c6cff
+p. ej. '20m', '1h30m', 'mañana 9:00'	例: '20m'、'1h30m'、'明日 9:00'
+p. ej. 'en 2h', '18:30', 'mañana 10:00', '24/12 21:00'	例: '2h'、'18:30'、'明日 10:00'、'24/12 21:00'
+p. ej. (2+3)^2 / 4	例: (2+3)^2 / 4
+p. ej. 2d6+3 (por defecto 1d20)	例: 2d6+3(初期値 1d20)
+pesa {} KB y Discord admite como mucho 256 KB	{} KB あり、Discord は最大 256 KB までです
+reddit.com → rxddit.com	reddit.com → rxddit.com
+respuesta inesperada del traductor	翻訳サービスからの予期しない応答
+septiembre	9月
+sin datos	データなし
+sin nombre	名前なし
+sin permiso para crear emojis	絵文字を作成する権限がありません
+sobra texto en la posición {}	位置 {} に余分なテキストがあります
+solicitud enviada	申請を送信
+sábado	土曜日
+te ha enviado solicitud	申請が届いた
+temperatura	温度
+tiempo	時間
+tiktok.com → tnktok.com	tiktok.com → tnktok.com
+todavía no	まだ
+tuviste acceso	アクセスできた
+unos segundos	数秒
+usa el formato NdM, p. ej. 2d6	NdM の形式で、例: 2d6
+utm_*, si=, fbclid, igsh (como ClearURLs)	utm_*、si=、fbclid、igsh(ClearURLs と同様)
+velocidad	速度
+ver original	元を見る
+viernes	金曜日
+volumen	体積
+x.com → fixupx.com (vídeos e imágenes en el chat)	x.com → fixupx.com(チャットで動画と画像)
+y {} errores más	ほかにエラー {} 件
+ya no está	もうない
+{0} de {1} de {2}	{2}年{1}{0}日
+{0} de {1} de {2} {3}	{2}年{1}{0}日 {3}
+{0}, {1} {2}	{2}{1}日({0})
+{4}, {0} de {1} de {2} {3}	{2}年{1}{0}日({4}) {3}
+{:.0} px	{:.0} px
+{nombre} ha entrado	{name} が入りました
+{nombre} se ha ido	{name} が抜けました
+{nombre} se sustituye por el nombre de la persona.	{name} はその人の名前に置き換わります。
+{} (mientras estabas fuera)	{}(不在の間に)
+{} ahora se llama {}	{} は {} に名前を変えました
+{} amigos · {} bloqueados · {} solicitudes recibidas	フレンド {} · ブロック {} · 受信した申請 {}
+{} arreglados en esta sesión	このセッションで {} 件修正
+{} años	{} 年
+{} borró en {}: {}	{} が {} で削除: {}
+{} borró un mensaje en {}	{} が {} でメッセージを削除
+{} canales ocultos en {} servidores	{1} サーバーに非表示チャンネル {0} 個
+{} cuenta(s) · {} borrados en 24 h	アカウント {} · 24 時間で {} 件削除
+{} días	{} 日
+{} editó en {}: {}	{} が {} で編集: {}
+{} editó un mensaje en {}	{} が {} でメッセージを編集
+{} emojis ({} animados) y {} stickers. Un clic marca o desmarca.	絵文字 {}(アニメーション {})、スタンプ {}。クリックで選択・解除。
+{} en voz	ボイスに {} 人
+{} es {} y {} es {}: no se pueden convertir	{} は {}、{} は {}: 変換できません
+{} está ahora bloqueado	{} をブロックしました
+{} horas	{} 時間
+{} mensajes borrados	削除されたメッセージ {} 件
+{} meses	{} か月
+{} minutos	{} 分
+{} se ha silenciado	{} がミュートしました
+{} te ha enviado una solicitud de amistad	{} からフレンド申請が届きました
+{} ya no está en tu lista de amigos	{} はもうフレンドリストにいません
+{} ya no está silenciado	{} がミュートを解除しました
+{} · suelta Alt para cerrar	{} · Alt を離すと閉じます
+{}: {} de {} hechos	{}: {} / {} 完了
+{}… {} de {}	{}… {} / {}
+«Instalar en mi cuenta» abre Discord para añadir la aplicación a tu cuenta (una vez). Después escribe / en cualquier DM.	「自分のアカウントにインストール」で Discord が開き、アプリケーションをアカウントに追加します(1 回だけ)。その後、どの DM でも / を入力してください。
+«Mensaje borrado» en el hueco donde estaba el mensaje y «ver original» en los editados. Un clic muestra el contenido.	メッセージがあった場所に「削除されたメッセージ」、編集されたものに「元を見る」。クリックで内容を表示します。
+«User Install» activado en tu aplicación.	アプリケーションの「User Install」を有効にしました。
+«sin datos»: Discord no dice quién está en ese canal.	「データなし」: そのチャンネルに誰がいるか Discord が教えてくれません。
+«{}» es demasiado larga: cada opción admite 55 caracteres.	「{}」は長すぎます: 各選択肢は 55 文字までです。
+· por DM	· DM で
+¿Discord abierto? {}	Discord は開いていますか? {}
+¿No aparece lo que buscas? Quita el filtro o la búsqueda para ver todos los plugins.	探しているものが出ませんか? フィルターか検索を外すと、すべてのプラグインが見られます。
+¿Qué te recuerdo?	何をお知らせしますか?
+Ámbar	アンバー
+Índigo	インディゴ
+Última lectura de la interfaz: {} ms	画面の最終読み取り: {} ms
+Última lectura {} · {} ms. Solo se lee cuando Discord guarda algo nuevo.	最終読み取り {} · {} ms。Discord が新しいものを保存したときだけ読みます。
+Últimos arreglados	最近修正したもの
+ɐɹɹᴉqɐ ɐɾo	ɐɹɹᴉqɐ ɐɾo
+ᴠᴇʀsᴀʟɪᴛᴀs	ᴠᴇʀsᴀʟɪᴛᴀs
+Ｅｓｐａｃｉａｄｏ	Ｗｉｄｅ
+🇪 🇲 🇴 🇯 🇮	🇪 🇲 🇴 🇯 🇮
+Al pasar el ratón por un servidor de la barra, las caras de quien está en voz y, aparte, de quien está en canales de voz ocultos.	サーバーバーのサーバーにマウスを乗せると、ボイスにいる人の顔と、別に非表示のボイスチャンネルにいる人の顔。
+Bloqueados	ブロック中
+Colección	コレクション
+Conexiones	接続
+Desde el {}	{} から
+Efecto de perfil: {}	プロフィールエフェクト: {}
+Faltan las insignias y la biografía: abre tu perfil una vez en Discord (clic en tu avatar) y Discord lo guardará.	バッジと自己紹介がありません: Discord で一度自分のプロフィールを開くと(アバターをクリック)、Discord が保存します。
+Insignias	バッジ
+Leyendo tu perfil de la caché de Discord…	Discord のキャッシュからプロフィールを読み取り中…
+Mejoras de servidor	サーバーブースト
+No encuentro tu cuenta en la caché de Discord.	Discord のキャッシュにあなたのアカウントが見つかりません。
+Placa de nombre: {}	ネームプレート: {}
+Sin Nitro	Nitro なし
+Sin verificación en dos pasos · correo sin verificar	2 段階認証なし · メール未認証
+Sin verificación en dos pasos · correo verificado	2 段階認証なし · メール認証済み
+Verificación en dos pasos · correo sin verificar	2 段階認証 · メール未認証
+Verificación en dos pasos · correo verificado	2 段階認証 · メール認証済み
+Voz al pasar por un servidor	サーバーにマウスを乗せてボイス
+{} objetos	{} 個のアイテム
+{} recibidas · {} enviadas	受信 {} · 送信 {}
+Borrar del registro	記録から削除
+Borrar estas {} del registro	この {} 件を記録から削除
+Borrar	削除
+Cancelar	キャンセル
+¿Borrar esta entrada del registro? No se puede deshacer.	この項目を記録から削除しますか? 元に戻せません。
+¿Borrar {} entradas del registro? No se puede deshacer.	{} 件を記録から削除しますか? 元に戻せません。
+Borrar {} seleccionadas	選択した {} 件を削除
+En Discord desde el {}	Discord 登録日 {}
+Grosor	太さ
+La línea con un resplandor suave hacia fuera.	外側にやわらかく光る線。
+Las animaciones de Windows están desactivadas: el reborde se queda quieto.	Windows のアニメーションが無効です: 縁取りは動きません。
+Los colores dan la vuelta al botón despacio (una vuelta cada 4 s).	色がゆっくりボタンを回ります(4 秒で1周)。
+Quedan {} · 200 con Nitro	残り {} · Nitro なら 200
+Quedan {}	残り {}
+Quitar la selección	選択を解除
+Reborde del botón	ボタンの縁取り
+Seleccionar lo que se ve	表示中のものを選択
+Seleccionar	選択
+Sin reborde	縁取りなし
+Sobre mí	自己紹介
+Solo se borra de Horizon: en Discord no cambia nada.	Horizon からだけ削除されます: Discord では何も変わりません。
+Suscripción	サブスクリプション
+Una línea alrededor del botón, de un color al otro.	ボタンを囲む、一方の色からもう一方の色への線。
+{} borradas del registro	記録から {} 件削除しました
+¿Vaciar todo el registro de mensajes? No se puede deshacer.	メッセージの記録をすべて消去しますか? 元に戻せません。
+Menos	表示を減らす
+Ver las {} insignias	{} 個のバッジを見る
+Al escribir y enviar	入力時と送信時
+Efectos en el cuadro de mensaje de Discord: donde está el cursor cada vez que escribes y al enviar.	Discord のメッセージ欄のエフェクト: 入力するたびのカーソル位置と、送信時。
+Al escribir	入力時
+Nada	なし
+Chispas	火花
+Rombos	ひし形
+Estela	軌跡
+Sin efecto al escribir.	入力時のエフェクトなし。
+Chispas que saltan desde el cursor con cada tecla.	キーを押すたびにカーソルから火花が飛びます。
+Un rombo pequeño sube desde el cursor y se apaga.	小さなひし形がカーソルから上がって消えます。
+Una línea de luz bajo lo último que has escrito.	最後に入力した文字の下に光の線。
+Al enviar	送信時
+Despegue	発射
+Estallido	破裂
+Barrido	スイープ
+Sin efecto al enviar.	送信時のエフェクトなし。
+Un rombo sale disparado hacia el chat con una estela.	ひし形が軌跡を残してチャットへ飛んでいきます。
+Rombos y chispas estallan desde el final del mensaje.	メッセージの末尾からひし形と火花が弾けます。
+Un reflejo de luz cruza el cuadro y su borde se ilumina.	光の反射が欄を横切り、縁が光ります。
+Tamaño	大きさ
+Las animaciones de Windows están desactivadas: estos efectos no se ven.	Windows のアニメーションが無効です: これらのエフェクトは表示されません。
+Horizon mira cuántas letras tiene el cuadro y dónde está el cursor, con la accesibilidad de Windows, y si pulsas Intro, para saber que has enviado. No lee el resto del teclado ni guarda lo que escribes.	Horizon は Windows のアクセシビリティで欄の文字数とカーソル位置を見て、送信したと分かるように Enter を押したかを見ます。ほかのキーは読まず、入力内容も保存しません。
+Así se ve al escribir	入力時はこう見えます
+Enviar mensaje	メッセージを送信
+Repetir	もう一度
+Ambiente y ratón	背景とマウス
+Ambiente	背景
+Borde mientras escribes	入力中の縁
+Cometa	彗星
+Copos que caen despacio y se mecen; los cercanos, más grandes y rápidos.	ゆっくり揺れながら落ちる雪。近いものほど大きく速く。
+El borde de la caja del mensaje se enciende mientras tiene el foco y se apaga al salir.	メッセージ欄にフォーカスがある間は縁が光り、離れると消えます。
+Estela del ratón	マウスの軌跡
+Estrellas	星
+Nieve	雪
+Partículas sobre Discord y una estela detrás del ratón, con los colores del tema.	Discord の上の粒子と、マウスの後ろの軌跡。テーマの色で。
+Pasa el ratón por aquí	ここにマウスを乗せてください
+Rombos diminutos que titilan y suben muy despacio.	小さなひし形がまたたきながら、ごくゆっくり上がります。
+Rombos pequeños que se quedan atrás y se apagan.	後ろに残って消える小さなひし形。
+Se pinta unas 30 veces por segundo mientras Discord está a la vista: usa algo más de procesador.	Discord が見えている間、毎秒約 30 回描画します: CPU を少し多く使います。
+Sin borde	縁なし
+Sin estela.	軌跡なし。
+Sin partículas.	粒子なし。
+Una cola de luz que se afina detrás del ratón.	マウスの後ろで細くなる光の尾。
+Solo cursores de Windows (.cur o .ani).	Windows のカーソル(.cur または .ani)のみ。
+Windows no reconoce ese archivo como cursor.	Windows はそのファイルをカーソルとして認識しません。
+Al salir de Discord vuelve el tuyo de Windows.	Discord から出ると Windows のカーソルに戻ります。
+Cursor en Discord	Discord のカーソル
+El de Windows	Windows のもの
+Elegir archivo	ファイルを選ぶ
+Escribir texto	テキスト入力
+Flecha normal	通常の矢印
+Mano (enlaces y botones)	手(リンクとボタン)
+Quitar	外す
+Sirven los .cur y .ani de las webs de cursores. Se guarda una copia en la carpeta de Horizon.	カーソル配布サイトの .cur や .ani が使えます。Horizon のフォルダーにコピーを保存します。
+Un cursor descargado (.cur o .ani) que solo se ve con el ratón encima de Discord.	ダウンロードしたカーソル(.cur または .ani)。Discord の上にマウスがあるときだけ表示されます。
+Usar cursor propio	自分のカーソルを使う
+Windows no deja cambiar el cursor de una sola ventana: se cambia el del sistema al entrar en Discord y se devuelve al salir. Si Horizon se cerrara de golpe, se devuelve al abrirlo otra vez.	Windows は1つのウィンドウだけのカーソル変更を許しません: Discord に入るとシステムのカーソルを変え、出ると戻します。Horizon が突然閉じた場合は、次に開いたときに戻します。
+Isla	アイランド
+Usar la isla	アイランドを使う
+Avisos dentro de la isla	アイランド内の通知
+Borrados, recordatorios y demás avisos salen en la isla en vez de en la pila de arriba	削除、リマインダー、その他の通知を上の積み重ねではなくアイランドに表示します
+Abrir al pasar el ratón	マウスを乗せると開く
+{} avisos sin leer en Discord	Discord の未読通知 {} 件
+Nadie habla ahora	今は誰も話していません
+Hablando: {}	話している人: {}
+en pausa	一時停止中
+A cero	ゼロ
+Abajo	下
+Abajo queda encima del cuadro de mensaje mientras está abierta o con un aviso.	下は、開いているときや通知があるときにメッセージ欄の上に重なります。
+Abierta	開いた状態
+Activa la isla para ver aquí la música que suena.	流れている音楽をここで見るには、アイランドを有効にしてください。
+Al dejar el ratón encima un momento.	マウスを少し乗せたままにしたとき。
+Alineación	配置
+Arriba	上
+Así se ve un aviso en la isla	アイランドの通知はこう見えます
+Avisos sin leer	未読通知
+Borde	枠
+Cambiar con música sonando	音楽が流れているときに切り替え
+Cambiar en llamada	通話中に切り替え
+Centro	中央
+Color del borde	枠の色
+Colores	色
+Con colores claros el texto pasa a oscuro solo, para que se lea.	明るい色では、読みやすいよう文字が自動で暗くなります。
+Con un aviso	通知あり
+Degradado	グラデーション
+Derecha	右
+Desactivada por defecto. Todo lo de esta página se ve aquí abajo aunque esté apagada.	初期値はオフ。オフでもこのページの内容はすべて下で確認できます。
+Desplazamiento	ずらし
+Dividida	分割
+El icono en una burbuja aparte y el resto al lado; al abrirse se juntan.	アイコンは別の吹き出しに、残りはその横に。開くと1つになります。
+El icono pasa a ser unas barras que se mueven cuando alguien habla, y el lado, el tiempo de llamada	アイコンが話すと動くバーになり、横は通話時間になります
+El icono pasa al otro extremo y el resto se ordena al revés	アイコンが反対側に移り、残りは逆順に並びます
+En qué borde de Discord va y hacia qué lado.	Discord のどの縁に置き、どちら側に寄せるか。
+Fecha	日付
+Flotando, con las esquinas poco redondeadas.	浮かせて、角は少しだけ丸く。
+Flotando, con los extremos redondos.	浮かせて、両端は丸く。
+Forma	形
+Forma, colores y tamaño.	形、色、大きさ。
+Hora	時刻
+Hora y fecha	時刻と日付
+Icono	アイコン
+Icono a la derecha	アイコンを右に
+Imagen propia	自分の画像
+Izquierda	左
+La canción ocupa el centro y su portada el icono mientras suena	曲が中央を、ジャケットがアイコンを占めます(再生中)
+La forma Mac va siempre pegada al borde.	Mac の形は常に縁に貼り付きます。
+La música sale cuando algo suena en Windows (Spotify, el navegador...).	音楽は Windows で何かが鳴っているときに出ます(Spotify、ブラウザーなど)。
+La música trae portada, progreso y botones para la canción anterior, pausar y la siguiente. Mientras la isla está abierta con la música, su zona recibe clics.	音楽にはジャケット、進行状況、前の曲・一時停止・次の曲のボタンがあります。音楽付きでアイランドが開いている間、その部分はクリックを受け付けます。
+Lado	横
+Las animaciones de Windows están desactivadas: el borde se queda quieto.	Windows のアニメーションが無効です: 枠は動きません。
+Lo que se ve siempre, al lado del icono.	アイコンの横に常に表示するもの。
+Lo que va en el extremo de la isla.	アイランドの端に置くもの。
+Logo de Horizon	Horizon のロゴ
+Mac	Mac
+Música	音楽
+Música que suena	流れている音楽
+Negro	黒
+Opacidad	不透明度
+PNG, GIF o APNG; los animados se mueven.	PNG、GIF、APNG。アニメーションは動きます。
+Pastilla	ピル
+Pegada al borde, con las esquinas de fuera curvadas hacia dentro, como el notch de un Mac.	縁に貼り付き、外側の角が内側へ曲がる、Mac のノッチのような形。
+Posición	位置
+Qué enseña abierta	開いたときに表示するもの
+Qué enseña recogida	閉じたときに表示するもの
+Recogida	閉じた状態
+Relleno	塗り
+Rombo	ひし形
+Separación del borde	縁からの距離
+Servidor o conversación	サーバーまたは会話
+Servidor y canal	サーバーとチャンネル
+Si algo no tiene nada que enseñar (sin música, sin temporizador...), su hueco desaparece. Los avisos sin leer salen solos en un globo rojo si no los has puesto en un hueco.	表示するものがない項目(音楽なし、タイマーなしなど)は場所ごと消えます。未読通知は、どこかの場所に入れていなければ赤い吹き出しで単独表示されます。
+Sin imagen elegida: se usa el logo de Horizon.	画像が選ばれていません: Horizon のロゴを使います。
+Tarjeta	カード
+Tema oscurecido	暗めのテーマ
+Tu llamada	あなたの通話
+Un color	単色
+Una pieza arriba o abajo de Discord, como el notch de un Mac, que enseña lo que elijas y crece cuando pasa algo. Solo recibe clics abierta y con los botones de la música; si no, lo de debajo se sigue usando.	Discord の上か下に置くパーツ。Mac のノッチのように選んだものを表示し、何かあると大きくなります。クリックを受けるのは開いていて音楽ボタンがあるときだけで、それ以外は下にあるものをそのまま使えます。
+Volver al estilo inicial	初期のスタイルに戻す
+Conexión de voz activa: sale en cualquier llamada, de servidor o de MD.	ボイス接続中: サーバーでも DM でも、どの通話でも表示されます。
+Conectando con la voz de Discord…	Discord のボイスに接続中…
+está desactivada	オフになっています
+Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}	通話は「Discord アプリ」のボイス接続で表示されますが、今は有効ではありません: {}
+17 a 20 cifras	17〜20 桁
+Bajando la lista de juegos de Discord (solo la primera vez)…	Discord のゲーム一覧をダウンロード中(初回のみ)…
+Busca entre los juegos que Discord sabe detectar.	Discord が検出できるゲームから探します。
+Cuenta desde que lo activas o cambias de juego	有効にしたとき、またはゲームを変えたときから数えます
+Discord enseña en tu perfil «Jugando a …» con el juego que elijas, con su nombre y su icono, como si lo tuvieras abierto. No hace falta tu aplicación.	Discord があなたのプロフィールに、選んだゲームの名前とアイコンで「プレイ中」を表示します。開いているかのように。アプリケーションは不要です。
+Discord no tiene ningún juego ni aplicación con ese ID.	Discord にはその ID のゲームもアプリケーションもありません。
+El ID de la aplicación del juego. Con el modo desarrollador de Discord: clic derecho en el juego de un perfil, «Copiar ID».	ゲームのアプリケーション ID。Discord の開発者モードで: プロフィールのゲームを右クリック、「ID をコピー」。
+Elegido	選択中
+Escribe al menos dos letras.	2 文字以上入力してください。
+ID {}	ID {}
+Juego simulado	ゲームのふり
+Mostrar el tiempo jugando	プレイ時間を表示
+No se pudo leer la lista de juegos ({})	ゲーム一覧を読めませんでした({})
+Un ID son 17 a 20 cifras, sin espacios.	ID は 17〜20 桁の数字で、空白は入りません。
+Ningún juego con ese nombre. Prueba con otra palabra o con su ID.	その名前のゲームはありません。別の言葉か ID で試してください。
+Nombre del juego	ゲーム名
+Por su ID	ID で
+Por su nombre	名前で
+Preguntando a Discord…	Discord に問い合わせ中…
+Quitar de recientes	最近から外す
+Recientes	最近
+Todavía no has elegido ningún juego: búscalo abajo por su ID o por su nombre.	まだゲームを選んでいません: 下で ID か名前で探してください。
+Tus amigos ya lo ven. Desaparece al apagarlo o al cerrar Horizon.	フレンドにもう見えています。オフにするか Horizon を閉じると消えます。
+Usar	使う
+Cómo llega a Discord	Discord への伝え方
+Solo en el perfil	プロフィールだけ
+Detectado de verdad	本当に検出
+Por Rich Presence: sale «Jugando a …», pero Discord no lo cuenta como jugado (ni racha ni tiempo).	Rich Presence で: 「プレイ中」と出ますが、Discord はプレイとして数えません(連続記録も時間も)。
+Horizon abre un programa vacío, sin nada a la vista, con el nombre del ejecutable del juego. Discord lo detecta como el juego de verdad: cuenta para la racha y el tiempo jugado. Se cierra al apagarlo o al cerrar Horizon.	Horizon がゲームの実行ファイル名で、何も表示しない空のプログラムを開きます。Discord は本物のゲームとして検出し、連続記録とプレイ時間に数えます。オフにするか Horizon を閉じると終了します。
+Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.	Discord の検出をだますことです: クエストに使うのは規約違反で、アカウントのリスクは自己責任です。
+Abierto «{}»: Discord lo detecta en unos segundos.	「{}」を起動しました: 数秒で Discord が検出します。
+Ninguno de los dos modos toca Discord ni usa tu cuenta.	どちらのモードも Discord に触れず、アカウントも使いません。
+Este juego no está en la lista de juegos que Discord detecta: usa el modo «Solo en el perfil».	このゲームは Discord が検出するゲーム一覧にありません: 「プロフィールだけ」モードを使ってください。
+Discord no detecta este juego en Windows: usa el modo «Solo en el perfil».	Discord は Windows でこのゲームを検出しません: 「プロフィールだけ」モードを使ってください。
+Nombre de ejecutable no válido	無効な実行ファイル名
+
+Acerca de	このアプリについて
+· desarrollado por {}	· 開発: {}
+Gratis y de código abierto. Si te resulta útil, puedes apoyar el proyecto en Ko-fi.	無料のオープンソースです。役に立ったら Ko-fi でプロジェクトを支援できます。
+Apoyar en Ko-fi	Ko-fi で支援
+Código en GitHub	GitHub のコード
+Abrir la página de descargas	ダウンロードページを開く
+Actualización {}	アップデート {}
+Actualizar ahora	今すぐ更新
+Buscando actualizaciones…	アップデートを確認中…
+Buscar actualizaciones al abrir Horizon	Horizon の起動時にアップデートを確認
+Buscar actualizaciones	アップデートを確認
+Buscar ahora	今すぐ確認
+Descargando la actualización… {}%	アップデートをダウンロード中… {}%
+Descargar la nueva versión	新しいバージョンをダウンロード
+Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	このコピーはインストーラーで入れたものではありません。新しいバージョンはダウンロードページから入手してください。
+Hay una versión nueva: {}	新しいバージョンがあります: {}
+Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	起動時と 6 時間ごとに GitHub リポジトリの version.txt を読みます。あなたの情報は送信しません。
+No se pudo completar: {}	完了できませんでした: {}
+Tienes la última versión	最新バージョンです
+Ver en Ajustes	設定で見る
+El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	ダウンロードしたインストーラーが SHA-256 の指紋と一致しないため、開きませんでした。
+Hay una versión nueva de Horizon: {}	Horizon の新しいバージョンがあります: {}
+No se pudo abrir el instalador: {}	インストーラーを開けませんでした: {}
+el servidor respondió {}	サーバーの応答: {}
+version.txt no tiene un número de versión	version.txt にバージョン番号がありません

@@ -1,0 +1,1128 @@
+ ms	 мс
+ y {} más	 и ещё {}
+ · [Banner]({})	 · [Баннер]({})
+ · bot	 · бот
+ · confirmado en pantalla	 · подтверждено на экране
+(con la app cerrada)	(при закрытом приложении)
+**Recordatorio:** {}	**Напоминание:** {}
+/roll  /choose  /coin	/roll  /choose  /coin
+/userinfo  /avatar	/userinfo  /avatar
+00:12 transcurrido	00:12 прошло
+1 año	1 год
+1 día	1 день
+1 hora	1 час
+1 mes	1 месяц
+1 minuto	1 минута
+> Cita	> Цитата
+Abajo a la izquierda y donde aparezcas	Слева внизу и там, где вы появляетесь
+Abajo derecha	Справа внизу
+Abajo izquierda	Слева внизу
+Abre Discord para elegir el servidor; solo pide permiso para gestionar emojis y stickers	Откройте Discord, чтобы выбрать сервер; запрашивается только право управлять эмодзи и стикерами
+Abre el Developer Portal e inicia sesión con tu cuenta de Discord.	Откройте Developer Portal и войдите со своим аккаунтом Discord.
+Abrir carpeta	Открыть папку
+Abrir el Developer Portal	Открыть Developer Portal
+Abrir el asistente	Открыть мастер
+Abrir en Discord	Открыть в Discord
+Abrir este panel	Открыть эту панель
+Abrir la carpeta	Открыть папку
+Abrir panel	Открыть панель
+Abrir su perfil en Discord	Открыть профиль в Discord
+Acento	Акцент
+Acepta la ventana de autorización en Discord…	Примите окно авторизации в Discord…
+Activa «Quién está en los canales de voz ocultos» en Plugins para verlo aquí.	Включите «Кто в скрытых голосовых каналах» в плагинах, чтобы видеть это здесь.
+Activados	Включены
+Activo	Включено
+Actualizar lista	Обновить список
+Adjunto: {}	Вложение: {}
+Ahora	Сейчас
+Ahora eres amigo de {}	Теперь вы друзья с {}
+Ahorro	Экономия
+Ajustes	Настройки
+Ajustes de Discord → Avanzado → Modo desarrollador; luego clic derecho en tu perfil → Copiar ID.	Настройки Discord → Расширенные → Режим разработчика; затем правый клик по своему профилю → Копировать ID.
+Ajustes de detección	Настройки обнаружения
+Ajustes de {}	Настройки {}
+Al cambiar de canal o de servidor, una animación corta sobre la zona del chat y una etiqueta con el nombre del canal.	При смене канала или сервера над чатом проигрывается короткая анимация и появляется метка с названием канала.
+Al copiar un enlace de X, Instagram, TikTok o Reddit lo cambia por uno que se ve bien en Discord y le quita los rastreadores.	При копировании ссылки X, Instagram, TikTok или Reddit она заменяется на ту, что хорошо выглядит в Discord, и очищается от трекеров.
+Al copiar un enlace suelto, se cambia por uno que Discord incrusta bien	При копировании отдельной ссылки она заменяется на ту, что Discord хорошо встраивает
+Al entrar	При входе
+Al entrar alguien	Когда кто-то заходит
+Al iniciar	При запуске
+Al irse	При выходе
+Al irse alguien	Когда кто-то уходит
+Al silenciarse o activar el micro	При выключении или включении микрофона
+Alemán	Немецкий
+Alt sobre un mensaje	Alt над сообщением
+Alt sobre un nombre	Alt над именем
+Amigos	Друзья
+Amigos desde	Друзья с
+Amistades	Дружба
+Animar siempre	Всегда анимировать
+Antes	Раньше
+Antes: {}	Раньше: {}
+Apagado	Выключено
+Apagados	Выключены
+Aparece arriba del chat durante un segundo	Появляется над чатом на секунду
+Apariencia	Внешний вид
+Aplicación de Discord	Приложение Discord
+Aplicación «{}» encontrada.	Приложение «{}» найдено.
+Application ID (solo cifras)	Application ID (только цифры)
+Archivos originales del CDN público de Discord: PNG, GIF los animados y JSON los stickers vectoriales.	Исходные файлы из публичного CDN Discord: PNG, анимированные в GIF, векторные стикеры в JSON.
+Arrancar en la bandeja	Запускать в трее
+Arregla un enlace para que se incruste	Исправляет ссылку, чтобы она встраивалась
+Arregla un enlace para que se incruste bien y sin rastreadores	Исправляет ссылку, чтобы она хорошо встраивалась и была без трекеров
+Arreglar enlaces	Исправить ссылки
+Arreglar enlaces al copiarlos	Исправлять ссылки при копировании
+Arreglo de enlaces	Исправление ссылок
+Arriba derecha	Справа вверху
+Arriba izquierda	Слева вверху
+Así se ven los avisos de Horizon dsOverlay	Так выглядят уведомления Horizon dsOverlay
+Atajos de teclado	Сочетания клавиш
+Automático ({})	Автоматически ({})
+Autoriza la voz	Разрешите доступ к голосу
+Autorización cancelada o rechazada: {}	Авторизация отменена или отклонена: {}
+Autorizado	Авторизовано
+Autorizar en Discord	Авторизовать в Discord
+Avatar y banner a máxima resolución	Аватар и баннер в максимальном разрешении
+Avatares de los demás	Аватары других
+Avatares, marcos de perfil e iconos de servidor animados todo el tiempo, no solo al pasar el ratón. Solo se animan los que ya son animados en Discord.	Аватары, рамки профиля и значки серверов анимированы всегда, а не только при наведении. Анимируются только те, что анимированы в самом Discord.
+Avisar de borrados	Сообщать об удалениях
+Avisar de ediciones	Сообщать о правках
+Avisar en el overlay	Уведомлять в оверлее
+Avisos	Уведомления
+Avisos de cambios sociales	Уведомления о социальных изменениях
+Añadir	Добавить
+Añadir el bot a un servidor	Добавить бота на сервер
+Añádelos en el panel	Добавьте их в панели
+Aún no hay nada registrado: se hace al leer la caché de Discord, unos segundos después de abrir Horizon.	Пока ничего не записано: запись идёт при чтении кэша Discord, через несколько секунд после запуска Horizon.
+Barra de servidores de la izquierda	Панель серверов слева
+Blanco	Белый
+Bloque de código	Блок кода
+Bloqueos	Блокировки
+Borrado	Удалено
+Borrados	Удалённые
+Borrados registrados	Записанные удаления
+Borrados, cambios de amistad, recordatorios y enlaces arreglados	Удаления, изменения в друзьях, напоминания и исправленные ссылки
+Borrar token	Удалить токен
+Bot «{}» de la aplicación «{}».	Бот «{}» приложения «{}».
+Bot «{}» de «{}»	Бот «{}» из «{}»
+Botones (texto y URL)	Кнопки (текст и URL)
+Buscando…	Поиск…
+Buscar	Найти
+Buscar autor, canal o texto	Искать автора, канал или текст
+Buscar plugin (nombre o el de Vencord)	Искать плагин (название или имя в Vencord)
+Buscar servidor	Искать сервер
+Buscar servidor o DM	Искать сервер или ЛС
+CPU y RAM	ЦП и ОЗУ
+Caché local de Discord	Локальный кэш Discord
+Cada cuánto se relee la interfaz de Discord. Al cambiar de canal o hacer clic se lee al momento en cualquier modo.	Как часто перечитывать интерфейс Discord. При смене канала или клике он читается сразу в любом режиме.
+Cada lectura tarda {} ms; más despacio con Discord en segundo plano.	Каждое чтение занимает {} мс; медленнее, когда Discord в фоне.
+Calculadora	Калькулятор
+Calculadora (+ - * / ^ %, sqrt, sin, log, pi…)	Калькулятор (+ - * / ^ %, sqrt, sin, log, pi…)
+Calculando permisos de cada canal	Вычисляем права каждого канала
+Cambia el logo de Discord de arriba a la izquierda (el botón de mensajes directos). El botón sigue funcionando igual.	Меняет логотип Discord слева вверху (кнопку личных сообщений). Кнопка работает как прежде.
+Cambiar	Изменить
+Cambiar el icono	Сменить значок
+Cambios de nombre	Смены имени
+Cambios sociales	Социальные изменения
+Canal de anuncios oculto	Скрытый канал объявлений
+Canal de texto oculto	Скрытый текстовый канал
+Canal de voz oculto	Скрытый голосовой канал
+Canal multimedia oculto	Скрытый медиаканал
+Canales cuyos datos recibe tu cliente pero que tus roles no te dejan ver. También aparecen junto al nombre del servidor en Discord.	Каналы, данные которых получает ваш клиент, но ваши роли не дают их видеть. В Discord они тоже видны рядом с названием сервера.
+Canales ocultos	Скрытые каналы
+Cantidad	Количество
+Caracteres (por defecto 20)	Символов (по умолчанию 20)
+Carpeta sin nombre	Папка без названия
+Carpeta: {}	Папка: {}
+Catalán	Каталанский
+Categoría oculta	Скрытая категория
+Cerrar	Закрыть
+Cerrar (Esc)	Закрыть (Esc)
+Cerrar el panel (sigue en la bandeja)	Закрыть панель (остаётся в трее)
+Cerrar un popup del overlay	Закрыть всплывающее окно оверлея
+Chino	Китайский
+Clave de Art Asset o URL https://	Ключ Art Asset или URL https://
+Clave o URL	Ключ или URL
+Clic derecho en un mensaje → Apps	Правый клик по сообщению → Приложения
+Clic derecho en un usuario → Apps	Правый клик по пользователю → Приложения
+Client Secret	Client Secret
+Client Secret guardado (cifrado) y redirect añadido	Client Secret сохранён (зашифрован), redirect добавлен
+Client Secret guardado y comprobado, cifrado con tu usuario de Windows.	Client Secret сохранён и проверен, зашифрован вашим пользователем Windows.
+Client Secret y redirect	Client Secret и redirect
+Colocar widgets	Расставить виджеты
+Colocar widgets del overlay (y salir)	Расставить виджеты оверлея (и выйти)
+Color	Цвет
+Color liso	Сплошной цвет
+Colores de rol en voz	Цвета ролей в голосе
+Colores del panel y de todo lo que Horizon pinta sobre Discord: marcas, transiciones, listas y marco.	Цвета панели и всего, что Horizon рисует поверх Discord: метки, переходы, списки и рамка.
+Comando desconocido (¿versión antigua?).	Неизвестная команда (старая версия?).
+Comandos	Команды
+Comandos en cualquier DM	Команды в любых ЛС
+Comandos en cualquier DM (opcional)	Команды в любых ЛС (необязательно)
+Comandos propios que puedes usar en cualquier DM, grupo o servidor.	Свои команды, которые можно использовать в любых ЛС, группах и серверах.
+Completo	Полный
+Comprobando con Discord	Проверяем в Discord
+Comprobar	Проверить
+Comprobar y guardar	Проверить и сохранить
+Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.	Одно приложение из Developer Portal включает голос с цветами ролей, Rich Presence и команды в любых ЛС. Мастер проведёт по шагам и проверит каждое поле.
+Con «Colores de rol en voz»: el nombre pasa del color del rol a uno más claro	С «Цветами ролей в голосе»: имя меняет цвет роли на более светлый
+Conecta los comandos al abrir Horizon dsOverlay	Подключать команды при запуске Horizon dsOverlay
+Conectando	Подключение
+Configura tu aplicación en «Aplicación de Discord»	Настройте приложение в «Приложение Discord»
+Configuración, registro e historial en {}	Настройки, журнал и история в {}
+Confirmado en pantalla	Подтверждено на экране
+Confirmar con la pantalla	Подтверждать по экрану
+Contenido	Содержимое
+Contraseña segura que solo ves tú	Надёжный пароль, который видите только вы
+Convierte unidades (km, mi, kg, lb, °C, °F, GB, h…)	Переводит единицы (km, mi, kg, lb, °C, °F, GB, h…)
+Copia terminada	Копирование завершено
+Copiado	Скопировано
+Copiando	Копирование
+Copiar	Копировать
+Copiar JSON	Копировать JSON
+Copiar a otro servidor	Копировать на другой сервер
+Copiar texto	Копировать текст
+Copiar {} emojis	Копировать эмодзи: {}
+Coreano	Корейский
+Correcto.	Верно.
+Crea la aplicación	Создайте приложение
+Crea una marca de tiempo que cada uno ve en su zona horaria	Создаёт метку времени, которую каждый видит в своём часовом поясе
+Ctrl+Shift+O para escribir	Ctrl+Shift+O, чтобы писать
+Ctrl+Shift+O para interactuar	Ctrl+Shift+O, чтобы взаимодействовать
+Cuenta creada	Аккаунт создан
+Cuenta {}	Аккаунт {}
+Cuentas: {}	Аккаунты: {}
+Cuándo se creó una cuenta, su ID y su perfil	Когда создан аккаунт, его ID и профиль
+Cuánto dura (por defecto 24 h)	Длительность (по умолчанию 24 ч)
+Cómo transformarlo	Как преобразовать
+DM con {}	ЛС с {}
+DMs y grupos; ignora los servidores	ЛС и группы; серверы игнорируются
+Dados, elección y moneda al azar	Кости, случайный выбор и монетка
+Dame al menos dos opciones separadas por comas.	Дайте хотя бы два варианта через запятую.
+Datos	Данные
+Datos del mensaje	Данные сообщения
+De	С
+De 2 a 10, separadas por comas o |	От 2 до 10, через запятую или |
+De dónde salen los datos y qué quieres que se avise.	Откуда берутся данные и о чём сообщать.
+De tus amigos	От ваших друзей
+Degradado del tema	Градиент темы
+Degradado en movimiento	Движущийся градиент
+Degradado propio	Свой градиент
+Desactívala si no la usas; la autorización se conserva	Выключите, если не пользуетесь; авторизация сохранится
+Descarga los emojis y stickers de un servidor, o copia sus emojis a otro servidor con tu bot.	Скачивает эмодзи и стикеры сервера или копирует его эмодзи на другой сервер вашим ботом.
+Descarga terminada	Загрузка завершена
+Descargando	Загрузка
+Descargar	Скачать
+Descargar todos	Скачать все
+Descargar {} marcados	Скачать отмеченные: {}
+Desmarcar todos	Снять все отметки
+Destello	Вспышка
+Detalles	Детали
+Detección	Обнаружение
+Detener	Остановить
+Detener comandos	Остановить команды
+Dice en voz alta quién entra y sale de tu canal de voz, con la voz de Windows.	Голосом Windows сообщает, кто заходит в ваш голосовой канал и выходит из него.
+Discord a la vista	Discord на виду
+Discord cerró la conexión	Discord закрыл соединение
+Discord detectado	Discord обнаружен
+Discord minimizado	Discord свёрнут
+Discord muestra estas fechas en la zona horaria de cada persona.	Discord показывает эти даты в часовом поясе каждого.
+Discord no deja comprobarlo desde fuera; si falta, el paso 4 lo dirá	Discord не даёт проверить это снаружи; если чего-то нет, шаг 4 скажет
+Discord no devolvió código	Discord не вернул код
+Discord no dio datos de algún canal: {}	Discord не дал данные некоторых каналов: {}
+Discord no dio la lista de servidores del bot: {}	Discord не дал список серверов бота: {}
+Discord no está abierto	Discord не открыт
+Discord no está abierto (no hay conexión RPC local)	Discord не открыт (нет локального RPC-соединения)
+Discord no respondió al RPC	Discord не ответил на RPC
+Discord no tiene guardada la lista de emojis de este servidor (solo la guarda de algunos). Si tiene emojis, abre el servidor en Discord y vuelve a elegirlo.	Discord не сохранил список эмодзи этого сервера (он хранит его только для некоторых). Если эмодзи есть, откройте сервер в Discord и выберите его снова.
+Discord no tiene guardado ningún emoji ni sticker de este servidor. Si los tiene, abre el servidor en Discord una vez y vuelve a elegirlo.	Discord не сохранил ни одного эмодзи или стикера этого сервера. Если они есть, откройте сервер в Discord один раз и выберите его снова.
+Discord respondió {}: {}	Discord ответил {}: {}
+Discord sin marco.	Discord без рамки.
+Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.	Discord покажет окно с запросом разрешить вашему приложению читать состояние голоса. Примите. Приложение ваше, поэтому одобрение Discord не нужно.
+Discord ya no manda su nombre: es el que tenía la última vez que llegó a tu cliente.	Discord больше не присылает название: это то, что было, когда оно в последний раз дошло до вашего клиента.
+Duración	Длительность
+Dónde está cada cosa para pintar encima, y confirma borrados que la caché sola no distingue de una limpieza.	Где что находится, чтобы рисовать поверх, и подтверждение удалений, которые один кэш не отличит от очистки.
+Dónde se registran	Где записываются
+Editado	Изменено
+Editados	Изменённые
+Editar overlay	Редактировать оверлей
+Efectos que se pintan encima de la ventana de Discord.	Эффекты, которые рисуются поверх окна Discord.
+El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	Акцент слишком тёмный: (тёмный) текст на кнопках почти не будет читаться. Выберите цвет светлее.
+El bot no está conectado.	Бот не подключён.
+El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	Чат открывается ромбом, растущим из центра, с рамкой и шлейфом выбранного цвета.
+El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	После «Играет в» стоит имя вашего приложения. Картинки загружаются в «Rich Presence → Art Assets» в Developer Portal; здесь используется их ключ.
+El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets».	Оверлей выключен: плагины не будут видны, пока вы не включите его в «Оверлей и виджеты».
+El panel, lo que se pinta sobre Discord, los avisos y las respuestas del bot. Los comandos del bot salen en el idioma del Discord de cada persona.	Панель, то, что рисуется поверх Discord, уведомления и ответы бота. Команды бота показываются на языке Discord каждого человека.
+El servidor de destino no tiene más huecos para emojis de este tipo: se ha parado la copia.	На целевом сервере нет мест для эмодзи этого типа: копирование остановлено.
+El texto	Текст
+Elegir imagen	Выбрать картинку
+Elegir qué sitios en Utilidades	Выбрать сайты в «Утилитах»
+Elige al azar entre varias opciones	Выбирает случайно из нескольких вариантов
+Elige arriba el servidor de destino.	Выберите целевой сервер выше.
+Eliminar recordatorio	Удалить напоминание
+Eliminar snippet	Удалить сниппет
+Emojis y stickers	Эмодзи и стикеры
+En el orden de tu barra de servidores de Discord, con sus carpetas; los DMs, del más reciente al más antiguo.	В порядке вашей панели серверов Discord, с папками; ЛС от новых к старым.
+En el servidor desde	На сервере с
+En la barra de título de Discord, junto a las flechas: así siempre ves que Horizon está activo. Un clic en ella abre este panel.	В заголовке окна Discord, рядом со стрелками: так всегда видно, что Horizon работает. Клик по ней открывает эту панель.
+En modo edición (Ctrl+Shift+O) arrastra cada widget; se ancla a la esquina más cercana de Discord.	В режиме редактирования (Ctrl+Shift+O) перетаскивайте виджеты; каждый крепится к ближайшему углу Discord.
+En movimiento	В движении
+En todas partes	Везде
+En todos menos estos	Везде, кроме этих
+En tu aplicación, «General Information» → «Application ID» → «Copy».	В вашем приложении: «General Information» → «Application ID» → «Copy».
+En {}	В {}
+En «Client Secret» pulsa «Reset Secret», confirma y copia el valor.	В «Client Secret» нажмите «Reset Secret», подтвердите и скопируйте значение.
+En «OAuth2»:	В «OAuth2»:
+Encima de Discord	Поверх Discord
+Encuesta nativa de Discord	Встроенный опрос Discord
+Encuesta nativa de Discord (2 a 10 opciones)	Встроенный опрос Discord (от 2 до 10 вариантов)
+Enlace arreglado: {}	Ссылка исправлена: {}
+Enlace de X, Instagram, TikTok, Reddit…	Ссылка X, Instagram, TikTok, Reddit…
+Enlaces	Ссылки
+Ensordecido	Звук выключен
+Entre {} opciones elijo **{}**	Из {} вариантов выбираю **{}**
+Envía un snippet (con autocompletado)	Отправляет сниппет (с автодополнением)
+Envía uno de tus snippets del panel	Отправляет один из ваших сниппетов из панели
+Equilibrado	Сбалансированный
+Error	Ошибка
+Error de registro {}	Ошибка записи {}
+Error: {}	Ошибка: {}
+Escenario oculto	Скрытая трибуна
+Escribe algo	Напишите что-нибудь
+Ese Client Secret no es de esta aplicación (o lo has regenerado después de copiarlo).	Этот Client Secret не от этого приложения (или вы сгенерировали его заново после копирования).
+Ese enlace ya está bien (o no lo reconozco).	Эта ссылка уже в порядке (или я её не узнаю).
+Ese mensaje no tiene enlaces que arreglar.	В этом сообщении нет ссылок, которые нужно исправить.
+Ese mensaje no tiene texto (solo adjuntos o embeds).	В этом сообщении нет текста (только вложения или embed).
+Ese mensaje no tiene texto.	В этом сообщении нет текста.
+Eso no es un emoji de servidor. Escríbelo con `:` y elígelo de la lista, o pega uno de un mensaje.	Это не эмодзи сервера. Наберите его через `:` и выберите из списка или вставьте из сообщения.
+Español	Испанский
+Esperando a Discord	Ждём Discord
+Esquinas redondeadas	Скруглённые углы
+Esta app es privada.	Это приложение приватное.
+Estado	Состояние
+Estado de servicios	Состояние служб
+Este enlace se queda igual.	Эта ссылка остаётся как есть.
+Este mensaje no tiene texto que traducir.	В этом сообщении нет текста для перевода.
+Este mensaje ya no está en la caché local.	Этого сообщения уже нет в локальном кэше.
+Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma.	Этот токен от другого приложения, не того, что на шаге 2. Работать будет, но обычно используют одно и то же.
+Estilo	Стиль
+Estilo desconocido.	Неизвестный стиль.
+Etiqueta con el nombre del canal	Метка с названием канала
+Falta el Client Secret	Нет Client Secret
+Falta el token del bot (paso 5 del asistente).	Нет токена бота (шаг 5 мастера).
+Fecha (24/12/2026)	Дата (24/12/2026)
+Fecha corta	Короткая дата
+Fecha de creación de la cuenta, ID, avatar y banner	Дата создания аккаунта, ID, аватар и баннер
+Fecha larga	Длинная дата
+Fecha que cada uno ve en su zona horaria	Дата, которую каждый видит в своём часовом поясе
+Fecha y hora	Дата и время
+Fila «Canales ocultos» encima de la lista de canales del servidor abierto. Un clic despliega los canales que tus roles no te dejan ver, con su tema y quién está en los de voz.	Строка «Скрытые каналы» над списком каналов открытого сервера. Клик раскрывает каналы, которые ваши роли не дают видеть, с темой и тем, кто в голосовых.
+Filtrar por nombre	Фильтр по названию
+Filtrar servidor o canal	Фильтр по серверу или каналу
+Formato de texto	Форматирование текста
+Formato: `#RRGGBB` o `#RGB`	Формат: `#RRGGBB` или `#RGB`
+Foro oculto	Скрытый форум
+Francés	Французский
+Fuentes	Шрифты
+Funcionando: Discord responde por {} canales de voz ocultos.	Работает: Discord отвечает по {} скрытым голосовым каналам.
+Funciones al estilo Vencord que se dibujan encima de Discord. Ninguna modifica el cliente ni su tráfico de red.	Функции в стиле Vencord, которые рисуются поверх Discord. Ни одна не меняет клиент и его сетевой трафик.
+Fundido	Затухание
+Genera una contraseña segura (solo la ves tú)	Создаёт надёжный пароль (видите только вы)
+Grupo con {}	Группа с {}
+Grupo {}	Группа {}
+Grupos	Группы
+Guardado en Horizon dsOverlay (Utilidades → Guardados).	Сохранено в Horizon dsOverlay (Утилиты → Сохранённые).
+Guardados	Сохранённые
+Guardar mensaje	Сохранить сообщение
+HTTP {}	HTTP {}
+Hasta 24 caracteres. Vacío: «Horizon».	До 24 символов. Пусто: «Horizon».
+Herramientas	Инструменты
+Herramientas de mensaje con Alt	Инструменты сообщений по Alt
+Herramientas para escribir en Discord.	Инструменты для письма в Discord.
+Historial de cambios	История изменений
+Hora (18:30)	Время (18:30)
+Hora corta	Короткое время
+Hora larga	Длинное время
+Horizon dsOverlay sigue en la bandeja. Ctrl+Shift+P para abrir el panel.	Horizon dsOverlay остаётся в трее. Панель открывается через Ctrl+Shift+P.
+Horizon guarda el nombre, la categoría y el tema de cada canal que llega a tu cliente, también de los ocultos, por si Discord deja de mandarlos. Llevas {} canales registrados; aquí salen los que ya no están y los renombrados.	Horizon сохраняет название, категорию и тему каждого канала, который доходит до вашего клиента, включая скрытые, на случай, если Discord перестанет их присылать. Записано каналов: {}; здесь показаны исчезнувшие и переименованные.
+Horizon no intercepta el tráfico de red de Discord ni usa tu token: lee la caché que Discord guarda en tu disco y lo que se ve en pantalla. Por eso no puede bloquear ni alterar nada.	Horizon не перехватывает сетевой трафик Discord и не использует ваш токен: он читает кэш, который Discord хранит на диске, и то, что видно на экране. Поэтому он не может ничего блокировать или менять.
+Icono del botón de inicio	Значок кнопки «Главная»
+Iconos de servidores	Значки серверов
+Idioma	Язык
+Idioma (por defecto el de Ajustes)	Язык (по умолчанию из настроек)
+Idioma del programa	Язык программы
+Idioma original: {}	Исходный язык: {}
+Ignora a cualquiera que no seas tú	Игнорирует всех, кроме вас
+Ignorar bots	Игнорировать ботов
+Ignorar mis mensajes	Игнорировать мои сообщения
+Igual que el MessageLogger de Vencord, solo ve los canales que tu cliente tiene cargados: los que abres y tus DMs.	Как MessageLogger в Vencord, видит только каналы, загруженные вашим клиентом: те, что вы открываете, и ваши ЛС.
+Imagen de un emoji de servidor a tamaño completo	Картинка эмодзи сервера в полном размере
+Imagen grande	Большая картинка
+Imagen pequeña	Маленькая картинка
+Imagen: logo de Horizon	Картинка: логотип Horizon
+Imagen: {}	Картинка: {}
+Incluir símbolos (por defecto sí)	Включать символы (по умолчанию да)
+Info de usuario	Информация о пользователе
+Inglés	Английский
+Iniciar	Запустить
+Iniciar comandos	Запустить команды
+Iniciar con Windows	Запускать вместе с Windows
+Iniciar con la app	Запускать вместе с приложением
+Inicio	Главная
+Instalar en mi cuenta	Установить в мой аккаунт
+Intensidad	Интенсивность
+Invertir	Поменять местами
+Ir a Aplicación de Discord	Перейти к «Приложение Discord»
+Ir a {}	Перейти к {}
+Ir al canal	Перейти в канал
+Italiano	Итальянский
+Japonés	Японский
+Jugando a	Играет в
+La actividad que se ve en tu perfil, con el nombre de tu aplicación.	Активность в вашем профиле с названием вашего приложения.
+La autorización ya no es válida ({}). Pulsa «Conectar» otra vez.	Авторизация больше не действительна ({}). Нажмите «Подключить» ещё раз.
+La capa transparente encima de Discord. No modifica el cliente y deja pasar tus clics.	Прозрачный слой поверх Discord. Не меняет клиент и пропускает ваши клики.
+La línea con un resplandor suave hacia dentro.	Линия с мягким свечением внутрь.
+La moneda cae en **{}**	Монета упала на **{}**
+La solicitud de amistad con {} ya no existe	Запроса в друзья от {} больше нет
+Lamas horizontales que se abren en cascada de arriba abajo.	Горизонтальные жалюзи, раскрывающиеся каскадом сверху вниз.
+Lanza una moneda	Подбросить монетку
+Las animaciones de Windows están desactivadas: el marco se queda quieto.	Анимации Windows выключены: рамка неподвижна.
+Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.	Анимации Windows выключены: будет только метка, без движения.
+Las traducciones se piden a Google Translate solo cuando tú las usas.	Переводы запрашиваются у Google Translate, только когда вы ими пользуетесь.
+Lecturas espaciadas: el mínimo de CPU, con las marcas algo más lentas en seguir al chat.	Редкие чтения: минимум нагрузки на ЦП, метки чуть медленнее следуют за чатом.
+Leyendo el mensaje	Читаем сообщение
+Leyendo la caché	Читаем кэш
+Leyendo la interfaz en {} ms	Интерфейс читается за {} мс
+Leyendo sus emojis de la caché…	Читаем эмодзи из кэша…
+Leyendo tus servidores de la caché de Discord…	Читаем ваши серверы из кэша Discord…
+Leyendo tus servidores y DMs de la caché de Discord…	Читаем ваши серверы и ЛС из кэша Discord…
+Lista de amigos	Список друзей
+Lista de miembros, canales de voz y llamadas	Список участников, голосовые каналы и звонки
+Listo	Готово
+Llamada	Звонок
+Lo detectado	Обнаруженное
+Lo guarda en Utilidades → Guardados	Сохраняет в Утилиты → Сохранённые
+Lo que incluye	Что включено
+Lo que pase con la app cerrada se detecta al volver a abrirla.	То, что происходит при закрытом приложении, обнаружится при следующем запуске.
+Lo que quieres traducir	Что нужно перевести
+Lo que se pinta pegado a Discord está en	То, что рисуется прямо на Discord, находится в
+Lo último que ha pasado	Последние события
+Logo delante del texto	Логотип перед текстом
+Los GIF se descargan una vez del CDN público de Discord y se guardan en memoria.	GIF скачиваются один раз из публичного CDN Discord и хранятся в памяти.
+Los colores de Horizon y los efectos que se pintan encima de Discord. Discord no se toca: todo va en el overlay.	Цвета Horizon и эффекты, которые рисуются поверх Discord. Discord не трогается: всё в оверлее.
+Los colores recorren el borde despacio (una vuelta cada 8 s).	Цвета медленно бегут по рамке (один круг за 8 с).
+Los colores van y vuelven por el texto despacio (6 s); se queda quieto con las animaciones de Windows desactivadas	Цвета медленно ходят по тексту туда и обратно (6 с); при выключенных анимациях Windows стоят на месте
+Los que tu Discord tiene guardados. Se leen de la caché: no hace falta entrar en el servidor.	То, что сохранил ваш Discord. Читается из кэша: заходить на сервер не нужно.
+Los sube tu bot (tu aplicación), nunca tu cuenta: el bot tiene que estar en ese servidor con permiso para crear emojis. Los stickers no se copian.	Загружает ваш бот (ваше приложение), а не ваш аккаунт: бот должен быть на этом сервере с правом создавать эмодзи. Стикеры не копируются.
+Los usuarios de los canales de voz de la barra lateral con el color de su rol, aunque no estés en el canal ni hablen.	Пользователи голосовых каналов на боковой панели с цветом своей роли, даже если вы не в канале и они молчат.
+Los últimos borrados y ediciones (30 min)	Последние удаления и правки (30 мин)
+Línea	Линия
+Mantén Alt sobre un mensaje: Traducir, Copiar texto y Datos (el JSON del mensaje).	Удерживайте Alt над сообщением: Перевести, Копировать текст и Данные (JSON сообщения).
+Mantén Alt sobre un nombre: @usuario, cuenta creada, en el servidor desde, amigos desde, roles y servidores en común.	Удерживайте Alt над именем: @пользователь, аккаунт создан, на сервере с, друзья с, роли и общие серверы.
+Marca de Horizon	Знак Horizon
+Marcar todos	Отметить все
+Marcas de borrados	Метки удалений
+Marcas de ediciones	Метки правок
+Marcas de tiempo	Метки времени
+Marco de la ventana	Рамка окна
+Maximizar	Развернуть
+Mensaje borrado	Удалённое сообщение
+Mensaje de {} guardado	Сообщение от {} сохранено
+Mensaje de {}: {}\n{}	Сообщение от {}: {}\n{}
+Mensaje editado	Изменённое сообщение
+Mensajes	Сообщения
+Mensajes borrados y editados en el chat	Удалённые и изменённые сообщения в чате
+Mensajes borrados y editados en los canales que tu cliente tiene cargados.	Удалённые и изменённые сообщения в каналах, загруженных вашим клиентом.
+Mensajes borrados y editados, amistades, servidores, grupos, cambios de nombre y canales ocultos.	Удалённые и изменённые сообщения, дружба, серверы, группы, смены имени и скрытые каналы.
+Mensajes directos	Личные сообщения
+Mi avatar	Мой аватар
+Mientras usas Discord las marcas siguen al chat casi sin retraso. Usa algo más de CPU solo mientras interactúas.	Пока вы пользуетесь Discord, метки следуют за чатом почти без задержки. Чуть больше ЦП только во время взаимодействия.
+Minimizar	Свернуть
+Mira la imagen de Discord fotograma a fotograma (~1 ms cada uno) y mueve marcas y avatares exactamente lo que se desplaza cada lista, a la vez que Discord. Si Windows no deja capturar su ventana, comprueba la posición por accesibilidad cada 2 ms (solo con Discord delante).	Смотрит на картинку Discord кадр за кадром (~1 мс каждый) и сдвигает метки и аватары ровно на столько, на сколько прокручивается каждый список, одновременно с Discord. Если Windows не даёт захватить окно, позиция проверяется через специальные возможности каждые 2 мс (только когда Discord впереди).
+Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar.	Режим редактирования: перетаскивайте виджеты. Закончить: Ctrl+Shift+O.
+Mostrar el tiempo transcurrido	Показывать прошедшее время
+Mostrar en mi perfil	Показывать в моём профиле
+Mostrar la marca	Показывать знак
+Mostrar overlay	Показать оверлей
+Muestra un color	Показывает цвет
+Muestra un color y sus valores	Показывает цвет и его значения
+Más abajo, en «Redirects», pulsa «Add Redirect», pega http://localhost y guarda los cambios.	Ниже, в «Redirects», нажмите «Add Redirect», вставьте http://localhost и сохраните изменения.
+Más antiguos	Сначала старые
+Más recientes	Сначала новые
+Nada coincide con el filtro.	Ничего не подходит под фильтр.
+Nada coincide con la búsqueda.	Ничего не найдено.
+Nada del registro coincide con el filtro.	В журнале ничего не подходит под фильтр.
+Nadie coincide con la búsqueda.	Никто не найден.
+Narrador de voz	Голосовой диктор
+Necesita el token del bot	Нужен токен бота
+Necesita la voz conectada (Aplicación de Discord, paso 4)	Нужен подключённый голос (Приложение Discord, шаг 4)
+Necesita la voz conectada en «Aplicación de Discord» (paso 4).	Нужен подключённый голос в «Приложение Discord» (шаг 4).
+Necesita tu aplicación	Нужно ваше приложение
+Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente).	Нужно ваше приложение Discord (шаги 1 и 2 мастера).
+Negrita	Жирный
+Ninguno	Нет
+Ningún canal ha desaparecido ni cambiado de nombre desde que se registran.	С начала записи ни один канал не исчез и не был переименован.
+No encuentro la caché de Discord. ¿Está instalado el cliente nativo (Discord 2.0)?	Не найден кэш Discord. Установлен ли нативный клиент (Discord 2.0)?
+No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».	Не понимаю эту дату. Попробуйте «2h», «18:30» или «24/12 21:00».
+No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».	Не понимаю это время. Попробуйте «20m», «1h30m» или «18:00».
+No entiendo «{}» (o ya ha pasado).	Не понимаю «{}» (или это время уже прошло).
+No entiendo «{}». Prueba con `en 2h`, `18:30` o `24/12 21:00`.	Не понимаю «{}». Попробуйте `2h`, `18:30` или `24/12 21:00`.
+No existe ninguna aplicación con ese ID. Cópialo de «General Information → Application ID».	Приложения с таким ID нет. Скопируйте его из «General Information → Application ID».
+No hay amigos en la caché todavía.	В кэше пока нет друзей.
+No hay ningún snippet llamado «{}».	Нет сниппета с названием «{}».
+No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	В кэше Discord нет серверов: откройте Discord со своим аккаунтом и вернитесь на эту вкладку.
+No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.	В кэше Discord нет ни серверов, ни ЛС: откройте Discord со своим аккаунтом и вернитесь на эту вкладку.
+No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección.	Кэш Discord не найден, поэтому записывать нечего. Посмотрите вкладку «Обнаружение».
+No se encuentra la caché de Discord. Mira la pestaña Detección.	Кэш Discord не найден. Посмотрите вкладку «Обнаружение».
+No se encuentra «{}»: se usa el logo de Horizon.	«{}» не найден: используется логотип Horizon.
+No se pudo activar «User Install» ({}): {}	Не удалось включить «User Install» ({}): {}
+No se pudo contactar con Discord ({})	Не удалось связаться с Discord ({})
+No se pudo crear la carpeta: {}	Не удалось создать папку: {}
+No se pudo traducir: {}	Не удалось перевести: {}
+No se puede: {}.	Нельзя: {}.
+No se registra en 1 sitio	Не записывается в 1 месте
+No se registra en {} sitios	Не записывается в местах: {}
+No se registra en: ninguno marcado	Не записывается: ничего не отмечено
+No tienes recordatorios pendientes.	Нет ожидающих напоминаний.
+Nombre	Название
+Nombre del snippet	Название сниппета
+Nombres de voz en degradado	Имена в голосе градиентом
+Notas	Заметки
+Nuevo recordatorio	Новое напоминание
+Nuevo snippet	Новый сниппет
+Ocultar / mostrar overlay	Скрыть / показать оверлей
+Ocultar o mostrar el overlay	Скрыть или показать оверлей
+Ocultar overlay	Скрыть оверлей
+Ocultos ahora	Скрыты сейчас
+Olvidar la autorización	Забыть авторизацию
+Onda al hacer clic	Волна при клике
+Opacidad de los widgets	Прозрачность виджетов
+Original	Оригинал
+Overlay activado	Оверлей включён
+Overlay y widgets	Оверлей и виджеты
+PNG, GIF o APNG; los animados se mueven. Se recorta con la misma forma que el botón de Discord.	PNG, GIF или APNG; анимированные двигаются. Обрезается по форме кнопки Discord.
+Paneles pequeños que puedes colocar donde quieras sobre Discord.	Небольшие панели, которые можно разместить где угодно поверх Discord.
+Pantalla (accesibilidad de Windows)	Экран (специальные возможности Windows)
+Para que encaje con la ventana de Windows o con una pantalla de esquinas redondeadas.	Чтобы совпадать с окном Windows или экраном со скруглёнными углами.
+Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.	Чтобы использовать /timestamp, /calc, перевод правым кликом… в любых ЛС. В вашем приложении: «Bot» → «Reset Token» → скопируйте токен.
+Para ver quién está en los canales de voz ocultos, conecta la voz en «Aplicación de Discord».	Чтобы видеть, кто в скрытых голосовых каналах, подключите голос в «Приложение Discord».
+Parar	Остановить
+Paso 5	Шаг 5
+Pasos 1 a 4	Шаги 1–4
+Pasos 1 y 2	Шаги 1 и 2
+Pausar	Пауза
+Pega aquí un enlace	Вставьте ссылку сюда
+Pega el Application ID	Вставьте Application ID
+Pega o escribe el emoji	Вставьте или наберите эмодзи
+Perfil	Профиль
+Persianas	Жалюзи
+Plugins	Плагины
+Ponle de nombre lo que quieras que salga en tu perfil tras «Jugando a» (por ejemplo, Horizon) y pulsa «Create».	Назовите его так, как должно быть видно в профиле после «Играет в» (например, Horizon), и нажмите «Create».
+Por defecto, tú	По умолчанию вы
+Portugués	Португальский
+Preguntando a Discord en qué servidores está tu bot…	Спрашиваем у Discord, на каких серверах ваш бот…
+Primera línea	Первая строка
+Prisma	Призма
+Probar	Попробовать
+Probar la voz	Проверить голос
+Probar un aviso	Проверить уведомление
+Propio	Свой
+Puedes ver todos los canales de tus servidores.	Вы видите все каналы своих серверов.
+Pulsa «Conectar» para autorizar el acceso a la voz	Нажмите «Подключить», чтобы разрешить доступ к голосу
+Pulsa «New Application».	Нажмите «New Application».
+Que lo vean todos (por defecto solo tú)	Пусть видят все (по умолчанию только вы)
+Queda demasiado largo para un mensaje (más de 2000 caracteres).	Слишком длинно для сообщения (больше 2000 символов).
+Quitar de guardados	Убрать из сохранённых
+Quitar rastreadores	Убирать трекеры
+Quién está en los canales de voz ocultos	Кто в скрытых голосовых каналах
+Quién está en tu canal, quién habla y cuánto tiempo llevas, con el color de su rol (necesita tu aplicación)	Кто в вашем канале, кто говорит и сколько вы там, с цветом роли (нужно ваше приложение)
+Quién habla en tu canal de voz. Es la conexión oficial que usan StreamKit y OBS; requiere tu aplicación.	Кто говорит в вашем голосовом канале. Это официальное подключение, которым пользуются StreamKit и OBS; нужно ваше приложение.
+Quién te quita de amigos, cambia de nombre o te saca de un servidor, y desde cuándo sois amigos.	Кто удаляет вас из друзей, меняет имя или убирает с сервера, и с каких пор вы друзья.
+Qué está funcionando ahora y qué te falta por activar.	Что работает сейчас и что осталось включить.
+Qué preguntas	Что спрашиваете
+Qué recordarte	О чём напомнить
+Qué se avisa	О чём сообщать
+Qué se registra y qué se avisa se elige en «Detección».	Что записывать и о чём сообщать, выбирается в «Обнаружение».
+RPC local de Discord	Локальный RPC Discord
+Rapidez	Скорость
+Recalcular	Пересчитать
+Recibidas o retiradas	Полученные или отозванные
+Recordar en 1h	Напомнить через 1 ч
+Recordatorio en el overlay y por DM	Напоминание в оверлее и в ЛС
+Recordatorios	Напоминания
+Redondeo	Скругление
+Registrado el {} · último cambio el {}	Записан {} · последнее изменение {}
+Registrar mensajes borrados y editados	Записывать удалённые и изменённые сообщения
+Registro	Журнал
+Registro de canales	Журнал каналов
+Registro de mensajes vaciado	Журнал сообщений очищен
+Registro en vivo	Журнал в реальном времени
+Reintentar	Повторить
+Relación	Отношения
+Relativo	Относительно
+Relativo (dentro de 2 horas)	Относительно (через 2 часа)
+Reloj	Часы
+Reloj con segundos	Часы с секундами
+Resplandor	Свечение
+Responde con los enlaces del mensaje ya arreglados	Отвечает ссылками из сообщения, уже исправленными
+Restablecer	Сбросить
+Restaurar	Восстановить
+Retraso de alrededor de una décima de segundo mientras usas Discord.	Задержка около десятой доли секунды, пока вы пользуетесь Discord.
+Ruso	Русский
+Rápido	Быстро
+Sales o te echan	Вы вышли или вас выгнали
+Sales o te sacan	Вы вышли или вас убрали
+Salir	Выйти
+Salir de {}	Выйти из {}
+Se abre en segundo plano al iniciar sesión	Открывается в фоне при входе в систему
+Se acabó el temporizador	Таймер закончился
+Se guardan en la pestaña Registro y en un archivo de tu carpeta de datos	Сохраняются на вкладке «Журнал» и в файле в папке данных
+Se pregunta al RPC local de Discord cada 8 segundos mientras el servidor está abierto. El número en verde de la fila es la gente conectada.	Пока сервер открыт, локальный RPC Discord опрашивается каждые 8 секунд. Зелёное число в строке показывает, сколько людей подключено.
+Se puede votar más de una	Можно голосовать за несколько
+Se registra solo en 1 sitio	Записывается только в 1 месте
+Se registra solo en {} sitios	Записывается только в местах: {}
+Se registra solo en: ninguno marcado	Записывается только в: ничего не отмечено
+Se ve siempre que Discord esté a la vista, tenga o no el foco. Si pones otra ventana delante de Discord, también queda delante del overlay.	Виден всегда, когда Discord на экране, в фокусе он или нет. Если поставить другое окно перед Discord, оно окажется и перед оверлеем.
+Seguimiento ultrarrápido	Сверхбыстрое слежение
+Seguir	Продолжить
+Segunda línea	Вторая строка
+Segundo color	Второй цвет
+Separadas por comas o |	Через запятую или |
+Servidor de origen	Исходный сервер
+Servidores	Серверы
+Servidores en común ({})	Общие серверы ({})
+Si lo eliges, se publica directamente	Если выбрать, публикуется сразу
+Si un mensaje desaparece de la caché sin estar claro si se borró, espera unos segundos a ver si desaparece también del chat	Если сообщение исчезает из кэша и неясно, удалено ли оно, подождать несколько секунд, исчезнет ли оно и из чата
+Siempre se guardan en el historial de Amigos; aquí eliges cuáles te avisan.	Всегда сохраняются в истории «Друзья»; здесь вы выбираете, о каких сообщать.
+Siguiente paso: crea tu aplicación de Discord	Следующий шаг: создайте своё приложение Discord
+Silenciado	Микрофон выключен
+Sin abrir este panel; ábrelo con Ctrl+Shift+P	Не открывая эту панель; откройте её через Ctrl+Shift+P
+Sin borrados ni ediciones recientes	Нет недавних удалений и правок
+Sin caché de Discord	Нет кэша Discord
+Sin cambios desde que Horizon empezó a vigilar. Lo que pase con la app cerrada se detecta al abrirla.	Без изменений с тех пор, как Horizon начал следить. То, что происходит при закрытом приложении, обнаружится при запуске.
+Sin categoría	Без категории
+Sin marco	Без рамки
+Sin nada marcado no se registra nada: marca algún servidor o DM.	Если ничего не отмечено, ничего не записывается: отметьте сервер или ЛС.
+Sin nada marcado se registra en todas partes.	Если ничего не отмечено, записывается везде.
+Sitios	Сайты
+Snippets	Сниппеты
+Sobre Discord	Поверх Discord
+Solicitudes	Запросы
+Solo abajo	Только снизу
+Solo en estos	Только в этих
+Solo lo ves tú	Видите только вы
+Solo mensajes directos	Только личные сообщения
+Solo para mí	Только для меня
+Spoiler por letra	Спойлер по буквам
+Spoiler por palabra	Спойлер по словам
+Spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs y otros estilos	Спойлеры, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs и другие стили
+Suena y aparece en el overlay. Los creados con /remind también llegan por DM.	Звучит и появляется в оверлее. Созданные через /remind приходят и в ЛС.
+Tarjeta de usuario	Карточка пользователя
+Tarjeta de usuario con Alt	Карточка пользователя по Alt
+Te avisa de un mensaje dentro de una hora	Напомнит о сообщении через час
+Te lo recordaré <t:{}:R>: {}	Напомню <t:{}:R>: {}
+Te lo recuerdo <t:{}:R>.	Напомню <t:{}:R>.
+Te quitan o aceptan	Удалили или приняли в друзья
+Te recuerda algo (aviso en el overlay y por DM)	Напоминает о чём-то (уведомление в оверлее и в ЛС)
+Telón	Занавес
+Tema	Тема
+Temporizador	Таймер
+Texto	Текст
+Texto a traducir a «{}»	Текст для перевода на «{}»
+Texto de la imagen grande	Текст большой картинки
+Texto de la imagen pequeña	Текст маленькой картинки
+Texto del mensaje copiado	Текст сообщения скопирован
+Texto {}	Текст {}
+Textos guardados: pégalos desde el widget del overlay o envíalos con /snippet.	Сохранённые тексты: вставляйте их из виджета оверлея или отправляйте через /snippet.
+Tipo	Тип
+Tira dados	Бросает кости
+Tiñe Discord entero con el acento. Por encima del 10 % el texto de Discord pierde contraste.	Окрашивает весь Discord акцентом. Выше 10 % текст Discord теряет контраст.
+Todas	Все
+Todavía no has guardado nada. Con los comandos activos, haz clic derecho en un mensaje → Apps → Guardar mensaje.	Вы пока ничего не сохранили. Включив команды, нажмите правой кнопкой на сообщение → Приложения → Сохранить сообщение.
+Todavía no hay nada. Cuando alguien borre o edite un mensaje en un canal que tengas abierto o en tus DMs, aparecerá aquí y marcado en el chat.	Пока ничего нет. Когда кто-то удалит или изменит сообщение в открытом канале или в ваших ЛС, оно появится здесь и будет отмечено в чате.
+Todavía no se ha detectado nada. Cuando alguien borre o edite un mensaje, o cambie algo en tu lista de amigos, aparecerá aquí.	Пока ничего не обнаружено. Когда кто-то удалит или изменит сообщение или что-то поменяется в списке друзей, это появится здесь.
+Todo	Всё
+Todos	Все
+Token del bot	Токен бота
+Token guardado (cifrado)	Токен сохранён (зашифрован)
+Token no válido. En «Bot» pulsa «Reset Token» y copia el nuevo.	Недействительный токен. В «Bot» нажмите «Reset Token» и скопируйте новый.
+Traducción	Перевод
+Traduce un texto	Переводит текст
+Traduce un texto, solo para ti o para todos	Переводит текст, только для вас или для всех
+Traduciendo	Перевод
+Traducir	Перевести
+Traducir a	Перевести на
+Traducir al idioma	Перевести на язык
+Traducir · Ver en bruto	Перевести · Исходник
+Traducir, copiar y ver datos	Перевести, копировать и посмотреть данные
+Traductor	Переводчик
+Transforma un texto (spoilers, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)	Преобразует текст (спойлеры, aLtErNaDo, ᴠᴇʀsᴀʟɪᴛᴀs…)
+Transiciones de canal	Переходы между каналами
+Tu ID de usuario	Ваш ID пользователя
+Tu aplicación	Ваше приложение
+Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.	Ваш бот не подключён. Включите его в «Приложение Discord» и вернитесь сюда.
+Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.	Вашего бота нет ни на одном другом сервере. Добавьте его на целевой сервер кнопкой ниже.
+Un Application ID son 17 a 20 cifras, sin espacios.	Application ID состоит из 17–20 цифр без пробелов.
+Un rombo que crece y se apaga donde haces clic dentro de Discord	Ромб, который растёт и гаснет там, где вы кликаете в Discord
+Un telón con el borde en diagonal se retira hacia la derecha.	Занавес с диагональным краем уходит вправо.
+Un velo del color de fondo que se desvanece y una línea que se abre desde el centro.	Вуаль цвета фона растворяется, а из центра раскрывается линия.
+Una aplicación tuya del Developer Portal activa tres cosas: Rich Presence, la voz con colores de rol y los comandos en cualquier DM. Se hace una vez; cada dato se comprueba al pegarlo.	Одно ваше приложение из Developer Portal включает три вещи: Rich Presence, голос с цветами ролей и команды в любых ЛС. Делается один раз; каждое поле проверяется при вставке.
+Una encuesta lleva de 2 a 10 opciones (has puesto {}). Sepáralas con comas o con |.	В опросе от 2 до 10 вариантов (у вас {}). Разделяйте их запятыми или |.
+Una franja de luz en diagonal cruza el chat mientras se aclara.	Диагональная полоса света пересекает чат, пока он светлеет.
+Una línea fina por el borde, del acento al segundo color.	Тонкая линия по краю, от акцента ко второму цвету.
+Unidad de destino	Целевая единица
+Unidad de origen	Исходная единица
+Unidades: longitud, peso, volumen, velocidad, datos, tiempo y temperatura	Единицы: длина, вес, объём, скорость, данные, время и температура
+Usa los dos colores del tema elegido arriba, con el centro un poco más claro.	Использует два цвета выбранной выше темы, с центром чуть светлее.
+Usuario	Пользователь
+Usuario {}	Пользователь {}
+Utilidades	Утилиты
+Vaciar el registro de mensajes	Очистить журнал сообщений
+Velo de color	Цветная вуаль
+Velocidad	Скорость
+Ver avatar	Показать аватар
+Ver avatar · Info de usuario	Показать аватар · Информация о пользователе
+Ver en bruto	Исходник
+Ver una vista previa sobre Discord	Предпросмотр поверх Discord
+Vigilando {} cuenta(s)	Отслеживается аккаунтов: {}
+Violeta	Фиолетовый
+Vista previa	Предпросмотр
+Volumen	Громкость
+Volver a las posiciones iniciales	Вернуть исходные позиции
+Volver al de Horizon	Вернуть значок Horizon
+Voz	Голос
+Voz activada	Голос включён
+Voz con colores	Цветной голос
+Voz con colores de rol	Голос с цветами ролей
+Widgets	Виджеты
+X / Twitter	X / Twitter
+Ya he añadido el redirect y guardado los cambios	Я добавил redirect и сохранил изменения
+Ya no estás en el grupo {}	Вы больше не в группе {}
+Ya no estás en el servidor {}	Вы больше не на сервере {}
+Ya no llega a tu cliente aunque el servidor sí: lo borraron o dejaste de recibirlo.	Сервер есть, но канал больше не доходит до вашего клиента: его удалили или вы перестали его получать.
+Ya tengo una	У меня уже есть
+[adjunto]	[вложение]
+\nAdjuntos:\n{}	\nВложения:\n{}
+```\n{}\n```-# Generada en tu PC con el generador seguro del sistema; no se guarda en ningún sitio.	```\n{}\n```-# Создан на вашем ПК системным надёжным генератором; нигде не сохраняется.
+aLtErNaDo	aLtErNaDo
+abril	апреля
+agosto	августа
+amigos	друзья
+apagado	выключено
+bloqueado	заблокирован
+borrado {}{}	удалено {}{}
+bot desconectado	бот отключён
+bsky.app → bskx.app	bsky.app → bskx.app
+canal {}	канал {}
+caras inválidas	неверное число граней
+cerrado	закрыто
+como {}	как {}
+código de dos letras: es, en, fr…	двухбуквенный код: es, en, fr…
+datos	данные
+dentro de {}	через {}
+desconocido '{}'	неизвестно '{}'
+desde {} ({})	с {} ({})
+diciembre	декабря
+domingo	воскресенье
+editado {}{}	изменено {}{}
+en 2h · 18:30 · mañana 10:00 · 24/12 21:00	2h · 18:30 · завтра 10:00 · 24/12 21:00
+en {}	в {}
+enero	января
+entre 1 y 100 dados de 2 a 1000 caras	от 1 до 100 костей с 2–1000 гранями
+enviado {}	отправлено {}
+esquinas rectas	прямые углы
+expresión incompleta	неполное выражение
+falta ')'	не хватает ')'
+febrero	февраля
+fecha desconocida	неизвестная дата
+función desconocida '{}'	неизвестная функция '{}'
+hace {}	{} назад
+hace {} s	{} с назад
+instagram.com → ddinstagram.com	instagram.com → ddinstagram.com
+jueves	четверг
+julio	июля
+junio	июня
+longitud	длина
+lunes	понедельник
+martes	вторник
+marzo	марта
+masa	масса
+mayo	мая
+mañana 18:00	завтра 18:00
+mes:abr	апр
+mes:ago	авг
+mes:dic	дек
+mes:ene	янв
+mes:feb	фев
+mes:jul	июл
+mes:jun	июн
+mes:mar	мар
+mes:may	мая
+mes:nov	ноя
+mes:oct	окт
+mes:sep	сен
+miércoles	среда
+modificador inválido	неверный модификатор
+no conozco la unidad «{}»	не знаю единицу «{}»
+no se pudo descargar (HTTP {})	не удалось скачать (HTTP {})
+nombre	название
+nombre recordado	запомненное имя
+noviembre	ноября
+número de dados inválido	неверное число костей
+número inválido '{}'	неверное число '{}'
+octubre	октября
+opción:a	в
+opción:cuando	когда
+opción:dados	кости
+opción:de	из
+opción:emoji	эмодзи
+opción:enlace	ссылка
+opción:estilo	стиль
+opción:expresion	выражение
+opción:formato	формат
+opción:hex	hex
+opción:horas	часы
+opción:longitud	длина
+opción:nombre	имя
+opción:opciones	варианты
+opción:pregunta	вопрос
+opción:privado	приватно
+opción:publico	публично
+opción:simbolos	символы
+opción:texto	текст
+opción:usuario	пользователь
+opción:valor	значение
+opción:varias	несколько
+p. ej. #7c6cff	напр. #7c6cff
+p. ej. '20m', '1h30m', 'mañana 9:00'	напр. '20m', '1h30m', 'завтра 9:00'
+p. ej. 'en 2h', '18:30', 'mañana 10:00', '24/12 21:00'	напр. '2h', '18:30', 'завтра 10:00', '24/12 21:00'
+p. ej. (2+3)^2 / 4	напр. (2+3)^2 / 4
+p. ej. 2d6+3 (por defecto 1d20)	напр. 2d6+3 (по умолчанию 1d20)
+pesa {} KB y Discord admite como mucho 256 KB	весит {} КБ, а Discord принимает не больше 256 КБ
+reddit.com → rxddit.com	reddit.com → rxddit.com
+respuesta inesperada del traductor	неожиданный ответ переводчика
+septiembre	сентября
+sin datos	нет данных
+sin nombre	без названия
+sin permiso para crear emojis	нет права создавать эмодзи
+sobra texto en la posición {}	лишний текст в позиции {}
+solicitud enviada	запрос отправлен
+sábado	суббота
+te ha enviado solicitud	прислал вам запрос
+temperatura	температура
+tiempo	время
+tiktok.com → tnktok.com	tiktok.com → tnktok.com
+todavía no	пока нет
+tuviste acceso	был доступ
+unos segundos	несколько секунд
+usa el formato NdM, p. ej. 2d6	используйте формат NdM, напр. 2d6
+utm_*, si=, fbclid, igsh (como ClearURLs)	utm_*, si=, fbclid, igsh (как ClearURLs)
+velocidad	скорость
+ver original	показать оригинал
+viernes	пятница
+volumen	объём
+x.com → fixupx.com (vídeos e imágenes en el chat)	x.com → fixupx.com (видео и картинки в чате)
+y {} errores más	и ещё ошибок: {}
+ya no está	больше нет
+{0} de {1} de {2}	{0} {1} {2}
+{0} de {1} de {2} {3}	{0} {1} {2} {3}
+{0}, {1} {2}	{0}, {1} {2}
+{4}, {0} de {1} de {2} {3}	{4}, {0} {1} {2} {3}
+{:.0} px	{:.0} px
+{nombre} ha entrado	{name} зашёл
+{nombre} se ha ido	{name} вышел
+{nombre} se sustituye por el nombre de la persona.	{name} заменяется именем человека.
+{} (mientras estabas fuera)	{} (пока вас не было)
+{} ahora se llama {}	{} теперь зовётся {}
+{} amigos · {} bloqueados · {} solicitudes recibidas	друзей: {} · заблокировано: {} · входящих запросов: {}
+{} arreglados en esta sesión	исправлено за сеанс: {}
+{} años	{} г.
+{} borró en {}: {}	{} удалил в {}: {}
+{} borró un mensaje en {}	{} удалил сообщение в {}
+{} canales ocultos en {} servidores	скрытых каналов: {} на серверах: {}
+{} cuenta(s) · {} borrados en 24 h	аккаунтов: {} · удалено за 24 ч: {}
+{} días	{} дн.
+{} editó en {}: {}	{} изменил в {}: {}
+{} editó un mensaje en {}	{} изменил сообщение в {}
+{} emojis ({} animados) y {} stickers. Un clic marca o desmarca.	Эмодзи: {} (анимированных: {}), стикеров: {}. Клик отмечает или снимает отметку.
+{} en voz	{} в голосе
+{} es {} y {} es {}: no se pueden convertir	{} относится к «{}», а {} к «{}»: перевести нельзя
+{} está ahora bloqueado	{} теперь заблокирован
+{} horas	{} ч
+{} mensajes borrados	удалённых сообщений: {}
+{} meses	{} мес.
+{} minutos	{} мин
+{} se ha silenciado	{} выключил микрофон
+{} te ha enviado una solicitud de amistad	{} отправил вам запрос в друзья
+{} ya no está en tu lista de amigos	{} больше нет в вашем списке друзей
+{} ya no está silenciado	{} включил микрофон
+{} · suelta Alt para cerrar	{} · отпустите Alt, чтобы закрыть
+{}: {} de {} hechos	{}: готово {} из {}
+{}… {} de {}	{}… {} из {}
+«Instalar en mi cuenta» abre Discord para añadir la aplicación a tu cuenta (una vez). Después escribe / en cualquier DM.	«Установить в мой аккаунт» открывает Discord, чтобы добавить приложение в ваш аккаунт (один раз). Потом наберите / в любых ЛС.
+«Mensaje borrado» en el hueco donde estaba el mensaje y «ver original» en los editados. Un clic muestra el contenido.	«Удалённое сообщение» на месте сообщения и «показать оригинал» у изменённых. Клик показывает содержимое.
+«User Install» activado en tu aplicación.	«User Install» включён в вашем приложении.
+«sin datos»: Discord no dice quién está en ese canal.	«нет данных»: Discord не сообщает, кто в этом канале.
+«{}» es demasiado larga: cada opción admite 55 caracteres.	«{}» слишком длинный: в каждом варианте до 55 символов.
+· por DM	· через ЛС
+¿Discord abierto? {}	Discord открыт? {}
+¿No aparece lo que buscas? Quita el filtro o la búsqueda para ver todos los plugins.	Не видите нужное? Уберите фильтр или поиск, чтобы увидеть все плагины.
+¿Qué te recuerdo?	О чём напомнить?
+Ámbar	Янтарный
+Índigo	Индиго
+Última lectura de la interfaz: {} ms	Последнее чтение интерфейса: {} мс
+Última lectura {} · {} ms. Solo se lee cuando Discord guarda algo nuevo.	Последнее чтение {} · {} мс. Читается, только когда Discord сохраняет что-то новое.
+Últimos arreglados	Последние исправленные
+ɐɹɹᴉqɐ ɐɾo	ɐɹɹᴉqɐ ɐɾo
+ᴠᴇʀsᴀʟɪᴛᴀs	ᴠᴇʀsᴀʟɪᴛᴀs
+Ｅｓｐａｃｉａｄｏ	Ｗｉｄｅ
+🇪 🇲 🇴 🇯 🇮	🇪 🇲 🇴 🇯 🇮
+Al pasar el ratón por un servidor de la barra, las caras de quien está en voz y, aparte, de quien está en canales de voz ocultos.	При наведении на сервер в панели видны лица тех, кто в голосе, и отдельно тех, кто в скрытых голосовых каналах.
+Bloqueados	Заблокированные
+Colección	Коллекция
+Conexiones	Подключения
+Desde el {}	С {}
+Efecto de perfil: {}	Эффект профиля: {}
+Faltan las insignias y la biografía: abre tu perfil una vez en Discord (clic en tu avatar) y Discord lo guardará.	Нет значков и описания: откройте свой профиль в Discord один раз (клик по аватару), и Discord его сохранит.
+Insignias	Значки
+Leyendo tu perfil de la caché de Discord…	Читаем ваш профиль из кэша Discord…
+Mejoras de servidor	Бусты серверов
+No encuentro tu cuenta en la caché de Discord.	Не нахожу ваш аккаунт в кэше Discord.
+Placa de nombre: {}	Табличка с именем: {}
+Sin Nitro	Без Nitro
+Sin verificación en dos pasos · correo sin verificar	Без двухфакторной аутентификации · почта не подтверждена
+Sin verificación en dos pasos · correo verificado	Без двухфакторной аутентификации · почта подтверждена
+Verificación en dos pasos · correo sin verificar	Двухфакторная аутентификация · почта не подтверждена
+Verificación en dos pasos · correo verificado	Двухфакторная аутентификация · почта подтверждена
+Voz al pasar por un servidor	Голос при наведении на сервер
+{} objetos	предметов: {}
+{} recibidas · {} enviadas	получено: {} · отправлено: {}
+Borrar del registro	Удалить из журнала
+Borrar estas {} del registro	Удалить эти записи из журнала: {}
+Borrar	Удалить
+Cancelar	Отмена
+¿Borrar esta entrada del registro? No se puede deshacer.	Удалить эту запись из журнала? Это нельзя отменить.
+¿Borrar {} entradas del registro? No se puede deshacer.	Удалить записи из журнала: {}? Это нельзя отменить.
+Borrar {} seleccionadas	Удалить выбранные: {}
+En Discord desde el {}	В Discord с {}
+Grosor	Толщина
+La línea con un resplandor suave hacia fuera.	Линия с мягким свечением наружу.
+Las animaciones de Windows están desactivadas: el reborde se queda quieto.	Анимации Windows выключены: обводка неподвижна.
+Los colores dan la vuelta al botón despacio (una vuelta cada 4 s).	Цвета медленно обходят кнопку (один круг за 4 с).
+Quedan {} · 200 con Nitro	Осталось {} · 200 с Nitro
+Quedan {}	Осталось {}
+Quitar la selección	Снять выделение
+Reborde del botón	Обводка кнопки
+Seleccionar lo que se ve	Выделить видимое
+Seleccionar	Выделить
+Sin reborde	Без обводки
+Sobre mí	Обо мне
+Solo se borra de Horizon: en Discord no cambia nada.	Удаляется только из Horizon: в Discord ничего не меняется.
+Suscripción	Подписка
+Una línea alrededor del botón, de un color al otro.	Линия вокруг кнопки, от одного цвета к другому.
+{} borradas del registro	Удалено из журнала: {}
+¿Vaciar todo el registro de mensajes? No se puede deshacer.	Очистить весь журнал сообщений? Это нельзя отменить.
+Menos	Меньше
+Ver las {} insignias	Показать значки: {}
+Al escribir y enviar	При наборе и отправке
+Efectos en el cuadro de mensaje de Discord: donde está el cursor cada vez que escribes y al enviar.	Эффекты в поле сообщения Discord: там, где курсор, при каждом наборе и при отправке.
+Al escribir	При наборе
+Nada	Ничего
+Chispas	Искры
+Rombos	Ромбы
+Estela	Шлейф
+Sin efecto al escribir.	Без эффекта при наборе.
+Chispas que saltan desde el cursor con cada tecla.	Искры летят от курсора при каждом нажатии.
+Un rombo pequeño sube desde el cursor y se apaga.	Маленький ромб поднимается от курсора и гаснет.
+Una línea de luz bajo lo último que has escrito.	Полоска света под последним набранным.
+Al enviar	При отправке
+Despegue	Взлёт
+Estallido	Взрыв
+Barrido	Блик
+Sin efecto al enviar.	Без эффекта при отправке.
+Un rombo sale disparado hacia el chat con una estela.	Ромб со шлейфом улетает в чат.
+Rombos y chispas estallan desde el final del mensaje.	Ромбы и искры разлетаются от конца сообщения.
+Un reflejo de luz cruza el cuadro y su borde se ilumina.	Блик света пересекает поле, и его край загорается.
+Tamaño	Размер
+Las animaciones de Windows están desactivadas: estos efectos no se ven.	Анимации Windows выключены: эти эффекты не видны.
+Horizon mira cuántas letras tiene el cuadro y dónde está el cursor, con la accesibilidad de Windows, y si pulsas Intro, para saber que has enviado. No lee el resto del teclado ni guarda lo que escribes.	Horizon через специальные возможности Windows смотрит, сколько букв в поле и где курсор, а также нажали ли вы Enter, чтобы знать об отправке. Остальные клавиши он не читает и набранное не сохраняет.
+Así se ve al escribir	Так это выглядит при наборе
+Enviar mensaje	Отправить сообщение
+Repetir	Повторить
+Ambiente y ratón	Атмосфера и мышь
+Ambiente	Атмосфера
+Borde mientras escribes	Рамка при наборе
+Cometa	Комета
+Copos que caen despacio y se mecen; los cercanos, más grandes y rápidos.	Медленно падающие и покачивающиеся снежинки; ближние крупнее и быстрее.
+El borde de la caja del mensaje se enciende mientras tiene el foco y se apaga al salir.	Рамка поля сообщения светится, пока оно в фокусе, и гаснет при выходе.
+Estela del ratón	Шлейф мыши
+Estrellas	Звёзды
+Nieve	Снег
+Partículas sobre Discord y una estela detrás del ratón, con los colores del tema.	Частицы поверх Discord и шлейф за мышью, в цветах темы.
+Pasa el ratón por aquí	Наведите мышь сюда
+Rombos diminutos que titilan y suben muy despacio.	Крошечные ромбы мерцают и очень медленно поднимаются.
+Rombos pequeños que se quedan atrás y se apagan.	Маленькие ромбы остаются позади и гаснут.
+Se pinta unas 30 veces por segundo mientras Discord está a la vista: usa algo más de procesador.	Рисуется около 30 раз в секунду, пока Discord на виду: немного больше нагрузка на процессор.
+Sin borde	Без рамки
+Sin estela.	Без шлейфа.
+Sin partículas.	Без частиц.
+Una cola de luz que se afina detrás del ratón.	Хвост света, сужающийся за мышью.
+Solo cursores de Windows (.cur o .ani).	Только курсоры Windows (.cur или .ani).
+Windows no reconoce ese archivo como cursor.	Windows не распознаёт этот файл как курсор.
+Al salir de Discord vuelve el tuyo de Windows.	При выходе из Discord возвращается ваш курсор Windows.
+Cursor en Discord	Курсор в Discord
+El de Windows	Курсор Windows
+Elegir archivo	Выбрать файл
+Escribir texto	Ввод текста
+Flecha normal	Обычная стрелка
+Mano (enlaces y botones)	Рука (ссылки и кнопки)
+Quitar	Убрать
+Sirven los .cur y .ani de las webs de cursores. Se guarda una copia en la carpeta de Horizon.	Подходят .cur и .ani с сайтов курсоров. Копия сохраняется в папке Horizon.
+Un cursor descargado (.cur o .ani) que solo se ve con el ratón encima de Discord.	Скачанный курсор (.cur или .ani), видимый только когда мышь над Discord.
+Usar cursor propio	Свой курсор
+Windows no deja cambiar el cursor de una sola ventana: se cambia el del sistema al entrar en Discord y se devuelve al salir. Si Horizon se cerrara de golpe, se devuelve al abrirlo otra vez.	Windows не позволяет менять курсор одного окна: при входе в Discord меняется системный, при выходе возвращается. Если Horizon закроется внезапно, курсор вернётся при следующем запуске.
+Isla	Остров
+Usar la isla	Включить остров
+Avisos dentro de la isla	Уведомления в острове
+Borrados, recordatorios y demás avisos salen en la isla en vez de en la pila de arriba	Удаления, напоминания и прочие уведомления показываются в острове, а не в стопке сверху
+Abrir al pasar el ratón	Открывать при наведении
+{} avisos sin leer en Discord	Непрочитанных уведомлений в Discord: {}
+Nadie habla ahora	Сейчас никто не говорит
+Hablando: {}	Говорит: {}
+en pausa	на паузе
+A cero	Обнулить
+Abajo	Снизу
+Abajo queda encima del cuadro de mensaje mientras está abierta o con un aviso.	Снизу он перекрывает поле сообщения, пока открыт или показывает уведомление.
+Abierta	Открытый
+Activa la isla para ver aquí la música que suena.	Включите остров, чтобы видеть здесь играющую музыку.
+Al dejar el ratón encima un momento.	Если задержать на нём мышь.
+Alineación	Выравнивание
+Arriba	Сверху
+Así se ve un aviso en la isla	Так выглядит уведомление в острове
+Avisos sin leer	Непрочитанные уведомления
+Borde	Рамка
+Cambiar con música sonando	Менять, когда играет музыка
+Cambiar en llamada	Менять во время звонка
+Centro	По центру
+Color del borde	Цвет рамки
+Colores	Цвета
+Con colores claros el texto pasa a oscuro solo, para que se lea.	На светлых цветах текст сам становится тёмным, чтобы читался.
+Con un aviso	С уведомлением
+Degradado	Градиент
+Derecha	Справа
+Desactivada por defecto. Todo lo de esta página se ve aquí abajo aunque esté apagada.	По умолчанию выключен. Всё на этой странице видно ниже, даже когда он выключен.
+Desplazamiento	Смещение
+Dividida	Раздельный
+El icono en una burbuja aparte y el resto al lado; al abrirse se juntan.	Значок в отдельном пузыре, остальное рядом; при открытии они сливаются.
+El icono pasa a ser unas barras que se mueven cuando alguien habla, y el lado, el tiempo de llamada	Значок превращается в полоски, которые двигаются, когда кто-то говорит, а сбоку показывается время звонка
+El icono pasa al otro extremo y el resto se ordena al revés	Значок уходит на другой край, остальное идёт в обратном порядке
+En qué borde de Discord va y hacia qué lado.	К какому краю Discord он крепится и в какую сторону.
+Fecha	Дата
+Flotando, con las esquinas poco redondeadas.	Парящий, с чуть скруглёнными углами.
+Flotando, con los extremos redondos.	Парящий, с круглыми концами.
+Forma	Форма
+Forma, colores y tamaño.	Форма, цвета и размер.
+Hora	Время
+Hora y fecha	Время и дата
+Icono	Значок
+Icono a la derecha	Значок справа
+Imagen propia	Своя картинка
+Izquierda	Слева
+La canción ocupa el centro y su portada el icono mientras suena	Пока играет, песня занимает центр, а обложка занимает значок
+La forma Mac va siempre pegada al borde.	Форма Mac всегда прилегает к краю.
+La música sale cuando algo suena en Windows (Spotify, el navegador...).	Музыка появляется, когда в Windows что-то играет (Spotify, браузер...).
+La música trae portada, progreso y botones para la canción anterior, pausar y la siguiente. Mientras la isla está abierta con la música, su zona recibe clics.	У музыки есть обложка, прогресс и кнопки «назад», «пауза» и «вперёд». Пока остров открыт с музыкой, эта область принимает клики.
+Lado	Сбоку
+Las animaciones de Windows están desactivadas: el borde se queda quieto.	Анимации Windows выключены: рамка неподвижна.
+Lo que se ve siempre, al lado del icono.	То, что всегда видно рядом со значком.
+Lo que va en el extremo de la isla.	То, что стоит на краю острова.
+Logo de Horizon	Логотип Horizon
+Mac	Mac
+Música	Музыка
+Música que suena	Играющая музыка
+Negro	Чёрный
+Opacidad	Непрозрачность
+PNG, GIF o APNG; los animados se mueven.	PNG, GIF или APNG; анимированные двигаются.
+Pastilla	Таблетка
+Pegada al borde, con las esquinas de fuera curvadas hacia dentro, como el notch de un Mac.	Прилегает к краю, внешние углы загнуты внутрь, как вырез на Mac.
+Posición	Положение
+Qué enseña abierta	Что показывать в открытом
+Qué enseña recogida	Что показывать в свёрнутом
+Recogida	Свёрнутый
+Relleno	Заливка
+Rombo	Ромб
+Separación del borde	Отступ от края
+Servidor o conversación	Сервер или беседа
+Servidor y canal	Сервер и канал
+Si algo no tiene nada que enseñar (sin música, sin temporizador...), su hueco desaparece. Los avisos sin leer salen solos en un globo rojo si no los has puesto en un hueco.	Если пункту нечего показать (нет музыки, нет таймера...), его место исчезает. Непрочитанные уведомления появляются сами в красном пузыре, если вы не поставили их в слот.
+Sin imagen elegida: se usa el logo de Horizon.	Картинка не выбрана: используется логотип Horizon.
+Tarjeta	Карточка
+Tema oscurecido	Затемнённая тема
+Tu llamada	Ваш звонок
+Un color	Один цвет
+Una pieza arriba o abajo de Discord, como el notch de un Mac, que enseña lo que elijas y crece cuando pasa algo. Solo recibe clics abierta y con los botones de la música; si no, lo de debajo se sigue usando.	Деталь сверху или снизу Discord, как вырез на Mac, которая показывает выбранное и растёт, когда что-то происходит. Принимает клики только открытой и с кнопками музыки; иначе то, что под ней, работает как обычно.
+Volver al estilo inicial	Вернуть исходный стиль
+Conexión de voz activa: sale en cualquier llamada, de servidor o de MD.	Голосовое подключение активно: показывается в любом звонке, на сервере или в ЛС.
+Conectando con la voz de Discord…	Подключаемся к голосу Discord…
+está desactivada	выключено
+Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}	Звонки показываются через голосовое подключение в «Приложение Discord», а сейчас оно не активно: {}
+17 a 20 cifras	от 17 до 20 цифр
+Bajando la lista de juegos de Discord (solo la primera vez)…	Скачиваем список игр Discord (только в первый раз)…
+Busca entre los juegos que Discord sabe detectar.	Поиск среди игр, которые Discord умеет обнаруживать.
+Cuenta desde que lo activas o cambias de juego	Считается с момента включения или смены игры
+Discord enseña en tu perfil «Jugando a …» con el juego que elijas, con su nombre y su icono, como si lo tuvieras abierto. No hace falta tu aplicación.	Discord показывает в вашем профиле «Играет в …» с выбранной игрой, её названием и значком, как будто она открыта. Ваше приложение не нужно.
+Discord no tiene ningún juego ni aplicación con ese ID.	У Discord нет игры или приложения с таким ID.
+El ID de la aplicación del juego. Con el modo desarrollador de Discord: clic derecho en el juego de un perfil, «Copiar ID».	ID приложения игры. В режиме разработчика Discord: правый клик по игре в профиле, «Копировать ID».
+Elegido	Выбрана
+Escribe al menos dos letras.	Наберите хотя бы две буквы.
+ID {}	ID {}
+Juego simulado	Имитация игры
+Mostrar el tiempo jugando	Показывать время в игре
+No se pudo leer la lista de juegos ({})	Не удалось прочитать список игр ({})
+Un ID son 17 a 20 cifras, sin espacios.	ID состоит из 17–20 цифр без пробелов.
+Ningún juego con ese nombre. Prueba con otra palabra o con su ID.	Нет игры с таким названием. Попробуйте другое слово или её ID.
+Nombre del juego	Название игры
+Por su ID	По ID
+Por su nombre	По названию
+Preguntando a Discord…	Спрашиваем Discord…
+Quitar de recientes	Убрать из недавних
+Recientes	Недавние
+Todavía no has elegido ningún juego: búscalo abajo por su ID o por su nombre.	Вы ещё не выбрали игру: найдите её ниже по ID или названию.
+Tus amigos ya lo ven. Desaparece al apagarlo o al cerrar Horizon.	Друзья уже видят. Исчезнет, когда выключите или закроете Horizon.
+Usar	Выбрать
+Cómo llega a Discord	Как это попадает в Discord
+Solo en el perfil	Только в профиле
+Detectado de verdad	Настоящее обнаружение
+Por Rich Presence: sale «Jugando a …», pero Discord no lo cuenta como jugado (ni racha ni tiempo).	Через Rich Presence: видно «Играет в …», но Discord не засчитывает игру (ни серии, ни времени).
+Horizon abre un programa vacío, sin nada a la vista, con el nombre del ejecutable del juego. Discord lo detecta como el juego de verdad: cuenta para la racha y el tiempo jugado. Se cierra al apagarlo o al cerrar Horizon.	Horizon открывает пустую программу, ничего не показывающую, с именем исполняемого файла игры. Discord обнаруживает её как настоящую игру: засчитываются серия и время в игре. Закрывается, когда выключите или закроете Horizon.
+Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.	Это обман обнаружения Discord: для заданий это против его правил, и риск для аккаунта на вас.
+Abierto «{}»: Discord lo detecta en unos segundos.	Запущен «{}»: Discord обнаружит его через несколько секунд.
+Ninguno de los dos modos toca Discord ni usa tu cuenta.	Ни один из режимов не трогает Discord и не использует ваш аккаунт.
+Este juego no está en la lista de juegos que Discord detecta: usa el modo «Solo en el perfil».	Этой игры нет в списке игр, которые обнаруживает Discord: используйте режим «Только в профиле».
+Discord no detecta este juego en Windows: usa el modo «Solo en el perfil».	Discord не обнаруживает эту игру в Windows: используйте режим «Только в профиле».
+Nombre de ejecutable no válido	Недопустимое имя исполняемого файла
+Acerca de	О программе
+· desarrollado por {}	· разработчик: {}
+Gratis y de código abierto. Si te resulta útil, puedes apoyar el proyecto en Ko-fi.	Бесплатно и с открытым кодом. Если программа вам полезна, можно поддержать проект на Ko-fi.
+Apoyar en Ko-fi	Поддержать на Ko-fi
+Código en GitHub	Код на GitHub
+Abrir la página de descargas	Открыть страницу загрузки
+Actualización {}	Обновление {}
+Actualizar ahora	Обновить сейчас
+Buscando actualizaciones…	Поиск обновлений…
+Buscar actualizaciones al abrir Horizon	Проверять обновления при запуске Horizon
+Buscar actualizaciones	Проверить обновления
+Buscar ahora	Проверить сейчас
+Descargando la actualización… {}%	Загрузка обновления… {}%
+Descargar la nueva versión	Скачать новую версию
+Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	Эта копия установлена не через установщик: новую версию скачайте со страницы загрузки.
+Hay una versión nueva: {}	Доступна новая версия: {}
+Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	Читает файл version.txt из репозитория GitHub при запуске и каждые 6 часов. Ничего вашего не отправляется.
+No se pudo completar: {}	Не удалось завершить: {}
+Tienes la última versión	У вас последняя версия
+Ver en Ajustes	Открыть в настройках
+El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	Скачанный установщик не совпадает со своим отпечатком SHA-256: он не был открыт.
+Hay una versión nueva de Horizon: {}	Доступна новая версия Horizon: {}
+No se pudo abrir el instalador: {}	Не удалось открыть установщик: {}
+el servidor respondió {}	сервер ответил {}
+version.txt no tiene un número de versión	в version.txt нет номера версии
