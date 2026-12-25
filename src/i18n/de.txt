@@ -1114,15 +1114,39 @@ Buscar actualizaciones al abrir Horizon	Beim Öffnen von Horizon nach Updates su
 Buscar actualizaciones	Nach Updates suchen
 Buscar ahora	Jetzt suchen
 Descargando la actualización… {}%	Update wird heruntergeladen… {} %
-Descargar la nueva versión	Neue Version herunterladen
-Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	Diese Kopie wurde nicht mit dem Installer installiert: Die neue Version gibt es auf der Download-Seite.
 Hay una versión nueva: {}	Eine neue Version ist verfügbar: {}
 Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	Liest beim Start und alle 6 Stunden die Datei version.txt aus dem GitHub-Repository. Von dir wird nichts gesendet.
 No se pudo completar: {}	Konnte nicht abgeschlossen werden: {}
 Tienes la última versión	Du hast die neueste Version
 Ver en Ajustes	In den Einstellungen ansehen
-El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	Der heruntergeladene Installer passt nicht zu seinem SHA-256-Fingerabdruck: Er wurde nicht geöffnet.
 Hay una versión nueva de Horizon: {}	Eine neue Version von Horizon ist verfügbar: {}
 No se pudo abrir el instalador: {}	Der Installer konnte nicht geöffnet werden: {}
 el servidor respondió {}	der Server antwortete {}
 version.txt no tiene un número de versión	version.txt enthält keine Versionsnummer
+Discord se cerró o se reinició	Discord wurde geschlossen oder neu gestartet
+No hay salida de audio predeterminada	Es gibt keine Standard-Audioausgabe
+Windows no permite capturar el audio de Discord: {}	Windows erlaubt nicht, den Ton von Discord aufzunehmen: {}
+Windows no respondió al pedir el audio de Discord	Windows hat auf die Anfrage nach dem Ton von Discord nicht geantwortet
+Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.	Wenn du das Plugin ausschaltest oder den Kanal verlässt, bekommt jede Person wieder ihre Lautstärke aus Discord.
+Amplificador encendido: audio de Discord ×{}	Verstärker an: Discord-Ton ×{}
+Dar permiso en Discord	In Discord erlauben
+Dejar el volumen de Discord	Discord-Lautstärke behalten
+En «{}»	In „{}“
+Entra en un canal de voz y aquí aparecerá cada persona con su volumen.	Tritt einem Sprachkanal bei, dann erscheint hier jede Person mit ihrer Lautstärke.
+Estás solo en el canal. Cuando entre alguien, aparecerá aquí.	Du bist allein im Kanal. Sobald jemand beitritt, erscheint er hier.
+Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez.	Eine Berechtigung fehlt: Deine Sprach-Autorisierung ist älter als dieses Plugin und erlaubt keine Lautstärkeänderungen. Discord fragt dich erneut.
+Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.	Über 200 % senkt Horizon alle in Discord ab und spielt den Ton 6-mal lauter erneut über dieselbe Ausgabe ab, die Discord nutzt (auch mit Sonar oder anderen Mischern). Auch Discord-Sounds und Streams werden lauter. Nutze Kopfhörer: Mit Lautsprechern kann dein Mikrofon den verstärkten Ton aufnehmen.
+Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord.	Hebe jede Person in deinem Sprachkanal auf bis zu 1000 % an. Discord geht nur bis 200 %: Den Rest ergänzt Horizon, indem es den Ton von Discord verstärkt.
+Volumen de {}	Lautstärke von {}
+Volumen hasta 1000 %	Lautstärke bis 1000 %
+como en Discord	wie in Discord
+Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».	Die Berechtigung zum Ändern der Lautstärke fehlt: Erteile sie in Horizon, Plugins, „Lautstärke bis 1000 %“.
+Hasta el 200 % lo hace Discord	Bis 200 % macht es Discord
+Por encima del 200 % amplifica Horizon	Über 200 % verstärkt Horizon
+Actualizar a {}	Auf {} aktualisieren
+Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon	Lädt die neue Version herunter, setzt sie ein und öffnet Horizon erneut
+Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.	Diese Version hat keinen Fingerabdruck für die portable Datei: Lade sie von der Download-Seite herunter.
+La descarga no coincide con su huella SHA-256: no se ha usado.	Der Download passt nicht zu seinem SHA-256-Fingerabdruck: Er wurde nicht verwendet.
+No se pudo escribir en la carpeta de Horizon: {}	Konnte nicht in den Horizon-Ordner schreiben: {}
+No se pudo abrir la versión nueva: {}	Die neue Version konnte nicht geöffnet werden: {}
+Horizon se ha actualizado a la versión {}	Horizon wurde auf Version {} aktualisiert

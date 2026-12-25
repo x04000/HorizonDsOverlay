@@ -1114,15 +1114,39 @@ Buscar actualizaciones al abrir Horizon	Procurar atualizações ao abrir o Horiz
 Buscar actualizaciones	Procurar atualizações
 Buscar ahora	Procurar agora
 Descargando la actualización… {}%	Baixando a atualização… {}%
-Descargar la nueva versión	Baixar a nova versão
-Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	Esta cópia não foi instalada com o instalador: a nova versão é baixada pela página de downloads.
 Hay una versión nueva: {}	Há uma versão nova: {}
 Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	Lê o arquivo version.txt do repositório do GitHub ao abrir e a cada 6 horas. Nada seu é enviado.
 No se pudo completar: {}	Não foi possível concluir: {}
 Tienes la última versión	Você tem a versão mais recente
 Ver en Ajustes	Ver em Ajustes
-El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	O instalador baixado não corresponde à sua impressão SHA-256: não foi aberto.
 Hay una versión nueva de Horizon: {}	Há uma versão nova do Horizon: {}
 No se pudo abrir el instalador: {}	Não foi possível abrir o instalador: {}
 el servidor respondió {}	o servidor respondeu {}
 version.txt no tiene un número de versión	version.txt não tem um número de versão
+Discord se cerró o se reinició	O Discord fechou ou reiniciou
+No hay salida de audio predeterminada	Não há saída de áudio padrão
+Windows no permite capturar el audio de Discord: {}	O Windows não permite capturar o áudio do Discord: {}
+Windows no respondió al pedir el audio de Discord	O Windows não respondeu ao pedir o áudio do Discord
+Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.	Ao desligar o plugin ou sair do canal, cada pessoa volta ao volume que tinha no Discord.
+Amplificador encendido: audio de Discord ×{}	Amplificador ligado: áudio do Discord ×{}
+Dar permiso en Discord	Dar permissão no Discord
+Dejar el volumen de Discord	Manter o volume do Discord
+En «{}»	Em «{}»
+Entra en un canal de voz y aquí aparecerá cada persona con su volumen.	Entre em um canal de voz e cada pessoa aparecerá aqui com o seu volume.
+Estás solo en el canal. Cuando entre alguien, aparecerá aquí.	Você está sozinho no canal. Quando alguém entrar, aparecerá aqui.
+Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez.	Falta uma permissão: sua autorização de voz é anterior a este plugin e não permite mudar volumes. O Discord vai pedir que você aceite de novo.
+Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.	Acima de 200 %, o Horizon abaixa todos no Discord e reproduz de novo o áudio dele 6 vezes mais alto pela mesma saída que o Discord usa (também com o Sonar ou outros mixers). Os sons do Discord e as transmissões também sobem. Use fones: com alto-falantes, o seu microfone pode captar o áudio amplificado.
+Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord.	Aumenta cada pessoa do seu canal de voz até 1000 %. O Discord só chega a 200 %: o resto o Horizon põe amplificando o áudio do Discord.
+Volumen de {}	Volume de {}
+Volumen hasta 1000 %	Volume até 1000 %
+como en Discord	como no Discord
+Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».	Falta a permissão para mudar volumes: dê-a no Horizon, Plugins, «Volume até 1000 %».
+Hasta el 200 % lo hace Discord	Até 200 % quem faz é o Discord
+Por encima del 200 % amplifica Horizon	Acima de 200 % o Horizon amplifica
+Actualizar a {}	Atualizar para {}
+Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon	Baixa a versão nova, coloca-a no lugar e abre o Horizon de novo
+Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.	Esta versão não traz a impressão digital do executável portátil: baixe-a na página de downloads.
+La descarga no coincide con su huella SHA-256: no se ha usado.	O download não corresponde à impressão SHA-256: não foi usado.
+No se pudo escribir en la carpeta de Horizon: {}	Não foi possível escrever na pasta do Horizon: {}
+No se pudo abrir la versión nueva: {}	Não foi possível abrir a versão nova: {}
+Horizon se ha actualizado a la versión {}	O Horizon foi atualizado para a versão {}

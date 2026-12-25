@@ -1114,15 +1114,39 @@ Buscar actualizaciones al abrir Horizon	Horizon을 열 때 업데이트 확인
 Buscar actualizaciones	업데이트 확인
 Buscar ahora	지금 확인
 Descargando la actualización… {}%	업데이트 다운로드 중… {}%
-Descargar la nueva versión	새 버전 다운로드
-Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	이 사본은 설치 프로그램으로 설치되지 않았습니다. 새 버전은 다운로드 페이지에서 받으세요.
 Hay una versión nueva: {}	새 버전이 있습니다: {}
 Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	시작할 때와 6시간마다 GitHub 저장소의 version.txt 파일을 읽습니다. 사용자 정보는 보내지 않습니다.
 No se pudo completar: {}	완료하지 못했습니다: {}
 Tienes la última versión	최신 버전입니다
 Ver en Ajustes	설정에서 보기
-El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	다운로드한 설치 프로그램이 SHA-256 지문과 일치하지 않아 열지 않았습니다.
 Hay una versión nueva de Horizon: {}	Horizon의 새 버전이 있습니다: {}
 No se pudo abrir el instalador: {}	설치 프로그램을 열 수 없습니다: {}
 el servidor respondió {}	서버 응답 {}
 version.txt no tiene un número de versión	version.txt에 버전 번호가 없습니다
+Discord se cerró o se reinició	Discord가 종료되었거나 다시 시작되었습니다
+No hay salida de audio predeterminada	기본 오디오 출력이 없습니다
+Windows no permite capturar el audio de Discord: {}	Windows에서 Discord 오디오 캡처를 허용하지 않습니다: {}
+Windows no respondió al pedir el audio de Discord	Discord 오디오를 요청했지만 Windows가 응답하지 않았습니다
+Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.	플러그인을 끄거나 채널을 나가면 모두 Discord에서 설정한 음량으로 돌아갑니다.
+Amplificador encendido: audio de Discord ×{}	증폭기 켜짐: Discord 오디오 ×{}
+Dar permiso en Discord	Discord에서 권한 주기
+Dejar el volumen de Discord	Discord 음량 유지
+En «{}»	「{}」에서
+Entra en un canal de voz y aquí aparecerá cada persona con su volumen.	음성 채널에 들어가면 여기에 각 사람과 음량이 표시됩니다.
+Estás solo en el canal. Cuando entre alguien, aparecerá aquí.	채널에 혼자 있습니다. 누군가 들어오면 여기에 표시됩니다.
+Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez.	권한이 부족합니다: 음성 권한이 이 플러그인보다 이전 것이라 음량을 바꿀 수 없습니다. Discord에서 다시 수락하라고 요청합니다.
+Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.	200 %를 넘으면 Horizon이 Discord에서 모두의 음량을 낮추고, Discord가 쓰는 같은 출력으로 그 오디오를 6배 크게 다시 재생합니다 (Sonar 같은 믹서에서도 마찬가지). Discord 효과음과 방송도 커집니다. 헤드폰을 쓰세요: 스피커를 쓰면 마이크가 증폭된 소리를 받을 수 있습니다.
+Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord.	음성 채널의 각 사람을 최대 1000 %까지 키웁니다. Discord는 200 %까지만 되므로 나머지는 Horizon이 Discord 오디오를 증폭해서 채웁니다.
+Volumen de {}	{}의 음량
+Volumen hasta 1000 %	최대 1000 % 음량
+como en Discord	Discord와 동일
+Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».	음량을 바꿀 권한이 없습니다: Horizon의 플러그인에서 「최대 1000 % 음량」으로 권한을 주세요.
+Hasta el 200 % lo hace Discord	200 %까지는 Discord가 조절합니다
+Por encima del 200 % amplifica Horizon	200 %를 넘으면 Horizon이 증폭합니다
+Actualizar a {}	{}(으)로 업데이트
+Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon	새 버전을 내려받아 교체하고 Horizon을 다시 엽니다
+Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.	이 버전에는 포터블 실행 파일의 지문이 없습니다. 다운로드 페이지에서 받으세요.
+La descarga no coincide con su huella SHA-256: no se ha usado.	다운로드가 SHA-256 지문과 맞지 않아 사용하지 않았습니다.
+No se pudo escribir en la carpeta de Horizon: {}	Horizon 폴더에 쓸 수 없습니다: {}
+No se pudo abrir la versión nueva: {}	새 버전을 열 수 없습니다: {}
+Horizon se ha actualizado a la versión {}	Horizon이 버전 {}(으)로 업데이트되었습니다

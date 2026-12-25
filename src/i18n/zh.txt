@@ -1114,15 +1114,39 @@ Buscar actualizaciones al abrir Horizon	打开 Horizon 时检查更新
 Buscar actualizaciones	检查更新
 Buscar ahora	立即检查
 Descargando la actualización… {}%	正在下载更新… {}%
-Descargar la nueva versión	下载新版本
-Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	此副本不是用安装程序安装的：请从下载页面获取新版本。
 Hay una versión nueva: {}	有新版本：{}
 Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	启动时以及每 6 小时读取一次 GitHub 仓库中的 version.txt 文件。不会发送你的任何信息。
 No se pudo completar: {}	无法完成：{}
 Tienes la última versión	你已是最新版本
 Ver en Ajustes	在设置中查看
-El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	下载的安装程序与其 SHA-256 指纹不符：未打开。
 Hay una versión nueva de Horizon: {}	Horizon 有新版本：{}
 No se pudo abrir el instalador: {}	无法打开安装程序：{}
 el servidor respondió {}	服务器返回 {}
 version.txt no tiene un número de versión	version.txt 中没有版本号
+Discord se cerró o se reinició	Discord 已关闭或重启
+No hay salida de audio predeterminada	没有默认音频输出设备
+Windows no permite capturar el audio de Discord: {}	Windows 不允许捕获 Discord 的音频：{}
+Windows no respondió al pedir el audio de Discord	请求 Discord 的音频时 Windows 没有响应
+Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.	关闭插件或离开频道后，每个人都会恢复到你在 Discord 中设置的音量。
+Amplificador encendido: audio de Discord ×{}	放大器已开启：Discord 音频 ×{}
+Dar permiso en Discord	在 Discord 中授权
+Dejar el volumen de Discord	保持 Discord 的音量
+En «{}»	在“{}”
+Entra en un canal de voz y aquí aparecerá cada persona con su volumen.	加入语音频道后，这里会显示每个人及其音量。
+Estás solo en el canal. Cuando entre alguien, aparecerá aquí.	频道里只有你一个人。有人加入时会显示在这里。
+Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez.	缺少权限：你的语音授权早于此插件，无法更改音量。Discord 会请你再次同意。
+Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.	超过 200 % 时，Horizon 会把 Discord 里每个人的音量调低，再通过 Discord 使用的同一个输出设备把它的音频放大 6 倍重新播放（使用 Sonar 等混音器时也一样）。Discord 的提示音和直播也会变大。请使用耳机：用扬声器时，麦克风可能会收到放大后的声音。
+Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord.	把语音频道里每个人的音量调到最高 1000 %。Discord 只能到 200 %，其余部分由 Horizon 放大 Discord 的音频来补上。
+Volumen de {}	{} 的音量
+Volumen hasta 1000 %	音量最高 1000 %
+como en Discord	与 Discord 相同
+Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».	缺少更改音量的权限：请在 Horizon 的“插件”里的“音量最高 1000 %”中授权。
+Hasta el 200 % lo hace Discord	200 % 以内由 Discord 调节
+Por encima del 200 % amplifica Horizon	超过 200 % 的部分由 Horizon 放大
+Actualizar a {}	更新到 {}
+Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon	下载新版本，替换旧版本并重新打开 Horizon
+Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.	此版本没有便携版的指纹：请从下载页面下载。
+La descarga no coincide con su huella SHA-256: no se ha usado.	下载内容与其 SHA-256 指纹不符：未使用。
+No se pudo escribir en la carpeta de Horizon: {}	无法写入 Horizon 的文件夹：{}
+No se pudo abrir la versión nueva: {}	无法打开新版本：{}
+Horizon se ha actualizado a la versión {}	Horizon 已更新到版本 {}

@@ -28,6 +28,8 @@ pub struct VoiceMember {
     pub last_spoke: Option<Instant>,
     /// Avatar fijo (PNG, 64 px): el del servidor si tiene uno, si no el de su cuenta.
     pub avatar: String,
+    /// Volumen que le tienes puesto en Discord (0 a 200).
+    pub volume: f32,
 }
 
 #[derive(Clone, Debug, Default)]
@@ -38,6 +40,8 @@ pub struct VoiceView {
     pub members: Vec<VoiceMember>,
     /// Cuándo entraste en este canal (CallTimer).
     pub since: Option<Instant>,
+    /// Tu id (para no ofrecerte cambiar tu propio volumen).
+    pub me: u64,
 }
 
 /// Una persona en un canal de voz oculto.
@@ -220,6 +224,7 @@ pub fn spawn(shared: SharedRef, rt: tokio::runtime::Handle) {
             match session(&shared, &rt, &client_id) {
                 Ok(()) => {}
                 Err(e) => {
+                    crate::boost::set_gain(1.0);
                     shared.rt().voice = None;
                     set_status(&shared, ServiceStatus::Error, e);
                     std::thread::sleep(Duration::from_secs(5));
@@ -238,6 +243,9 @@ struct Session<'a> {
     me: u64,
     /// Última consulta de canales ocultos: (canales pedidos, cuándo).
     probed: (Vec<u64>, Option<Instant>),
+    /// Volumen que Horizon acaba de poner a cada persona (hasta que Discord confirme otro).
+    sent: std::collections::HashMap<u64, f32>,
+    boost_at: Instant,
 }
 
 fn narrate(shared: &SharedRef, kind: u8, name: &str) {
@@ -311,6 +319,77 @@ impl Session<'_> {
         self.shared.repaint();
     }
 
+    /// Volumen hasta 1000 %: reparte lo pedido entre el amplificador y el volumen de cada
+    /// persona en Discord, y devuelve su volumen a quien ya no hace falta tocar.
+    fn apply_boost(&mut self) -> std::io::Result<()> {
+        if self.boost_at.elapsed() < Duration::from_millis(300) {
+            return Ok(());
+        }
+        self.boost_at = Instant::now();
+        let cfg = self.shared.cfg().boost.clone();
+        if !self.shared.rt().voice_write {
+            crate::boost::set_gain(1.0);
+            return Ok(());
+        }
+        let present: Vec<(u64, f32)> = self
+            .view
+            .iter()
+            .flat_map(|v| v.members.iter())
+            .filter(|m| m.id != self.me)
+            .map(|m| (m.id, self.sent.get(&m.id).copied().unwrap_or(m.volume)))
+            .collect();
+        let mut saved = cfg.saved.clone();
+        let mut wanted = Vec::new();
+        let mut any = false;
+        if cfg.enabled {
+            for &(id, cur) in &present {
+                let key = id.to_string();
+                let orig = saved.get(&key).copied().unwrap_or(cur);
+                match cfg.levels.get(&key) {
+                    Some(l) => {
+                        any = true;
+                        wanted.push((id, *l as f32));
+                    }
+                    None => wanted.push((id, orig)),
+                }
+            }
+        }
+        let (gain, targets) = if any { crate::boost::plan(&wanted) } else { (1.0, Vec::new()) };
+        crate::boost::set_gain(gain);
+        for &(id, t) in &targets {
+            let key = id.to_string();
+            let cur = present.iter().find(|p| p.0 == id).map_or(t, |p| p.1);
+            let orig = saved.get(&key).copied().unwrap_or(cur);
+            if (t - cur).abs() >= 0.5 {
+                self.set_volume(id, t)?;
+            }
+            if (t - orig).abs() < 0.5 {
+                saved.remove(&key);
+            } else {
+                saved.entry(key).or_insert(orig);
+            }
+        }
+        // A quien ya no hace falta tocar (plugin apagado, se fue, le quitaste el volumen): el suyo.
+        for (key, orig) in saved.clone() {
+            let Ok(id) = key.parse::<u64>() else { continue };
+            if !targets.iter().any(|t| t.0 == id) {
+                self.set_volume(id, orig)?;
+                saved.remove(&key);
+            }
+        }
+        if saved != cfg.saved {
+            self.shared.edit_cfg(|c| c.boost.saved = saved);
+        }
+        Ok(())
+    }
+
+    fn set_volume(&mut self, id: u64, volume: f32) -> std::io::Result<()> {
+        // El RPC pide un entero de 0 a 200.
+        let v = volume.clamp(0.0, 200.0).round();
+        self.sent.insert(id, v);
+        self.pipe.cmd("SET_USER_VOICE_SETTINGS", json!({ "user_id": id.to_string(), "volume": v as i64 }), None)
+    }
+
     fn publish(&self) {
         self.shared.rt().voice = self.view.clone();
         self.shared.repaint();
@@ -350,6 +429,7 @@ impl Session<'_> {
             deaf: vs["self_deaf"].as_bool().unwrap_or(false) || vs["deaf"].as_bool().unwrap_or(false),
             last_spoke: None,
             avatar,
+            volume: v["volume"].as_f64().unwrap_or(100.0) as f32,
         })
     }
 
@@ -378,6 +458,7 @@ impl Session<'_> {
             guild,
             members,
             since,
+            me: self.me,
         });
         for e in ["VOICE_STATE_CREATE", "VOICE_STATE_UPDATE", "VOICE_STATE_DELETE", "SPEAKING_START", "SPEAKING_STOP"] {
             self.pipe.cmd("SUBSCRIBE", json!({ "channel_id": cid.to_string() }), Some(e))?;
@@ -405,6 +486,8 @@ impl Session<'_> {
                                 x.name = m.name;
                                 x.muted = m.muted;
                                 x.deaf = m.deaf;
+                                x.volume = m.volume;
+                                self.sent.remove(&m.id);
                             }
                             None => {
                                 said = Some((0, m.name.clone()));
@@ -451,13 +534,23 @@ fn session(shared: &SharedRef, rt: &tokio::runtime::Handle, client_id: &str) -> 
     let mut pipe = Pipe::connect().ok_or(tr!("Discord no está abierto (no hay conexión RPC local)"))?;
     pipe.write(0, &json!({ "v": 1, "client_id": client_id })).map_err(|e| e.to_string())?;
 
-    let mut s = Session { shared, pipe, db: None, view: None, guild_id: None, me: 0, probed: (Vec::new(), None) };
+    let mut s = Session { shared, pipe, db: None, view: None, guild_id: None, me: 0, probed: (Vec::new(), None), sent: Default::default(), boost_at: Instant::now() };
     let started = Instant::now();
     let mut authed = false;
     let mut tried_refresh = false;
     let mut waiting_authorize = false;
     loop {
-        if shared.quit_requested.load(Ordering::Relaxed) || !shared.cfg().voice.enabled {
+        // Al salir de la voz, devolver a cada persona su volumen y parar el amplificador.
+        let leaving = shared.quit_requested.load(Ordering::Relaxed) || !shared.cfg().voice.enabled;
+        // «Dar permiso» con la sesión abierta: empezar otra para pedir la autorización nueva.
+        let reauth = authed && shared.voice_auth_requested.load(Ordering::Relaxed) && shared.cfg().voice.token_protected.is_empty();
+        if leaving || reauth {
+            if authed {
+                s.view = None;
+                s.boost_at = Instant::now() - Duration::from_secs(1);
+                let _ = s.apply_boost();
+            }
+            crate::boost::set_gain(1.0);
             shared.rt().voice = None;
             return Ok(());
         }
@@ -468,6 +561,9 @@ fn session(shared: &SharedRef, rt: &tokio::runtime::Handle, client_id: &str) -> 
             }
             if authed && (shared.cfg().overlay.hidden_voice || shared.cfg().overlay.guild_peek) {
                 s.probe_hidden().map_err(|e| e.to_string())?;
+            }
+            if authed {
+                s.apply_boost().map_err(|e| e.to_string())?;
             }
             std::thread::sleep(Duration::from_millis(40));
             continue;
@@ -507,6 +603,11 @@ fn session(shared: &SharedRef, rt: &tokio::runtime::Handle, client_id: &str) -> 
                     shared.voice_auth_requested.store(false, Ordering::Relaxed);
                     return Err(tr!("Autorización cancelada o rechazada: {}", text));
                 }
+                "SET_USER_VOICE_SETTINGS" => {
+                    shared.rt().boost_rpc_error = text;
+                    shared.repaint();
+                    continue;
+                }
                 _ => {
                     shared.log(format!("RPC voz: {cmd} → {code} {text}"));
                     continue;
@@ -526,7 +627,7 @@ fn session(shared: &SharedRef, rt: &tokio::runtime::Handle, client_id: &str) -> 
                         waiting_authorize = true;
                         set_status(shared, ServiceStatus::Connecting, tr!("Acepta la ventana de autorización en Discord…"));
                         s.pipe
-                            .cmd("AUTHORIZE", json!({ "client_id": client_id, "scopes": ["rpc", "rpc.voice.read"] }), None)
+                            .cmd("AUTHORIZE", json!({ "client_id": client_id, "scopes": ["rpc", "rpc.voice.read", "rpc.voice.write"] }), None)
                             .map_err(|e| e.to_string())?;
                     }
                 }
@@ -550,16 +651,28 @@ fn session(shared: &SharedRef, rt: &tokio::runtime::Handle, client_id: &str) -> 
             }
             ("AUTHENTICATE", _) => {
                 authed = true;
+                shared.voice_auth_requested.store(false, Ordering::Relaxed);
                 let uid = id_of(&data["user"]["id"]).unwrap_or(0);
                 s.me = uid;
                 let uname = data["user"]["global_name"].as_str().or(data["user"]["username"].as_str()).unwrap_or("?").to_string();
                 // La caché de esta misma cuenta nos da los colores de rol.
                 s.db = find_accounts().into_iter().find(|a| a.id == uid).and_then(|a| CacheDb::open(&a.db).ok());
                 shared.rt().voice_user = uname.clone();
+                // Las autorizaciones de antes de «Volumen hasta 1000 %» no incluyen cambiar volúmenes.
+                let write = data["scopes"].as_array().is_some_and(|a| a.iter().any(|x| x == "rpc.voice.write"));
+                shared.rt().voice_write = write;
                 set_status(shared, ServiceStatus::On, "");
                 shared.log(format!("Voz: conectado como {uname}"));
                 s.pipe.cmd("SUBSCRIBE", json!({}), Some("VOICE_CHANNEL_SELECT")).map_err(|e| e.to_string())?;
                 s.pipe.cmd("GET_SELECTED_VOICE_CHANNEL", json!({}), None).map_err(|e| e.to_string())?;
+            }
+            ("SET_USER_VOICE_SETTINGS", _) => {
+                let mut rt = shared.rt();
+                if !rt.boost_rpc_error.is_empty() {
+                    rt.boost_rpc_error.clear();
+                    drop(rt);
+                    shared.repaint();
+                }
             }
             ("GET_SELECTED_VOICE_CHANNEL", _) | ("GET_CHANNEL", _) => {
                 s.set_channel(data).map_err(|e| e.to_string())?;

@@ -1115,15 +1115,39 @@ Buscar actualizaciones al abrir Horizon	Horizon の起動時にアップデー�
 Buscar actualizaciones	アップデートを確認
 Buscar ahora	今すぐ確認
 Descargando la actualización… {}%	アップデートをダウンロード中… {}%
-Descargar la nueva versión	新しいバージョンをダウンロード
-Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	このコピーはインストーラーで入れたものではありません。新しいバージョンはダウンロードページから入手してください。
 Hay una versión nueva: {}	新しいバージョンがあります: {}
 Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	起動時と 6 時間ごとに GitHub リポジトリの version.txt を読みます。あなたの情報は送信しません。
 No se pudo completar: {}	完了できませんでした: {}
 Tienes la última versión	最新バージョンです
 Ver en Ajustes	設定で見る
-El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	ダウンロードしたインストーラーが SHA-256 の指紋と一致しないため、開きませんでした。
 Hay una versión nueva de Horizon: {}	Horizon の新しいバージョンがあります: {}
 No se pudo abrir el instalador: {}	インストーラーを開けませんでした: {}
 el servidor respondió {}	サーバーの応答: {}
 version.txt no tiene un número de versión	version.txt にバージョン番号がありません
+Discord se cerró o se reinició	Discord が終了したか再起動しました
+No hay salida de audio predeterminada	既定のオーディオ出力がありません
+Windows no permite capturar el audio de Discord: {}	Windows が Discord の音声のキャプチャを許可しません: {}
+Windows no respondió al pedir el audio de Discord	Discord の音声を要求しましたが Windows が応答しませんでした
+Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.	プラグインをオフにするかチャンネルを出ると、各ユーザーは Discord で設定していた音量に戻ります。
+Amplificador encendido: audio de Discord ×{}	アンプ作動中: Discord の音声 ×{}
+Dar permiso en Discord	Discord で許可する
+Dejar el volumen de Discord	Discord の音量のままにする
+En «{}»	「{}」
+Entra en un canal de voz y aquí aparecerá cada persona con su volumen.	ボイスチャンネルに参加すると、ここに各ユーザーと音量が表示されます。
+Estás solo en el canal. Cuando entre alguien, aparecerá aquí.	チャンネルにいるのはあなただけです。誰かが参加するとここに表示されます。
+Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez.	権限が足りません: ボイスの認可がこのプラグインより前のもので、音量を変更できません。Discord で再度承認を求められます。
+Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.	200 % を超えると、Horizon は Discord 内の全員の音量を下げ、その音声を Discord と同じ出力から 6 倍の大きさで再生し直します (Sonar などのミキサーでも同じ)。Discord の効果音や配信も大きくなります。ヘッドホンを使ってください。スピーカーだとマイクが増幅した音声を拾うことがあります。
+Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord.	ボイスチャンネルの各ユーザーの音量を最大 1000 % まで上げます。Discord は 200 % までなので、残りは Horizon が Discord の音声を増幅して補います。
+Volumen de {}	{} の音量
+Volumen hasta 1000 %	音量を最大 1000 % に
+como en Discord	Discord のまま
+Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».	音量を変更する権限がありません: Horizon の「プラグイン」の「音量を最大 1000 % に」で許可してください。
+Hasta el 200 % lo hace Discord	200 % までは Discord が調整します
+Por encima del 200 % amplifica Horizon	200 % を超える分は Horizon が増幅します
+Actualizar a {}	{} に更新
+Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon	新しいバージョンをダウンロードして置き換え、Horizon を開き直します
+Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.	このバージョンにはポータブル版の指紋がありません。ダウンロードページから入手してください。
+La descarga no coincide con su huella SHA-256: no se ha usado.	ダウンロードが SHA-256 の指紋と一致しないため、使用しませんでした。
+No se pudo escribir en la carpeta de Horizon: {}	Horizon のフォルダーに書き込めませんでした: {}
+No se pudo abrir la versión nueva: {}	新しいバージョンを開けませんでした: {}
+Horizon se ha actualizado a la versión {}	Horizon をバージョン {} に更新しました

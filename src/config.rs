@@ -15,6 +15,7 @@ pub struct Config {
     pub notifier: NotifierCfg,
     pub voice: VoiceCfg,
     pub narrator: NarratorCfg,
+    pub boost: BoostCfg,
     /// La aplicación del Developer Portal que usan Rich Presence, la voz y los comandos.
     pub app: AppCfg,
     pub snippets: Vec<Snippet>,
@@ -42,6 +43,7 @@ impl Default for Config {
             notifier: NotifierCfg::default(),
             voice: VoiceCfg::default(),
             narrator: NarratorCfg::default(),
+            boost: BoostCfg::default(),
             app: AppCfg::default(),
             snippets: vec![
                 Snippet { name: "shrug".into(), text: "¯\\_(ツ)_/¯".into() },
@@ -493,6 +495,19 @@ pub enum ScanSpeed {
     Balanced,
     /// Lecturas seguidas mientras usas Discord.
     Fast,
+}
+
+/// Volumen hasta 1000 % por persona (como VolumeBooster de Vencord, sin tocar Discord).
+#[derive(Clone, Serialize, Deserialize, PartialEq, Default)]
+#[serde(default)]
+pub struct BoostCfg {
+    pub enabled: bool,
+    /// Volumen elegido para cada persona (id de usuario → %, de 0 a 1000). Quien no está aquí
+    /// suena como lo tengas en Discord.
+    pub levels: std::collections::BTreeMap<String, u32>,
+    /// Volumen que tenía cada persona en Discord antes de que Horizon lo cambiara. Se le
+    /// devuelve al apagar el plugin, al salir del canal o al abrir Horizon tras un cierre.
+    pub saved: std::collections::BTreeMap<String, f32>,
 }
 
 /// VcNarrator: anuncia por voz quién entra y sale de tu canal.

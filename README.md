@@ -110,10 +110,12 @@ Todas las opciones, cómo funciona cada parte y sus límites están en la [guía
   <img src="docs/img/es/setup-welcome.png" width="460" alt="Instalador de Horizon">
 </p>
 
-**Actualizar**: Horizon mira al abrirse (y cada 6 horas) si hay una versión nueva y te avisa. En
-*Ajustes → Acerca de*, «Actualizar ahora» descarga el instalador nuevo, comprueba su huella
-SHA-256, cierra Horizon, lo actualiza y lo vuelve a abrir. Tus ajustes se conservan. Se puede
-desactivar en esa misma tarjeta.
+**Actualizar**: Horizon mira al abrirse (y cada 6 horas) si hay una versión nueva y te avisa. Un
+clic en «Actualizar a …» (abajo en la barra lateral) o en «Actualizar ahora» (*Ajustes → Acerca
+de*) lo hace todo: descarga la versión nueva, comprueba su huella SHA-256, cierra Horizon, lo
+actualiza y lo vuelve a abrir. Funciona igual con la copia instalada (usa el instalador) y con el
+portable (se cambia por el nuevo en su misma carpeta). Tus ajustes se conservan. La búsqueda se
+puede desactivar en *Ajustes → Acerca de*.
 
 **Desinstalar**: desde *Configuración de Windows → Aplicaciones → Horizon dsOverlay*, abriendo
 `uninstall.exe` en la carpeta de Horizon, o abriendo otra vez el instalador, que muestra el botón
@@ -137,7 +139,7 @@ Hace falta [Rust](https://rustup.rs) con el compilador de MSVC.
 ```powershell
 cargo build --release              # Horizon: target\release\HorizonDsOverlay.exe
 cargo test                         # pruebas (incluye que no falte ninguna traducción)
-.\scripts\build-installer.ps1      # instalador: dist\HorizonDsOverlay-Setup.exe
+.\scripts\build-installer.ps1      # instalador y portable en dist\
 ```
 
 El instalador (`installer/`) es un programa aparte con Horizon dentro. Sin ventana:
@@ -152,11 +154,15 @@ La web está en `docs/` y se publica con GitHub Pages (rama principal, carpeta `
 
 1. Sube el número en `Cargo.toml`, `installer/Cargo.toml`, `assets/app.rc`,
    `installer/setup.rc` y `installer/setup.manifest`.
-2. Ejecuta `.\scripts\build-installer.ps1`. Deja `dist\HorizonDsOverlay-Setup.exe` y reescribe
-   `version.txt` con la versión y la huella SHA-256 del instalador.
-3. Crea la Release en GitHub y adjunta `HorizonDsOverlay-Setup.exe` con ese nombre exacto.
+2. Ejecuta `.\scripts\build-installer.ps1`. Deja en `dist\` `HorizonDsOverlay-Setup.exe` y
+   `HorizonDsOverlay-Portable.exe`, y reescribe `version.txt` con la versión y la huella SHA-256
+   de los dos.
+3. Crea la Release en GitHub (etiqueta `vX.Y.Z`, marcada como *Latest*) y adjunta los dos
+   archivos con esos nombres exactos: las copias instaladas descargan el instalador y las
+   portables el `-Portable.exe`.
 4. Después, sube `version.txt` a la rama `main`. Es lo que lee Horizon para avisar: si lo subes
-   antes que la Release, el aviso apuntaría a una descarga que aún no existe.
+   antes que la Release, la descarga no coincidiría con la huella y no se instalaría. No vuelvas
+   a compilar entre medias: cada compilación cambia la huella.
 
 ## Apoyar
 

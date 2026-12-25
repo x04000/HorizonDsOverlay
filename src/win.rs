@@ -81,6 +81,16 @@ pub(crate) fn find_discord_hwnd() -> Option<HWND> {
     s.best.map(|(h, _)| h)
 }
 
+/// ¿Es un proceso de Discord (cualquiera de sus ejecutables)?
+pub(crate) fn is_discord_pid(pid: u32) -> bool {
+    process_exe(pid).is_some_and(|e| DISCORD_EXES.contains(&e.as_str()))
+}
+
+/// Proceso de la ventana principal de Discord (el proceso raíz: el audio sale de él o de sus hijos).
+pub(crate) fn discord_pid() -> Option<u32> {
+    find_discord_hwnd().map(window_pid).filter(|p| *p != 0)
+}
+
 fn describe(hwnd: HWND) -> Option<DiscordWin> {
     unsafe {
         if !IsWindow(Some(hwnd)).as_bool() || !IsWindowVisible(hwnd).as_bool() {
@@ -183,6 +193,7 @@ pub fn spawn_tracker(shared: SharedRef) {
             let mut cached: Option<HWND> = None;
             let mut last_search = Instant::now() - Duration::from_secs(10);
             let mut prev_lbutton = false;
+            let mut prev_rbutton = false;
             let mut hud: Option<HWND> = None;
             let mut last_other_fg: Option<HWND> = None;
             let own_pid = std::process::id();
@@ -248,6 +259,18 @@ pub fn spawn_tracker(shared: SharedRef) {
                         }
                     }
                     prev_lbutton = lb;
+                    // Clic derecho dentro de Discord: puede ser en alguien de tu llamada
+                    // (tarjeta «Volumen hasta 1000 %» junto al menú de Discord).
+                    let rb = key_down(VK_RBUTTON);
+                    if rb && !prev_rbutton && !hot {
+                        let d = shared.rt().discord;
+                        let [x, y, w, h] = d.rect;
+                        if d.found && pt.x >= x && pt.y >= y && pt.x < x + w && pt.y < y + h && shared.cfg().boost.enabled {
+                            shared.rt().right_click = Some([pt.x, pt.y]);
+                            shared.repaint();
+                        }
+                    }
+                    prev_rbutton = rb;
                 }
                 // Un clic en una marca no debe dejar el foco en el overlay: se devuelve a
                 // la ventana que lo tenía (salvo en modo edición, donde sí lo queremos).
@@ -527,6 +550,16 @@ pub fn set_autostart(enabled: bool) -> Result<(), String> {
 }
 
 /// Devuelve false si ya hay otra instancia en marcha.
+/// Espera (como mucho `timeout`) a que termine el proceso `pid`.
+pub fn wait_for_exit(pid: u32, timeout: std::time::Duration) {
+    unsafe {
+        if let Ok(h) = OpenProcess(PROCESS_SYNCHRONIZE, false, pid) {
+            WaitForSingleObject(h, timeout.as_millis() as u32);
+            let _ = CloseHandle(h);
+        }
+    }
+}
+
 pub fn single_instance() -> bool {
     unsafe {
         match CreateMutexW(None, true, w!("Local\\HorizonDsOverlay.SingleInstance")) {

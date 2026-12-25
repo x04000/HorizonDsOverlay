@@ -1114,15 +1114,39 @@ Buscar actualizaciones al abrir Horizon	Проверять обновления 
 Buscar actualizaciones	Проверить обновления
 Buscar ahora	Проверить сейчас
 Descargando la actualización… {}%	Загрузка обновления… {}%
-Descargar la nueva versión	Скачать новую версию
-Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	Эта копия установлена не через установщик: новую версию скачайте со страницы загрузки.
 Hay una versión nueva: {}	Доступна новая версия: {}
 Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	Читает файл version.txt из репозитория GitHub при запуске и каждые 6 часов. Ничего вашего не отправляется.
 No se pudo completar: {}	Не удалось завершить: {}
 Tienes la última versión	У вас последняя версия
 Ver en Ajustes	Открыть в настройках
-El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	Скачанный установщик не совпадает со своим отпечатком SHA-256: он не был открыт.
 Hay una versión nueva de Horizon: {}	Доступна новая версия Horizon: {}
 No se pudo abrir el instalador: {}	Не удалось открыть установщик: {}
 el servidor respondió {}	сервер ответил {}
 version.txt no tiene un número de versión	в version.txt нет номера версии
+Discord se cerró o se reinició	Discord закрылся или перезапустился
+No hay salida de audio predeterminada	Нет устройства вывода звука по умолчанию
+Windows no permite capturar el audio de Discord: {}	Windows не разрешает захватывать звук Discord: {}
+Windows no respondió al pedir el audio de Discord	Windows не ответила на запрос звука Discord
+Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.	Если выключить плагин или выйти из канала, у всех вернётся громкость, которая была в Discord.
+Amplificador encendido: audio de Discord ×{}	Усилитель включён: звук Discord ×{}
+Dar permiso en Discord	Разрешить в Discord
+Dejar el volumen de Discord	Оставить громкость Discord
+En «{}»	В «{}»
+Entra en un canal de voz y aquí aparecerá cada persona con su volumen.	Зайдите в голосовой канал, и здесь появится каждый участник со своей громкостью.
+Estás solo en el canal. Cuando entre alguien, aparecerá aquí.	Вы одни в канале. Когда кто-то зайдёт, он появится здесь.
+Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez.	Не хватает разрешения: ваша авторизация голоса старше этого плагина и не позволяет менять громкость. Discord попросит подтвердить ещё раз.
+Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.	Выше 200 % Horizon снижает громкость всех в Discord и заново воспроизводит его звук в 6 раз громче через то же устройство вывода, что и Discord (в том числе с Sonar и другими микшерами). Звуки Discord и трансляции тоже станут громче. Используйте наушники: с колонками микрофон может уловить усиленный звук.
+Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord.	Поднимает громкость любого участника голосового канала до 1000 %. Discord разрешает только 200 %: остальное Horizon добавляет, усиливая звук Discord.
+Volumen de {}	Громкость: {}
+Volumen hasta 1000 %	Громкость до 1000 %
+como en Discord	как в Discord
+Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».	Нет разрешения на изменение громкости: дайте его в Horizon, «Плагины», «Громкость до 1000 %».
+Hasta el 200 % lo hace Discord	До 200 % громкость меняет Discord
+Por encima del 200 % amplifica Horizon	Выше 200 % усиливает Horizon
+Actualizar a {}	Обновить до {}
+Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon	Скачивает новую версию, ставит её на место и снова открывает Horizon
+Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.	У этой версии нет отпечатка портативного файла: скачайте её со страницы загрузок.
+La descarga no coincide con su huella SHA-256: no se ha usado.	Загрузка не совпадает со своим отпечатком SHA-256: она не использована.
+No se pudo escribir en la carpeta de Horizon: {}	Не удалось записать в папку Horizon: {}
+No se pudo abrir la versión nueva: {}	Не удалось открыть новую версию: {}
+Horizon se ha actualizado a la versión {}	Horizon обновлён до версии {}

@@ -6,6 +6,7 @@ mod profile;
 mod ambient;
 mod apng;
 mod avatars;
+mod boost;
 mod bot;
 mod clipboard;
 mod composer;
@@ -254,6 +255,12 @@ fn main() -> eframe::Result {
         game::stub_main();
         return Ok(());
     }
+    // Actualización portable: la copia vieja aún se está cerrando y tiene el candado de
+    // instancia única.
+    let after_update = update::after_update_pid();
+    if let Some(pid) = after_update {
+        win::wait_for_exit(pid, std::time::Duration::from_secs(20));
+    }
     if !win::single_instance() {
         return Ok(());
     }
@@ -267,6 +274,9 @@ fn main() -> eframe::Result {
     let start_hidden = config.start_hidden;
     let bot_autostart = config.bot.autostart && !config.bot.token_protected.is_empty();
     let shared = Shared::new(config);
+    if after_update.is_some() {
+        shared.toast(ToastKind::Info, tr!("Horizon se ha actualizado a la versión {}", update::VERSION));
+    }
 
     let runtime = tokio::runtime::Builder::new_multi_thread()
         .worker_threads(2)
@@ -314,6 +324,7 @@ fn main() -> eframe::Result {
             rpc::spawn(shared.clone());
             game::spawn(shared.clone());
             update::spawn(shared.clone());
+            boost::spawn(shared.clone());
             spawn_stats(shared.clone());
             media::spawn(shared.clone());
             spawn_reminders(shared.clone(), &handle);

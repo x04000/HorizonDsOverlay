@@ -111,9 +111,11 @@ Every option, how each part works and its limits are in the [detailed guide](doc
 </p>
 
 **Updating**: Horizon checks for a new version when it opens (and every 6 hours) and tells you.
-In *Settings → About*, «Update now» downloads the new installer, checks its SHA-256 fingerprint,
-closes Horizon, updates it and opens it again. Your settings are kept. You can turn the check off
-in that same card.
+One click on «Update to …» (at the bottom of the sidebar) or «Update now» (*Settings → About*)
+does everything: it downloads the new version, checks its SHA-256 fingerprint, closes Horizon,
+updates it and opens it again. It works the same for the installed copy (it uses the installer)
+and for the portable one (it swaps itself for the new one in the same folder). Your settings are
+kept. You can turn the check off in *Settings → About*.
 
 **Uninstalling**: from *Windows Settings → Apps → Horizon dsOverlay*, by opening `uninstall.exe`
 in Horizon's folder, or by opening the installer again, which shows an «Uninstall» button when
@@ -136,7 +138,7 @@ You need [Rust](https://rustup.rs) with the MSVC toolchain.
 ```powershell
 cargo build --release              # Horizon: target\release\HorizonDsOverlay.exe
 cargo test                         # tests (including that no translation is missing)
-.\scripts\build-installer.ps1      # installer: dist\HorizonDsOverlay-Setup.exe
+.\scripts\build-installer.ps1      # installer and portable in dist\
 ```
 
 The installer (`installer/`) is a separate program with Horizon inside. Without a window:
@@ -151,11 +153,14 @@ The website lives in `docs/` and is published with GitHub Pages (main branch, `/
 
 1. Raise the number in `Cargo.toml`, `installer/Cargo.toml`, `assets/app.rc`,
    `installer/setup.rc` and `installer/setup.manifest`.
-2. Run `.\scripts\build-installer.ps1`. It leaves `dist\HorizonDsOverlay-Setup.exe` and rewrites
-   `version.txt` with the version and the installer's SHA-256 fingerprint.
-3. Create the GitHub Release and attach `HorizonDsOverlay-Setup.exe` with that exact name.
+2. Run `.\scripts\build-installer.ps1`. It leaves `HorizonDsOverlay-Setup.exe` and
+   `HorizonDsOverlay-Portable.exe` in `dist\`, and rewrites `version.txt` with the version and
+   the SHA-256 fingerprint of both.
+3. Create the GitHub Release (tag `vX.Y.Z`, marked as *Latest*) and attach both files with those
+   exact names: installed copies download the installer and portable ones the `-Portable.exe`.
 4. Then push `version.txt` to the `main` branch. Horizon reads it to show the notice: if you push
-   it before the Release, the notice would point to a download that does not exist yet.
+   it before the Release, the download would not match the fingerprint and would not install.
+   Do not rebuild in between: every build changes the fingerprint.
 
 ## Support
 

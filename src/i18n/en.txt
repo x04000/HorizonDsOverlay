@@ -1114,15 +1114,39 @@ Buscar actualizaciones al abrir Horizon	Check for updates when Horizon opens
 Buscar actualizaciones	Check for updates
 Buscar ahora	Check now
 Descargando la actualización… {}%	Downloading the update… {}%
-Descargar la nueva versión	Download the new version
-Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.	This copy was not installed with the installer: the new version is downloaded from the downloads page.
 Hay una versión nueva: {}	A new version is available: {}
 Lee el archivo version.txt del repositorio de GitHub al abrir y cada 6 horas. No envía nada tuyo.	Reads the version.txt file from the GitHub repository on start and every 6 hours. Nothing of yours is sent.
 No se pudo completar: {}	Could not finish: {}
 Tienes la última versión	You have the latest version
 Ver en Ajustes	See in Settings
-El instalador descargado no coincide con su huella SHA-256: no se ha abierto.	The downloaded installer does not match its SHA-256 fingerprint: it was not opened.
 Hay una versión nueva de Horizon: {}	A new version of Horizon is available: {}
 No se pudo abrir el instalador: {}	Could not open the installer: {}
 el servidor respondió {}	the server answered {}
 version.txt no tiene un número de versión	version.txt has no version number
+Discord se cerró o se reinició	Discord closed or restarted
+No hay salida de audio predeterminada	There is no default audio output
+Windows no permite capturar el audio de Discord: {}	Windows does not allow capturing Discord's audio: {}
+Windows no respondió al pedir el audio de Discord	Windows did not answer when asked for Discord's audio
+Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.	When you turn the plugin off or leave the channel, everyone goes back to the volume they had in Discord.
+Amplificador encendido: audio de Discord ×{}	Amplifier on: Discord audio ×{}
+Dar permiso en Discord	Grant permission in Discord
+Dejar el volumen de Discord	Keep the Discord volume
+En «{}»	In “{}”
+Entra en un canal de voz y aquí aparecerá cada persona con su volumen.	Join a voice channel and everyone will appear here with their volume.
+Estás solo en el canal. Cuando entre alguien, aparecerá aquí.	You are alone in the channel. When someone joins, they will appear here.
+Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez.	A permission is missing: your voice authorization is older than this plugin and does not allow changing volumes. Discord will ask you to accept again.
+Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.	Above 200%, Horizon lowers everyone in Discord and plays its audio again 6 times louder through the same output Discord uses (also with Sonar or other mixers). Discord sounds and streams also get louder. Use headphones: with speakers, your mic can pick up the amplified audio.
+Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord.	Raise anyone in your voice channel up to 1000%. Discord only goes to 200%: Horizon adds the rest by amplifying Discord's audio.
+Volumen de {}	Volume of {}
+Volumen hasta 1000 %	Volume up to 1000%
+como en Discord	as in Discord
+Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».	The permission to change volumes is missing: grant it in Horizon, Plugins, “Volume up to 1000%”.
+Hasta el 200 % lo hace Discord	Up to 200% Discord does it
+Por encima del 200 % amplifica Horizon	Above 200% Horizon amplifies
+Actualizar a {}	Update to {}
+Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon	Downloads the new version, puts it in place and opens Horizon again
+Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.	This version has no fingerprint for the portable executable: download it from the downloads page.
+La descarga no coincide con su huella SHA-256: no se ha usado.	The download does not match its SHA-256 fingerprint: it was not used.
+No se pudo escribir en la carpeta de Horizon: {}	Could not write to Horizon's folder: {}
+No se pudo abrir la versión nueva: {}	Could not open the new version: {}
+Horizon se ha actualizado a la versión {}	Horizon has been updated to version {}

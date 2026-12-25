@@ -70,6 +70,8 @@ pub struct Marks {
     name_wake: Option<(Instant, u32)>,
     /// Logo de Horizon (icono de inicio y marca de la barra de título).
     logo: Option<egui::TextureHandle>,
+    /// Tarjeta «Volumen hasta 1000 %» abierta con clic derecho: (persona, nombre, punto del clic en px).
+    vol: Option<(u64, String, [i32; 2])>,
 }
 
 fn ease(t: f32) -> f32 {
@@ -108,6 +110,7 @@ impl Marks {
             name_tex: HashMap::new(),
             name_wake: None,
             logo: None,
+            vol: None,
         }
     }
 
@@ -606,6 +609,11 @@ impl Marks {
             }
         }
 
+        // ---- Volumen hasta 1000 %: clic derecho en alguien de tu llamada
+        if let Some(rect) = self.volume_card(ctx, shared, &adorn, origin, ppp) {
+            hot.push(rect);
+        }
+
         // ---- Popup
         if shared.outside_click.swap(false, Ordering::Relaxed) || ctx.input(|i| i.key_pressed(egui::Key::Escape)) {
             self.popup = None;
@@ -725,6 +733,134 @@ impl Marks {
             *st.lock().unwrap() = r;
             sh.repaint();
         });
+    }
+
+    /// Clic derecho en alguien de tu llamada (lista de voz de la barra lateral, miembros o
+    /// chat): al lado del menú de Discord, una tarjeta con su volumen de 0 a 1000 %. Discord no
+    /// se toca: la tarjeta es del overlay y el volumen lo aplica `voice.rs`.
+    fn volume_card(&mut self, ctx: &egui::Context, shared: &SharedRef, adorn: &crate::uia::Adorn, origin: [i32; 2], ppp: f32) -> Option<Rect> {
+        let (click, call, write) = {
+            let mut rt = shared.rt();
+            (rt.right_click.take(), rt.voice.clone(), rt.voice_write)
+        };
+        let boost = shared.cfg().boost.clone();
+        // Solo depuración: HZ_BOOST_DEMO abre la tarjeta con una persona de prueba (capturas).
+        let demo = cfg!(debug_assertions) && std::env::var_os("HZ_BOOST_DEMO").is_some();
+        let (call, write) = if demo {
+            let member = crate::voice::VoiceMember { id: 1, name: "Demo".into(), color: None, speaking: false, muted: false, deaf: false, last_spoke: None, avatar: String::new(), volume: 100.0 };
+            if self.vol.is_none() {
+                let s = ctx.screen_rect().center();
+                self.vol = Some((1, "Demo".into(), [origin[0] + (s.x * ppp) as i32, origin[1] + (s.y * ppp) as i32]));
+            }
+            (Some(crate::voice::VoiceView { members: vec![member], ..Default::default() }), true)
+        } else {
+            (call, write)
+        };
+        if !(boost.enabled || demo) || call.is_none() {
+            self.vol = None;
+            return None;
+        }
+        let call = call?;
+        if let Some(p) = click {
+            // ¿A quién? Fila de la lista de voz (nombre más avatar a su izquierda) o un nombre
+            // de la lista de miembros o del chat.
+            let side = adorn.side_clip;
+            let in_row = |r: [i32; 4]| {
+                let (x0, x1) = side.map_or((r[0] - 60, r[0] + r[2] + 200), |s| (s[0], s[0] + s[2]));
+                p[1] >= r[1] - 8 && p[1] < r[1] + r[3] + 8 && p[0] >= x0 && p[0] < x1
+            };
+            let uid = adorn
+                .voice
+                .iter()
+                .filter(|v| in_row(v.rect))
+                .find_map(|v| v.uid)
+                .or_else(|| adorn.users.iter().find(|u| p[0] >= u.rect[0] && p[1] >= u.rect[1] && p[0] < u.rect[0] + u.rect[2] && p[1] < u.rect[1] + u.rect[3]).map(|u| u.user.user));
+            self.vol = uid.filter(|u| *u != call.me).and_then(|u| call.members.iter().find(|m| m.id == u)).map(|m| (m.id, m.name.clone(), p));
+        }
+        let (uid, name, p) = self.vol.clone()?;
+        // Se fue de la llamada, clic fuera o Esc: se cierra.
+        if !call.members.iter().any(|m| m.id == uid) || shared.outside_click.load(Ordering::Relaxed) || ctx.input(|i| i.key_pressed(egui::Key::Escape)) {
+            self.vol = None;
+            return None;
+        }
+        let to_pt = |x: i32, y: i32| pos2((x - origin[0]) as f32 / ppp, (y - origin[1]) as f32 / ppp);
+        const W: f32 = 260.0;
+        // Al lado del menú de Discord (lo que flota sobre su interfaz junto al clic); hasta que
+        // se lee, se supone que se abre a la derecha del clic.
+        let menu = adorn.occluders.iter().find(|o| p[0] >= o[0] - 4 && p[0] <= o[0] + o[2] + 4 && p[1] >= o[1] - 4 && p[1] <= o[1] + o[3] + 4).copied();
+        let (left, right, top) = match menu {
+            Some(m) => (to_pt(m[0], m[1]).x, to_pt(m[0] + m[2], m[1]).x, to_pt(m[0], m[1]).y),
+            None => {
+                let c = to_pt(p[0], p[1]);
+                (c.x, c.x + 230.0, c.y)
+            }
+        };
+        let screen = ctx.screen_rect();
+        let x = if left - W - 8.0 >= screen.left() + 4.0 { left - W - 8.0 } else { (right + 8.0).min(screen.right() - W - 4.0) };
+        let pos = pos2(x, top.clamp(screen.top() + 4.0, (screen.bottom() - 150.0).max(screen.top() + 4.0)));
+        let key = uid.to_string();
+        let set = boost.levels.get(&key).copied();
+        let mut val = set.unwrap_or(100);
+        let mut change: Option<Option<u32>> = None;
+        let mut close = false;
+        let resp = egui::Area::new(Id::new("boost-card"))
+            .fixed_pos(pos)
+            .order(egui::Order::Foreground)
+            .show(ctx, |ui| {
+                egui::Frame::new()
+                    .fill(Color32::from_rgb(0x10, 0x15, 0x22))
+                    .stroke(Stroke::new(1.0, BORDER))
+                    .corner_radius(CornerRadius::same(10))
+                    .inner_margin(Margin::same(12))
+                    .shadow(egui::epaint::Shadow { offset: [0, 8], blur: 24, spread: 0, color: Color32::from_black_alpha(140) })
+                    .show(ui, |ui| {
+                        ui.set_width(W - 24.0);
+                        ui.horizontal(|ui| {
+                            ui.label(theme::icon(ic::VOLUME, 14.0).color(accent()));
+                            ui.add(egui::Label::new(theme::semibold(theme::drawable(ui, &name, 14.0), 14.0).color(TEXT)).truncate());
+                            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                                if ui.add(egui::Button::new(theme::icon(ic::CLOSE, 11.0).color(MUTED)).frame(false)).on_hover_text(tr!("Cerrar (Esc)")).clicked() {
+                                    close = true;
+                                }
+                            });
+                        });
+                        if !write {
+                            ui.label(egui::RichText::new(tr!("Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».")).color(WARN).size(12.0));
+                            return;
+                        }
+                        ui.spacing_mut().slider_width = W - 24.0 - 70.0;
+                        let r = ui.add(egui::Slider::new(&mut val, 0..=1000).suffix(" %").step_by(5.0));
+                        r.widget_info(|| egui::WidgetInfo::slider(true, val as f64, tr!("Volumen de {}", name)));
+                        if r.changed() {
+                            change = Some(Some(val));
+                        }
+                        ui.horizontal(|ui| {
+                            let hint = if val > 200 { tr!("Por encima del 200 % amplifica Horizon") } else { tr!("Hasta el 200 % lo hace Discord") };
+                            ui.label(theme::muted(hint).size(11.5));
+                            if set.is_some() {
+                                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                                    if theme::icon_button(ui, ic::REFRESH, tr!("Dejar el volumen de Discord")).clicked() {
+                                        change = Some(None);
+                                    }
+                                });
+                            }
+                        });
+                    });
+            });
+        if let Some(c) = change {
+            shared.edit_cfg(|cfg| match c {
+                Some(v) => {
+                    cfg.boost.levels.insert(key, v);
+                }
+                None => {
+                    cfg.boost.levels.remove(&key);
+                }
+            });
+        }
+        if close {
+            self.vol = None;
+        }
+        Some(resp.response.rect)
     }
 
     fn popup_ui(&mut self, ctx: &egui::Context, shared: &SharedRef, detail: Option<&(u64, serde_json::Value)>) -> Option<Rect> {

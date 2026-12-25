@@ -277,7 +277,7 @@ impl Panel {
             plugin_filter: 0,
             // Solo depuración: HZ_PLUGIN_OPEN=<id> abre los ajustes de ese plugin (capturas).
             plugin_open: if cfg!(debug_assertions) {
-                std::env::var("HZ_PLUGIN_OPEN").ok().and_then(|v| ["hidden", "peek", "logger", "animate", "tools", "narrator", "links"].into_iter().find(|id| *id == v))
+                std::env::var("HZ_PLUGIN_OPEN").ok().and_then(|v| ["hidden", "peek", "logger", "animate", "tools", "narrator", "boost", "links"].into_iter().find(|id| *id == v))
             } else {
                 None
             },
@@ -470,11 +470,21 @@ impl Panel {
         // El estado de Discord va fijo abajo; las pestañas se desplazan si no caben (ventana baja).
         let mut open_settings = false;
         egui::TopBottomPanel::bottom("nav-foot").frame(egui::Frame::new().inner_margin(Margin { left: 0, right: 0, top: 8, bottom: 0 })).show_separator_line(false).show_inside(ui, |ui| {
-            // Versión nueva: un enlace a Ajustes, donde está el botón de actualizar.
-            if let crate::update::UpdateState::Available { version, .. } = shared.rt().update.clone() {
-                let text = RichText::new(format!("{}  {}", ic::DOWNLOAD, tr!("Actualización {}", version))).color(accent()).size(12.5);
-                let r = ui.add(egui::Label::new(text).sense(egui::Sense::click())).on_hover_cursor(egui::CursorIcon::PointingHand).on_hover_text(tr!("Ver en Ajustes"));
+            // Versión nueva: un clic actualiza y lleva a Ajustes, donde se ve el progreso.
+            let state = shared.rt().update.clone();
+            if let crate::update::UpdateState::Available { version, .. } = &state {
+                let one_click = crate::update::can_self_update(&state);
+                let (label, hint) = if one_click {
+                    (tr!("Actualizar a {}", version), tr!("Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon"))
+                } else {
+                    (tr!("Actualización {}", version), tr!("Ver en Ajustes"))
+                };
+                let text = theme::icon_text(ic::DOWNLOAD, &label, 12.5, accent());
+                let r = ui.add(egui::Label::new(text).sense(egui::Sense::click())).on_hover_cursor(egui::CursorIcon::PointingHand).on_hover_text(hint);
                 if r.clicked() {
+                    if one_click {
+                        shared.rt().update_req = Some(crate::update::UpdateReq::Install);
+                    }
                     open_settings = true;
                 }
                 ui.add_space(4.0);
@@ -1401,6 +1411,81 @@ impl Panel {
         }
         c.narrator = n;
 
+        // ---- VolumeBooster
+        let (call, can_write, amp_on, amp_err, rpc_err) = {
+            let rt = shared.rt();
+            (rt.voice.clone(), rt.voice_write, rt.boost_active, rt.boost_error.clone(), rt.boost_rpc_error.clone())
+        };
+        let mut levels = c.boost.levels.clone();
+        let mut grant = false;
+        self.plugin(
+            ui,
+            "boost",
+            ic::VOLUME,
+            tr!("Volumen hasta 1000 %"),
+            "VolumeBooster",
+            tr!("Sube a cada persona de tu canal de voz hasta el 1000 %. Discord solo llega al 200 %: lo que pase de ahí lo pone Horizon amplificando el audio de Discord."),
+            &mut c.boost.enabled,
+            needs_voice,
+            Some(&mut |ui: &mut Ui| {
+                if voice_ready && !can_write {
+                    theme::notice(ui, ic::KEY, WARN, tr!("Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez."));
+                    ui.add_space(4.0);
+                    if theme::primary(ui, Some(ic::KEY), tr!("Dar permiso en Discord")).clicked() {
+                        grant = true;
+                    }
+                    return;
+                }
+                match call.as_ref().map(|v| (v, v.members.iter().filter(|m| m.id != v.me).collect::<Vec<_>>())) {
+                    None => {
+                        ui.label(muted(tr!("Entra en un canal de voz y aquí aparecerá cada persona con su volumen.")));
+                    }
+                    Some((_, people)) if people.is_empty() => {
+                        ui.label(muted(tr!("Estás solo en el canal. Cuando entre alguien, aparecerá aquí.")));
+                    }
+                    Some((v, people)) => {
+                        ui.label(theme::muted(&tr!("En «{}»", v.channel)).size(12.5));
+                        ui.add_space(2.0);
+                        for m in people {
+                            let key = m.id.to_string();
+                            let set = levels.get(&key).copied();
+                            ui.horizontal(|ui| {
+                                ui.add_sized(vec2(150.0, 20.0), egui::Label::new(RichText::new(theme::drawable(ui, &m.name, 14.0)).color(TEXT)).truncate());
+                                let mut val = set.unwrap_or(100);
+                                let r = ui.add(egui::Slider::new(&mut val, 0..=1000).suffix(" %").step_by(5.0));
+                                r.widget_info(|| egui::WidgetInfo::slider(true, val as f64, tr!("Volumen de {}", m.name)));
+                                if r.changed() {
+                                    levels.insert(key.clone(), val);
+                                }
+                                if set.is_some() {
+                                    if theme::icon_button(ui, ic::REFRESH, tr!("Dejar el volumen de Discord")).clicked() {
+                                        levels.remove(&key);
+                                    }
+                                } else {
+                                    ui.label(muted(tr!("como en Discord")).size(12.0));
+                                }
+                            });
+                        }
+                    }
+                }
+                ui.add_space(4.0);
+                let g = crate::boost::gain();
+                if amp_on && g > 1.001 {
+                    ui.label(theme::icon_text(ic::VOLUME, &tr!("Amplificador encendido: audio de Discord ×{}", format!("{g:.1}")), 12.5, OK));
+                }
+                for e in [&amp_err, &rpc_err].into_iter().filter(|e| !e.is_empty()) {
+                    ui.label(RichText::new(tr!("No se pudo completar: {}", e)).color(WARN).size(12.5));
+                }
+                ui.label(muted(tr!("Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.")).size(12.0));
+                ui.label(muted(tr!("Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.")).size(12.0));
+            }),
+        );
+        c.boost.levels = levels;
+        if grant {
+            shared.edit_cfg(|cfg| cfg.voice.token_protected.clear());
+            shared.voice_auth_requested.store(true, Ordering::Relaxed);
+        }
+
         // ---- Arreglo de enlaces
         let mut go_utils = false;
         self.plugin(
@@ -1442,6 +1527,9 @@ impl Panel {
                 o.message_tools = n.message_tools;
                 cfg.translate_to = c.translate_to.trim().to_lowercase();
                 cfg.narrator = c.narrator;
+                // `saved` lo lleva el hilo de la voz.
+                cfg.boost.enabled = c.boost.enabled;
+                cfg.boost.levels = c.boost.levels;
                 cfg.clipboard.enabled = c.clipboard.enabled;
             });
         }
@@ -4434,9 +4522,6 @@ mod text_tests {
 /// Versión, autor, actualizaciones y Ko-fi (arriba en Ajustes).
 fn about_card(ui: &mut Ui, shared: &SharedRef) {
     use crate::update::{UpdateReq, UpdateState};
-    // Si esta copia es la del instalador no cambia mientras está abierta: se mira una vez.
-    static INSTALLED: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
-    let installed = *INSTALLED.get_or_init(crate::update::installed_here);
     card(ui, tr!("Acerca de"), |ui| {
         ui.horizontal_wrapped(|ui| {
             ui.label(semibold(format!("{} {}", APP_NAME, crate::update::VERSION), 14.0).color(TEXT));
@@ -4444,6 +4529,7 @@ fn about_card(ui: &mut Ui, shared: &SharedRef) {
         });
         ui.add_space(6.0);
         let state = shared.rt().update.clone();
+        let one_click = crate::update::can_self_update(&state);
         let ask = |r: UpdateReq| {
             shared.rt().update_req = Some(r);
         };
@@ -4458,18 +4544,19 @@ fn about_card(ui: &mut Ui, shared: &SharedRef) {
                 ui.label(muted(tr!("Buscando actualizaciones…")));
             }
             UpdateState::UpToDate => {
-                ui.label(RichText::new(format!("{}  {}", ic::CHECK, tr!("Tienes la última versión"))).color(OK));
+                ui.label(theme::icon_text(ic::CHECK, &tr!("Tienes la última versión"), 14.5, OK));
                 if theme::secondary(ui, Some(ic::REFRESH), tr!("Buscar ahora")).clicked() {
                     ask(UpdateReq::Check);
                 }
             }
             UpdateState::Available { version, .. } => {
                 ui.label(semibold(tr!("Hay una versión nueva: {}", version), 14.0).color(accent()));
-                if installed {
-                    if theme::primary(ui, Some(ic::DOWNLOAD), tr!("Actualizar ahora")).clicked() {
+                if one_click {
+                    let b = theme::primary(ui, Some(ic::DOWNLOAD), tr!("Actualizar ahora")).on_hover_text(tr!("Descarga la versión nueva, la pone en su sitio y vuelve a abrir Horizon"));
+                    if b.clicked() {
                         ask(UpdateReq::Install);
                     }
-                } else if theme::primary(ui, Some(ic::DOWNLOAD), tr!("Descargar la nueva versión")).clicked() {
+                } else if theme::primary(ui, Some(ic::OPEN), tr!("Abrir la página de descargas")).clicked() {
                     win::open_url(crate::update::RELEASES_URL);
                 }
             }
@@ -4493,8 +4580,8 @@ fn about_card(ui: &mut Ui, shared: &SharedRef) {
                 });
             }
         });
-        if matches!(state, UpdateState::Available { .. }) && !installed {
-            ui.label(muted(tr!("Esta copia no se instaló con el instalador: la versión nueva se descarga desde la página de descargas.")));
+        if matches!(state, UpdateState::Available { .. }) && !one_click {
+            ui.label(muted(tr!("Esta versión no trae la huella del ejecutable portable: descárgala desde la página de descargas.")));
         }
         ui.add_space(6.0);
         let mut check = shared.cfg().check_updates;

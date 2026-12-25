@@ -83,6 +83,14 @@ pub struct Runtime {
     pub voice_status: ServiceStatus,
     pub voice_error: String,
     pub voice_user: String,
+    /// La autorización de la voz incluye `rpc.voice.write` (cambiar el volumen de cada persona).
+    pub voice_write: bool,
+    /// Volumen hasta 1000 %: amplificador sonando, último error y error del RPC al cambiar volúmenes.
+    pub boost_active: bool,
+    pub boost_error: String,
+    pub boost_rpc_error: String,
+    /// Último clic derecho dentro de Discord (píxeles de pantalla), para la tarjeta de volumen.
+    pub right_click: Option<[i32; 2]>,
     pub adorn: crate::uia::Adorn,
     /// Desplazamiento medido desde la última lectura completa en cada lista con scroll
     /// (modo ultrarrápido): (generación de `adorn` a la que se aplica, [(lista, dy)]).
