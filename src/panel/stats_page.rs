@@ -167,7 +167,7 @@ fn week_card(ui: &mut Ui, w: &crate::activity::Week, today: NaiveDate, today_msg
                 for (glyph, text) in facts {
                     ui.horizontal(|ui| {
                         ui.label(theme::icon(glyph, 14.0).color(theme::accent()));
-                        ui.label(egui::RichText::new(text).color(col_text()).size(13.5));
+                        super::emoji_text::text(ui, &text, 13.5, col_text());
                     });
                 }
             }

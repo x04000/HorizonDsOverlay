@@ -1342,5 +1342,5 @@ canal	canale
 rol	ruolo
 usuario	utente
 Automática	Automatica
-Cuenta	Account
-«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	«Automatica» mostra l'account aperto su Discord. Se compare quello sbagliato, scegli il tuo.
+automática	automatica
+Cambia la cuenta que se enseña en Inicio. «Automática» usa la abierta en Discord.	Cambia l'account mostrato in Home. «Automatica» usa quello aperto su Discord.

@@ -1099,7 +1099,6 @@ Ninguno de los dos modos toca Discord ni usa tu cuenta.	どちらのモードも
 Este juego no está en la lista de juegos que Discord detecta: usa el modo «Solo en el perfil».	このゲームは Discord が検出するゲーム一覧にありません: 「プロフィールだけ」モードを使ってください。
 Discord no detecta este juego en Windows: usa el modo «Solo en el perfil».	Discord は Windows でこのゲームを検出しません: 「プロフィールだけ」モードを使ってください。
 Nombre de ejecutable no válido	無効な実行ファイル名
-
 Acerca de	このアプリについて
 · desarrollado por {}	· 開発: {}
 Gratis y de código abierto. Si te resulta útil, puedes apoyar el proyecto en Ko-fi.	無料のオープンソースです。役に立ったら Ko-fi でプロジェクトを支援できます。
@@ -1343,5 +1342,5 @@ canal	チャンネル
 rol	ロール
 usuario	ユーザー
 Automática	自動
-Cuenta	アカウント
-«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	「自動」はDiscordで開いているアカウントを表示します。違う場合は自分のものを選んでください。
+automática	自動
+Cambia la cuenta que se enseña en Inicio. «Automática» usa la abierta en Discord.	ホームに表示するアカウントを切り替えます。「自動」はDiscordで開いているものを使います。

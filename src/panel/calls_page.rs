@@ -96,13 +96,13 @@ impl Panel {
                 }
                 ui.horizontal(|ui| {
                     ui.label(RichText::new(format!("{}–{}", start.format("%H:%M"), local(r.end).format("%H:%M"))).color(col_muted()).size(13.0).monospace());
-                    ui.label(RichText::new(format!("{} · {}", r.channel, r.guild)).color(col_text()).size(13.5));
+                    super::emoji_text::line(ui, &format!("{} · {}", r.channel, r.guild), egui::FontId::proportional(13.5), col_text(), (ui.available_width() - 90.0).max(60.0));
                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                         ui.label(RichText::new(duration_text(r.secs())).color(col_text()).size(13.0));
                     });
                 });
                 if !r.people.is_empty() {
-                    ui.label(muted(r.people.values().cloned().collect::<Vec<_>>().join(", ")).size(12.5));
+                    super::emoji_text::text(ui, &r.people.values().cloned().collect::<Vec<_>>().join(", "), 12.5, col_muted());
                 } else {
                     ui.label(muted(tr!("Solo tú")).size(12.5));
                 }
@@ -157,8 +157,8 @@ pub fn bar_row(ui: &mut Ui, name: &str, frac: f32, value: &str) {
         let mut job = egui::text::LayoutJob::single_section(name.to_string(), egui::TextFormat::simple(egui::FontId::proportional(13.5), col_text()));
         job.wrap = egui::text::TextWrapping::truncate_at_width(name_w);
         let (r, _) = ui.allocate_exact_size(vec2(name_w, 20.0), egui::Sense::hover());
-        let g = ui.fonts(|f| f.layout_job(job));
-        ui.painter().galley(egui::pos2(r.left(), r.center().y - g.size().y / 2.0), g, col_text());
+        let h = super::emoji_text::measure(ui, job.clone()).y;
+        super::emoji_text::paint_at(ui, egui::pos2(r.left(), r.center().y - h / 2.0), job);
         let value_w = 150.0;
         let bar_w = (ui.available_width() - value_w - 8.0).max(40.0);
         let (bar, resp) = ui.allocate_exact_size(vec2(bar_w, 20.0), egui::Sense::hover());

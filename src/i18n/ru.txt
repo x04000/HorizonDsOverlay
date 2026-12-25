@@ -1342,5 +1342,5 @@ canal	канал
 rol	роль
 usuario	пользователь
 Automática	Автоматически
-Cuenta	Аккаунт
-«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	«Автоматически» показывает аккаунт, открытый в Discord. Если показан не тот, выбери свой.
+automática	автоматически
+Cambia la cuenta que se enseña en Inicio. «Automática» usa la abierta en Discord.	Меняет аккаунт на главной. «Автоматически» берёт открытый в Discord.

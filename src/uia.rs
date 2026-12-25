@@ -355,7 +355,26 @@ fn parse(elems: &[Elem]) -> Parsed {
     let mut cur_msg: Option<(u64, u64, &str)> = None;
     let mut pending_member: Option<[i32; 4]> = None;
     let mut server_btn: Option<[i32; 4]> = None;
+    // Zonas por su rol ARIA y marcas internas, que no cambian con el idioma de Discord (los
+    // nombres en inglés quedan como respaldo).
+    let mut last_nav: Option<[i32; 4]> = None;
+    let mut side_nav: Option<[i32; 4]> = None;
+    let mut main_zone: Option<[i32; 4]> = None;
+    let mut side_zone: Option<[i32; 4]> = None;
+    let mut header_done = false;
+    let mut channel_icon = false;
     for e in elems {
+        match e.role.as_str() {
+            "navigation" if e.rect[2] > 0 => {
+                if p.rail_clip.is_some() && side_nav.is_none() {
+                    side_nav = Some(e.rect);
+                }
+                last_nav = Some(e.rect);
+            }
+            "main" if e.rect[2] > 0 && main_zone.is_none() => main_zone = Some(e.rect),
+            "complementary" if e.rect[2] > 0 && side_zone.is_none() => side_zone = Some(e.rect),
+            _ => {}
+        }
         // ---- lo que Discord pone flotando encima (perfiles, menús, tooltips, autocompletado,
         // ventanas): ahí no se pinta nada del overlay.
         if e.rect[2] > 0 && (matches!(e.role.as_str(), "dialog" | "alertdialog" | "menu" | "tooltip" | "listbox") || e.ct == UIA_MenuControlTypeId || e.ct == UIA_ToolTipControlTypeId) {
@@ -364,6 +383,9 @@ fn parse(elems: &[Elem]) -> Parsed {
         // ---- barra de servidores: cada fila y los textos que la siguen (nombre limpio)
         if e.ct == UIA_GroupControlTypeId && e.name == "Servers sidebar" {
             p.rail_clip = Some(e.rect);
+        }
+        if e.ct == UIA_TreeItemControlTypeId && (e.id == "rail-home" || e.id == "rail-guild") && p.rail_clip.is_none() {
+            p.rail_clip = last_nav.filter(|n| center_in(e.rect, *n));
         }
         if e.ct == UIA_TreeItemControlTypeId && e.id == "rail-guild" && e.rect[2] > 0 {
             p.rail.push((e.rect, vec![e.name.clone()]));
@@ -380,11 +402,12 @@ fn parse(elems: &[Elem]) -> Parsed {
         if e.id == "user-panel-account" {
             p.me_panel = Some(e.rect);
         }
-        if e.ct == UIA_SeparatorControlTypeId && e.name == "Resize Sidebar" {
+        // El borde de la barra lateral: un separador alto y estrecho.
+        if e.ct == UIA_SeparatorControlTypeId && (e.name == "Resize Sidebar" || (p.sidebar_edge.is_none() && e.rect[3] > 200 && e.rect[2] <= 8)) {
             p.sidebar_edge = Some(e.rect);
         }
         // ---- imágenes cuadradas con nombre: avatares (se resuelven luego con la caché)
-        if e.ct == UIA_ImageControlTypeId && (e.rect[2] - e.rect[3]).abs() <= 1 && (20..=128).contains(&e.rect[2]) && !e.name.is_empty() && !e.name.ends_with(" icon") {
+        if e.ct == UIA_ImageControlTypeId && (e.rect[2] - e.rect[3]).abs() <= 1 && (20..=128).contains(&e.rect[2]) && !e.name.is_empty() && !e.name.ends_with(" icon") && !e.id.starts_with("icons/") {
             let list = [p.members_clip, p.dms_clip].into_iter().flatten().find(|c| center_in(e.rect, *c));
             p.images.push((e.rect, e.name.clone(), list));
         }
@@ -403,11 +426,25 @@ fn parse(elems: &[Elem]) -> Parsed {
                 p.members_clip = Some(e.rect);
             } else if e.name == "Direct Messages" {
                 p.dms_clip = Some(e.rect);
+            } else if main_zone.is_some_and(|z| center_in(e.rect, z)) {
+                p.chat_clip.get_or_insert(e.rect);
+            } else if side_zone.is_some_and(|z| center_in(e.rect, z)) {
+                p.members_clip.get_or_insert(e.rect);
+            } else if side_nav.is_some_and(|z| center_in(e.rect, z)) && p.side_clip.is_none() && p.dms_clip.is_none() {
+                // Con un servidor abierto, la lista de la barra lateral es la de canales.
+                if header_done {
+                    p.side_clip = Some(e.rect);
+                } else {
+                    p.dms_clip = Some(e.rect);
+                }
             }
         }
-        // ---- cabecera del servidor: «<nombre>, server actions» y su texto
-        if e.ct == UIA_ButtonControlTypeId && e.name.ends_with(", server actions") {
+        // ---- cabecera del servidor: «<nombre>, server actions» (o el primer botón sin marca
+        // arriba de la barra lateral) y su título
+        let top_of_side = side_nav.is_some_and(|n| center_in(e.rect, n) && e.rect[1] < n[1] + 48);
+        if e.ct == UIA_ButtonControlTypeId && !header_done && (e.name.ends_with(", server actions") || (e.id.is_empty() && e.rect[2] > 60 && top_of_side)) {
             server_btn = Some(e.rect);
+            header_done = true;
             continue;
         }
         if let (Some(btn), true) = (server_btn, e.ct == UIA_TextControlTypeId) {
@@ -460,13 +497,24 @@ fn parse(elems: &[Elem]) -> Parsed {
         // ---- usuarios dentro de canales de voz (barra lateral)
         if e.id == "sidebar-channel" {
             in_voice = e.name.contains("(voice channel)") || e.name.contains("(stage channel)");
+            channel_icon = true;
             pending_voice = None;
+            continue;
+        }
+        // El icono del canal dice si es de voz o escenario (`icons/VoiceNormal.svg`…).
+        if channel_icon && e.ct == UIA_ImageControlTypeId {
+            channel_icon = false;
+            if e.id.starts_with("icons/Voice") || e.id.starts_with("icons/Stage") {
+                in_voice = true;
+            }
             continue;
         }
         if e.id == "user-panels" {
             p.user_panels = Some(e.rect);
         }
-        if e.id == "user-panels" || (e.ct == UIA_ButtonControlTypeId && e.name.ends_with("(category)")) {
+        // Las categorías van pegadas al borde de la lista; la gente de voz, con sangría.
+        let category = e.ct == UIA_ButtonControlTypeId && (e.name.ends_with("(category)") || (e.id.is_empty() && p.side_clip.is_some_and(|c| e.rect[0] <= c[0] + 2)));
+        if e.id == "user-panels" || category {
             in_voice = false;
             continue;
         }
@@ -2148,5 +2196,77 @@ mod tests {
         assert!(vanished_in_place(&prev, &[(1, 12), (1, 13), (1, 14)]).is_empty());
         // Sin cambios.
         assert!(vanished_in_place(&prev, &prev).is_empty());
+    }
+
+    #[test]
+    fn finds_the_layout_in_any_language() {
+        use windows::Win32::UI::Accessibility::*;
+        let el = |ct, role: &str, name: &str, id: &str, rect| Elem { ct, name: name.into(), id: id.into(), rect, role: role.into() };
+        let elems = vec![
+            el(UIA_GroupControlTypeId, "navigation", "Barra lateral de servidores", "", [0, 30, 72, 900]),
+            el(UIA_TreeItemControlTypeId, "treeitem", "Mensajes directos", "rail-home", [0, 30, 72, 40]),
+            el(UIA_GroupControlTypeId, "navigation", "Prueba (servidor)", "", [73, 30, 300, 1000]),
+            el(UIA_ButtonControlTypeId, "button", "Prueba, acciones de servidor", "", [81, 38, 150, 32]),
+            el(UIA_ButtonControlTypeId, "button", "Sin nivel", "", [90, 45, 18, 18]),
+            el(UIA_TextControlTypeId, "heading", "Prueba", "", [110, 44, 80, 20]),
+            el(UIA_ListControlTypeId, "list", "Canales", "", [73, 80, 300, 800]),
+            el(UIA_ButtonControlTypeId, "button", "Voz (categoría)", "", [73, 100, 290, 24]),
+            el(UIA_ButtonControlTypeId, "button", "Sala (canal de voz), Ana", "sidebar-channel", [81, 130, 280, 32]),
+            el(UIA_ImageControlTypeId, "img", "Icono de Voz", "icons/VoiceNormal.svg", [89, 136, 20, 20]),
+            el(UIA_ButtonControlTypeId, "button", "Ana", "", [110, 165, 250, 32]),
+            el(UIA_TextControlTypeId, "", "Ana", "", [150, 170, 40, 18]),
+            el(UIA_ButtonControlTypeId, "button", "Texto (categoría)", "", [73, 210, 290, 24]),
+            el(UIA_ButtonControlTypeId, "button", "Luis", "", [110, 240, 250, 32]),
+            el(UIA_TextControlTypeId, "", "Luis", "", [150, 245, 40, 18]),
+            el(UIA_SeparatorControlTypeId, "separator", "Cambiar tamaño de la barra lateral", "", [374, 30, 4, 1000]),
+            el(UIA_GroupControlTypeId, "main", "general (canal)", "", [378, 80, 900, 950]),
+            el(UIA_ListControlTypeId, "list", "Mensajes en general", "", [378, 80, 880, 900]),
+            el(UIA_GroupControlTypeId, "complementary", "Lista de miembros", "", [1280, 80, 260, 950]),
+            el(UIA_ListControlTypeId, "list", "Miembros", "", [1280, 80, 260, 950]),
+        ];
+        let p = parse(&elems);
+        assert_eq!(p.rail_clip, Some([0, 30, 72, 900]));
+        assert_eq!(p.server_name.as_ref().map(|s| s.0.as_str()), Some("Prueba"));
+        assert_eq!(p.side_clip, Some([73, 80, 300, 800]));
+        assert_eq!(p.dms_clip, None);
+        assert_eq!(p.sidebar_edge, Some([374, 30, 4, 1000]));
+        assert_eq!(p.chat_clip, Some([378, 80, 880, 900]));
+        assert_eq!(p.members_clip, Some([1280, 80, 260, 950]));
+        // Ana está en el canal de voz; Luis va después de otra categoría.
+        assert_eq!(p.voice.iter().map(|v| v.0.as_str()).collect::<Vec<_>>(), vec!["Ana"]);
+        // El icono del canal no es un avatar.
+        assert!(p.images.is_empty());
+    }
+
+    #[test]
+    fn a_dm_sidebar_is_not_a_server() {
+        use windows::Win32::UI::Accessibility::*;
+        let el = |ct, role: &str, name: &str, id: &str, rect| Elem { ct, name: name.into(), id: id.into(), rect, role: role.into() };
+        let elems = vec![
+            el(UIA_GroupControlTypeId, "navigation", "", "", [0, 30, 72, 900]),
+            el(UIA_TreeItemControlTypeId, "treeitem", "", "rail-home", [0, 30, 72, 40]),
+            el(UIA_GroupControlTypeId, "navigation", "Canales privados", "", [73, 30, 300, 1000]),
+            el(UIA_ButtonControlTypeId, "button", "Busca o inicia una conversación", "find-conversation", [81, 38, 290, 32]),
+            el(UIA_ListControlTypeId, "list", "Mensajes directos", "", [73, 80, 300, 800]),
+        ];
+        let p = parse(&elems);
+        assert_eq!(p.server_name, None);
+        assert_eq!(p.side_clip, None);
+        assert_eq!(p.dms_clip, Some([73, 80, 300, 800]));
+    }
+
+    /// Qué partes encuentra en el Discord abierto (solo sí/no y números). No pinta nada.
+    #[test]
+    #[ignore]
+    fn live_layout_report() {
+        let hwnd = crate::win::find_discord_hwnd().expect("Discord abierto");
+        let uia = super::Uia::new().unwrap();
+        let (elems, _) = uia.scan(hwnd.0 as isize).unwrap();
+        let p = parse(&elems);
+        println!(
+            "rail={} servidor={} canales={} dms={} borde={} chat={} miembros={} voz={} miembros_vistos={} canales_ids={}",
+            p.rail_clip.is_some(), p.server_name.is_some(), p.side_clip.is_some(), p.dms_clip.is_some(), p.sidebar_edge.is_some(),
+            p.chat_clip.is_some(), p.members_clip.is_some(), p.voice.len(), p.members.len(), p.channels.len()
+        );
     }
 }

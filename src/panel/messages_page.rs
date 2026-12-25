@@ -89,10 +89,8 @@ fn message_row(ui: &mut Ui, glyph: &str, author: &str, place: &str, sent_at: &st
         ui.vertical(|ui| {
             ui.spacing_mut().item_spacing.y = 2.0;
             ui.horizontal(|ui| {
-                ui.label(semibold(author, 14.0).color(col_text()));
-                let mut job = egui::text::LayoutJob::single_section(place.to_string(), egui::TextFormat::simple(egui::FontId::proportional(12.5), col_muted()));
-                job.wrap = egui::text::TextWrapping::truncate_at_width((ui.available_width() - 190.0).max(60.0));
-                ui.label(job);
+                super::emoji_text::line(ui, author, egui::FontId::new(14.0, egui::FontFamily::Name("semibold".into())), col_text(), 220.0);
+                super::emoji_text::line(ui, place, egui::FontId::proportional(12.5), col_muted(), (ui.available_width() - 190.0).max(60.0));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     if ui
                         .add(egui::Button::new(theme::icon_text(ic::OPEN, tr!("Abrir en Discord"), 12.5, col_text())).small())
@@ -107,7 +105,7 @@ fn message_row(ui: &mut Ui, glyph: &str, author: &str, place: &str, sent_at: &st
                     }
                 });
             });
-            ui.label(text);
+            super::emoji_text::job_label(ui, text);
         });
     });
 }

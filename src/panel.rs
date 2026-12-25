@@ -16,6 +16,7 @@ mod stats_page;
 mod messages_page;
 mod focus_page;
 mod guide;
+mod emoji_text;
 
 use crate::bot;
 use crate::clipboard::fix_url;
@@ -355,7 +356,10 @@ impl Panel {
             cursor_err: None,
             cursor_tex: Default::default(),
             icons: crate::avatars::Avatars::new(rt.clone()),
-            profile_imgs: crate::avatars::Avatars::with_side(rt.clone(), 640),
+            profile_imgs: {
+                emoji_text::init(rt.clone());
+                crate::avatars::Avatars::with_side(rt.clone(), 640)
+            },
             profile: Arc::default(),
             fx: EffectPlay { armed: true, ..Default::default() },
             badges_open: false,
@@ -663,6 +667,72 @@ impl Panel {
     }
 
     // ================================================================ Inicio
+    /// Botón «cuenta ▾» con un menú: «Automática» o una cuenta concreta (se guarda).
+    fn account_picker(&mut self, ui: &mut Ui, shared: &SharedRef, accounts: &[(u64, String)], pinned: Option<u64>) {
+        let mut list = accounts.to_vec();
+        list.sort_by_key(|(id, _)| *id);
+        let signed = shared.rt().signed_in;
+        let name_of = |id: Option<u64>| id.and_then(|i| list.iter().find(|(x, _)| *x == i)).map(|(_, n)| n.clone());
+        let pinned = pinned.filter(|p| list.iter().any(|(id, _)| id == p));
+        // En automático, la cuenta que se está enseñando (la abierta en Discord o la del perfil).
+        let profile_name = self.profile.lock().unwrap().data.as_ref().map(|p| p.name.clone());
+        let named = name_of(pinned).or_else(|| name_of(signed)).or(profile_name);
+        let shown = named.clone().unwrap_or_else(|| tr!("Automática").to_string());
+        // El menú y el botón necesitan identificadores distintos (el menú es otra capa).
+        let id = ui.make_persistent_id("account_picker_menu");
+        let button_id = ui.make_persistent_id("account_picker_button");
+        let open = ui.memory(|m| m.is_popup_open(id));
+        let hovered = ui.ctx().read_response(button_id).is_some_and(|r| r.hovered());
+        let stroke = if open || hovered { Stroke::new(1.0, accent()) } else { Stroke::new(1.0, col_border()) };
+        let inner = egui::Frame::new().fill(theme::col_card()).stroke(stroke).corner_radius(CornerRadius::same(8)).inner_margin(Margin::symmetric(10, 5)).show(ui, |ui| {
+            ui.horizontal(|ui| {
+                ui.spacing_mut().item_spacing.x = 6.0;
+                ui.label(theme::icon(ic::PERSON, 14.0).color(col_muted()));
+                emoji_text::line(ui, &shown, egui::FontId::proportional(13.5), col_text(), 260.0);
+                if pinned.is_none() && named.is_some() {
+                    ui.label(muted(tr!("automática")).size(12.0));
+                }
+                ui.label(theme::icon(if open { ic::CHEVRON_UP } else { ic::CHEVRON_DOWN }, 11.0).color(col_muted()));
+            });
+        });
+        let button = ui
+            .interact(inner.response.rect, button_id, egui::Sense::click())
+            .on_hover_cursor(egui::CursorIcon::PointingHand)
+            .on_hover_text(tr!("Cambia la cuenta que se enseña en Inicio. «Automática» usa la abierta en Discord."));
+        // Solo depuración: HZ_ACCOUNT_MENU=1 abre el menú al empezar (para capturas).
+        static DEMO: std::sync::Once = std::sync::Once::new();
+        let demo = cfg!(debug_assertions) && std::env::var_os("HZ_ACCOUNT_MENU").is_some() && !DEMO.is_completed();
+        if demo {
+            DEMO.call_once(|| {});
+        }
+        if button.clicked() || demo {
+            ui.memory_mut(|m| m.toggle_popup(id));
+        }
+        let mut pick: Option<Option<u64>> = None;
+        egui::popup_below_widget(ui, id, &button, egui::PopupCloseBehavior::CloseOnClickOutside, |ui| {
+            ui.set_min_width(inner.response.rect.width().max(220.0));
+            let options: Vec<(Option<u64>, String)> = std::iter::once((None, tr!("Automática").to_string())).chain(list.iter().map(|(i, n)| (Some(*i), n.clone()))).collect();
+            for (value, label) in options {
+                let selected = value == pinned;
+                let (r, resp) = ui.allocate_exact_size(vec2(ui.available_width(), 30.0), egui::Sense::click());
+                if resp.hovered() {
+                    ui.painter().rect_filled(r, CornerRadius::same(6), theme::col_card_hi());
+                }
+                ui.scope_builder(egui::UiBuilder::new().max_rect(r.shrink2(vec2(8.0, 0.0))).layout(egui::Layout::left_to_right(egui::Align::Center)), |ui| {
+                    ui.label(theme::icon(ic::CHECK, 12.0).color(if selected { accent() } else { Color32::TRANSPARENT }));
+                    emoji_text::line(ui, &label, egui::FontId::proportional(13.5), col_text(), r.width() - 40.0);
+                });
+                if resp.on_hover_cursor(egui::CursorIcon::PointingHand).clicked() {
+                    pick = Some(value);
+                }
+            }
+        });
+        if let Some(value) = pick {
+            ui.memory_mut(|m| m.close_popup());
+            shared.edit_cfg(move |c| c.home_account = value);
+        }
+    }
+
     /// Lee tu perfil de la caché en otro hilo (tarda unos ms) y lo vuelve a leer cada minuto.
     /// `want`: la cuenta con la que has entrado en Discord, si Horizon ya la ha visto; si no,
     /// la de la caché más reciente.
@@ -1012,24 +1082,10 @@ impl Panel {
             ui.add_space(14.0);
         }
         // ---- tu perfil y tu cuenta
-        // Con varias cuentas, se puede elegir cuál enseñar: la detección automática a veces
-        // coge la secundaria.
+        // Con varias cuentas, se puede elegir cuál enseñar (la detección automática a veces coge
+        // la secundaria): un botón con la cuenta y un menú al pulsarlo.
         if accounts.len() > 1 {
-            let mut list = accounts.clone();
-            list.sort_by_key(|(id, _)| *id);
-            let mut labels: Vec<&str> = vec![tr!("Automática")];
-            labels.extend(list.iter().map(|(_, n)| n.as_str()));
-            let mut sel = cfg.home_account.and_then(|h| list.iter().position(|(id, _)| *id == h)).map_or(0, |i| i + 1);
-            ui.horizontal(|ui| {
-                ui.label(theme::icon(ic::PERSON, 15.0).color(col_muted()));
-                ui.label(RichText::new(tr!("Cuenta")).color(col_text()).size(13.5));
-                if theme::segmented(ui, &mut sel, &labels) {
-                    let pick = if sel == 0 { None } else { Some(list[sel - 1].0) };
-                    shared.edit_cfg(move |c| c.home_account = pick);
-                }
-            })
-            .response
-            .on_hover_text(tr!("«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya."));
+            self.account_picker(ui, shared, &accounts, cfg.home_account);
             ui.add_space(10.0);
         }
         let pinned = cfg.home_account.filter(|h| accounts.iter().any(|(id, _)| id == h));
@@ -3264,8 +3320,8 @@ impl Panel {
                     };
                     ui.label(theme::icon(g, 13.0).color(col));
                     ui.label(RichText::new(label).color(col).size(13.0));
-                    ui.label(semibold(&e.author, 14.5).color(col_text()));
-                    ui.add(egui::Label::new(muted(&e.channel)).truncate());
+                    emoji_text::line(ui, &e.author, egui::FontId::new(14.5, egui::FontFamily::Name("semibold".into())), col_text(), 220.0);
+                    emoji_text::line(ui, &e.channel, egui::FontId::proportional(14.0), col_muted(), (ui.available_width() - 110.0).max(60.0));
                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                         if let Some(d) = chrono::DateTime::from_timestamp(e.at, 0) {
                             ui.label(muted(util::relative(d.with_timezone(&chrono::Local))));
@@ -3275,13 +3331,13 @@ impl Panel {
                 match (&e.kind, &e.new_content) {
                     (LogKind::Edited, Some(new)) => {
                         ui.label(muted(tr!("Antes")));
-                        ui.label(RichText::new(&e.content).color(col_text().gamma_multiply(0.75)));
+                        emoji_text::text(ui, &e.content, 14.0, col_text().gamma_multiply(0.75));
                         ui.label(muted(tr!("Ahora")));
-                        ui.label(RichText::new(new).color(col_text()));
+                        emoji_text::text(ui, new, 14.0, col_text());
                     }
                     _ => {
                         if !e.content.is_empty() {
-                            ui.label(RichText::new(&e.content).color(col_text()));
+                            emoji_text::text(ui, &e.content, 14.0, col_text());
                         }
                     }
                 }
@@ -3345,7 +3401,7 @@ impl Panel {
                     ui.horizontal(|ui| {
                         let (g, col) = event_glyph(&e.kind);
                         ui.label(theme::icon(g, 13.0).color(col));
-                        ui.label(RichText::new(e.describe()).color(col_text()));
+                        emoji_text::text(ui, &e.describe(), 14.0, col_text());
                         if e.offline {
                             ui.label(muted(tr!("(con la app cerrada)")));
                         }
@@ -3384,7 +3440,7 @@ impl Panel {
             }
             egui::Grid::new("friends").num_columns(3).striped(true).spacing(vec2(16.0, 6.0)).show(ui, |ui| {
                 for f in friends.iter().take(400) {
-                    ui.label(RichText::new(&f.name).color(col_text()));
+                    emoji_text::line(ui, &f.name, egui::FontId::proportional(14.0), col_text(), 260.0);
                     ui.label(muted(format!("@{}", f.username)));
                     match f.since {
                         Some(d) => ui.label(muted(tr!("desde {} ({})", d.format("%d/%m/%Y"), util::relative(d)))),

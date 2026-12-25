@@ -1342,5 +1342,5 @@ canal	频道
 rol	身份组
 usuario	用户
 Automática	自动
-Cuenta	账号
-«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	「自动」显示在 Discord 中打开的账号。如果显示的不对，请选择你的账号。
+automática	自动
+Cambia la cuenta que se enseña en Inicio. «Automática» usa la abierta en Discord.	更改首页显示的账号。「自动」使用 Discord 中打开的账号。
