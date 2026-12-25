@@ -1342,3 +1342,6 @@ y la noche a las	夜の開始
 canal	チャンネル
 rol	ロール
 usuario	ユーザー
+Automática	自動
+Cuenta	アカウント
+«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	「自動」はDiscordで開いているアカウントを表示します。違う場合は自分のものを選んでください。

@@ -2,8 +2,8 @@
 1 ICON "horizon.ico"
 
 1 VERSIONINFO
-FILEVERSION 1,4,0,0
-PRODUCTVERSION 1,4,0,0
+FILEVERSION 1,4,1,0
+PRODUCTVERSION 1,4,1,0
 BEGIN
   BLOCK "StringFileInfo"
   BEGIN
@@ -13,8 +13,8 @@ BEGIN
       VALUE "LegalCopyright", "MIT License, x04000"
       VALUE "FileDescription", "Horizon dsOverlay"
       VALUE "ProductName", "Horizon dsOverlay"
-      VALUE "FileVersion", "1.4.0"
-      VALUE "ProductVersion", "1.4.0"
+      VALUE "FileVersion", "1.4.1"
+      VALUE "ProductVersion", "1.4.1"
       VALUE "OriginalFilename", "HorizonDsOverlay.exe"
     END
   END

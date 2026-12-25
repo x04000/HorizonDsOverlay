@@ -30,6 +30,8 @@ pub struct Config {
     pub focus: FocusCfg,
     /// Ya vio la guía de la primera vez.
     pub onboarded: bool,
+    /// Cuenta que se enseña en Inicio; `None` = la abierta en Discord (o la más reciente).
+    pub home_account: Option<u64>,
     /// La aplicación del Developer Portal que usan Rich Presence, la voz y los comandos.
     pub app: AppCfg,
     pub snippets: Vec<Snippet>,
@@ -65,6 +67,7 @@ impl Default for Config {
             dnd: DndCfg::default(),
             focus: FocusCfg::default(),
             onboarded: false,
+            home_account: None,
             app: AppCfg::default(),
             snippets: vec![
                 Snippet { name: "shrug".into(), text: "¯\\_(ツ)_/¯".into() },

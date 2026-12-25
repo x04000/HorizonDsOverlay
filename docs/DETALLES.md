@@ -13,7 +13,8 @@ y pueden costarte la cuenta.
   el foco, y si pones otra ventana delante de Discord también queda delante del overlay.
 - **Panel de control**: ventana aparte con todas las opciones. El *Inicio* enseña tu perfil
   (el de la cuenta con la que has entrado en Discord, por el nombre de su panel de abajo a la
-  izquierda; con varias cuentas no se fía de la caché más reciente)
+  izquierda; con varias cuentas no se fía de la caché más reciente, y encima del perfil puedes
+  elegir a mano qué cuenta enseñar o dejarlo en «Automática»)
   como lo pinta Discord (banner, avatar con marco, efecto de perfil, nombre con su estilo,
   etiqueta de servidor, insignias, biografía con sus emojis y placa de nombre) y los datos de
   tu cuenta: amigos y servidores con su límite (1000 amigos; 100 servidores, 200 con Nitro),

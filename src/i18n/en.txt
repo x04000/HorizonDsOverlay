@@ -1341,3 +1341,6 @@ y la noche a las	and night at
 canal	channel
 rol	role
 usuario	user
+Automática	Automatic
+Cuenta	Account
+«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	«Automatic» shows the account open in Discord. If the wrong one shows up, pick yours.

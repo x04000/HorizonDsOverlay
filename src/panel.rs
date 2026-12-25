@@ -669,7 +669,7 @@ impl Panel {
     fn load_profile(&self, ctx: &egui::Context, want: Option<u64>) {
         {
             let mut slot = self.profile.lock().unwrap();
-            let other = want.is_some() && want != slot.account;
+            let other = want != slot.asked;
             if slot.loading || (!other && slot.at.is_some_and(|t| t.elapsed() < std::time::Duration::from_secs(60))) {
                 return;
             }
@@ -682,7 +682,7 @@ impl Panel {
             let a = want.and_then(|w| accounts.iter().find(|a| a.id == w)).or(accounts.first());
             let p = a.and_then(|a| crate::dcache::CacheDb::open(&a.db).ok()).and_then(|db| crate::profile::read(&db));
             let mut s = slot.lock().unwrap();
-            *s = ProfileSlot { at: Some(Instant::now()), loading: false, account: want.or(a.map(|a| a.id)), data: p };
+            *s = ProfileSlot { at: Some(Instant::now()), loading: false, asked: want, data: p };
             ctx.request_repaint();
         });
     }
@@ -1012,7 +1012,28 @@ impl Panel {
             ui.add_space(14.0);
         }
         // ---- tu perfil y tu cuenta
-        let want = shared.rt().signed_in;
+        // Con varias cuentas, se puede elegir cuál enseñar: la detección automática a veces
+        // coge la secundaria.
+        if accounts.len() > 1 {
+            let mut list = accounts.clone();
+            list.sort_by_key(|(id, _)| *id);
+            let mut labels: Vec<&str> = vec![tr!("Automática")];
+            labels.extend(list.iter().map(|(_, n)| n.as_str()));
+            let mut sel = cfg.home_account.and_then(|h| list.iter().position(|(id, _)| *id == h)).map_or(0, |i| i + 1);
+            ui.horizontal(|ui| {
+                ui.label(theme::icon(ic::PERSON, 15.0).color(col_muted()));
+                ui.label(RichText::new(tr!("Cuenta")).color(col_text()).size(13.5));
+                if theme::segmented(ui, &mut sel, &labels) {
+                    let pick = if sel == 0 { None } else { Some(list[sel - 1].0) };
+                    shared.edit_cfg(move |c| c.home_account = pick);
+                }
+            })
+            .response
+            .on_hover_text(tr!("«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya."));
+            ui.add_space(10.0);
+        }
+        let pinned = cfg.home_account.filter(|h| accounts.iter().any(|(id, _)| id == h));
+        let want = pinned.or(shared.rt().signed_in);
         self.load_profile(ui.ctx(), want);
         let (profile, loading) = {
             let s = self.profile.lock().unwrap();
@@ -4592,8 +4613,8 @@ enum PendingDelete {
 struct ProfileSlot {
     at: Option<Instant>,
     loading: bool,
-    /// Cuenta pedida (para releer si cambias de cuenta en Discord; no se repite si no está).
-    account: Option<u64>,
+    /// Cuenta pedida (para releer si cambias de cuenta en Discord o en el selector).
+    asked: Option<u64>,
     data: Option<crate::profile::MyProfile>,
 }
 

@@ -1341,3 +1341,6 @@ y la noche a las	et la nuit à
 canal	salon
 rol	rôle
 usuario	utilisateur
+Automática	Automatique
+Cuenta	Compte
+«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	«Automatique» affiche le compte ouvert dans Discord. Si ce n'est pas le bon, choisis le tien.

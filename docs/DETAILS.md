@@ -13,7 +13,8 @@ break the ToS and can cost you your account.
   focus, and if you put another window in front of Discord it also goes in front of the overlay.
 - **Control panel**: a separate window with every option. *Home* shows your profile
   (the one of the account you are signed in with in Discord, found by the name in its bottom-left
-  panel; with several accounts it does not trust the most recent cache)
+  panel; with several accounts it does not trust the most recent cache, and above the profile you
+  can pick by hand which account to show or leave it on «Automatic»)
   the way Discord draws it (banner, avatar with decoration, profile effect, styled name,
   server tag, badges, bio with its emojis and nameplate) and your account data: friends and
   servers with their limit (1000 friends; 100 servers, 200 with Nitro), requests, blocked users,

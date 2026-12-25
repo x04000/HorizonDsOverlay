@@ -1341,3 +1341,6 @@ y la noche a las	und die Nacht um
 canal	Kanal
 rol	Rolle
 usuario	Nutzer
+Automática	Automatisch
+Cuenta	Konto
+«Automática» enseña la cuenta abierta en Discord. Si sale la que no es, elige la tuya.	«Automatisch» zeigt das in Discord geöffnete Konto. Wenn das falsche erscheint, wähle deins.
