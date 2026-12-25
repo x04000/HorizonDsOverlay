@@ -257,6 +257,17 @@ impl Overlay {
                 widget("world", ctx, &mut |ui| world_ui(ui, &cfg.world_zones, interactive));
                 ctx.request_repaint_after(Duration::from_secs(20));
             }
+            if cfg.focus {
+                let (focus, dnd) = {
+                    let rt = shared.rt();
+                    (rt.focus.clone(), rt.dnd)
+                };
+                let work_min = shared.cfg().focus.work_min;
+                widget("focus", ctx, &mut |ui| focus_ui(ui, &focus, dnd, work_min, interactive, shared));
+                if focus.phase != crate::focus::Phase::Idle && !focus.paused() {
+                    ctx.request_repaint_after(Duration::from_millis(1000 - (focus.left().subsec_millis() as u64).min(999)));
+                }
+            }
             if cfg.now_playing {
                 let media = shared.rt().media.clone();
                 widget("music", ctx, &mut |ui| music_ui(ui, media.as_ref(), interactive));
@@ -586,6 +597,56 @@ fn world_ui(ui: &mut egui::Ui, zones: &[(String, String)], interactive: bool) {
     }
 }
 
+/// «Concentración»: fase, tiempo que queda y barra; en modo edición, los botones.
+fn focus_ui(ui: &mut egui::Ui, f: &crate::focus::Focus, dnd: Option<crate::focus::DndReason>, work_min: u16, interactive: bool, shared: &SharedRef) {
+    use crate::focus::Phase;
+    ui.spacing_mut().item_spacing.y = 3.0;
+    let (label, color) = match f.phase {
+        Phase::Idle => (tr!("Concentración"), theme::col_muted()),
+        Phase::Work => (tr!("Concentrándote"), accent()),
+        Phase::Break => (tr!("Descanso"), theme::col_ok()),
+    };
+    ui.horizontal(|ui| {
+        ui.label(theme::icon(ic::TIMER, 14.0).color(color));
+        ui.label(egui::RichText::new(label).color(theme::col_text()).size(13.0));
+        if f.rounds > 0 {
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                ui.label(theme::muted(tr!("{} rondas", f.rounds)).size(11.5));
+            });
+        }
+    });
+    let time = if f.phase == Phase::Idle { format!("{work_min:02}:00") } else { fmt_dur(f.left() + Duration::from_millis(999)) };
+    ui.label(theme::semibold(time, 28.0).color(if f.phase == Phase::Idle || f.paused() { theme::col_muted() } else { theme::col_text() }));
+    if f.phase != Phase::Idle {
+        bar(ui, f.done(), color);
+    }
+    if f.paused() {
+        ui.label(theme::muted(tr!("En pausa")).size(11.5));
+    } else if f.phase == Phase::Idle && !interactive {
+        ui.label(theme::muted(tr!("Empieza desde el panel o el icono de la bandeja")).size(11.5));
+    }
+    if let Some(r) = dnd {
+        ui.label(theme::icon_text(ic::MOON, &tr!("No molestar {}", r.label()), 11.5, theme::col_muted()));
+    }
+    if interactive {
+        ui.horizontal(|ui| {
+            let (g, t) = if f.phase == Phase::Idle {
+                (ic::PLAY, tr!("Empezar"))
+            } else if f.paused() {
+                (ic::PLAY, tr!("Seguir"))
+            } else {
+                (ic::PAUSE, tr!("Pausar"))
+            };
+            if ui.small_button(theme::icon(g, 12.0)).on_hover_text(t).clicked() {
+                crate::focus::start_or_pause(shared);
+            }
+            if f.phase != Phase::Idle && ui.small_button(theme::icon(ic::STOP, 12.0)).on_hover_text(tr!("Parar")).clicked() {
+                crate::focus::stop(shared);
+            }
+        });
+    }
+}
+
 /// «Lo que suena»: título, artista y progreso; con el overlay en modo edición, los controles.
 fn music_ui(ui: &mut egui::Ui, media: Option<&crate::media::Media>, interactive: bool) {
     ui.spacing_mut().item_spacing.y = 3.0;
@@ -678,6 +739,8 @@ fn draw_toasts(ctx: &egui::Context, toasts: &[(String, ToastKind, f32)], screen:
                     ToastKind::Success => (ic::CHECK, theme::col_ok()),
                     ToastKind::Alert => (ic::BELL, theme::col_warn()),
                     ToastKind::Keyword => (ic::TAG, accent()),
+                    ToastKind::Mention => (ic::MESSAGE, accent()),
+                    ToastKind::Focus => (ic::TIMER, accent()),
                     ToastKind::Deleted => (ic::DELETE, theme::col_err()),
                     ToastKind::Edited => (ic::EDIT, theme::col_warn()),
                     ToastKind::Social => (ic::PEOPLE, accent()),

@@ -1212,9 +1212,7 @@ Marco	边框
 Medianoche	午夜
 Mensajes borrados en el chat	聊天中的已删除消息
 Mensajes borrados y editados, y cambios de amigos	已删除和编辑的消息，以及好友变化
-Mensajes hoy	今天的消息
 Mensajes por día, últimos 30 días	每天的消息数（最近 30 天）
-Mensajes, 7 días	消息（7 天）
 Nada coincide. Prueba con otra palabra, en español o en inglés.	没有匹配项。试试别的词（西班牙语或英语）。
 Ninguna zona coincide.	没有匹配的时区。
 No avisar de mensajes de bots	不提醒机器人的消息
@@ -1248,7 +1246,6 @@ Tu actividad por días, servidores y personas	按天、服务器和人统计的�
 Tu aplicación de Discord para el bot y la presencia	用于机器人和状态的 Discord 应用
 Tus mensajes por hora del día, desde que se cuentan.	自开始统计以来，你每个小时段的消息数。
 Tuyos y de los demás, en los canales que Discord cargó.	你和其他人的消息，来自 Discord 加载过的频道。
-Tuyos, 7 días	你的（7 天）
 Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	当新消息包含你设定的词（你的名字、某个游戏、某个话题）时提醒你。不区分大小写和重音。
 Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	在 Horizon 打开时使用 Discord：收到的消息会在这里统计。
 Widgets encima de Discord y avisos	Discord 上方的小组件和提醒
@@ -1262,3 +1259,85 @@ Widgets encima de Discord y avisos	Discord 上方的小组件和提醒
 ↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ 移动 · Enter 前往 · Esc 关闭
 −1 día	−1天
 Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	与语音小组件使用相同的数据来源，所以需要连接语音。少于 15 秒的通话不会保存。
+(sin texto)	（无文字）
+Activo ahora, {}	现在已开启（{}）
+Ahora mismo los avisos salen con normalidad.	现在提醒照常显示。
+Ahora toca: {}	当前：{}
+Al terminar, un aviso con el número de avisos que no salieron.	结束时提醒你有多少条提醒没有显示。
+Avisar encima de Discord	在 Discord 上方提醒
+Buen trabajo: ahora descansa {} min	干得好：现在休息 {} 分钟
+Buscar mensajes	搜索消息
+Cada cuadro es un día: cuanto más intenso, más mensajes. Pasa el ratón para ver el número.	每个方块是一天：颜色越深，消息越多。鼠标移上去可看到数量。
+Callar los avisos mientras te concentras	专注时静音提醒
+Cambiar solo según la hora	按时间自动切换
+Claro de día y el fondo elegido arriba de noche (si eliges Claro, de noche se usa Azul noche).	白天用浅色，晚上用上面选的背景（如果选了浅色，晚上用夜蓝）。
+Con pantalla completa	全屏时
+Con quien más tiempo pasaste en llamada: {} ({})	通话时间最长的人：{}（{}）
+Concentración	专注
+Concentrándote	专注中
+Contar @everyone y @here	包括 @everyone 和 @here
+Cuando alguien te menciona o responde a un mensaje tuyo en un canal que Discord carga.	当有人在 Discord 加载的频道中提及你或回复你的消息时。
+Cuando alguien te mencione o responda a un mensaje tuyo en un canal que Discord cargue, saldrá aquí.	当有人在 Discord 加载的频道中提及你或回复你的消息时，会显示在这里。
+De (persona)	来自（人）
+Decir cuántos se callaron	告诉我静音了多少条
+Descanso	休息
+Desde	从
+El día empieza a las	白天开始于
+Empezar o pausar la concentración	开始或暂停专注
+Empieza desde el panel o el icono de la bandeja	从面板或托盘图标开始
+En (canal o servidor)	位置（频道或服务器）
+En llamada	通话时长
+En pausa	已暂停
+Enciende «Guardar menciones» para empezar.	打开“保存提及”即可开始。
+Guardar menciones	保存提及
+Hay {} mensajes para buscar	共有 {} 条消息可搜索
+Hoy: {} mensajes	今天：{} 条消息
+Listo para empezar	准备开始
+Los avisos a todo el servidor también entran en la bandeja.	发给整个服务器的提醒也会进入收件箱。
+Los avisos de Horizon esperan en el registro hasta el descanso.	Horizon 的提醒会在日志里等到休息时。
+Menciones	提及
+Menciones ({} nuevas)	提及（{} 条新）
+Mientras está activo, los avisos de Horizon no salen encima de Discord. No cambia tu estado de Discord ni sus notificaciones.	开启时，Horizon 的提醒不会显示在 Discord 上方。不会改变你的 Discord 状态和它的通知。
+Mientras un juego o un vídeo ocupa toda la pantalla, o Windows está en modo presentación.	当游戏或视频全屏，或 Windows 处于演示模式时。
+Más	多
+Ningún mensaje coincide	没有匹配的消息
+No molestar	勿扰
+No molestar ha terminado: se callaron {} avisos (están en Detección).	勿扰已结束：静音了 {} 条提醒（在“检测”里）。
+No molestar por horario	定时勿扰
+No molestar {}	勿扰（{}）
+Nueva	新
+Palabras que salen en el mensaje	消息中包含的词
+Por horario	按时间
+Prueba con menos palabras, o quita el filtro de persona o de canal.	试试少用几个词，或去掉人或频道的筛选。
+Se acabó el descanso. ¿Otra ronda?	休息结束了。再来一轮？
+Solo están los que Discord guarda en tu PC: sobre todo los canales y DMs que has abierto hace poco. Escribe arriba para buscar.	只包含 Discord 保存在你电脑上的消息：主要是最近打开过的频道和私信。在上面输入即可搜索。
+Todavía no hay menciones	还没有提及
+Todos los días entre estas dos horas (puede pasar de medianoche).	每天这两个时间之间（可以跨过午夜）。
+Trabaja un rato sin interrupciones y luego descansa. Al acabar cada parte sale un aviso.	不受打扰地工作一段时间，然后休息。每段结束时都会提醒。
+Tu año en mensajes	你这一年的消息
+Tu día más activo: {}, con {} mensajes	最活跃的一天：{}，共 {} 条消息
+Tu hora favorita para escribir: las {}:00	你最常发消息的时间：{}:00
+Tu semana	你的一周
+Tu semana: {} mensajes y {} en llamada. El resumen está en Estadísticas.	你的一周：{} 条消息，通话 {}。总结在“统计”里。
+Tus menciones y un buscador de mensajes	你的提及和消息搜索
+Tus menciones y un buscador para lo que Discord tiene guardado en tu PC. No se pide nada a Discord.	你的提及，以及对 Discord 保存在电脑上内容的搜索。不向 Discord 请求任何内容。
+Tuyos	你的
+Un aviso con quién y dónde, solo si el mensaje es de hace menos de 10 minutos.	提醒谁在哪里提及你，仅限 10 分钟内的消息。
+Un temporizador Pomodoro: cuánto queda de concentración o de descanso. Se maneja abajo, en el icono de la bandeja o en modo edición.	番茄钟：显示专注或休息还剩多久。可在下方、托盘图标或编辑模式中操作。
+Vaciar la bandeja	清空收件箱
+ayer, {}	昨天 {}
+hasta	到
+hoy, {}	今天 {}
+mientras te concentras	专注中
+por horario	按时间
+por pantalla completa	全屏
+y la noche a las	夜晚开始于
+{} mensajes en el último año	过去一年共 {} 条消息
+{} resultados	{} 个结果
+{} resultados (se enseñan los {} más nuevos)	{} 个结果（显示最新的 {} 个）
+{} rondas	{} 轮
+{} te ha mencionado en {}: {}	{} 在 {} 提及了你：{}
+{} te ha respondido en {}: {}	{} 在 {} 回复了你：{}
+canal	频道
+rol	身份组
+usuario	用户

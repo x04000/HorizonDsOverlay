@@ -7,6 +7,8 @@ mod ambient;
 mod apng;
 mod avatars;
 mod activity;
+mod focus;
+mod inbox;
 mod boost;
 mod calls;
 mod bot;
@@ -64,9 +66,10 @@ fn build_tray(shared: &SharedRef) -> Option<TrayIcon> {
     let open = MenuItem::new(tr!("Abrir panel"), true, None);
     let edit = MenuItem::new(tr!("Editar overlay"), true, None);
     let hide = MenuItem::new(tr!("Ocultar / mostrar overlay"), true, None);
+    let focus = MenuItem::new(tr!("Empezar o pausar la concentración"), true, None);
     let quit = MenuItem::new(tr!("Salir"), true, None);
     let menu = Menu::new();
-    menu.append_items(&[&open, &edit, &hide, &PredefinedMenuItem::separator(), &quit]).ok()?;
+    menu.append_items(&[&open, &edit, &hide, &focus, &PredefinedMenuItem::separator(), &quit]).ok()?;
     let icon = tray_icon::Icon::from_rgba(theme::ICON_32.to_vec(), 32, 32).ok()?;
     let tray = TrayIconBuilder::new()
         .with_menu(Box::new(menu))
@@ -77,6 +80,7 @@ fn build_tray(shared: &SharedRef) -> Option<TrayIcon> {
         .ok()?;
 
     let (open_id, edit_id, hide_id, quit_id) = (open.id().clone(), edit.id().clone(), hide.id().clone(), quit.id().clone());
+    let focus_id = focus.id().clone();
     let s = shared.clone();
     MenuEvent::set_event_handler(Some(move |e: MenuEvent| {
         if e.id == open_id {
@@ -86,6 +90,8 @@ fn build_tray(shared: &SharedRef) -> Option<TrayIcon> {
             s.overlay_hidden.store(false, Ordering::Relaxed);
         } else if e.id == hide_id {
             s.overlay_hidden.fetch_xor(true, Ordering::Relaxed);
+        } else if e.id == focus_id {
+            crate::focus::start_or_pause(&s);
         } else if e.id == quit_id {
             s.quit_requested.store(true, Ordering::Relaxed);
         }
@@ -184,6 +190,7 @@ impl eframe::App for App {
             bot::stop();
             activity::flush();
             calls::flush(&self.shared);
+            inbox::flush();
             self.save_if_needed(true);
             ctx.send_viewport_cmd(ViewportCommand::Close);
             return;
@@ -197,7 +204,8 @@ impl eframe::App for App {
         // Tema de color elegido (panel y overlay comparten contexto).
         let (palette, surface) = {
             let cfg = self.shared.cfg();
-            (cfg.overlay.look.palette(), cfg.overlay.look.panel.index())
+            use chrono::Timelike;
+            (cfg.overlay.look.palette(), cfg.overlay.look.panel_at(chrono::Local::now().hour()).index())
         };
         theme::apply_palette(ctx, palette, surface);
 
@@ -269,7 +277,10 @@ fn main() -> eframe::Result {
     if let Some(pid) = after_update {
         win::wait_for_exit(pid, std::time::Duration::from_secs(20));
     }
-    if !win::single_instance() {
+    // Solo depuración: con otra carpeta de datos (HZ_DATA_DIR) puede abrirse junto a la copia
+    // instalada, para capturas y pruebas sin cerrar la tuya.
+    let separate = cfg!(debug_assertions) && std::env::var_os("HZ_DATA_DIR").is_some();
+    if !separate && !win::single_instance() {
         return Ok(());
     }
     let mut config = Config::load();
@@ -334,6 +345,7 @@ fn main() -> eframe::Result {
             update::spawn(shared.clone());
             boost::spawn(shared.clone());
             calls::spawn(shared.clone());
+            focus::spawn(shared.clone());
             spawn_stats(shared.clone());
             media::spawn(shared.clone());
             spawn_reminders(shared.clone(), &handle);

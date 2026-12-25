@@ -68,7 +68,7 @@ Una pieza arriba o abajo de la ventana, como el notch de un Mac, que crece cuand
 
 <img src="docs/img/es/appearance.png" width="520" align="right" alt="Pestaña Apariencia con los temas de color">
 
-- Fondo del panel: azul noche, medianoche, grafito o claro.
+- Fondo del panel: azul noche, medianoche, grafito o claro, y si quieres claro de día y oscuro de noche solo.
 - Temas: Horizon, Aurora, Sakura, Ámbar, Violeta o dos colores tuyos.
 - Marco de la ventana, onda al hacer clic y transiciones al cambiar de canal.
 - Chispas o estelas al escribir y un efecto al enviar.
@@ -82,6 +82,9 @@ Una pieza arriba o abajo de la ventana, como el notch de un Mac, que crece cuand
 - **Historial de llamadas**: con quién estuviste en cada canal de voz, cuándo y cuánto tiempo, y con quién pasas más rato.
 - **Estadísticas**: mensajes por día de los últimos 30 días, a qué hora escribes, y los servidores y personas con más mensajes.
 - **Avisos por palabras**: un aviso cuando un mensaje nuevo dice tu nombre, un juego o un tema que te interese.
+- **Menciones**: una bandeja con las veces que te mencionan o te responden, con aviso y un botón para abrir el mensaje en Discord.
+- **Buscador de mensajes**: busca por palabras, persona o canal en lo que Discord tiene guardado en tu PC.
+- **Tu semana y tu año**: un resumen semanal (mensajes, llamadas, tu día más activo) y un mapa de calor del último año.
 
 Todo sale de lo que Discord ya guarda en tu PC y se queda en tu PC.
 
@@ -102,7 +105,8 @@ Elige un juego que conozca Discord, por su ID o por su nombre.
 ### Y además
 
 - **Menú fácil**: `Ctrl+K` busca cualquier ajuste, el menú va por grupos, Inicio tiene accesos rápidos y la primera vez sale una guía corta.
-- **Widgets**: voz, registro en vivo, lo que suena, hora en el mundo, reloj, CPU y RAM, temporizador, notas y snippets.
+- **Concentración y no molestar**: un temporizador Pomodoro encima de Discord, y los avisos de Horizon se callan mientras te concentras, por horario o con un juego a pantalla completa.
+- **Widgets**: voz, registro en vivo, lo que suena, hora en el mundo, concentración, reloj, CPU y RAM, temporizador, notas y snippets.
 - **Comandos en cualquier DM** con tu propia aplicación de Discord: `/timestamp`, `/remind`, `/poll`, `/translate`, `/convert` y más.
 - **Emojis y stickers**: descarga los de un servidor o cópialos a otro con tu bot.
 - **Enlaces limpios**: al copiar un enlace se quitan los rastreadores y se cambia a un dominio que se incrusta.

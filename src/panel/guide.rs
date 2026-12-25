@@ -22,12 +22,14 @@ enum Target {
     Tab(Tab),
     /// Pestaña Plugins con ese plugin abierto (id, nombre para el buscador de plugins).
     Plugin(&'static str, &'static str),
+    /// Pestaña Mensajes: 0 menciones, 1 buscar.
+    Messages(usize),
 }
 
 /// (nombre, palabras extra para encontrarlo, destino). Las palabras extra van en español e
 /// inglés porque se buscan tal cual; el nombre se busca traducido.
 fn index() -> Vec<(&'static str, &'static str, Target)> {
-    use Target::{Plugin, Tab as T};
+    use Target::{Messages, Plugin, Tab as T};
     let mut v: Vec<(&'static str, &'static str, Target)> = super::NAV.iter().flat_map(|(_, t)| t.iter()).map(|(tab, _, name, help)| (*name, *help, T(*tab))).collect();
     v.extend([
         (trk!("Canales ocultos"), "hidden channels showhiddenchannels", Plugin("hidden", trk!("Canales ocultos"))),
@@ -41,6 +43,13 @@ fn index() -> Vec<(&'static str, &'static str, Target)> {
         (trk!("Volumen hasta 1000 %"), "volume booster volumen audio", Plugin("boost", trk!("Volumen hasta 1000 %"))),
         (trk!("Arreglo de enlaces"), "links fix twitter x embed enlaces", Plugin("links", trk!("Arreglo de enlaces"))),
         (trk!("Avisos por palabras"), "keywords mention notify palabras avisos notificacion", Plugin("words", trk!("Avisos por palabras"))),
+        (trk!("Menciones"), "mentions inbox bandeja menciones respuestas replies ping arroba", Messages(0)),
+        (trk!("Buscar mensajes"), "search messages find buscar mensaje encontrar historial", Messages(1)),
+        (trk!("Concentración"), "focus pomodoro concentracion estudiar study trabajo", T(Tab::Overlay)),
+        (trk!("No molestar"), "dnd do not disturb silencio silenciar quiet hours pantalla completa fullscreen", T(Tab::Overlay)),
+        (trk!("Tu semana"), "weekly summary resumen semanal wrapped semana", T(Tab::Stats)),
+        (trk!("Tu año en mensajes"), "heatmap heat map mapa de calor year ano", T(Tab::Stats)),
+        (trk!("Cambiar solo según la hora"), "auto theme automatic night day noche dia automatico", T(Tab::Look)),
         (trk!("Fondo del panel"), "theme dark light claro oscuro oled negro tema", T(Tab::Look)),
         (trk!("Tema"), "accent color colores acento", T(Tab::Look)),
         (trk!("Marco"), "border borde glow marco", T(Tab::Look)),
@@ -119,6 +128,10 @@ impl Panel {
     fn jump(&mut self, t: Target) {
         match t {
             Target::Tab(tab) => self.go(tab),
+            Target::Messages(view) => {
+                self.go(Tab::Messages);
+                self.msg_view = view;
+            }
             Target::Plugin(id, name) => {
                 self.go(Tab::Plugins);
                 self.plugin_search = crate::i18n::tr(name).to_string();
@@ -200,6 +213,7 @@ impl Panel {
                         let tab = match target {
                             Target::Tab(t) => *t,
                             Target::Plugin(..) => Tab::Plugins,
+                            Target::Messages(_) => Tab::Messages,
                         };
                         let (glyph, tab_name, _) = tab_info(tab);
                         let (rect, resp) = ui.allocate_exact_size(vec2(ui.available_width(), 44.0), egui::Sense::click());
@@ -311,7 +325,7 @@ impl Panel {
     pub(super) fn quick_toggles(&mut self, ui: &mut Ui, shared: &SharedRef) {
         let cfg = shared.cfg().clone();
         type Flag = (&'static str, &'static str, bool, fn(&mut crate::config::Config, bool));
-        let flags: [Flag; 8] = [
+        let flags: [Flag; 10] = [
             (ic::MONITOR, trk!("Overlay sobre Discord"), cfg.overlay.enabled, |c, v| c.overlay.enabled = v),
             (ic::DELETE, trk!("Mensajes borrados en el chat"), cfg.overlay.deleted_markers, |c, v| c.overlay.deleted_markers = v),
             (ic::PERSON, trk!("Tarjeta de usuario con Alt"), cfg.overlay.user_cards, |c, v| c.overlay.user_cards = v),
@@ -320,6 +334,8 @@ impl Panel {
             (ic::TAG, trk!("Avisos por palabras"), cfg.words.enabled, |c, v| c.words.enabled = v),
             (ic::PHONE, trk!("Historial de llamadas"), cfg.calls.enabled, |c, v| c.calls.enabled = v),
             (ic::CHART, trk!("Estadísticas"), cfg.stats.enabled, |c, v| c.stats.enabled = v),
+            (ic::MESSAGE, trk!("Guardar menciones"), cfg.mentions.enabled, |c, v| c.mentions.enabled = v),
+            (ic::MOON, trk!("No molestar por horario"), cfg.dnd.scheduled, |c, v| c.dnd.scheduled = v),
         ];
         let on_count = flags.iter().filter(|f| f.2).count();
         theme::card(ui, "", |ui| {

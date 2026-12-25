@@ -68,7 +68,7 @@ A piece at the top or bottom of the window, like a Mac notch, that grows when so
 
 <img src="docs/img/en/appearance.png" width="520" align="right" alt="Appearance tab with the colour themes">
 
-- Panel background: night blue, midnight, graphite or light.
+- Panel background: night blue, midnight, graphite or light, and optionally light by day and dark at night by itself.
 - Themes: Horizon, Aurora, Sakura, Amber, Violet or two colours of your own.
 - Window frame, click ripple and transitions when you change channel.
 - Sparks or trails while you type and an effect when you send.
@@ -82,6 +82,9 @@ A piece at the top or bottom of the window, like a Mac notch, that grows when so
 - **Call history**: who you were with in each voice channel, when and for how long, and who you spend the most time with.
 - **Statistics**: messages per day over the last 30 days, the hours you write at, and the servers and people with the most messages.
 - **Keyword alerts**: an alert when a new message says your name, a game or a topic you care about.
+- **Mentions**: an inbox with the times you are mentioned or replied to, with an alert and a button to open the message in Discord.
+- **Message search**: search by words, person or channel in what Discord keeps on your PC.
+- **Your week and your year**: a weekly summary (messages, calls, your busiest day) and a heatmap of the last year.
 
 It all comes from what Discord already keeps on your PC and it stays on your PC.
 
@@ -102,7 +105,8 @@ Pick a game Discord knows, by its ID or by name.
 ### And also
 
 - **Easier menu**: `Ctrl+K` searches any setting, the menu is grouped, Home has quick toggles and a short guide shows up the first time.
-- **Widgets**: voice, live log, now playing, world clock, clock, CPU and RAM, timer, notes and snippets.
+- **Focus and do not disturb**: a Pomodoro timer on top of Discord, and Horizon's alerts go quiet while you focus, on a schedule or with a full-screen game.
+- **Widgets**: voice, live log, now playing, world clock, focus, clock, CPU and RAM, timer, notes and snippets.
 - **Commands in any DM** with your own Discord application: `/timestamp`, `/remind`, `/poll`, `/translate`, `/convert` and more.
 - **Emojis and stickers**: download a server's set or copy them to another server with your bot.
 - **Clean links**: copied links lose their trackers and switch to a domain that embeds.

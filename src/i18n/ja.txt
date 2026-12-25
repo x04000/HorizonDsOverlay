@@ -1213,9 +1213,7 @@ Marco	枠
 Medianoche	ミッドナイト
 Mensajes borrados en el chat	チャット内の削除されたメッセージ
 Mensajes borrados y editados, y cambios de amigos	削除・編集されたメッセージとフレンドの変化
-Mensajes hoy	今日のメッセージ
 Mensajes por día, últimos 30 días	1日あたりのメッセージ (過去30日)
-Mensajes, 7 días	メッセージ (7日間)
 Nada coincide. Prueba con otra palabra, en español o en inglés.	一致するものがありません。別の言葉 (スペイン語か英語) で試してください。
 Ninguna zona coincide.	一致するゾーンがありません。
 No avisar de mensajes de bots	ボットのメッセージは通知しない
@@ -1249,7 +1247,6 @@ Tu actividad por días, servidores y personas	日別・サーバー別・人別�
 Tu aplicación de Discord para el bot y la presencia	ボットとプレゼンス用の Discord アプリケーション
 Tus mensajes por hora del día, desde que se cuentan.	数え始めてからの、時間帯ごとのあなたのメッセージ。
 Tuyos y de los demás, en los canales que Discord cargó.	Discord が読み込んだチャンネルの、あなたと他の人のメッセージ。
-Tuyos, 7 días	あなた (7日間)
 Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	新しいメッセージにあなたの単語 (名前、ゲーム、話題) が含まれると通知します。大文字・小文字やアクセントは区別しません。
 Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Horizon を開いたまま Discord を使うと、届いたメッセージがここで数えられます。
 Widgets encima de Discord y avisos	Discord 上のウィジェットと通知
@@ -1263,3 +1260,85 @@ Widgets encima de Discord y avisos	Discord 上のウィジェットと通知
 ↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ で移動 · Enter で開く · Esc で閉じる
 −1 día	−1日
 Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	ボイスウィジェットと同じ情報を使うため、ボイスの接続が必要です。15 秒未満の通話は保存しません。
+(sin texto)	(テキストなし)
+Activo ahora, {}	現在オン ({})
+Ahora mismo los avisos salen con normalidad.	現在、通知は通常どおり表示されます。
+Ahora toca: {}	現在: {}
+Al terminar, un aviso con el número de avisos que no salieron.	終了時に、表示されなかった通知の数をお知らせします。
+Avisar encima de Discord	Discord の上に通知
+Buen trabajo: ahora descansa {} min	おつかれさま: {} 分休憩しましょう
+Buscar mensajes	メッセージを検索
+Cada cuadro es un día: cuanto más intenso, más mensajes. Pasa el ratón para ver el número.	1 マスが 1 日です。色が濃いほどメッセージが多い日です。マウスを乗せると数が出ます。
+Callar los avisos mientras te concentras	集中している間は通知を止める
+Cambiar solo según la hora	時間帯で自動的に切り替える
+Claro de día y el fondo elegido arriba de noche (si eliges Claro, de noche se usa Azul noche).	昼はライト、夜は上で選んだ背景になります (ライトを選んだ場合、夜はナイトブルー)。
+Con pantalla completa	全画面のとき
+Con quien más tiempo pasaste en llamada: {} ({})	通話でいちばん長く一緒にいた人: {} ({})
+Concentración	集中
+Concentrándote	集中中
+Contar @everyone y @here	@everyone と @here も含める
+Cuando alguien te menciona o responde a un mensaje tuyo en un canal que Discord carga.	Discord が読み込むチャンネルで、誰かがあなたをメンションしたり、あなたのメッセージに返信したとき。
+Cuando alguien te mencione o responda a un mensaje tuyo en un canal que Discord cargue, saldrá aquí.	Discord が読み込むチャンネルで誰かがあなたをメンションしたり返信したりすると、ここに表示されます。
+De (persona)	送信者 (人)
+Decir cuántos se callaron	止めた通知の数を知らせる
+Descanso	休憩
+Desde	開始
+El día empieza a las	昼の開始
+Empezar o pausar la concentración	集中を開始・一時停止
+Empieza desde el panel o el icono de la bandeja	パネルかトレイアイコンから開始
+En (canal o servidor)	場所 (チャンネル・サーバー)
+En llamada	通話時間
+En pausa	一時停止中
+Enciende «Guardar menciones» para empezar.	始めるには「メンションを保存」をオンにしてください。
+Guardar menciones	メンションを保存
+Hay {} mensajes para buscar	検索できるメッセージ: {} 件
+Hoy: {} mensajes	今日: {} 件
+Listo para empezar	準備完了
+Los avisos a todo el servidor también entran en la bandeja.	サーバー全体への通知もボックスに入ります。
+Los avisos de Horizon esperan en el registro hasta el descanso.	Horizon の通知は休憩までログで待機します。
+Menciones	メンション
+Menciones ({} nuevas)	メンション (新着 {})
+Mientras está activo, los avisos de Horizon no salen encima de Discord. No cambia tu estado de Discord ni sus notificaciones.	オンの間、Horizon の通知は Discord の上に表示されません。Discord のステータスや通知は変わりません。
+Mientras un juego o un vídeo ocupa toda la pantalla, o Windows está en modo presentación.	ゲームや動画が全画面のとき、または Windows がプレゼンテーション モードのとき。
+Más	多い
+Ningún mensaje coincide	一致するメッセージがありません
+No molestar	おやすみモード
+No molestar ha terminado: se callaron {} avisos (están en Detección).	おやすみモード終了: {} 件の通知を止めていました (検出に残っています)。
+No molestar por horario	時間指定のおやすみモード
+No molestar {}	おやすみモード ({})
+Nueva	新着
+Palabras que salen en el mensaje	メッセージに含まれる言葉
+Por horario	時間指定
+Prueba con menos palabras, o quita el filtro de persona o de canal.	言葉を減らすか、人やチャンネルの絞り込みを外してください。
+Se acabó el descanso. ¿Otra ronda?	休憩おわり。もう 1 ラウンドいきますか?
+Solo están los que Discord guarda en tu PC: sobre todo los canales y DMs que has abierto hace poco. Escribe arriba para buscar.	Discord がこの PC に保存しているものだけです (主に最近開いたチャンネルと DM)。上に入力して検索します。
+Todavía no hay menciones	まだメンションはありません
+Todos los días entre estas dos horas (puede pasar de medianoche).	毎日この 2 つの時刻の間 (深夜 0 時をまたいでも OK)。
+Trabaja un rato sin interrupciones y luego descansa. Al acabar cada parte sale un aviso.	しばらく邪魔されずに作業して、それから休憩します。それぞれの終わりに通知が出ます。
+Tu año en mensajes	メッセージで見る 1 年
+Tu día más activo: {}, con {} mensajes	いちばん活発な日: {} ({} 件)
+Tu hora favorita para escribir: las {}:00	よく書き込む時間: {}:00
+Tu semana	今週のまとめ
+Tu semana: {} mensajes y {} en llamada. El resumen está en Estadísticas.	今週: メッセージ {} 件、通話 {}。まとめは統計にあります。
+Tus menciones y un buscador de mensajes	メンションとメッセージ検索
+Tus menciones y un buscador para lo que Discord tiene guardado en tu PC. No se pide nada a Discord.	メンションと、Discord がこの PC に保存しているものの検索。Discord には何も要求しません。
+Tuyos	あなた
+Un aviso con quién y dónde, solo si el mensaje es de hace menos de 10 minutos.	誰がどこで、という通知。10 分以内のメッセージだけです。
+Un temporizador Pomodoro: cuánto queda de concentración o de descanso. Se maneja abajo, en el icono de la bandeja o en modo edición.	ポモドーロタイマー: 集中や休憩の残り時間を表示します。下の設定、トレイアイコン、編集モードで操作できます。
+Vaciar la bandeja	ボックスを空にする
+ayer, {}	昨日 {}
+hasta	終了
+hoy, {}	今日 {}
+mientras te concentras	集中中
+por horario	時間指定
+por pantalla completa	全画面
+y la noche a las	夜の開始
+{} mensajes en el último año	この 1 年で {} 件
+{} resultados	{} 件
+{} resultados (se enseñan los {} más nuevos)	{} 件 (新しい {} 件を表示)
+{} rondas	{} ラウンド
+{} te ha mencionado en {}: {}	{} が {} であなたをメンションしました: {}
+{} te ha respondido en {}: {}	{} が {} であなたに返信しました: {}
+canal	チャンネル
+rol	ロール
+usuario	ユーザー

@@ -353,6 +353,10 @@ pub mod ic {
     pub const PHONE: &str = "\u{E717}";
     pub const CHART: &str = "\u{E9D2}";
     pub const TAG: &str = "\u{E8EC}";
+    pub const MESSAGE: &str = "\u{E8BD}";
+    pub const MOON: &str = "\u{E708}";
+    pub const TIMER: &str = "\u{E916}";
+    pub const CALENDAR: &str = "\u{E787}";
 }
 
 static MOTION: AtomicBool = AtomicBool::new(true);

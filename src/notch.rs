@@ -124,6 +124,8 @@ fn toast_look(kind: ToastKind) -> (&'static str, Color32) {
         ToastKind::Success => (ic::CHECK, theme::col_ok()),
         ToastKind::Alert => (ic::BELL, theme::col_warn()),
         ToastKind::Keyword => (ic::TAG, accent()),
+        ToastKind::Mention => (ic::MESSAGE, accent()),
+        ToastKind::Focus => (ic::TIMER, accent()),
         ToastKind::Deleted => (ic::DELETE, theme::col_err()),
         ToastKind::Edited => (ic::EDIT, theme::col_warn()),
         ToastKind::Social => (ic::PEOPLE, accent()),

@@ -17,6 +17,10 @@ pub enum ToastKind {
     Social,
     /// Un mensaje dice una de tus palabras.
     Keyword,
+    /// Te mencionan o te responden.
+    Mention,
+    /// Temporizador de concentración: sale aunque esté activo «no molestar».
+    Focus,
 }
 
 pub struct Toast {
@@ -95,6 +99,12 @@ pub struct Runtime {
     pub right_click: Option<[i32; 2]>,
     /// Últimos avisos por palabras (el más reciente primero).
     pub word_hits: Vec<crate::activity::WordHit>,
+    /// Temporizador de concentración.
+    pub focus: crate::focus::Focus,
+    /// «No molestar» activo ahora mismo, y por qué.
+    pub dnd: Option<crate::focus::DndReason>,
+    /// Avisos que se han callado durante el «no molestar» actual.
+    pub muted: u32,
     pub adorn: crate::uia::Adorn,
     /// Desplazamiento medido desde la última lectura completa en cada lista con scroll
     /// (modo ultrarrápido): (generación de `adorn` a la que se aplica, [(lista, dy)]).
@@ -267,6 +277,13 @@ impl Shared {
     pub fn toast(&self, kind: ToastKind, text: impl Into<String>) {
         let text = text.into();
         let mut rt = self.rt();
+        if rt.dnd.is_some() && kind != ToastKind::Focus {
+            // No molestar: no sale encima de Discord, pero queda en el registro.
+            rt.muted += 1;
+            drop(rt);
+            self.log(text);
+            return;
+        }
         rt.toasts.push(Toast { text: text.clone(), kind, at: Instant::now() });
         if rt.toasts.len() > 5 {
             rt.toasts.remove(0);

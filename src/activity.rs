@@ -49,6 +49,77 @@ pub struct Stats {
     pub people: HashMap<u64, (String, u32)>,
     /// Canal → id del mensaje más alto ya contado.
     pub counted: HashMap<u64, u64>,
+    /// Semana («2026-W52») del último aviso con el resumen semanal.
+    pub summary_week: String,
+}
+
+/// Resumen de los últimos 7 días (hoy incluido).
+#[derive(Default, Debug, PartialEq)]
+pub struct Week {
+    pub msgs: u32,
+    pub mine: u32,
+    /// El día con más mensajes: (fecha, mensajes).
+    pub busiest: Option<(chrono::NaiveDate, u32)>,
+    /// La hora a la que más escribes (desde que se cuentan).
+    pub fav_hour: Option<usize>,
+    pub call_secs: i64,
+    pub calls: usize,
+    /// Con quién pasaste más tiempo en llamada: (nombre, segundos).
+    pub top_call: Option<(String, i64)>,
+}
+
+pub fn week(stats: &Stats, calls: &[crate::calls::CallRecord], today: chrono::NaiveDate) -> Week {
+    let mut w = Week::default();
+    for back in 0..7 {
+        let day = today - chrono::Duration::days(back);
+        if let Some([mine, others]) = stats.days.get(&day.format("%Y-%m-%d").to_string()) {
+            w.msgs += mine + others;
+            w.mine += mine;
+            if mine + others > 0 && w.busiest.is_none_or(|(_, n)| mine + others > n) {
+                w.busiest = Some((day, mine + others));
+            }
+        }
+    }
+    w.fav_hour = stats.hours.iter().enumerate().filter(|(_, n)| **n > 0).max_by_key(|(h, n)| (**n, std::cmp::Reverse(*h))).map(|(h, _)| h);
+    let from = today - chrono::Duration::days(6);
+    let recent: Vec<crate::calls::CallRecord> = calls
+        .iter()
+        .filter(|r| local_time_ts(r.start).is_some_and(|t| t.date_naive() >= from && t.date_naive() <= today))
+        .cloned()
+        .collect();
+    w.calls = recent.len();
+    w.call_secs = recent.iter().map(|r| r.secs()).sum();
+    w.top_call = crate::calls::top_people(&recent, 1).into_iter().next().map(|(n, s, _)| (n, s));
+    w
+}
+
+fn local_time_ts(ts: i64) -> Option<chrono::DateTime<chrono::Local>> {
+    chrono::DateTime::from_timestamp(ts, 0).map(|t| t.with_timezone(&chrono::Local))
+}
+
+/// Una vez por semana, al poco de abrir Horizon: un aviso con el resumen.
+pub fn weekly_toast(shared: &SharedRef) {
+    if !shared.cfg().stats.enabled {
+        return;
+    }
+    let today = chrono::Local::now().date_naive();
+    let key = today.format("%G-W%V").to_string();
+    let stats = snapshot();
+    if stats.summary_week == key || stats.days.is_empty() {
+        return;
+    }
+    let w = week(&stats, &crate::calls::load(500), today);
+    with_store(|s| {
+        s.stats.summary_week = key;
+        save(s);
+    });
+    if w.msgs == 0 && w.calls == 0 {
+        return;
+    }
+    shared.toast(
+        ToastKind::Info,
+        tr!("Tu semana: {} mensajes y {} en llamada. El resumen está en Estadísticas.", w.msgs, crate::calls::duration_text(w.call_secs)),
+    );
 }
 
 /// Un aviso por palabra (los últimos se enseñan en el plugin).

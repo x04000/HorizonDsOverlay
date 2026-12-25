@@ -1212,9 +1212,7 @@ Marco	Cadre
 Medianoche	Minuit
 Mensajes borrados en el chat	Messages supprimés dans le chat
 Mensajes borrados y editados, y cambios de amigos	Messages supprimés et modifiés, et changements d'amis
-Mensajes hoy	Messages aujourd'hui
 Mensajes por día, últimos 30 días	Messages par jour, 30 derniers jours
-Mensajes, 7 días	Messages, 7 jours
 Nada coincide. Prueba con otra palabra, en español o en inglés.	Aucun résultat. Essayez un autre mot, en espagnol ou en anglais.
 Ninguna zona coincide.	Aucun fuseau ne correspond.
 No avisar de mensajes de bots	Ne pas alerter pour les messages de bots
@@ -1248,7 +1246,6 @@ Tu actividad por días, servidores y personas	Votre activité par jour, serveur 
 Tu aplicación de Discord para el bot y la presencia	Votre application Discord pour le bot et la présence
 Tus mensajes por hora del día, desde que se cuentan.	Vos messages par heure de la journée, depuis le début du comptage.
 Tuyos y de los demás, en los canales que Discord cargó.	Les vôtres et ceux des autres, dans les salons chargés par Discord.
-Tuyos, 7 días	Les vôtres, 7 jours
 Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	Une alerte quand un nouveau message contient l'un de vos mots : votre nom, un jeu, un sujet. Sans tenir compte des majuscules ni des accents.
 Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Utilisez Discord avec Horizon ouvert : les messages reçus seront comptés ici.
 Widgets encima de Discord y avisos	Widgets au-dessus de Discord et alertes
@@ -1262,3 +1259,85 @@ Widgets encima de Discord y avisos	Widgets au-dessus de Discord et alertes
 ↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ pour se déplacer · Entrée pour y aller · Échap pour fermer
 −1 día	−1 jour
 Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	Il utilise la même source que le widget vocal, donc il faut la voix connectée. Les appels de moins de 15 secondes ne sont pas enregistrés.
+(sin texto)	(sans texte)
+Activo ahora, {}	Actif maintenant, {}
+Ahora mismo los avisos salen con normalidad.	Pour l'instant, les alertes s'affichent normalement.
+Ahora toca: {}	En ce moment : {}
+Al terminar, un aviso con el número de avisos que no salieron.	À la fin, une alerte indique combien d'alertes n'ont pas été affichées.
+Avisar encima de Discord	Alerter par-dessus Discord
+Buen trabajo: ahora descansa {} min	Beau travail : faites maintenant une pause de {} min
+Buscar mensajes	Rechercher des messages
+Cada cuadro es un día: cuanto más intenso, más mensajes. Pasa el ratón para ver el número.	Chaque case est un jour : plus la couleur est intense, plus il y a de messages. Survolez pour voir le nombre.
+Callar los avisos mientras te concentras	Couper les alertes pendant la concentration
+Cambiar solo según la hora	Changer tout seul selon l'heure
+Claro de día y el fondo elegido arriba de noche (si eliges Claro, de noche se usa Azul noche).	Clair le jour et le fond choisi ci-dessus la nuit (si vous choisissez Clair, Bleu nuit est utilisé la nuit).
+Con pantalla completa	En plein écran
+Con quien más tiempo pasaste en llamada: {} ({})	Avec qui vous avez passé le plus de temps en appel : {} ({})
+Concentración	Concentration
+Concentrándote	Concentration en cours
+Contar @everyone y @here	Compter @everyone et @here
+Cuando alguien te menciona o responde a un mensaje tuyo en un canal que Discord carga.	Quand quelqu'un vous mentionne ou répond à l'un de vos messages dans un salon que Discord charge.
+Cuando alguien te mencione o responda a un mensaje tuyo en un canal que Discord cargue, saldrá aquí.	Quand quelqu'un vous mentionnera ou répondra à l'un de vos messages dans un salon que Discord charge, cela apparaîtra ici.
+De (persona)	De (personne)
+Decir cuántos se callaron	Indiquer combien ont été coupées
+Descanso	Pause
+Desde	De
+El día empieza a las	Le jour commence à
+Empezar o pausar la concentración	Démarrer ou mettre en pause la concentration
+Empieza desde el panel o el icono de la bandeja	Lancez-le depuis le panneau ou l'icône de la zone de notification
+En (canal o servidor)	Dans (salon ou serveur)
+En llamada	En appel
+En pausa	En pause
+Enciende «Guardar menciones» para empezar.	Activez « Garder les mentions » pour commencer.
+Guardar menciones	Garder les mentions
+Hay {} mensajes para buscar	Il y a {} messages à rechercher
+Hoy: {} mensajes	Aujourd'hui : {} messages
+Listo para empezar	Prêt à commencer
+Los avisos a todo el servidor también entran en la bandeja.	Les mentions de tout le serveur entrent aussi dans la boîte.
+Los avisos de Horizon esperan en el registro hasta el descanso.	Les alertes d'Horizon attendent dans le journal jusqu'à la pause.
+Menciones	Mentions
+Menciones ({} nuevas)	Mentions ({} nouvelles)
+Mientras está activo, los avisos de Horizon no salen encima de Discord. No cambia tu estado de Discord ni sus notificaciones.	Tant qu'il est actif, les alertes d'Horizon ne s'affichent pas par-dessus Discord. Cela ne change ni votre statut Discord ni ses notifications.
+Mientras un juego o un vídeo ocupa toda la pantalla, o Windows está en modo presentación.	Pendant qu'un jeu ou une vidéo occupe tout l'écran, ou que Windows est en mode présentation.
+Más	Plus
+Ningún mensaje coincide	Aucun message ne correspond
+No molestar	Ne pas déranger
+No molestar ha terminado: se callaron {} avisos (están en Detección).	Ne pas déranger est terminé : {} alertes ont été coupées (elles sont dans Détection).
+No molestar por horario	Ne pas déranger programmé
+No molestar {}	Ne pas déranger {}
+Nueva	Nouvelle
+Palabras que salen en el mensaje	Mots présents dans le message
+Por horario	Selon un horaire
+Prueba con menos palabras, o quita el filtro de persona o de canal.	Essayez moins de mots, ou retirez le filtre de personne ou de salon.
+Se acabó el descanso. ¿Otra ronda?	La pause est finie. Un autre tour ?
+Solo están los que Discord guarda en tu PC: sobre todo los canales y DMs que has abierto hace poco. Escribe arriba para buscar.	Seulement ceux que Discord garde sur votre PC : surtout les salons et MP ouverts récemment. Tapez ci-dessus pour rechercher.
+Todavía no hay menciones	Pas encore de mentions
+Todos los días entre estas dos horas (puede pasar de medianoche).	Tous les jours entre ces deux heures (peut passer minuit).
+Trabaja un rato sin interrupciones y luego descansa. Al acabar cada parte sale un aviso.	Travaillez un moment sans interruption, puis faites une pause. Une alerte s'affiche à la fin de chaque partie.
+Tu año en mensajes	Votre année en messages
+Tu día más activo: {}, con {} mensajes	Votre jour le plus actif : {}, avec {} messages
+Tu hora favorita para escribir: las {}:00	Votre heure préférée pour écrire : {} h
+Tu semana	Votre semaine
+Tu semana: {} mensajes y {} en llamada. El resumen está en Estadísticas.	Votre semaine : {} messages et {} en appel. Le résumé est dans Statistiques.
+Tus menciones y un buscador de mensajes	Vos mentions et une recherche de messages
+Tus menciones y un buscador para lo que Discord tiene guardado en tu PC. No se pide nada a Discord.	Vos mentions et une recherche dans ce que Discord garde sur votre PC. Rien n'est demandé à Discord.
+Tuyos	Les vôtres
+Un aviso con quién y dónde, solo si el mensaje es de hace menos de 10 minutos.	Une alerte avec qui et où, seulement si le message date de moins de 10 minutes.
+Un temporizador Pomodoro: cuánto queda de concentración o de descanso. Se maneja abajo, en el icono de la bandeja o en modo edición.	Un minuteur Pomodoro : le temps restant de concentration ou de pause. Se contrôle ci-dessous, depuis l'icône de la zone de notification ou en mode édition.
+Vaciar la bandeja	Vider la boîte
+ayer, {}	hier, {}
+hasta	à
+hoy, {}	aujourd'hui, {}
+mientras te concentras	pendant la concentration
+por horario	selon l'horaire
+por pantalla completa	plein écran
+y la noche a las	et la nuit à
+{} mensajes en el último año	{} messages sur la dernière année
+{} resultados	{} résultats
+{} resultados (se enseñan los {} más nuevos)	{} résultats (les {} plus récents affichés)
+{} rondas	{} tours
+{} te ha mencionado en {}: {}	{} vous a mentionné dans {} : {}
+{} te ha respondido en {}: {}	{} vous a répondu dans {} : {}
+canal	salon
+rol	rôle
+usuario	utilisateur

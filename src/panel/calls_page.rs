@@ -1,43 +1,14 @@
 //! Página «Llamadas»: historial de canales de voz (con quién, cuándo y cuánto tiempo).
 
 use super::Panel;
-use crate::calls::{self, CallRecord};
+use crate::calls::{self, duration_text, top_people};
 use crate::state::SharedRef;
 use crate::theme::{self, card, ic, muted, section, semibold, toggle_row, col_muted, col_text};
 use eframe::egui::{self, vec2, RichText, Ui};
-use std::collections::HashMap;
 use std::time::Instant;
-
-/// «1 h 05 min», «12 min», «40 s».
-pub fn duration_text(secs: i64) -> String {
-    let (h, m, s) = (secs / 3600, (secs % 3600) / 60, secs % 60);
-    if h > 0 {
-        format!("{h} h {m:02} min")
-    } else if m > 0 {
-        format!("{m} min")
-    } else {
-        format!("{s} s")
-    }
-}
 
 fn local(ts: i64) -> chrono::DateTime<chrono::Local> {
     chrono::DateTime::from_timestamp(ts, 0).unwrap_or_default().with_timezone(&chrono::Local)
-}
-
-/// Personas con más tiempo en llamada contigo: (nombre, segundos, llamadas).
-pub fn top_people(records: &[CallRecord], n: usize) -> Vec<(String, i64, usize)> {
-    let mut by: HashMap<u64, (String, i64, usize)> = HashMap::new();
-    for r in records {
-        for (id, name) in &r.people {
-            let e = by.entry(*id).or_insert_with(|| (name.clone(), 0, 0));
-            e.1 += r.secs();
-            e.2 += 1;
-        }
-    }
-    let mut v: Vec<_> = by.into_values().collect();
-    v.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| a.0.cmp(&b.0)));
-    v.truncate(n);
-    v
 }
 
 impl Panel {
@@ -88,7 +59,7 @@ impl Panel {
         }
 
         let week_ago = chrono::Utc::now().timestamp() - 7 * 86400;
-        let week: Vec<&CallRecord> = records.iter().filter(|r| r.start >= week_ago).collect();
+        let week: Vec<&calls::CallRecord> = records.iter().filter(|r| r.start >= week_ago).collect();
         let week_secs: i64 = week.iter().map(|r| r.secs()).sum();
         ui.add_space(14.0);
         ui.horizontal_wrapped(|ui| {

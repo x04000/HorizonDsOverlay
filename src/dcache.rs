@@ -1166,6 +1166,10 @@ struct Snap {
     attachments: Vec<String>,
     embeds: Vec<crate::embed::Embed>,
     sent_at: String,
+    /// Personas mencionadas, a quién responde y si lleva @everyone o @here.
+    mentions: Vec<(u64, String)>,
+    reply_to: Option<u64>,
+    everyone: bool,
 }
 
 fn snap_of(v: &Value) -> Snap {
@@ -1185,6 +1189,9 @@ fn snap_of(v: &Value) -> Snap {
         attachments,
         embeds: crate::embed::of_message(v),
         sent_at: v["timestamp"].as_str().unwrap_or("").to_string(),
+        mentions: v["mentions"].as_array().map(|a| a.iter().filter_map(|u| Some((id_of(&u["id"])?, display_name(u)))).collect()).unwrap_or_default(),
+        reply_to: id_of(&v["referenced_message"]["author"]["id"]),
+        everyone: v["mention_everyone"].as_bool().unwrap_or(false),
     }
 }
 
@@ -1363,11 +1370,34 @@ impl Watcher {
         for k in changed {
             let Some(v) = db.get("messages", &k) else { continue };
             let snap = snap_of(&v);
-            if !self.msgs.contains_key(&k) {
+            let is_new = !self.msgs.contains_key(&k);
+            if let Some((ch, mid)) = split_key(&k) {
+                let (label, dm) = db.channel_label(snap.guild, ch);
+                let guild_name = snap.guild.and_then(|g| self.persisted.guilds.get(&g)).map(String::as_str);
+                // Buscador y menciones: los nuevos y los editados.
+                crate::inbox::on_message(
+                    shared,
+                    &crate::inbox::Seen {
+                        me: self.me,
+                        channel_id: ch,
+                        message_id: mid,
+                        guild_id: snap.guild,
+                        guild_name,
+                        channel: &label,
+                        dm,
+                        author_id: snap.author_id,
+                        author: &snap.author,
+                        content: &snap.content,
+                        sent_at: &snap.sent_at,
+                        mentions: &snap.mentions,
+                        reply_to: snap.reply_to,
+                        everyone: snap.everyone,
+                        is_new,
+                        first_pass: self.first,
+                    },
+                );
                 // Mensaje que aparece por primera vez: estadísticas y avisos por palabras.
-                if let Some((ch, mid)) = split_key(&k) {
-                    let (label, dm) = db.channel_label(snap.guild, ch);
-                    let guild_name = snap.guild.and_then(|g| self.persisted.guilds.get(&g)).map(String::as_str);
+                if is_new {
                     crate::activity::on_message(
                         shared,
                         &crate::activity::Seen {
@@ -1458,6 +1488,9 @@ impl Watcher {
         }
         for k in removed {
             let snap = self.msgs.remove(&k);
+            if let Some((ch, mid)) = split_key(&k) {
+                crate::inbox::forget(ch, mid);
+            }
             if self.first {
                 continue;
             }

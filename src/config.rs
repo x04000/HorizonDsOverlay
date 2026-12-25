@@ -22,6 +22,12 @@ pub struct Config {
     pub words: WordsCfg,
     /// Historial de llamadas.
     pub calls: CallsCfg,
+    /// Bandeja de menciones y respuestas.
+    pub mentions: MentionsCfg,
+    /// No molestar: silencia los avisos de Horizon por horario o con pantalla completa.
+    pub dnd: DndCfg,
+    /// Temporizador de concentración (Pomodoro).
+    pub focus: FocusCfg,
     /// Ya vio la guía de la primera vez.
     pub onboarded: bool,
     /// La aplicación del Developer Portal que usan Rich Presence, la voz y los comandos.
@@ -55,6 +61,9 @@ impl Default for Config {
             stats: StatsCfg::default(),
             words: WordsCfg::default(),
             calls: CallsCfg::default(),
+            mentions: MentionsCfg::default(),
+            dnd: DndCfg::default(),
+            focus: FocusCfg::default(),
             onboarded: false,
             app: AppCfg::default(),
             snippets: vec![
@@ -193,6 +202,29 @@ pub struct LookCfg {
     pub cursor: CustomCursor,
     /// Brillo que late alrededor del avatar de quien habla en la lista de voz.
     pub speak_glow: bool,
+    /// Fondo claro de día y `panel` de noche.
+    pub auto_panel: bool,
+    /// Hora (0-23) a la que empieza el día y a la que empieza la noche.
+    pub day_start: u8,
+    pub night_start: u8,
+}
+
+impl LookCfg {
+    /// El fondo del panel que toca a esta hora (con el cambio automático, claro de día).
+    pub fn panel_at(&self, hour: u32) -> PanelTheme {
+        if !self.auto_panel {
+            return self.panel;
+        }
+        let (a, b, h) = (u32::from(self.day_start.min(23)), u32::from(self.night_start.min(23)), hour % 24);
+        let day = if a <= b { h >= a && h < b } else { h >= a || h < b };
+        if day {
+            PanelTheme::Light
+        } else if self.panel == PanelTheme::Light {
+            PanelTheme::Horizon
+        } else {
+            self.panel
+        }
+    }
 }
 
 impl Default for LookCfg {
@@ -215,6 +247,9 @@ impl Default for LookCfg {
             ambient_amount: 0.5,
             cursor: CustomCursor::default(),
             speak_glow: false,
+            auto_panel: false,
+            day_start: 8,
+            night_start: 20,
         }
     }
 }
@@ -463,6 +498,8 @@ pub struct OverlayCfg {
     pub world_zones: Vec<(String, String)>,
     /// Widget «Lo que suena».
     pub now_playing: bool,
+    /// Widget «Concentración».
+    pub focus: bool,
 }
 
 impl Default for OverlayCfg {
@@ -498,6 +535,7 @@ impl Default for OverlayCfg {
             world: false,
             world_zones: Vec::new(),
             now_playing: false,
+            focus: false,
         }
     }
 }
@@ -598,6 +636,71 @@ pub struct CallsCfg {
 impl Default for CallsCfg {
     fn default() -> Self {
         Self { enabled: true }
+    }
+}
+
+/// Bandeja de menciones.
+#[derive(Clone, Serialize, Deserialize, PartialEq)]
+#[serde(default)]
+pub struct MentionsCfg {
+    pub enabled: bool,
+    /// Aviso encima de Discord cuando llega una mención nueva.
+    pub notify: bool,
+    /// Contar también @everyone y @here.
+    pub everyone: bool,
+}
+
+impl Default for MentionsCfg {
+    fn default() -> Self {
+        Self { enabled: true, notify: true, everyone: false }
+    }
+}
+
+/// No molestar programado.
+#[derive(Clone, Serialize, Deserialize, PartialEq)]
+#[serde(default)]
+pub struct DndCfg {
+    /// Por horario.
+    pub scheduled: bool,
+    /// Minutos desde medianoche.
+    pub from: u16,
+    pub to: u16,
+    /// Mientras un juego o vídeo está a pantalla completa, o Windows está en modo presentación.
+    pub fullscreen: bool,
+    /// Al terminar, un aviso con cuántos se callaron.
+    pub summary: bool,
+}
+
+impl Default for DndCfg {
+    fn default() -> Self {
+        Self { scheduled: false, from: 23 * 60, to: 8 * 60, fullscreen: false, summary: true }
+    }
+}
+
+impl DndCfg {
+    /// ¿Esa hora del día (minutos desde medianoche) cae dentro del horario?
+    pub fn in_schedule(&self, minute: u16) -> bool {
+        let (a, b, m) = (self.from % 1440, self.to % 1440, minute % 1440);
+        if a == b {
+            return false;
+        }
+        if a < b { m >= a && m < b } else { m >= a || m < b }
+    }
+}
+
+/// Temporizador de concentración.
+#[derive(Clone, Serialize, Deserialize, PartialEq)]
+#[serde(default)]
+pub struct FocusCfg {
+    pub work_min: u16,
+    pub break_min: u16,
+    /// Silenciar los avisos mientras te concentras.
+    pub mute: bool,
+}
+
+impl Default for FocusCfg {
+    fn default() -> Self {
+        Self { work_min: 25, break_min: 5, mute: true }
     }
 }
 

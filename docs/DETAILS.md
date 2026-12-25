@@ -221,7 +221,9 @@ picking the panel background.
 
 **Panel background** (Appearance): night blue, midnight, graphite or light. Button text switches to
 white or black, whichever reads better on the accent, and the accent is darkened on the light
-background when it needs to be to stay readable.
+background when it needs to be to stay readable. With «Switch by itself with the time of day», the
+panel is light during the day and the chosen background at night (if you pick Light, Night blue is
+used at night); both times can be chosen.
 
 **New effects** (Appearance → Ambience and mouse): fireflies and petals, and «Who is speaking, with a
 glow», two rings that pulse around the avatar of whoever is speaking in the voice list (needs voice
@@ -232,13 +234,34 @@ server, time, length and who was there. It shows the current call, the calls and
 days, who you spend the most time with and the history by day. Saved in `calls.jsonl`.
 
 **Statistics** (own tab): counts new messages in the channels Discord loads, from the cache Discord
-keeps on your PC. It shows today's and the last 7 days' messages (yours apart), a chart of the last
-30 days, the hours you write at and the servers and people with the most messages. Saved in
+keeps on your PC. At the top, «Your week»: messages (yours apart), call time and number of calls of
+the last 7 days, your busiest day, your favourite hour and who you spent the most time with in calls.
+Below, a chart of the last 30 days, «Your year in messages» (one square per day of the last year,
+stronger the more messages), the hours you write at and the servers and people with the most
+messages. Once a week, shortly after Horizon opens, an alert shows the summary. Saved in
 `stats.json`; the delete button asks for a second click.
 
 **Keyword alerts** (plugin): an alert when a new message says one of your words or phrases, as a
 whole word and ignoring case and accents. It does not alert for your own messages or ones older than
 10 minutes, and it can ignore bots. The last 5 show up in the plugin.
+
+**Messages** (own tab, in two parts):
+- *Mentions*: when someone mentions you or replies to one of your messages (and, if you want,
+  @everyone and @here) in a channel Discord loads. An alert shows if the message is less than 10
+  minutes old, and the menu shows how many are unread. Each one has «Open in Discord». The newest
+  300 are kept in `mentions.json`.
+- *Search*: searches by words (at the start of a word, ignoring case and accents), by person and by
+  channel or server in the messages Discord has in its cache right now, mostly those of channels
+  and DMs opened recently. It highlights what it found and shows the 60 newest.
+
+**Focus** (Overlay and widgets): a Pomodoro timer (25 and 5 minutes by default). Start, pause or stop
+it in the panel, from the tray icon or on the widget in edit mode. An alert shows when each part
+ends, and while you focus the other alerts go quiet if you want.
+
+**Do not disturb** (Overlay and widgets): Horizon's alerts do not show on top of Discord (they stay in
+the Detection log) on a schedule, while the front window fills its whole monitor (a game or a video;
+Discord does not count), with a full-screen DirectX game or in Windows presentation mode. When it
+ends, an alert says how many were muted. It does not change your Discord status.
 
 **Emojis and stickers** (its own tab):
 - Pick a server from the list (same order and icons as your bar) and see its emojis and stickers
@@ -305,7 +328,7 @@ key; `cargo test` fails if a table is missing a text, has an extra one or change
 Everything is saved in `%APPDATA%\Horizon dsOverlay` (if `%APPDATA%\DiscordOverlay` existed, it
 is renamed the first time). The Client Secret, the bot token and the voice authorisation are
 stored encrypted with DPAPI: only your Windows user can decrypt them. The channel register is
-`known_channels.json`, the calls `calls.jsonl` and the statistics `stats.json`. Translations are requested from Google Translate, and only when you use
+`known_channels.json`, the calls `calls.jsonl`, the statistics `stats.json` and the mentions `mentions.json`. Translations are requested from Google Translate, and only when you use
 them. Name style fonts are downloaded from Google Fonts and emojis from Twemoji (jsDelivr): only
 the font name or the emoji code, nothing from your account. Update checks read `version.txt`
 from the GitHub repository and send nothing of yours.
@@ -321,12 +344,16 @@ Debug-only variables (debug build; in release they do nothing):
 
 | Variable | Effect |
 |---|---|
-| `HZ_TAB=n` | Opens the panel on tab n: 0 Home, 1 Log, 2 Friends, 3 Hidden channels, 4 Calls, 5 Statistics, 6 Plugins, 7 Appearance, 8 Overlay and widgets, 9 Island, 10 Commands, 11 Emojis and stickers, 12 Utilities, 13 Discord application, 14 Rich Presence, 15 Simulated game, 16 Detection, 17 Settings |
+| `HZ_TAB=n` | Opens the panel on tab n: 0 Home, 1 Messages, 2 Log, 3 Friends, 4 Hidden channels, 5 Calls, 6 Statistics, 7 Plugins, 8 Appearance, 9 Overlay and widgets, 10 Island, 11 Commands, 12 Emojis and stickers, 13 Utilities, 14 Discord application, 15 Rich Presence, 16 Simulated game, 17 Detection, 18 Settings |
 | `HZ_EMOJI_SRC=n` | In Emojis and stickers, picks server n of the list |
 | `HZ_EMOJI_DL=path` | In Emojis and stickers, downloads the whole chosen server once to that folder |
 | `HZ_PLUGIN_OPEN=id` | Opens a plugin's settings (`hidden`, `peek`, `logger`, `animate`, `tools`, `narrator`, `boost`, `words`, `links`) |
 | `HZ_NO_GUIDE=1` | Does not show the first-run guide |
 | `HZ_PALETTE=text` | Opens the settings search with that text typed |
+| `HZ_MSG_SEARCH=text` | Opens Messages → Search with that text typed |
+| `HZ_FOCUS_DEMO=1` | Starts focus on launch |
+
+With `HZ_DATA_DIR`, a debug build opens even if another Horizon is already running (to test without closing yours).
 | `HZ_NO_PANEL=1` | Does not open the panel |
 | `HZ_PANEL_OFFSCREEN=1` | Opens the panel off the screen and without taking focus (for screenshots) |
 | `HZ_DATA_DIR=path` | Uses another data folder |

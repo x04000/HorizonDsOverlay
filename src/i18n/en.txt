@@ -1212,9 +1212,7 @@ Marco	Border
 Medianoche	Midnight
 Mensajes borrados en el chat	Deleted messages in the chat
 Mensajes borrados y editados, y cambios de amigos	Deleted and edited messages, and friend changes
-Mensajes hoy	Messages today
 Mensajes por día, últimos 30 días	Messages per day, last 30 days
-Mensajes, 7 días	Messages, 7 days
 Nada coincide. Prueba con otra palabra, en español o en inglés.	Nothing matches. Try another word, in Spanish or English.
 Ninguna zona coincide.	No zone matches.
 No avisar de mensajes de bots	Do not alert for bot messages
@@ -1248,7 +1246,6 @@ Tu actividad por días, servidores y personas	Your activity by day, server and p
 Tu aplicación de Discord para el bot y la presencia	Your Discord application for the bot and presence
 Tus mensajes por hora del día, desde que se cuentan.	Your messages by hour of the day, since counting started.
 Tuyos y de los demás, en los canales que Discord cargó.	Yours and others', in the channels Discord loaded.
-Tuyos, 7 días	Yours, 7 days
 Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	An alert when a new message says one of your words: your name, a game, a topic. Ignores case and accents.
 Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Use Discord with Horizon open: incoming messages will be counted here.
 Widgets encima de Discord y avisos	Widgets on top of Discord and alerts
@@ -1262,3 +1259,85 @@ Widgets encima de Discord y avisos	Widgets on top of Discord and alerts
 ↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ to move · Enter to go · Esc to close
 −1 día	−1 day
 Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	It uses the same source as the voice widget, so it needs voice connected. Calls shorter than 15 seconds are not saved.
+(sin texto)	(no text)
+Activo ahora, {}	On now, {}
+Ahora mismo los avisos salen con normalidad.	Right now alerts show up as usual.
+Ahora toca: {}	Right now: {}
+Al terminar, un aviso con el número de avisos que no salieron.	When it ends, an alert with how many alerts did not show.
+Avisar encima de Discord	Alert on top of Discord
+Buen trabajo: ahora descansa {} min	Good work: now take a {} min break
+Buscar mensajes	Search messages
+Cada cuadro es un día: cuanto más intenso, más mensajes. Pasa el ratón para ver el número.	Each square is a day: the stronger the color, the more messages. Hover to see the number.
+Callar los avisos mientras te concentras	Mute alerts while you focus
+Cambiar solo según la hora	Switch by itself with the time of day
+Claro de día y el fondo elegido arriba de noche (si eliges Claro, de noche se usa Azul noche).	Light during the day and the background picked above at night (if you pick Light, Night blue is used at night).
+Con pantalla completa	With full screen
+Con quien más tiempo pasaste en llamada: {} ({})	Who you spent the most time with in calls: {} ({})
+Concentración	Focus
+Concentrándote	Focusing
+Contar @everyone y @here	Count @everyone and @here
+Cuando alguien te menciona o responde a un mensaje tuyo en un canal que Discord carga.	When someone mentions you or replies to one of your messages in a channel Discord loads.
+Cuando alguien te mencione o responda a un mensaje tuyo en un canal que Discord cargue, saldrá aquí.	When someone mentions you or replies to one of your messages in a channel Discord loads, it will show up here.
+De (persona)	From (person)
+Decir cuántos se callaron	Say how many were muted
+Descanso	Break
+Desde	From
+El día empieza a las	Day starts at
+Empezar o pausar la concentración	Start or pause focus
+Empieza desde el panel o el icono de la bandeja	Start it from the panel or the tray icon
+En (canal o servidor)	In (channel or server)
+En llamada	In calls
+En pausa	Paused
+Enciende «Guardar menciones» para empezar.	Turn on “Keep mentions” to start.
+Guardar menciones	Keep mentions
+Hay {} mensajes para buscar	There are {} messages to search
+Hoy: {} mensajes	Today: {} messages
+Listo para empezar	Ready to start
+Los avisos a todo el servidor también entran en la bandeja.	Server-wide pings also go into the inbox.
+Los avisos de Horizon esperan en el registro hasta el descanso.	Horizon's alerts wait in the log until the break.
+Menciones	Mentions
+Menciones ({} nuevas)	Mentions ({} new)
+Mientras está activo, los avisos de Horizon no salen encima de Discord. No cambia tu estado de Discord ni sus notificaciones.	While it is on, Horizon's alerts do not show on top of Discord. It does not change your Discord status or its notifications.
+Mientras un juego o un vídeo ocupa toda la pantalla, o Windows está en modo presentación.	While a game or video fills the whole screen, or Windows is in presentation mode.
+Más	More
+Ningún mensaje coincide	No message matches
+No molestar	Do not disturb
+No molestar ha terminado: se callaron {} avisos (están en Detección).	Do not disturb is over: {} alerts were muted (they are in Detection).
+No molestar por horario	Scheduled do not disturb
+No molestar {}	Do not disturb {}
+Nueva	New
+Palabras que salen en el mensaje	Words in the message
+Por horario	On a schedule
+Prueba con menos palabras, o quita el filtro de persona o de canal.	Try fewer words, or remove the person or channel filter.
+Se acabó el descanso. ¿Otra ronda?	Break's over. Another round?
+Solo están los que Discord guarda en tu PC: sobre todo los canales y DMs que has abierto hace poco. Escribe arriba para buscar.	Only the ones Discord keeps on your PC: mostly channels and DMs you opened recently. Type above to search.
+Todavía no hay menciones	No mentions yet
+Todos los días entre estas dos horas (puede pasar de medianoche).	Every day between these two times (it can cross midnight).
+Trabaja un rato sin interrupciones y luego descansa. Al acabar cada parte sale un aviso.	Work for a while without interruptions, then take a break. An alert shows when each part ends.
+Tu año en mensajes	Your year in messages
+Tu día más activo: {}, con {} mensajes	Your busiest day: {}, with {} messages
+Tu hora favorita para escribir: las {}:00	Your favourite time to write: {}:00
+Tu semana	Your week
+Tu semana: {} mensajes y {} en llamada. El resumen está en Estadísticas.	Your week: {} messages and {} in calls. The summary is in Statistics.
+Tus menciones y un buscador de mensajes	Your mentions and a message search
+Tus menciones y un buscador para lo que Discord tiene guardado en tu PC. No se pide nada a Discord.	Your mentions and a search for what Discord keeps on your PC. Nothing is requested from Discord.
+Tuyos	Yours
+Un aviso con quién y dónde, solo si el mensaje es de hace menos de 10 minutos.	An alert with who and where, only if the message is less than 10 minutes old.
+Un temporizador Pomodoro: cuánto queda de concentración o de descanso. Se maneja abajo, en el icono de la bandeja o en modo edición.	A Pomodoro timer: how much focus or break time is left. Control it below, from the tray icon or in edit mode.
+Vaciar la bandeja	Empty the inbox
+ayer, {}	yesterday, {}
+hasta	to
+hoy, {}	today, {}
+mientras te concentras	while you focus
+por horario	by schedule
+por pantalla completa	for full screen
+y la noche a las	and night at
+{} mensajes en el último año	{} messages in the last year
+{} resultados	{} results
+{} resultados (se enseñan los {} más nuevos)	{} results (showing the {} newest)
+{} rondas	{} rounds
+{} te ha mencionado en {}: {}	{} mentioned you in {}: {}
+{} te ha respondido en {}: {}	{} replied to you in {}: {}
+canal	channel
+rol	role
+usuario	user

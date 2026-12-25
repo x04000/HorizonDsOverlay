@@ -1212,9 +1212,7 @@ Marco	Rahmen
 Medianoche	Mitternacht
 Mensajes borrados en el chat	Gelöschte Nachrichten im Chat
 Mensajes borrados y editados, y cambios de amigos	Gelöschte und bearbeitete Nachrichten und Freundesänderungen
-Mensajes hoy	Nachrichten heute
 Mensajes por día, últimos 30 días	Nachrichten pro Tag, letzte 30 Tage
-Mensajes, 7 días	Nachrichten, 7 Tage
 Nada coincide. Prueba con otra palabra, en español o en inglés.	Keine Treffer. Versuch ein anderes Wort, auf Spanisch oder Englisch.
 Ninguna zona coincide.	Keine Zone passt.
 No avisar de mensajes de bots	Bei Bot-Nachrichten nicht benachrichtigen
@@ -1248,7 +1246,6 @@ Tu actividad por días, servidores y personas	Deine Aktivität nach Tag, Server 
 Tu aplicación de Discord para el bot y la presencia	Deine Discord-Anwendung für Bot und Präsenz
 Tus mensajes por hora del día, desde que se cuentan.	Deine Nachrichten nach Tageszeit, seit sie gezählt werden.
 Tuyos y de los demás, en los canales que Discord cargó.	Deine und die der anderen, in den Kanälen, die Discord geladen hat.
-Tuyos, 7 días	Deine, 7 Tage
 Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	Ein Hinweis, wenn eine neue Nachricht eines deiner Wörter enthält: deinen Namen, ein Spiel, ein Thema. Ohne Unterschied bei Groß- und Kleinschreibung und Akzenten.
 Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Nutze Discord, während Horizon offen ist: Eingehende Nachrichten werden hier gezählt.
 Widgets encima de Discord y avisos	Widgets über Discord und Hinweise
@@ -1262,3 +1259,85 @@ Widgets encima de Discord y avisos	Widgets über Discord und Hinweise
 ↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ zum Bewegen · Enter zum Öffnen · Esc zum Schließen
 −1 día	−1 Tag
 Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	Nutzt dieselbe Quelle wie das Sprach-Widget und braucht daher die verbundene Sprache. Anrufe unter 15 Sekunden werden nicht gespeichert.
+(sin texto)	(kein Text)
+Activo ahora, {}	Jetzt aktiv, {}
+Ahora mismo los avisos salen con normalidad.	Hinweise erscheinen gerade ganz normal.
+Ahora toca: {}	Gerade: {}
+Al terminar, un aviso con el número de avisos que no salieron.	Am Ende ein Hinweis, wie viele Hinweise nicht angezeigt wurden.
+Avisar encima de Discord	Hinweis über Discord
+Buen trabajo: ahora descansa {} min	Gut gemacht: jetzt {} Min. Pause
+Buscar mensajes	Nachrichten suchen
+Cada cuadro es un día: cuanto más intenso, más mensajes. Pasa el ratón para ver el número.	Jedes Kästchen ist ein Tag: je kräftiger, desto mehr Nachrichten. Fahre darüber, um die Zahl zu sehen.
+Callar los avisos mientras te concentras	Hinweise während der Konzentration stumm
+Cambiar solo según la hora	Automatisch nach Uhrzeit wechseln
+Claro de día y el fondo elegido arriba de noche (si eliges Claro, de noche se usa Azul noche).	Tagsüber Hell, nachts der oben gewählte Hintergrund (wenn du Hell wählst, nachts Nachtblau).
+Con pantalla completa	Bei Vollbild
+Con quien más tiempo pasaste en llamada: {} ({})	Mit wem du am längsten telefoniert hast: {} ({})
+Concentración	Konzentration
+Concentrándote	Konzentriert
+Contar @everyone y @here	@everyone und @here mitzählen
+Cuando alguien te menciona o responde a un mensaje tuyo en un canal que Discord carga.	Wenn dich jemand erwähnt oder auf eine deiner Nachrichten antwortet, in einem Kanal, den Discord lädt.
+Cuando alguien te mencione o responda a un mensaje tuyo en un canal que Discord cargue, saldrá aquí.	Wenn dich jemand erwähnt oder auf eine deiner Nachrichten antwortet, in einem Kanal, den Discord lädt, erscheint es hier.
+De (persona)	Von (Person)
+Decir cuántos se callaron	Sagen, wie viele stumm blieben
+Descanso	Pause
+Desde	Von
+El día empieza a las	Der Tag beginnt um
+Empezar o pausar la concentración	Konzentration starten oder pausieren
+Empieza desde el panel o el icono de la bandeja	Starte es im Fenster oder über das Tray-Symbol
+En (canal o servidor)	In (Kanal oder Server)
+En llamada	In Anrufen
+En pausa	Pausiert
+Enciende «Guardar menciones» para empezar.	Schalte „Erwähnungen speichern“ ein, um zu beginnen.
+Guardar menciones	Erwähnungen speichern
+Hay {} mensajes para buscar	{} Nachrichten durchsuchbar
+Hoy: {} mensajes	Heute: {} Nachrichten
+Listo para empezar	Bereit
+Los avisos a todo el servidor también entran en la bandeja.	Hinweise an den ganzen Server landen auch im Posteingang.
+Los avisos de Horizon esperan en el registro hasta el descanso.	Horizons Hinweise warten bis zur Pause im Protokoll.
+Menciones	Erwähnungen
+Menciones ({} nuevas)	Erwähnungen ({} neu)
+Mientras está activo, los avisos de Horizon no salen encima de Discord. No cambia tu estado de Discord ni sus notificaciones.	Solange es aktiv ist, erscheinen Horizons Hinweise nicht über Discord. Dein Discord-Status und seine Benachrichtigungen bleiben unverändert.
+Mientras un juego o un vídeo ocupa toda la pantalla, o Windows está en modo presentación.	Während ein Spiel oder Video den ganzen Bildschirm füllt oder Windows im Präsentationsmodus ist.
+Más	Mehr
+Ningún mensaje coincide	Keine Nachricht passt
+No molestar	Nicht stören
+No molestar ha terminado: se callaron {} avisos (están en Detección).	Nicht stören ist vorbei: {} Hinweise blieben stumm (sie stehen unter Erkennung).
+No molestar por horario	Nicht stören nach Zeitplan
+No molestar {}	Nicht stören {}
+Nueva	Neu
+Palabras que salen en el mensaje	Wörter in der Nachricht
+Por horario	Nach Zeitplan
+Prueba con menos palabras, o quita el filtro de persona o de canal.	Versuch es mit weniger Wörtern oder entferne den Personen- oder Kanalfilter.
+Se acabó el descanso. ¿Otra ronda?	Die Pause ist vorbei. Noch eine Runde?
+Solo están los que Discord guarda en tu PC: sobre todo los canales y DMs que has abierto hace poco. Escribe arriba para buscar.	Nur die, die Discord auf deinem PC speichert: vor allem Kanäle und DMs, die du kürzlich geöffnet hast. Tippe oben, um zu suchen.
+Todavía no hay menciones	Noch keine Erwähnungen
+Todos los días entre estas dos horas (puede pasar de medianoche).	Jeden Tag zwischen diesen zwei Uhrzeiten (auch über Mitternacht).
+Trabaja un rato sin interrupciones y luego descansa. Al acabar cada parte sale un aviso.	Arbeite eine Weile ohne Unterbrechung und mach dann Pause. Am Ende jedes Teils erscheint ein Hinweis.
+Tu año en mensajes	Dein Jahr in Nachrichten
+Tu día más activo: {}, con {} mensajes	Dein aktivster Tag: {}, mit {} Nachrichten
+Tu hora favorita para escribir: las {}:00	Deine Lieblingszeit zum Schreiben: {}:00 Uhr
+Tu semana	Deine Woche
+Tu semana: {} mensajes y {} en llamada. El resumen está en Estadísticas.	Deine Woche: {} Nachrichten und {} in Anrufen. Die Übersicht steht unter Statistiken.
+Tus menciones y un buscador de mensajes	Deine Erwähnungen und eine Nachrichtensuche
+Tus menciones y un buscador para lo que Discord tiene guardado en tu PC. No se pide nada a Discord.	Deine Erwähnungen und eine Suche in dem, was Discord auf deinem PC speichert. Bei Discord wird nichts angefragt.
+Tuyos	Deine
+Un aviso con quién y dónde, solo si el mensaje es de hace menos de 10 minutos.	Ein Hinweis mit wer und wo, nur wenn die Nachricht jünger als 10 Minuten ist.
+Un temporizador Pomodoro: cuánto queda de concentración o de descanso. Se maneja abajo, en el icono de la bandeja o en modo edición.	Ein Pomodoro-Timer: wie viel Konzentrations- oder Pausenzeit bleibt. Steuerung unten, über das Tray-Symbol oder im Bearbeitungsmodus.
+Vaciar la bandeja	Posteingang leeren
+ayer, {}	gestern, {}
+hasta	bis
+hoy, {}	heute, {}
+mientras te concentras	während du dich konzentrierst
+por horario	nach Zeitplan
+por pantalla completa	wegen Vollbild
+y la noche a las	und die Nacht um
+{} mensajes en el último año	{} Nachrichten im letzten Jahr
+{} resultados	{} Ergebnisse
+{} resultados (se enseñan los {} más nuevos)	{} Ergebnisse (die {} neuesten werden gezeigt)
+{} rondas	{} Runden
+{} te ha mencionado en {}: {}	{} hat dich in {} erwähnt: {}
+{} te ha respondido en {}: {}	{} hat dir in {} geantwortet: {}
+canal	Kanal
+rol	Rolle
+usuario	Nutzer

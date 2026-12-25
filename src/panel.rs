@@ -13,6 +13,8 @@ mod notch_page;
 mod game_page;
 mod calls_page;
 mod stats_page;
+mod messages_page;
+mod focus_page;
 mod guide;
 
 use crate::bot;
@@ -50,6 +52,7 @@ enum Tab {
     Settings,
     Calls,
     Stats,
+    Messages,
 }
 
 /// Vista previa de la isla (página «Isla»).
@@ -107,6 +110,7 @@ const NAV: [(&str, &[(Tab, &str, &str, &str)]); 6] = [
     (
         trk!("Actividad"),
         &[
+            (Tab::Messages, ic::MESSAGE, trk!("Mensajes"), trk!("Tus menciones y un buscador de mensajes")),
             (Tab::Log, ic::HISTORY, trk!("Registro"), trk!("Mensajes borrados y editados, y cambios de amigos")),
             (Tab::Friends, ic::PEOPLE, trk!("Amigos"), trk!("Desde cuándo sois amigos y quién se fue")),
             (Tab::Hidden, ic::LOCK, trk!("Canales ocultos"), trk!("Canales que no puedes ver y quién habla en ellos")),
@@ -282,6 +286,14 @@ pub struct Panel {
     word_input: String,
     /// Buscador de zonas de «Hora en el mundo».
     zone_search: String,
+    /// Pestaña «Mensajes»: 0 menciones, 1 buscar.
+    msg_view: usize,
+    /// Buscar: texto, de quién y dónde.
+    msg_query: [String; 3],
+    /// Últimos resultados: (consulta, cuándo, resultados, coincidencias, mensajes en el índice).
+    msg_cache: Option<([String; 3], Instant, Vec<crate::inbox::Msg>, usize, usize)>,
+    /// Menciones sin leer al abrir la pestaña (se marcan como leídas al entrar).
+    msg_unread: Option<std::collections::HashSet<(u64, u64)>>,
     /// Paso de la guía de la primera vez (None: cerrada).
     guide_step: Option<usize>,
     /// Confirmación de borrar el historial de llamadas o las estadísticas.
@@ -370,6 +382,10 @@ impl Panel {
             palette: guide::Palette::default(),
             word_input: String::new(),
             zone_search: String::new(),
+            msg_view: 0,
+            msg_query: Default::default(),
+            msg_cache: None,
+            msg_unread: None,
             guide_step: None,
             confirm_clear: None,
         }
@@ -377,6 +393,9 @@ impl Panel {
 
     fn go(&mut self, tab: Tab) {
         if self.tab != tab {
+            if self.tab == Tab::Messages {
+                self.msg_unread = None;
+            }
             self.tab = tab;
             self.tab_changed = Instant::now();
         }
@@ -443,6 +462,7 @@ impl Panel {
                     Tab::Settings => self.settings(ui, shared),
                     Tab::Calls => self.calls_page(ui, shared),
                     Tab::Stats => self.stats_page(ui, shared),
+                    Tab::Messages => self.messages_page(ui, shared),
                 }
                 self.confirm_delete_ui(ui.ctx(), shared);
                 ui.add_space(28.0);
@@ -608,6 +628,18 @@ impl Panel {
                 job.wrap = egui::text::TextWrapping::truncate_at_width(rect.width() - 58.0);
                 let galley = ui.fonts(|f| f.layout_job(job));
                 ui.painter().galley(rect.min + vec2(52.0, 16.0 - galley.size().y / 2.0), galley, color);
+                // Menciones sin leer: un número a la derecha.
+                if *tab == Tab::Messages && self.msg_unread.is_none() {
+                    let n = crate::inbox::unread();
+                    if n > 0 {
+                        let text = if n > 99 { "99+".to_string() } else { n.to_string() };
+                        let g = ui.fonts(|f| f.layout_no_wrap(text, egui::FontId::proportional(11.5), theme::col_on_accent()));
+                        let w = (g.size().x + 12.0).max(20.0);
+                        let pill = egui::Rect::from_center_size(pos2(rect.right() - 8.0 - w / 2.0, rect.center().y), vec2(w, 18.0));
+                        ui.painter().rect_filled(pill, 9.0, accent());
+                        ui.painter().galley(pill.center() - g.size() / 2.0, g, theme::col_on_accent());
+                    }
+                }
                 if resp.has_focus() {
                     theme::focus_ring(ui, rect, 7.0);
                 }
@@ -1192,6 +1224,8 @@ impl Panel {
                 self.zone_picker(ui, &mut c.world_zones);
             }
             ui.separator();
+            toggle_row(ui, tr!("Concentración"), tr!("Un temporizador Pomodoro: cuánto queda de concentración o de descanso. Se maneja abajo, en el icono de la bandeja o en modo edición."), &mut c.focus);
+            ui.separator();
             ui.horizontal(|ui| {
                 ui.label(RichText::new(tr!("Opacidad de los widgets")).color(col_text()));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -1214,6 +1248,10 @@ impl Panel {
         if c != orig {
             shared.edit_cfg(|cfg| cfg.overlay = c);
         }
+        ui.add_space(14.0);
+        self.focus_settings(ui, shared);
+        ui.add_space(14.0);
+        self.dnd_settings(ui, shared);
     }
 
     /// Zonas del widget «Hora en el mundo»: las elegidas (con su nombre editable) y un buscador.
@@ -1868,6 +1906,21 @@ impl Panel {
                     }
                 }
             });
+            ui.add_space(6.0);
+            ui.separator();
+            toggle_row(ui, tr!("Cambiar solo según la hora"), tr!("Claro de día y el fondo elegido arriba de noche (si eliges Claro, de noche se usa Azul noche)."), &mut l.auto_panel);
+            if l.auto_panel {
+                ui.horizontal(|ui| {
+                    ui.label(RichText::new(tr!("El día empieza a las")).color(col_text()));
+                    ui.add(egui::DragValue::new(&mut l.day_start).range(0..=23).suffix(":00"));
+                    ui.add_space(12.0);
+                    ui.label(RichText::new(tr!("y la noche a las")).color(col_text()));
+                    ui.add(egui::DragValue::new(&mut l.night_start).range(0..=23).suffix(":00"));
+                });
+                use chrono::Timelike;
+                let now = l.panel_at(chrono::Local::now().hour());
+                ui.label(muted(tr!("Ahora toca: {}", now.label())));
+            }
         });
 
         ui.add_space(14.0);

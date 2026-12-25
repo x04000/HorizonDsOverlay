@@ -222,7 +222,8 @@ primera vez sale una guía de cuatro pasos que termina eligiendo el fondo del pa
 
 **Fondo del panel** (Apariencia): azul noche, medianoche, grafito o claro. El texto de los botones
 pasa a blanco o negro según cuál se lea mejor sobre el acento, y el acento se oscurece en el fondo
-claro si hace falta para que se lea.
+claro si hace falta para que se lea. Con «Cambiar solo según la hora», el panel es claro de día y
+el fondo elegido de noche (si eliges Claro, de noche se usa Azul noche); las dos horas se eligen.
 
 **Efectos nuevos** (Apariencia → Ambiente y ratón): luciérnagas y pétalos, y «Quién habla, con
 brillo», dos anillos que laten alrededor del avatar de quien habla en la lista de voz (necesita la
@@ -233,13 +234,34 @@ canal, servidor, hora, duración y quién estuvo. Enseña la llamada actual, las
 de los últimos 7 días, con quién pasas más rato y el historial por días. Se guarda en `calls.jsonl`.
 
 **Estadísticas** (pestaña propia): cuenta los mensajes nuevos de los canales que Discord carga, a
-partir de la caché que Discord guarda en tu PC. Enseña los mensajes de hoy y de los últimos 7 días
-(los tuyos aparte), un gráfico de los últimos 30 días, a qué hora escribes y los servidores y
-personas con más mensajes. Se guarda en `stats.json`; el botón de borrar pide un segundo clic.
+partir de la caché que Discord guarda en tu PC. Arriba, «Tu semana»: mensajes (los tuyos aparte),
+tiempo y número de llamadas de los últimos 7 días, tu día más activo, tu hora favorita y con quién
+pasaste más tiempo en llamada. Debajo, un gráfico de los últimos 30 días, «Tu año en mensajes» (un
+cuadro por día del último año, más intenso cuantos más mensajes), a qué hora escribes y los
+servidores y personas con más mensajes. Una vez por semana, al poco de abrir Horizon, sale un aviso
+con el resumen. Se guarda en `stats.json`; el botón de borrar pide un segundo clic.
 
 **Avisos por palabras** (plugin): un aviso cuando un mensaje nuevo dice una de tus palabras o
 frases, como palabra entera y sin distinguir mayúsculas ni tildes. No avisa de tus mensajes ni de
 los que tienen más de 10 minutos, y puede ignorar los bots. Los 5 últimos salen en el plugin.
+
+**Mensajes** (pestaña propia, con dos partes):
+- *Menciones*: cuando alguien te menciona o responde a un mensaje tuyo (y, si quieres, @everyone y
+  @here) en un canal que Discord carga. Sale un aviso si el mensaje es de hace menos de 10 minutos,
+  y el menú enseña cuántas hay sin leer. Cada una tiene «Abrir en Discord». Se guardan las 300 más
+  nuevas en `mentions.json`.
+- *Buscar*: busca por palabras (al principio de palabra, sin distinguir mayúsculas ni tildes), por
+  persona y por canal o servidor en los mensajes que Discord tiene ahora en su caché, que son sobre
+  todo los de los canales y DMs abiertos hace poco. Resalta lo encontrado y enseña los 60 más nuevos.
+
+**Concentración** (Overlay y widgets): un temporizador Pomodoro (25 y 5 minutos por defecto). Se
+empieza, pausa o para en el panel, en el icono de la bandeja o en el widget en modo edición. Al
+acabar cada parte sale un aviso, y mientras te concentras los demás avisos se callan si quieres.
+
+**No molestar** (Overlay y widgets): los avisos de Horizon no salen encima de Discord (quedan en el
+registro de Detección) por horario, mientras la ventana de delante ocupa todo su monitor (un juego o
+un vídeo; no cuenta Discord), con un juego DirectX a pantalla completa o en modo presentación de
+Windows. Al terminar, un aviso dice cuántos se callaron. No cambia tu estado de Discord.
 
 **Emojis y stickers** (pestaña propia):
 - Eliges un servidor de la lista (mismo orden e iconos que tu barra) y ves sus emojis y stickers
@@ -305,7 +327,7 @@ número de huecos `{}`.
 
 Todo se guarda en `%APPDATA%\Horizon dsOverlay` (si existía `%APPDATA%\DiscordOverlay`, se
 renombra la primera vez). El Client Secret, el token del bot y la autorización de voz se
-guardan cifrados con DPAPI: solo tu usuario de Windows puede descifrarlos. El registro de canales es `known_channels.json`, las llamadas `calls.jsonl` y las estadísticas `stats.json`. Las traducciones
+guardan cifrados con DPAPI: solo tu usuario de Windows puede descifrarlos. El registro de canales es `known_channels.json`, las llamadas `calls.jsonl`, las estadísticas `stats.json` y las menciones `mentions.json`. Las traducciones
 se piden a Google Translate, y solo cuando tú las usas. Las fuentes de los estilos de nombre se
 descargan de Google Fonts y los emojis de Twemoji (jsDelivr): solo el nombre de la fuente o el
 código del emoji, nada de tu cuenta. La búsqueda de actualizaciones lee `version.txt` del
@@ -322,12 +344,16 @@ Variables solo para depuración (build debug; en release no hacen nada):
 
 | Variable | Efecto |
 |---|---|
-| `HZ_TAB=n` | Abre el panel en la pestaña n: 0 Inicio, 1 Registro, 2 Amigos, 3 Canales ocultos, 4 Llamadas, 5 Estadísticas, 6 Plugins, 7 Apariencia, 8 Overlay y widgets, 9 Isla, 10 Comandos, 11 Emojis y stickers, 12 Utilidades, 13 Aplicación de Discord, 14 Rich Presence, 15 Juego simulado, 16 Detección, 17 Ajustes |
+| `HZ_TAB=n` | Abre el panel en la pestaña n: 0 Inicio, 1 Mensajes, 2 Registro, 3 Amigos, 4 Canales ocultos, 5 Llamadas, 6 Estadísticas, 7 Plugins, 8 Apariencia, 9 Overlay y widgets, 10 Isla, 11 Comandos, 12 Emojis y stickers, 13 Utilidades, 14 Aplicación de Discord, 15 Rich Presence, 16 Juego simulado, 17 Detección, 18 Ajustes |
 | `HZ_EMOJI_SRC=n` | En Emojis y stickers, elige el servidor n de la lista |
 | `HZ_EMOJI_DL=ruta` | En Emojis y stickers, descarga una vez todo el servidor elegido a esa carpeta |
 | `HZ_PLUGIN_OPEN=id` | Abre los ajustes de un plugin (`hidden`, `peek`, `logger`, `animate`, `tools`, `narrator`, `boost`, `words`, `links`) |
 | `HZ_NO_GUIDE=1` | No enseña la guía de la primera vez |
 | `HZ_PALETTE=texto` | Abre el buscador de ajustes con ese texto escrito |
+| `HZ_MSG_SEARCH=texto` | Abre Mensajes → Buscar con ese texto escrito |
+| `HZ_FOCUS_DEMO=1` | Empieza la concentración al abrir |
+
+Con `HZ_DATA_DIR`, una compilación de depuración se abre aunque ya haya otro Horizon abierto (para probar sin cerrar el tuyo).
 | `HZ_NO_PANEL=1` | No abre el panel |
 | `HZ_PANEL_OFFSCREEN=1` | Abre el panel fuera de la pantalla y sin quitar el foco (para capturas) |
 | `HZ_DATA_DIR=ruta` | Usa otra carpeta de datos |

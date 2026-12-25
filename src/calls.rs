@@ -5,7 +5,7 @@
 use crate::config::data_dir;
 use crate::state::SharedRef;
 use serde::{Deserialize, Serialize};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, HashMap};
 use std::sync::atomic::Ordering;
 use std::sync::Mutex;
 use std::time::Duration;
@@ -116,6 +116,34 @@ pub fn spawn(shared: SharedRef) {
             std::thread::sleep(Duration::from_secs(1));
         })
         .expect("hilo del historial de llamadas");
+}
+
+/// «1 h 05 min», «12 min», «40 s».
+pub fn duration_text(secs: i64) -> String {
+    let (h, m, s) = (secs / 3600, (secs % 3600) / 60, secs % 60);
+    if h > 0 {
+        format!("{h} h {m:02} min")
+    } else if m > 0 {
+        format!("{m} min")
+    } else {
+        format!("{s} s")
+    }
+}
+
+/// Personas con más tiempo en llamada contigo: (nombre, segundos, llamadas).
+pub fn top_people(records: &[CallRecord], n: usize) -> Vec<(String, i64, usize)> {
+    let mut by: HashMap<u64, (String, i64, usize)> = HashMap::new();
+    for r in records {
+        for (id, name) in &r.people {
+            let e = by.entry(*id).or_insert_with(|| (name.clone(), 0, 0));
+            e.1 += r.secs();
+            e.2 += 1;
+        }
+    }
+    let mut v: Vec<_> = by.into_values().collect();
+    v.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| a.0.cmp(&b.0)));
+    v.truncate(n);
+    v
 }
 
 #[cfg(test)]

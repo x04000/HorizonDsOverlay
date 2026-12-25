@@ -1212,9 +1212,7 @@ Marco	Рамка
 Medianoche	Полночь
 Mensajes borrados en el chat	Удалённые сообщения в чате
 Mensajes borrados y editados, y cambios de amigos	Удалённые и изменённые сообщения, изменения в друзьях
-Mensajes hoy	Сообщений сегодня
 Mensajes por día, últimos 30 días	Сообщений в день, последние 30 дней
-Mensajes, 7 días	Сообщения, 7 дней
 Nada coincide. Prueba con otra palabra, en español o en inglés.	Ничего не найдено. Попробуйте другое слово, на испанском или английском.
 Ninguna zona coincide.	Подходящих поясов нет.
 No avisar de mensajes de bots	Не оповещать о сообщениях ботов
@@ -1248,7 +1246,6 @@ Tu actividad por días, servidores y personas	Ваша активность по
 Tu aplicación de Discord para el bot y la presencia	Ваше приложение Discord для бота и статуса
 Tus mensajes por hora del día, desde que se cuentan.	Ваши сообщения по часам суток с начала подсчёта.
 Tuyos y de los demás, en los canales que Discord cargó.	Ваши и чужие, в каналах, которые загрузил Discord.
-Tuyos, 7 días	Ваши, 7 дней
 Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	Оповещение, когда в новом сообщении есть одно из ваших слов: ваше имя, игра, тема. Без учёта регистра и ударений.
 Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Пользуйтесь Discord с открытым Horizon: входящие сообщения будут считаться здесь.
 Widgets encima de Discord y avisos	Виджеты поверх Discord и уведомления
@@ -1262,3 +1259,85 @@ Widgets encima de Discord y avisos	Виджеты поверх Discord и уве
 ↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ перемещение · Enter перейти · Esc закрыть
 −1 día	−1 день
 Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	Использует тот же источник, что и голосовой виджет, поэтому нужен подключённый голос. Звонки короче 15 секунд не сохраняются.
+(sin texto)	(без текста)
+Activo ahora, {}	Сейчас включено, {}
+Ahora mismo los avisos salen con normalidad.	Сейчас уведомления показываются как обычно.
+Ahora toca: {}	Сейчас: {}
+Al terminar, un aviso con el número de avisos que no salieron.	По окончании — уведомление о том, сколько уведомлений не было показано.
+Avisar encima de Discord	Уведомлять поверх Discord
+Buen trabajo: ahora descansa {} min	Отличная работа: теперь отдохните {} мин
+Buscar mensajes	Поиск сообщений
+Cada cuadro es un día: cuanto más intenso, más mensajes. Pasa el ratón para ver el número.	Каждый квадрат — день: чем ярче, тем больше сообщений. Наведите, чтобы увидеть число.
+Callar los avisos mientras te concentras	Отключать уведомления во время концентрации
+Cambiar solo según la hora	Переключать само по времени суток
+Claro de día y el fondo elegido arriba de noche (si eliges Claro, de noche se usa Azul noche).	Днём светлая, ночью фон, выбранный выше (если выбрана светлая, ночью — ночной синий).
+Con pantalla completa	При полноэкранном режиме
+Con quien más tiempo pasaste en llamada: {} ({})	С кем вы дольше всего были в звонках: {} ({})
+Concentración	Концентрация
+Concentrándote	Концентрация идёт
+Contar @everyone y @here	Учитывать @everyone и @here
+Cuando alguien te menciona o responde a un mensaje tuyo en un canal que Discord carga.	Когда кто-то упоминает вас или отвечает на ваше сообщение в канале, который загружает Discord.
+Cuando alguien te mencione o responda a un mensaje tuyo en un canal que Discord cargue, saldrá aquí.	Когда кто-то упомянет вас или ответит на ваше сообщение в канале, который загружает Discord, это появится здесь.
+De (persona)	От (человек)
+Decir cuántos se callaron	Сообщать, сколько было скрыто
+Descanso	Перерыв
+Desde	С
+El día empieza a las	День начинается в
+Empezar o pausar la concentración	Начать или приостановить концентрацию
+Empieza desde el panel o el icono de la bandeja	Запустите из панели или значка в трее
+En (canal o servidor)	Где (канал или сервер)
+En llamada	В звонках
+En pausa	На паузе
+Enciende «Guardar menciones» para empezar.	Включите «Сохранять упоминания», чтобы начать.
+Guardar menciones	Сохранять упоминания
+Hay {} mensajes para buscar	Доступно для поиска сообщений: {}
+Hoy: {} mensajes	Сегодня: {} сообщ.
+Listo para empezar	Готово к началу
+Los avisos a todo el servidor también entran en la bandeja.	Упоминания всего сервера тоже попадают в ящик.
+Los avisos de Horizon esperan en el registro hasta el descanso.	Уведомления Horizon ждут в журнале до перерыва.
+Menciones	Упоминания
+Menciones ({} nuevas)	Упоминания (новых: {})
+Mientras está activo, los avisos de Horizon no salen encima de Discord. No cambia tu estado de Discord ni sus notificaciones.	Пока режим включён, уведомления Horizon не показываются поверх Discord. Ваш статус в Discord и его уведомления не меняются.
+Mientras un juego o un vídeo ocupa toda la pantalla, o Windows está en modo presentación.	Пока игра или видео занимает весь экран или Windows в режиме презентации.
+Más	Больше
+Ningún mensaje coincide	Подходящих сообщений нет
+No molestar	Не беспокоить
+No molestar ha terminado: se callaron {} avisos (están en Detección).	Режим «Не беспокоить» закончился: скрыто уведомлений: {} (они в «Распознавании»).
+No molestar por horario	«Не беспокоить» по расписанию
+No molestar {}	Не беспокоить {}
+Nueva	Новое
+Palabras que salen en el mensaje	Слова из сообщения
+Por horario	По расписанию
+Prueba con menos palabras, o quita el filtro de persona o de canal.	Попробуйте меньше слов или уберите фильтр по человеку или каналу.
+Se acabó el descanso. ¿Otra ronda?	Перерыв окончен. Ещё раунд?
+Solo están los que Discord guarda en tu PC: sobre todo los canales y DMs que has abierto hace poco. Escribe arriba para buscar.	Только то, что Discord хранит на вашем ПК: в основном недавно открытые каналы и ЛС. Введите текст выше для поиска.
+Todavía no hay menciones	Упоминаний пока нет
+Todos los días entre estas dos horas (puede pasar de medianoche).	Каждый день между этими временами (можно через полночь).
+Trabaja un rato sin interrupciones y luego descansa. Al acabar cada parte sale un aviso.	Поработайте без отвлечений, потом отдохните. В конце каждой части появится уведомление.
+Tu año en mensajes	Ваш год в сообщениях
+Tu día más activo: {}, con {} mensajes	Самый активный день: {}, сообщений: {}
+Tu hora favorita para escribir: las {}:00	Любимое время для сообщений: {}:00
+Tu semana	Ваша неделя
+Tu semana: {} mensajes y {} en llamada. El resumen está en Estadísticas.	Ваша неделя: {} сообщ. и {} в звонках. Сводка — в «Статистике».
+Tus menciones y un buscador de mensajes	Ваши упоминания и поиск сообщений
+Tus menciones y un buscador para lo que Discord tiene guardado en tu PC. No se pide nada a Discord.	Ваши упоминания и поиск по тому, что Discord хранит на ПК. У Discord ничего не запрашивается.
+Tuyos	Ваши
+Un aviso con quién y dónde, solo si el mensaje es de hace menos de 10 minutos.	Уведомление «кто и где», только если сообщению меньше 10 минут.
+Un temporizador Pomodoro: cuánto queda de concentración o de descanso. Se maneja abajo, en el icono de la bandeja o en modo edición.	Таймер Помодоро: сколько осталось концентрации или перерыва. Управление ниже, из значка в трее или в режиме правки.
+Vaciar la bandeja	Очистить ящик
+ayer, {}	вчера, {}
+hasta	до
+hoy, {}	сегодня, {}
+mientras te concentras	пока вы сосредоточены
+por horario	по расписанию
+por pantalla completa	из-за полного экрана
+y la noche a las	а ночь в
+{} mensajes en el último año	Сообщений за последний год: {}
+{} resultados	Результатов: {}
+{} resultados (se enseñan los {} más nuevos)	Результатов: {} (показаны {} самых новых)
+{} rondas	Раундов: {}
+{} te ha mencionado en {}: {}	{} упомянул(а) вас в {}: {}
+{} te ha respondido en {}: {}	{} ответил(а) вам в {}: {}
+canal	канал
+rol	роль
+usuario	пользователь
