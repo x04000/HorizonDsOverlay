@@ -12,7 +12,7 @@
 
 use crate::dcache::{snowflake_time, HiddenChannel, LogEntry, LogKind, UserCard};
 use crate::state::{SharedRef, ToastKind};
-use crate::theme::{self, ic, accent, BORDER, ERR, MUTED, TEXT, WARN};
+use crate::theme::{self, ic, accent, col_border, col_err, col_muted, col_text, col_warn};
 use crate::uia::{MsgRect, UiaReq, UserRef};
 use crate::util;
 use eframe::egui::{self, pos2, vec2, Color32, CornerRadius, Id, Margin, Pos2, Rect, Stroke};
@@ -300,6 +300,31 @@ impl Marks {
                     // ~30 imágenes por segundo bastan para algo que cae despacio.
                     ctx.request_repaint_after(Duration::from_millis(33));
                 }
+                // Brillo de quien habla: en su avatar de la lista de voz si Horizon lo tiene
+                // localizado; si no, a la izquierda de su nombre (el avatar mide ~1,33 veces el
+                // alto del nombre y está separado de él ~0,44 veces ese alto).
+                if look.speak_glow {
+                    let talking: Vec<u64> = shared.rt().voice.as_ref().map(|v| v.members.iter().filter(|m| m.speaking).map(|m| m.id).collect()).unwrap_or_default();
+                    if !talking.is_empty() {
+                        let clip = adorn.side_clip.map(to_rect).unwrap_or(win);
+                        let painter = ctx.layer_painter(egui::LayerId::new(egui::Order::Background, Id::new("speak-glow"))).with_clip_rect(clip);
+                        let t = ctx.input(|i| i.time);
+                        for uid in &talking {
+                            let spot = adorn.avatars.iter().find(|a| a.speaker == Some(*uid)).map(|a| to_rect(a.rect));
+                            let spot = spot.or_else(|| {
+                                adorn.voice.iter().find(|v| v.uid == Some(*uid)).map(|v| {
+                                    let name = to_rect(v.rect);
+                                    let side = name.height() * 1.33;
+                                    Rect::from_center_size(pos2(name.left() - name.height() * 0.44 - side / 2.0, name.center().y), vec2(side, side))
+                                })
+                            });
+                            if let Some(r) = spot.filter(|r| clip.contains(r.center())) {
+                                crate::ambient::speak_glow(&painter, r.center(), r.width() / 2.0, t, ends);
+                            }
+                        }
+                        ctx.request_repaint_after(Duration::from_millis(33));
+                    }
+                }
                 if look.cursor_trail != crate::config::CursorTrail::Off {
                     if win.contains(cur) && self.trail.back().is_none_or(|(p, _)| p.distance(cur) > 0.5) {
                         self.trail.push_back((cur, now));
@@ -513,10 +538,10 @@ impl Marks {
             let line_end = (p.x + w - 8.0).min(chat_clip.right());
             let mut lx = x;
             while lx < line_end {
-                painter.line_segment([pos2(lx, p.y), pos2((lx + 6.0).min(line_end), p.y)], Stroke::new(1.0, ERR.gamma_multiply(0.45 * a)));
+                painter.line_segment([pos2(lx, p.y), pos2((lx + 6.0).min(line_end), p.y)], Stroke::new(1.0, col_err().gamma_multiply(0.45 * a)));
                 lx += 10.0;
             }
-            let rect = self.pill(ctx, &painter, pos2(x, p.y - 9.0 + (1.0 - a) * 6.0), Some(ic::DELETE), &label, ERR.gamma_multiply(0.85), Color32::WHITE, a, pointer);
+            let rect = self.pill(ctx, &painter, pos2(x, p.y - 9.0 + (1.0 - a) * 6.0), Some(ic::DELETE), &label, col_err().gamma_multiply(0.85), Color32::WHITE, a, pointer);
             hot.push(rect);
             // Solo depuración: HZ_LOG_POPUP=1 abre el primer borrado como si se hubiera pulsado y,
             // con HZ_LOG_POPUP=2, también la confirmación de borrarlo (capturas).
@@ -542,7 +567,7 @@ impl Marks {
                 if !chat_clip.contains(pos) || occluded(pos) {
                     continue;
                 }
-                let rect = self.pill(ctx, &painter, pos, Some(ic::EDIT), tr!("ver original"), WARN.gamma_multiply(0.9), theme::ON_ACCENT, a, pointer);
+                let rect = self.pill(ctx, &painter, pos, Some(ic::EDIT), tr!("ver original"), col_warn().gamma_multiply(0.9), theme::col_on_accent(), a, pointer);
                 hot.push(rect);
                 if self.clicked(ctx, rect) {
                     let entries: Vec<LogEntry> = log.iter().filter(|x| x.kind == LogKind::Edited && x.message_id == e.message_id).cloned().collect();
@@ -681,22 +706,22 @@ impl Marks {
         // A la izquierda de la barra de acciones de Discord (que ocupa ~260 px a la derecha).
         let mut widths = Vec::new();
         for (_, l) in items {
-            widths.push(painter.layout_no_wrap(l.to_string(), egui::FontId::proportional(12.5), TEXT).size().x + 34.0);
+            widths.push(painter.layout_no_wrap(l.to_string(), egui::FontId::proportional(12.5), col_text()).size().x + 34.0);
         }
         let total: f32 = widths.iter().sum::<f32>() + 8.0;
         let top = (msg.top() - 26.0).max(4.0);
         let bar = Rect::from_min_size(pos2((msg.right() - 280.0 - total).max(msg.left() + 60.0), top), vec2(total, 30.0));
-        painter.rect(bar, 7.0, theme::CARD, Stroke::new(1.0, BORDER), egui::StrokeKind::Inside);
+        painter.rect(bar, 7.0, theme::col_card(), Stroke::new(1.0, col_border()), egui::StrokeKind::Inside);
         let mut x = bar.left() + 4.0;
         for (i, (glyph, label)) in items.iter().enumerate() {
             let r = Rect::from_min_size(pos2(x, bar.top() + 3.0), vec2(widths[i], 24.0));
             let hovered = pointer.is_some_and(|p| r.contains(p));
             if hovered {
-                painter.rect_filled(r, 5.0, theme::CARD_HI);
+                painter.rect_filled(r, 5.0, theme::col_card_hi());
                 ctx.set_cursor_icon(egui::CursorIcon::PointingHand);
             }
-            let col = if hovered { Color32::WHITE } else { TEXT };
-            painter.text(pos2(r.left() + 10.0, r.center().y), egui::Align2::LEFT_CENTER, *glyph, theme::icon_font(12.5), if hovered { accent() } else { MUTED });
+            let col = if hovered { Color32::WHITE } else { col_text() };
+            painter.text(pos2(r.left() + 10.0, r.center().y), egui::Align2::LEFT_CENTER, *glyph, theme::icon_font(12.5), if hovered { accent() } else { col_muted() });
             painter.text(pos2(r.left() + 28.0, r.center().y), egui::Align2::LEFT_CENTER, *label, egui::FontId::proportional(12.5), col);
             if self.clicked(ctx, r) {
                 if let Some(account) = account {
@@ -809,7 +834,7 @@ impl Marks {
             .show(ctx, |ui| {
                 egui::Frame::new()
                     .fill(Color32::from_rgb(0x10, 0x15, 0x22))
-                    .stroke(Stroke::new(1.0, BORDER))
+                    .stroke(Stroke::new(1.0, col_border()))
                     .corner_radius(CornerRadius::same(10))
                     .inner_margin(Margin::same(12))
                     .shadow(egui::epaint::Shadow { offset: [0, 8], blur: 24, spread: 0, color: Color32::from_black_alpha(140) })
@@ -817,15 +842,15 @@ impl Marks {
                         ui.set_width(W - 24.0);
                         ui.horizontal(|ui| {
                             ui.label(theme::icon(ic::VOLUME, 14.0).color(accent()));
-                            ui.add(egui::Label::new(theme::semibold(theme::drawable(ui, &name, 14.0), 14.0).color(TEXT)).truncate());
+                            ui.add(egui::Label::new(theme::semibold(theme::drawable(ui, &name, 14.0), 14.0).color(col_text())).truncate());
                             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                                if ui.add(egui::Button::new(theme::icon(ic::CLOSE, 11.0).color(MUTED)).frame(false)).on_hover_text(tr!("Cerrar (Esc)")).clicked() {
+                                if ui.add(egui::Button::new(theme::icon(ic::CLOSE, 11.0).color(col_muted())).frame(false)).on_hover_text(tr!("Cerrar (Esc)")).clicked() {
                                     close = true;
                                 }
                             });
                         });
                         if !write {
-                            ui.label(egui::RichText::new(tr!("Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».")).color(WARN).size(12.0));
+                            ui.label(egui::RichText::new(tr!("Falta el permiso para cambiar volúmenes: dalo en Horizon, Plugins, «Volumen hasta 1000 %».")).color(col_warn()).size(12.0));
                             return;
                         }
                         ui.spacing_mut().slider_width = W - 24.0 - 70.0;
@@ -902,7 +927,7 @@ impl Marks {
                 ui.set_opacity(a);
                 egui::Frame::new()
                     .fill(Color32::from_rgb(0x10, 0x15, 0x22))
-                    .stroke(Stroke::new(1.0, BORDER))
+                    .stroke(Stroke::new(1.0, col_border()))
                     .corner_radius(CornerRadius::same(10))
                     .inner_margin(Margin::same(14))
                     // Única sombra del overlay: el popup flota sobre Discord y debe separarse de él.
@@ -910,16 +935,16 @@ impl Marks {
                     .show(ui, |ui| {
                         ui.set_width(380.0);
                         let (glyph, title, col) = match &popup.kind {
-                            PopupKind::Log(e) if e.first().is_some_and(|e| e.kind == LogKind::Edited) => (ic::EDIT, tr!("Mensaje editado").to_string(), WARN),
-                            PopupKind::Log(_) => (ic::DELETE, tr!("Mensaje borrado").to_string(), ERR),
+                            PopupKind::Log(e) if e.first().is_some_and(|e| e.kind == LogKind::Edited) => (ic::EDIT, tr!("Mensaje editado").to_string(), col_warn()),
+                            PopupKind::Log(_) => (ic::DELETE, tr!("Mensaje borrado").to_string(), col_err()),
                             PopupKind::Translate { .. } => (ic::TRANSLATE, tr!("Traducción").to_string(), accent()),
                             PopupKind::Raw { .. } => (ic::CODE, tr!("Datos del mensaje").to_string(), accent()),
                         };
                         ui.horizontal(|ui| {
                             ui.label(theme::icon(glyph, 15.0).color(col));
-                            ui.add(egui::Label::new(theme::semibold(title, 15.0).color(TEXT)).truncate());
+                            ui.add(egui::Label::new(theme::semibold(title, 15.0).color(col_text())).truncate());
                             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                                if ui.add(egui::Button::new(theme::icon(ic::CLOSE, 11.0).color(MUTED)).frame(false)).on_hover_text(tr!("Cerrar (Esc)")).clicked() {
+                                if ui.add(egui::Button::new(theme::icon(ic::CLOSE, 11.0).color(col_muted())).frame(false)).on_hover_text(tr!("Cerrar (Esc)")).clicked() {
                                     close = true;
                                 }
                             });
@@ -935,16 +960,16 @@ impl Marks {
                                 if !asking {
                                     ui.horizontal(|ui| {
                                         let label = if entries.len() > 1 { tr!("Borrar estas {} del registro", entries.len()) } else { tr!("Borrar del registro").to_string() };
-                                        let b = ui.add(egui::Button::new(theme::icon_text(ic::DELETE, &label, 13.0, ERR)).fill(Color32::TRANSPARENT).stroke(Stroke::new(1.0, ERR.gamma_multiply(0.5))));
+                                        let b = ui.add(egui::Button::new(theme::icon_text(ic::DELETE, &label, 13.0, col_err())).fill(Color32::TRANSPARENT).stroke(Stroke::new(1.0, col_err().gamma_multiply(0.5))));
                                         if b.on_hover_cursor(egui::CursorIcon::PointingHand).clicked() {
                                             self.confirm_delete = Some(popup.opened);
                                         }
                                     });
                                 } else {
                                     let q = if entries.len() > 1 { tr!("¿Borrar {} entradas del registro? No se puede deshacer.", entries.len()) } else { tr!("¿Borrar esta entrada del registro? No se puede deshacer.").to_string() };
-                                    ui.label(egui::RichText::new(q).color(TEXT).size(13.0));
+                                    ui.label(egui::RichText::new(q).color(col_text()).size(13.0));
                                     ui.horizontal(|ui| {
-                                        let yes = ui.add(egui::Button::new(theme::icon_text(ic::DELETE, tr!("Borrar"), 13.0, Color32::WHITE)).fill(ERR.gamma_multiply(0.85)));
+                                        let yes = ui.add(egui::Button::new(theme::icon_text(ic::DELETE, tr!("Borrar"), 13.0, Color32::WHITE)).fill(col_err().gamma_multiply(0.85)));
                                         if yes.on_hover_cursor(egui::CursorIcon::PointingHand).clicked() {
                                             let keys: Vec<crate::dcache::LogKey> = entries.iter().map(|e| e.key()).collect();
                                             crate::dcache::forget_logs(shared, &keys);
@@ -968,7 +993,7 @@ impl Marks {
                                             let on = to.eq_ignore_ascii_case(code);
                                             let shown = theme::drawable(ui, name, 12.0);
                                             let label = if shown.trim().is_empty() { code.to_string() } else { shown };
-                                            let b = egui::Button::new(egui::RichText::new(label).size(12.0).color(if on { theme::ON_ACCENT } else { TEXT }))
+                                            let b = egui::Button::new(egui::RichText::new(label).size(12.0).color(if on { theme::col_on_accent() } else { col_text() }))
                                                 .fill(if on { accent() } else { Color32::from_white_alpha(8) })
                                                 .corner_radius(CornerRadius::same(5))
                                                 .small();
@@ -1004,7 +1029,7 @@ fn quote(ui: &mut egui::Ui, text: &str, accent: Color32) {
         .inner_margin(Margin { left: 12, right: 8, top: 6, bottom: 6 })
         .show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(egui::RichText::new(text).color(TEXT).size(14.0));
+            ui.label(egui::RichText::new(text).color(col_text()).size(14.0));
         });
     // Barra lateral: indica si es el texto original (ámbar) o el borrado (rojo); no es decoración.
     let r = resp.response.rect;
@@ -1016,7 +1041,7 @@ fn log_body(ui: &mut egui::Ui, entries: &[LogEntry], frame: &mut dyn FnMut(&str)
         for e in entries {
             ui.add_space(4.0);
             ui.horizontal(|ui| {
-                ui.label(theme::semibold(&e.author, 14.0).color(TEXT));
+                ui.label(theme::semibold(&e.author, 14.0).color(col_text()));
                 let sent = chrono::DateTime::parse_from_rfc3339(&e.sent_at).map(|d| d.with_timezone(&chrono::Local).format("%d/%m %H:%M").to_string()).unwrap_or_default();
                 ui.label(theme::muted(tr!("enviado {}", sent)));
             });
@@ -1029,11 +1054,11 @@ fn log_body(ui: &mut egui::Ui, entries: &[LogEntry], frame: &mut dyn FnMut(&str)
             match &e.new_content {
                 Some(new) => {
                     ui.label(theme::muted(tr!("Original")).size(12.0));
-                    quote(ui, &e.content, WARN);
+                    quote(ui, &e.content, col_warn());
                     ui.label(theme::muted(tr!("Ahora")).size(12.0));
                     quote(ui, new, accent());
                 }
-                None if !e.content.is_empty() => quote(ui, &e.content, ERR),
+                None if !e.content.is_empty() => quote(ui, &e.content, col_err()),
                 None => {}
             }
             // Debajo del texto (con su enlace), la vista previa, como en Discord.
@@ -1049,7 +1074,7 @@ fn log_body(ui: &mut egui::Ui, entries: &[LogEntry], frame: &mut dyn FnMut(&str)
                     ui.label(theme::muted(att));
                 }
             }
-            if !e.content.is_empty() && ui.add(egui::Button::new(theme::icon_text(ic::COPY, tr!("Copiar texto"), 12.5, TEXT)).small()).clicked() {
+            if !e.content.is_empty() && ui.add(egui::Button::new(theme::icon_text(ic::COPY, tr!("Copiar texto"), 12.5, col_text())).small()).clicked() {
                 ui.ctx().copy_text(e.content.clone());
             }
             ui.separator();
@@ -1063,25 +1088,25 @@ impl Marks {
     fn hidden_row_ui(&self, ctx: &egui::Context, row: Rect, n: usize, in_voice: usize, open: bool, pointer: Option<Pos2>) {
         let painter = ctx.layer_painter(egui::LayerId::new(egui::Order::Middle, Id::new("hidden-row")));
         let hovered = pointer.is_some_and(|p| row.contains(p));
-        let fill = if hovered || open { theme::CARD_HI } else { theme::CARD };
-        painter.rect(row, 6.0, fill, Stroke::new(1.0, if open { accent().gamma_multiply(0.6) } else { BORDER }), egui::StrokeKind::Inside);
+        let fill = if hovered || open { theme::col_card_hi() } else { theme::col_card() };
+        painter.rect(row, 6.0, fill, Stroke::new(1.0, if open { accent().gamma_multiply(0.6) } else { col_border() }), egui::StrokeKind::Inside);
         let cy = row.center().y;
-        painter.text(pos2(row.left() + 9.0, cy), egui::Align2::LEFT_CENTER, ic::LOCK, theme::icon_font(11.0), if open { accent() } else { MUTED });
-        painter.text(pos2(row.left() + 26.0, cy), egui::Align2::LEFT_CENTER, tr!("Canales ocultos"), egui::FontId::proportional(12.5), TEXT);
+        painter.text(pos2(row.left() + 9.0, cy), egui::Align2::LEFT_CENTER, ic::LOCK, theme::icon_font(11.0), if open { accent() } else { col_muted() });
+        painter.text(pos2(row.left() + 26.0, cy), egui::Align2::LEFT_CENTER, tr!("Canales ocultos"), egui::FontId::proportional(12.5), col_text());
         // De derecha a izquierda: flecha, número de canales y, si hay alguien, gente en voz.
         let mut x = row.right() - 8.0;
-        painter.text(pos2(x, cy), egui::Align2::RIGHT_CENTER, if open { ic::CHEVRON_UP } else { ic::CHEVRON_DOWN }, theme::icon_font(10.0), MUTED);
+        painter.text(pos2(x, cy), egui::Align2::RIGHT_CENTER, if open { ic::CHEVRON_UP } else { ic::CHEVRON_DOWN }, theme::icon_font(10.0), col_muted());
         x -= 18.0;
-        let count = painter.layout_no_wrap(n.to_string(), egui::FontId::proportional(11.5), TEXT);
+        let count = painter.layout_no_wrap(n.to_string(), egui::FontId::proportional(11.5), col_text());
         let pill = Rect::from_min_size(pos2(x - count.size().x - 10.0, cy - 8.0), vec2(count.size().x + 10.0, 16.0));
         painter.rect_filled(pill, 4.0, Color32::from_white_alpha(14));
-        painter.galley(pos2(pill.left() + 5.0, cy - count.size().y / 2.0), count, TEXT);
+        painter.galley(pos2(pill.left() + 5.0, cy - count.size().y / 2.0), count, col_text());
         x = pill.left() - 8.0;
         if in_voice > 0 {
             // Verde: hay gente conectada ahora mismo en algún canal de voz oculto.
-            let g = painter.layout_no_wrap(in_voice.to_string(), egui::FontId::proportional(11.5), theme::OK);
-            painter.galley(pos2(x - g.size().x, cy - g.size().y / 2.0), g.clone(), theme::OK);
-            painter.text(pos2(x - g.size().x - 3.0, cy), egui::Align2::RIGHT_CENTER, ic::VOLUME, theme::icon_font(11.0), theme::OK);
+            let g = painter.layout_no_wrap(in_voice.to_string(), egui::FontId::proportional(11.5), theme::col_ok());
+            painter.galley(pos2(x - g.size().x, cy - g.size().y / 2.0), g.clone(), theme::col_ok());
+            painter.text(pos2(x - g.size().x - 3.0, cy), egui::Align2::RIGHT_CENTER, ic::VOLUME, theme::icon_font(11.0), theme::col_ok());
         }
         if hovered {
             ctx.set_cursor_icon(egui::CursorIcon::PointingHand);
@@ -1114,7 +1139,7 @@ fn hidden_member_ui(ui: &mut egui::Ui, m: &crate::voice::HiddenMember, avatars: 
     let mut right = row.right() - 6.0;
     for (on, glyph) in [(m.deaf, ic::DEAF), (m.muted, ic::MIC_OFF)] {
         if on {
-            p.text(pos2(right, row.center().y), egui::Align2::RIGHT_CENTER, glyph, theme::icon_font(13.0), MUTED);
+            p.text(pos2(right, row.center().y), egui::Align2::RIGHT_CENTER, glyph, theme::icon_font(13.0), col_muted());
             right -= 20.0;
         }
     }
@@ -1144,19 +1169,19 @@ fn peek_ui(ctx: &egui::Context, at: Pos2, since: Instant, open: &[crate::voice::
             ui.set_opacity(a);
             egui::Frame::new()
                 .fill(bg)
-                .stroke(Stroke::new(1.0, BORDER))
+                .stroke(Stroke::new(1.0, col_border()))
                 .corner_radius(CornerRadius::same(8))
                 .inner_margin(Margin::symmetric(9, 7))
                 .shadow(egui::epaint::Shadow { offset: [0, 6], blur: 18, spread: 0, color: Color32::from_black_alpha(120) })
                 .show(ui, |ui| {
                     ui.spacing_mut().item_spacing.y = 5.0;
-                    for (glyph, people, col) in [(ic::VOLUME, open, theme::OK), (ic::LOCK, hidden, accent())] {
+                    for (glyph, people, col) in [(ic::VOLUME, open, theme::col_ok()), (ic::LOCK, hidden, accent())] {
                         if people.is_empty() {
                             continue;
                         }
                         let extra = people.len().saturating_sub(SHOWN);
                         let faces = people.len().min(SHOWN);
-                        let more = (extra > 0).then(|| ui.painter().layout_no_wrap(format!("+{extra}"), egui::FontId::proportional(11.5), MUTED));
+                        let more = (extra > 0).then(|| ui.painter().layout_no_wrap(format!("+{extra}"), egui::FontId::proportional(11.5), col_muted()));
                         let w = 20.0 + FACE + STEP * (faces as f32 - 1.0) + more.as_ref().map_or(0.0, |g| g.size().x + 6.0);
                         let (r, _) = ui.allocate_exact_size(vec2(w, FACE), egui::Sense::hover());
                         let p = ui.painter();
@@ -1178,7 +1203,7 @@ fn peek_ui(ctx: &egui::Context, at: Pos2, since: Instant, open: &[crate::voice::
                         }
                         if let Some(g) = more {
                             let x = r.left() + 20.0 + FACE + STEP * (faces as f32 - 1.0) + 6.0;
-                            p.galley(pos2(x, r.center().y - g.size().y / 2.0), g, MUTED);
+                            p.galley(pos2(x, r.center().y - g.size().y / 2.0), g, col_muted());
                         }
                     }
                 });
@@ -1209,7 +1234,7 @@ fn hidden_list_ui(
             ui.set_opacity(a);
             egui::Frame::new()
                 .fill(Color32::from_rgb(0x10, 0x15, 0x22))
-                .stroke(Stroke::new(1.0, BORDER))
+                .stroke(Stroke::new(1.0, col_border()))
                 .corner_radius(CornerRadius::same(8))
                 .inner_margin(Margin::symmetric(10, 8))
                 .shadow(egui::epaint::Shadow { offset: [0, 8], blur: 24, spread: 0, color: Color32::from_black_alpha(140) })
@@ -1227,7 +1252,7 @@ fn hidden_list_ui(
                                 last_cat = Some(&c.category);
                                 ui.add_space(6.0);
                                 let cat = if c.category.is_empty() { tr!("Sin categoría").to_string() } else { theme::drawable(ui, &c.category, 11.5) };
-                                ui.label(theme::semibold(&cat, 11.5).color(MUTED));
+                                ui.label(theme::semibold(&cat, 11.5).color(col_muted()));
                             }
                             let is_voice = matches!(c.kind, 2 | 13);
                             let probe = voice.get(&c.id);
@@ -1235,15 +1260,15 @@ fn hidden_list_ui(
                             ui.horizontal(|ui| {
                                 ui.spacing_mut().item_spacing.x = 6.0;
                                 let glyph = if is_voice { theme::icon(ic::VOLUME, 12.0) } else { egui::RichText::new("#").size(14.0) };
-                                let col = if people.is_some_and(|p| !p.is_empty()) { theme::OK } else { MUTED };
+                                let col = if people.is_some_and(|p| !p.is_empty()) { theme::col_ok() } else { col_muted() };
                                 ui.label(glyph.color(col));
                                 // Sin nombre real (Discord no lo manda): en cursiva y apagado.
                                 let shown = theme::drawable(ui, &c.name, 13.5);
-                                let name = if c.redacted { egui::RichText::new(shown).italics().color(MUTED) } else { egui::RichText::new(shown).color(TEXT) };
+                                let name = if c.redacted { egui::RichText::new(shown).italics().color(col_muted()) } else { egui::RichText::new(shown).color(col_text()) };
                                 ui.add(egui::Label::new(name.size(13.5)).truncate());
                                 if let Some(p) = people.filter(|p| !p.is_empty()) {
                                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                                        ui.label(egui::RichText::new(tr!("{} en voz", p.len())).color(theme::OK).size(11.5));
+                                        ui.label(egui::RichText::new(tr!("{} en voz", p.len())).color(theme::col_ok()).size(11.5));
                                     });
                                 } else if probe.is_some_and(|v| v.error.is_some()) {
                                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -1268,7 +1293,7 @@ fn hidden_list_ui(
                     });
                     if let Some(s) = status {
                         ui.add_space(6.0);
-                        ui.label(egui::RichText::new(s).color(WARN).size(11.5));
+                        ui.label(egui::RichText::new(s).color(col_warn()).size(11.5));
                     }
                 });
         });
@@ -1285,7 +1310,7 @@ fn transition(ctx: &egui::Context, cfg: &crate::config::TransitionCfg, nav: &cra
     let mut running = false;
     let layer = ctx.layer_painter(egui::LayerId::new(egui::Order::Foreground, Id::new("transition")));
     let accent = Color32::from_rgb(cfg.color[0], cfg.color[1], cfg.color[2]);
-    let veil = nav.bg.map(|c| Color32::from_rgb(c[0], c[1], c[2])).unwrap_or(theme::BG);
+    let veil = nav.bg.map(|c| Color32::from_rgb(c[0], c[1], c[2])).unwrap_or(theme::col_bg());
     let k = cfg.strength.clamp(0.0, 1.0);
     if let (Some(m), true, true) = (main, theme::motion(), age < dur) {
         running = true;
@@ -1394,8 +1419,8 @@ fn nav_chip(painter: &egui::Painter, area: Rect, nav: &crate::state::NavEvent, a
     let a_in = if motion { (age / 0.32).clamp(0.0, 1.0) } else { 1.0 };
     let a_out = ((total - age) / 0.3).clamp(0.0, 1.0);
     let alpha = ease(a_in).min(a_out);
-    let ch = painter.layout_no_wrap(nav.channel.clone(), egui::FontId::new(16.0, egui::FontFamily::Name("semibold".into())), TEXT);
-    let srv = (!nav.server.is_empty()).then(|| painter.layout_no_wrap(nav.server.clone(), egui::FontId::proportional(12.0), MUTED));
+    let ch = painter.layout_no_wrap(nav.channel.clone(), egui::FontId::new(16.0, egui::FontFamily::Name("semibold".into())), col_text());
+    let srv = (!nav.server.is_empty()).then(|| painter.layout_no_wrap(nav.server.clone(), egui::FontId::proportional(12.0), col_muted()));
     let text_w = ch.size().x.max(srv.as_ref().map_or(0.0, |s| s.size().x));
     let h = if srv.is_some() { 50.0 } else { 36.0 };
     let w = 44.0 + text_w + 18.0;
@@ -1405,7 +1430,7 @@ fn nav_chip(painter: &egui::Painter, area: Rect, nav: &crate::state::NavEvent, a
     // Sombra: la tarjeta flota encima del chat.
     let shadow = egui::epaint::Shadow { offset: [0, 6], blur: 18, spread: 0, color: Color32::from_black_alpha((110.0 * alpha) as u8) };
     painter.add(shadow.as_shape(r, CornerRadius::same(10)));
-    painter.rect(r, 10.0, Color32::from_rgb(0x10, 0x15, 0x22).gamma_multiply(alpha), Stroke::new(1.0, BORDER.gamma_multiply(alpha)), egui::StrokeKind::Inside);
+    painter.rect(r, 10.0, Color32::from_rgb(0x10, 0x15, 0x22).gamma_multiply(alpha), Stroke::new(1.0, col_border().gamma_multiply(alpha)), egui::StrokeKind::Inside);
     // Rombo que entra girando 90° y se asienta.
     let spin = if motion { (1.0 - ease(a_in)) * std::f32::consts::FRAC_PI_2 } else { 0.0 };
     let dc = pos2(r.left() + 22.0, r.center().y);
@@ -1417,10 +1442,10 @@ fn nav_chip(painter: &egui::Painter, area: Rect, nav: &crate::state::NavEvent, a
     let x = r.left() + 40.0;
     match &srv {
         Some(s) => {
-            painter.galley(pos2(x, r.top() + 8.0), s.clone(), MUTED.gamma_multiply(alpha));
-            painter.galley(pos2(x, r.bottom() - 8.0 - ch.size().y), ch, TEXT.gamma_multiply(alpha));
+            painter.galley(pos2(x, r.top() + 8.0), s.clone(), col_muted().gamma_multiply(alpha));
+            painter.galley(pos2(x, r.bottom() - 8.0 - ch.size().y), ch, col_text().gamma_multiply(alpha));
         }
-        None => painter.galley(pos2(x, r.center().y - ch.size().y / 2.0), ch, TEXT.gamma_multiply(alpha)),
+        None => painter.galley(pos2(x, r.center().y - ch.size().y / 2.0), ch, col_text().gamma_multiply(alpha)),
     }
     // Lo que le queda en pantalla, como una línea que se vacía.
     let left = (1.0 - age / total).clamp(0.0, 1.0);
@@ -1464,7 +1489,7 @@ pub fn paint_brand(ctx: &egui::Context, painter: &egui::Painter, brand: &crate::
         painter.image(tex, icon, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), Color32::WHITE);
         x = icon.right() + 6.0;
     }
-    painter.galley(pos2(x, r.center().y - text.size().y / 2.0), text, TEXT);
+    painter.galley(pos2(x, r.center().y - text.size().y / 2.0), text, col_text());
     (r, moving)
 }
 
@@ -1723,14 +1748,14 @@ fn translate_body(ui: &mut egui::Ui, t: &Translation) {
             ui.horizontal(|ui| {
                 ui.label(theme::muted(tr!("Idioma original: {}", from)).size(12.0));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    if ui.add(egui::Button::new(theme::icon_text(ic::COPY, tr!("Copiar"), 12.5, TEXT)).small()).clicked() {
+                    if ui.add(egui::Button::new(theme::icon_text(ic::COPY, tr!("Copiar"), 12.5, col_text())).small()).clicked() {
                         ui.ctx().copy_text(text.clone());
                     }
                 });
             });
         }
         Translation::Error(e) => {
-            ui.label(egui::RichText::new(e).color(ERR).size(13.5));
+            ui.label(egui::RichText::new(e).color(col_err()).size(13.5));
         }
     }
 }
@@ -1744,14 +1769,14 @@ fn raw_body(ui: &mut egui::Ui, v: Option<&serde_json::Value>) {
             });
         }
         Some(serde_json::Value::Null) => {
-            ui.label(egui::RichText::new(tr!("Este mensaje ya no está en la caché local.")).color(WARN).size(13.5));
+            ui.label(egui::RichText::new(tr!("Este mensaje ya no está en la caché local.")).color(col_warn()).size(13.5));
         }
         Some(v) => {
             let text = serde_json::to_string_pretty(v).unwrap_or_default();
             egui::ScrollArea::vertical().max_height(340.0).show(ui, |ui| {
-                ui.add(egui::Label::new(egui::RichText::new(&text).monospace().size(12.0).color(TEXT)).wrap());
+                ui.add(egui::Label::new(egui::RichText::new(&text).monospace().size(12.0).color(col_text())).wrap());
             });
-            if ui.add(egui::Button::new(theme::icon_text(ic::COPY, tr!("Copiar JSON"), 12.5, TEXT)).small()).clicked() {
+            if ui.add(egui::Button::new(theme::icon_text(ic::COPY, tr!("Copiar JSON"), 12.5, col_text())).small()).clicked() {
                 ui.ctx().copy_text(text);
             }
         }
@@ -1768,7 +1793,7 @@ fn card_ui(ctx: &egui::Context, target: Rect, c: &UserCard, deleted: usize) {
     egui::Area::new(Id::new("user-card")).fixed_pos(pos2(x, y)).order(egui::Order::Tooltip).interactable(false).show(ctx, |ui| {
         egui::Frame::new()
             .fill(Color32::from_rgb(0x10, 0x15, 0x22))
-            .stroke(Stroke::new(1.0, BORDER))
+            .stroke(Stroke::new(1.0, col_border()))
             .corner_radius(CornerRadius::same(10))
             .inner_margin(Margin::same(14))
             .shadow(egui::epaint::Shadow { offset: [0, 6], blur: 18, spread: 0, color: Color32::from_black_alpha(130) })
@@ -1778,7 +1803,7 @@ fn card_ui(ctx: &egui::Context, target: Rect, c: &UserCard, deleted: usize) {
                 ui.horizontal(|ui| {
                     let (r, _) = ui.allocate_exact_size(vec2(12.0, 20.0), egui::Sense::hover());
                     theme::diamond(ui.painter(), r.center(), 5.0, 1.0);
-                    let name_col = c.roles.iter().find(|(_, col)| *col != 0).map(|(_, col)| theme::rgb(*col)).unwrap_or(TEXT);
+                    let name_col = c.roles.iter().find(|(_, col)| *col != 0).map(|(_, col)| theme::rgb(*col)).unwrap_or(col_text());
                     ui.add(egui::Label::new(theme::semibold(c.nick.as_deref().unwrap_or(&c.name), 16.0).color(name_col)).truncate());
                 });
                 let mut line = format!("@{}", if c.username.is_empty() { "?" } else { &c.username });
@@ -1794,7 +1819,7 @@ fn card_ui(ctx: &egui::Context, target: Rect, c: &UserCard, deleted: usize) {
                 let row = |ui: &mut egui::Ui, k: &str, v: String| {
                     ui.add_space(2.0);
                     ui.label(theme::muted(k).size(12.0));
-                    ui.label(egui::RichText::new(v).color(TEXT).size(13.0));
+                    ui.label(egui::RichText::new(v).color(col_text()).size(13.0));
                 };
                 if let Some(d) = c.created {
                     row(ui, tr!("Cuenta creada"), fmt_date(d));
@@ -1818,13 +1843,13 @@ fn card_ui(ctx: &egui::Context, target: Rect, c: &UserCard, deleted: usize) {
                     ui.horizontal_wrapped(|ui| {
                         ui.spacing_mut().item_spacing = vec2(4.0, 4.0);
                         for (name, col) in c.roles.iter().take(8) {
-                            egui::Frame::new().fill(theme::CARD_HI).corner_radius(CornerRadius::same(4)).inner_margin(Margin::symmetric(6, 1)).show(ui, |ui| {
+                            egui::Frame::new().fill(theme::col_card_hi()).corner_radius(CornerRadius::same(4)).inner_margin(Margin::symmetric(6, 1)).show(ui, |ui| {
                                 ui.horizontal(|ui| {
                                     ui.spacing_mut().item_spacing.x = 4.0;
                                     let (r, _) = ui.allocate_exact_size(vec2(8.0, 8.0), egui::Sense::hover());
-                                    let dot = if *col == 0 { MUTED } else { theme::rgb(*col) };
+                                    let dot = if *col == 0 { col_muted() } else { theme::rgb(*col) };
                                     ui.painter().circle_filled(r.center(), 3.5, dot);
-                                    ui.label(egui::RichText::new(name).size(12.0).color(TEXT));
+                                    ui.label(egui::RichText::new(name).size(12.0).color(col_text()));
                                 });
                             });
                         }
@@ -1838,7 +1863,7 @@ fn card_ui(ctx: &egui::Context, target: Rect, c: &UserCard, deleted: usize) {
                     ui.label(theme::muted(tr!("Servidores en común ({})", c.mutual_guilds.len())).size(12.5));
                     let list: Vec<&str> = c.mutual_guilds.iter().take(4).map(String::as_str).collect();
                     let more = if c.mutual_guilds.len() > 4 { tr!(" y {} más", c.mutual_guilds.len() - 4) } else { String::new() };
-                    ui.label(egui::RichText::new(format!("{}{more}", list.join(", "))).color(TEXT).size(12.5));
+                    ui.label(egui::RichText::new(format!("{}{more}", list.join(", "))).color(col_text()).size(12.5));
                 }
                 ui.add_space(2.0);
                 let created = snowflake_time(c.id).map(|_| format!("ID {}", c.id)).unwrap_or_default();

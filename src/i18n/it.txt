@@ -247,7 +247,6 @@ Editado	Modificato
 Editados	Modificati
 Editar overlay	Modifica overlay
 Efectos que se pintan encima de la ventana de Discord.	Effetti disegnati sopra la finestra di Discord.
-El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	L'accento è scuro: il testo dei pulsanti (scuro) si leggerà a fatica. Scegli un colore più chiaro.
 El bot no está conectado.	Il bot non è connesso.
 El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	La chat si apre attraverso un rombo che cresce dal centro, con il bordo e una scia del colore scelto.
 El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	Il nome che appare dopo «Sta giocando a» è quello della tua applicazione. Le immagini si caricano in «Rich Presence → Art Assets» del Developer Portal; qui si usa la loro chiave.
@@ -400,7 +399,6 @@ Lista de amigos	Elenco amici
 Lista de miembros, canales de voz y llamadas	Elenco dei membri, canali vocali e chiamate
 Listo	Pronto
 Llamada	Chiamata
-Lo detectado	Ciò che è rilevato
 Lo guarda en Utilidades → Guardados	Lo salva in Utilità → Salvati
 Lo que incluye	Cosa include
 Lo que pase con la app cerrada se detecta al volver a abrirla.	Ciò che succede con l'app chiusa viene rilevato quando la riapri.
@@ -1150,3 +1148,117 @@ La descarga no coincide con su huella SHA-256: no se ha usado.	Il download non c
 No se pudo escribir en la carpeta de Horizon: {}	Impossibile scrivere nella cartella di Horizon: {}
 No se pudo abrir la versión nueva: {}	Impossibile aprire la nuova versione: {}
 Horizon se ha actualizado a la versión {}	Horizon è stato aggiornato alla versione {}
++1 día	+1 giorno
+Accesos rápidos	Accesso rapido
+Actividad	Attività
+Actividad: lo que Horizon ha visto (mensajes borrados, amigos, llamadas, estadísticas). Personalizar: plugins, apariencia, widgets e isla. Herramientas: comandos, emojis y utilidades. Avanzado: tu aplicación de Discord y la detección. Pasa el ratón por una pestaña para ver qué hay dentro.	Attività: ciò che Horizon ha visto (messaggi eliminati, amici, chiamate, statistiche). Personalizza: plugin, aspetto, widget e isola. Strumenti: comandi, emoji e utilità. Avanzate: la tua applicazione Discord e il rilevamento. Passa il mouse su una scheda per vedere cosa contiene.
+Anterior	Precedente
+Arrástralo para moverlo	Trascinalo per spostarlo
+Atajos que conviene saber	Scorciatoie utili
+Atrás	Indietro
+Avanzado	Avanzate
+Avisos por palabras	Avvisi per parole
+Azul noche	Blu notte
+Aún no hay palabras. Añade la primera arriba.	Ancora nessuna parola. Aggiungi la prima qui sopra.
+Bienvenido a Horizon	Benvenuto in Horizon
+Borrar el historial	Elimina la cronologia
+Borrar las estadísticas	Elimina le statistiche
+Buscar ajustes	Cerca impostazioni
+Buscar ciudad o UTC+9	Cerca città o UTC+9
+Caben 6 zonas: quita una para añadir otra.	Al massimo 6 fusi: togline uno per aggiungerne un altro.
+Canales que no puedes ver y quién habla en ellos	Canali che non puoi vedere e chi ci parla
+Claro	Chiaro
+Comandos de barra para usar en cualquier chat	Comandi slash da usare in qualsiasi chat
+Con quién estuviste en cada canal de voz, cuándo y cuánto tiempo. Se guarda solo en tu PC.	Con chi sei stato in ogni canale vocale, quando e per quanto tempo. Resta solo sul tuo PC.
+Con quién estuviste en llamada y cuánto tiempo	Con chi sei stato in chiamata e per quanto
+Con quién más	Con chi di più
+Contar mensajes	Conta i messaggi
+Ctrl+K busca cualquier ajuste. Ctrl+Shift+P abre o cierra este panel. Ctrl+Shift+O deja mover los widgets que hay encima de Discord. Horizon sigue en la bandeja, junto al reloj, aunque cierres esta ventana.	Ctrl+K cerca qualsiasi impostazione. Ctrl+Maiusc+P apre o chiude questo pannello. Ctrl+Maiusc+O permette di spostare i widget sopra Discord. Horizon resta nell'area di notifica, vicino all'orologio, anche se chiudi questa finestra.
+Cuenta los mensajes nuevos de los canales que Discord carga (los que abres y los que te llegan). Los antiguos que aparecen al subir en un chat no cuentan.	Conta i messaggi nuovi dei canali che Discord carica (quelli che apri e quelli che ti arrivano). Quelli vecchi che compaiono scorrendo in alto in una chat non contano.
+Cómo lee Horizon la ventana de Discord	Come Horizon legge la finestra di Discord
+Descargar o copiar emojis de un servidor	Scarica o copia le emoji di un server
+Desde cuándo sois amigos y quién se fue	Da quando siete amici e chi se n'è andato
+Dos anillos que laten alrededor del avatar de quien habla en la lista de voz, por fuera del anillo verde de Discord. Necesita la voz conectada.	Due anelli che pulsano attorno all'avatar di chi parla nella lista vocale, fuori dall'anello verde di Discord. Serve la voce collegata.
+El fondo de esta ventana y de las tarjetas que Horizon pinta sobre Discord.	Lo sfondo di questa finestra e delle schede che Horizon disegna sopra Discord.
+El menú de la izquierda	Il menu a sinistra
+El texto de los botones pasa a blanco o negro según cuál se lea mejor sobre tu acento.	Il testo dei pulsanti diventa bianco o nero, a seconda di cosa si legge meglio sul tuo colore di accento.
+Elige cómo se ve el panel	Scegli l'aspetto del pannello
+Elige zonas en el panel, Overlay y widgets	Scegli i fusi nel pannello, Overlay e widget
+Empezar	Inizia
+En llamada, 7 días	In chiamata, 7 giorni
+Enciende «Contar mensajes» para empezar.	Attiva «Conta i messaggi» per iniziare.
+Enseñar en el perfil un juego que no estás jugando	Mostrare nel profilo un gioco a cui non stai giocando
+Entra en un canal de voz con Discord abierto: al salir, la llamada aparece aquí.	Entra in un canale vocale con Discord aperto: quando esci, la chiamata compare qui.
+Estadísticas	Statistiche
+Fondo del panel	Sfondo del pannello
+Funciones extra que se encienden una a una	Funzioni extra da attivare una alla volta
+Grafito	Grafite
+Guardar el historial de llamadas	Salva la cronologia delle chiamate
+Historial	Cronologia
+Historial de llamadas	Cronologia chiamate
+Hora en el mundo	Ora nel mondo
+Horizon dibuja funciones extra encima de Discord sin tocar Discord: no cambia sus archivos, no lee su memoria ni usa tu cuenta. Este panel es donde se enciende y se ajusta todo.	Horizon disegna funzioni extra sopra Discord senza toccare Discord: non cambia i suoi file, non legge la sua memoria e non usa il tuo account. Questo pannello è dove si attiva e si regola tutto.
+Idioma, arranque, actualizaciones y atajos	Lingua, avvio, aggiornamenti e scorciatoie
+La canción de Spotify, el navegador o el reproductor de Windows. En modo edición trae botones para pausar y cambiar.	La canzone di Spotify, del browser o del lettore di Windows. In modalità modifica ha i pulsanti per mettere in pausa e cambiare.
+La hora de otras ciudades, con los cambios de horario de verano de Windows.	L'ora di altre città, con i cambi dell'ora legale di Windows.
+La isla de arriba: música, llamada y avisos	L'isola in alto: musica, chiamata e avvisi
+La voz no está conectada, así que Horizon no ve tus llamadas. Se conecta con tu aplicación de Discord.	La voce non è collegata, quindi Horizon non vede le tue chiamate. Si collega con la tua applicazione Discord.
+Llamadas	Chiamate
+Llamadas, 7 días	Chiamate, 7 giorni
+Lo que sale en tu perfil como actividad	Ciò che appare nel tuo profilo come attività
+Lo que suena	In riproduzione
+Luciérnagas	Lucciole
+Marco	Cornice
+Medianoche	Mezzanotte
+Mensajes borrados en el chat	Messaggi eliminati nella chat
+Mensajes borrados y editados, y cambios de amigos	Messaggi eliminati e modificati, e cambi di amici
+Mensajes hoy	Messaggi oggi
+Mensajes por día, últimos 30 días	Messaggi al giorno, ultimi 30 giorni
+Mensajes, 7 días	Messaggi, 7 giorni
+Nada coincide. Prueba con otra palabra, en español o en inglés.	Nessun risultato. Prova un'altra parola, in spagnolo o in inglese.
+Ninguna zona coincide.	Nessun fuso corrisponde.
+No avisar de mensajes de bots	Non avvisare per i messaggi dei bot
+No suena nada	Non suona niente
+Overlay sobre Discord	Overlay sopra Discord
+Palabra o frase	Parola o frase
+Partículas	Particelle
+Personalizar	Personalizza
+Personas con más mensajes en los canales que ves (sin bots ni tú).	Persone con più messaggi nei canali che vedi (senza bot né te).
+Puedes cambiarlo cuando quieras en Apariencia.	Puoi cambiarlo quando vuoi in Aspetto.
+Pulsa otra vez para borrar	Clicca di nuovo per eliminare
+Puntos de luz que flotan despacio y se encienden y apagan, cada uno a su ritmo.	Punti di luce che fluttuano piano e si accendono e spengono, ognuno al suo ritmo.
+Pétalos	Petali
+Pétalos que caen girando y se mecen, con los colores del tema.	Petali che cadono girando e ondeggiando, con i colori del tema.
+Quién escribe más	Chi scrive di più
+Quién habla, con brillo	Chi parla, con un bagliore
+Reproducir	Riproduci
+Resumen, accesos rápidos y tu perfil	Riepilogo, accesso rapido e il tuo profilo
+Saltar la guía	Salta la guida
+Servidores con más mensajes	Server con più messaggi
+Siguiente	Avanti
+Solo tú	Solo tu
+Solo ve los mensajes de los canales que Discord carga: los que tienes abiertos y los que le llegan mientras está abierto.	Vede solo i messaggi dei canali che Discord carica: quelli che hai aperti e quelli che arrivano mentre è aperto.
+Temas, marco, cursor y efectos sobre Discord	Temi, cornice, cursore ed effetti su Discord
+Tiempo total en el mismo canal que tú (de las llamadas guardadas).	Tempo totale nello stesso canale con te (dalle chiamate salvate).
+Todavía no hay datos	Ancora nessun dato
+Todavía no hay llamadas guardadas	Ancora nessuna chiamata salvata
+Traductor, recordatorios, snippets y más	Traduttore, promemoria, snippet e altro
+Tu actividad a partir de los mensajes que Discord guarda en tu PC. No se pide nada a Discord ni se envía nada.	La tua attività, dai messaggi che Discord salva sul tuo PC. Non si chiede nulla a Discord e non si invia nulla.
+Tu actividad por días, servidores y personas	La tua attività per giorno, server e persona
+Tu aplicación de Discord para el bot y la presencia	La tua applicazione Discord per il bot e la presenza
+Tus mensajes por hora del día, desde que se cuentan.	I tuoi messaggi per ora del giorno, da quando si contano.
+Tuyos y de los demás, en los canales que Discord cargó.	Tuoi e degli altri, nei canali che Discord ha caricato.
+Tuyos, 7 días	Tuoi, 7 giorni
+Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	Un avviso quando un messaggio nuovo contiene una delle tue parole: il tuo nome, un gioco, un argomento. Senza distinguere maiuscole né accenti.
+Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Usa Discord con Horizon aperto: i messaggi in arrivo verranno contati qui.
+Widgets encima de Discord y avisos	Widget sopra Discord e avvisi
+{} de {} encendidos	{} di {} attivi
+{} llamadas	{} chiamate
+{} mensajes	{} messaggi
+«{}» en {}: {}: {}	«{}» in {}: {}: {}
+¿A qué hora escribes?	A che ora scrivi?
+¿Qué buscas? Volumen, tema, isla, idioma…	Cosa cerchi? Volume, tema, isola, lingua…
+Últimos avisos	Ultimi avvisi
+↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ per spostarti · Invio per andare · Esc per chiudere
+−1 día	−1 giorno
+Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	Usa la stessa fonte del widget vocale, quindi serve la voce collegata. Le chiamate sotto i 15 secondi non vengono salvate.

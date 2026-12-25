@@ -247,7 +247,6 @@ Editado	수정됨
 Editados	수정됨
 Editar overlay	오버레이 편집
 Efectos que se pintan encima de la ventana de Discord.	Discord 창 위에 그리는 효과.
-El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	강조 색이 어둡습니다: 버튼의 (어두운) 글자가 거의 안 보입니다. 더 밝은 색을 고르세요.
 El bot no está conectado.	봇이 연결되어 있지 않습니다.
 El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	채팅이 가운데에서 커지는 마름모로 열리고, 고른 색의 테두리와 잔상이 생깁니다.
 El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	«플레이 중» 뒤에 나오는 이름은 내 애플리케이션 이름입니다. 이미지는 Developer Portal의 «Rich Presence → Art Assets»에 올리고, 여기서는 그 키를 씁니다.
@@ -400,7 +399,6 @@ Lista de amigos	친구 목록
 Lista de miembros, canales de voz y llamadas	멤버 목록, 음성 채널, 통화
 Listo	완료
 Llamada	통화
-Lo detectado	감지한 것
 Lo guarda en Utilidades → Guardados	유틸리티 → 저장됨에 저장합니다
 Lo que incluye	포함 내용
 Lo que pase con la app cerrada se detecta al volver a abrirla.	앱을 닫은 동안 일어난 일은 다시 열 때 감지됩니다.
@@ -1150,3 +1148,117 @@ La descarga no coincide con su huella SHA-256: no se ha usado.	다운로드가 S
 No se pudo escribir en la carpeta de Horizon: {}	Horizon 폴더에 쓸 수 없습니다: {}
 No se pudo abrir la versión nueva: {}	새 버전을 열 수 없습니다: {}
 Horizon se ha actualizado a la versión {}	Horizon이 버전 {}(으)로 업데이트되었습니다
++1 día	+1일
+Accesos rápidos	빠른 설정
+Actividad	활동
+Actividad: lo que Horizon ha visto (mensajes borrados, amigos, llamadas, estadísticas). Personalizar: plugins, apariencia, widgets e isla. Herramientas: comandos, emojis y utilidades. Avanzado: tu aplicación de Discord y la detección. Pasa el ratón por una pestaña para ver qué hay dentro.	활동: Horizon이 본 것 (삭제된 메시지, 친구, 통화, 통계). 꾸미기: 플러그인, 모양, 위젯, 아일랜드. 도구: 명령어, 이모지, 유틸리티. 고급: Discord 애플리케이션과 감지. 탭 위에 마우스를 올리면 안에 무엇이 있는지 보입니다.
+Anterior	이전
+Arrástralo para moverlo	끌어서 옮기세요
+Atajos que conviene saber	알아두면 좋은 단축키
+Atrás	뒤로
+Avanzado	고급
+Avisos por palabras	키워드 알림
+Azul noche	나이트 블루
+Aún no hay palabras. Añade la primera arriba.	아직 단어가 없습니다. 위에서 첫 단어를 추가하세요.
+Bienvenido a Horizon	Horizon에 오신 것을 환영합니다
+Borrar el historial	기록 삭제
+Borrar las estadísticas	통계 삭제
+Buscar ajustes	설정 검색
+Buscar ciudad o UTC+9	도시 또는 UTC+9 검색
+Caben 6 zonas: quita una para añadir otra.	최대 6개입니다. 하나를 빼야 추가할 수 있습니다.
+Canales que no puedes ver y quién habla en ellos	볼 수 없는 채널과 그 안에서 말하는 사람
+Claro	라이트
+Comandos de barra para usar en cualquier chat	어느 채팅에서나 쓰는 슬래시 명령어
+Con quién estuviste en cada canal de voz, cuándo y cuánto tiempo. Se guarda solo en tu PC.	각 음성 채널에서 누구와, 언제, 얼마나 있었는지. 이 PC에만 저장됩니다.
+Con quién estuviste en llamada y cuánto tiempo	누구와 얼마나 통화했는지
+Con quién más	가장 많이 함께한 사람
+Contar mensajes	메시지 세기
+Ctrl+K busca cualquier ajuste. Ctrl+Shift+P abre o cierra este panel. Ctrl+Shift+O deja mover los widgets que hay encima de Discord. Horizon sigue en la bandeja, junto al reloj, aunque cierres esta ventana.	Ctrl+K로 어떤 설정이든 찾습니다. Ctrl+Shift+P로 이 패널을 열고 닫습니다. Ctrl+Shift+O로 Discord 위의 위젯을 옮길 수 있습니다. 이 창을 닫아도 Horizon은 시계 옆 트레이에 남아 있습니다.
+Cuenta los mensajes nuevos de los canales que Discord carga (los que abres y los que te llegan). Los antiguos que aparecen al subir en un chat no cuentan.	Discord가 불러오는 채널(연 채널과 메시지가 온 채널)의 새 메시지를 셉니다. 채팅을 위로 올려 보이는 예전 메시지는 세지 않습니다.
+Cómo lee Horizon la ventana de Discord	Horizon이 Discord 창을 읽는 방식
+Descargar o copiar emojis de un servidor	서버 이모지 다운로드 또는 복사
+Desde cuándo sois amigos y quién se fue	언제부터 친구였는지, 누가 떠났는지
+Dos anillos que laten alrededor del avatar de quien habla en la lista de voz, por fuera del anillo verde de Discord. Necesita la voz conectada.	음성 목록에서 말하는 사람의 아바타 둘레, Discord 초록 고리 바깥에 두 개의 고리가 맥동합니다. 음성 연결이 필요합니다.
+El fondo de esta ventana y de las tarjetas que Horizon pinta sobre Discord.	이 창과 Horizon이 Discord 위에 그리는 카드의 배경입니다.
+El menú de la izquierda	왼쪽 메뉴
+El texto de los botones pasa a blanco o negro según cuál se lea mejor sobre tu acento.	버튼 글자는 강조색 위에서 더 잘 읽히는 흰색이나 검은색으로 바뀝니다.
+Elige cómo se ve el panel	패널 모양 고르기
+Elige zonas en el panel, Overlay y widgets	패널의 오버레이와 위젯에서 시간대를 고르세요
+Empezar	시작하기
+En llamada, 7 días	통화 시간, 7일
+Enciende «Contar mensajes» para empezar.	시작하려면 ‘메시지 세기’를 켜세요.
+Enseñar en el perfil un juego que no estás jugando	하지 않는 게임을 프로필에 표시
+Entra en un canal de voz con Discord abierto: al salir, la llamada aparece aquí.	Discord를 연 채로 음성 채널에 들어가세요. 나가면 통화가 여기에 나타납니다.
+Estadísticas	통계
+Fondo del panel	패널 배경
+Funciones extra que se encienden una a una	하나씩 켜는 추가 기능
+Grafito	그래파이트
+Guardar el historial de llamadas	통화 기록 저장
+Historial	기록
+Historial de llamadas	통화 기록
+Hora en el mundo	세계 시계
+Horizon dibuja funciones extra encima de Discord sin tocar Discord: no cambia sus archivos, no lee su memoria ni usa tu cuenta. Este panel es donde se enciende y se ajusta todo.	Horizon은 Discord를 건드리지 않고 그 위에 추가 기능을 그립니다. 파일을 바꾸지 않고, 메모리를 읽지 않고, 계정도 쓰지 않습니다. 이 패널에서 모든 것을 켜고 조정합니다.
+Idioma, arranque, actualizaciones y atajos	언어, 시작, 업데이트, 단축키
+La canción de Spotify, el navegador o el reproductor de Windows. En modo edición trae botones para pausar y cambiar.	Spotify, 브라우저, Windows 플레이어에서 재생 중인 곡. 편집 모드에서는 일시정지와 넘기기 버튼이 나옵니다.
+La hora de otras ciudades, con los cambios de horario de verano de Windows.	다른 도시의 시간. Windows의 서머타임 변경을 따릅니다.
+La isla de arriba: música, llamada y avisos	위쪽 아일랜드: 음악, 통화, 알림
+La voz no está conectada, así que Horizon no ve tus llamadas. Se conecta con tu aplicación de Discord.	음성이 연결되지 않아 Horizon이 통화를 볼 수 없습니다. Discord 애플리케이션으로 연결합니다.
+Llamadas	통화
+Llamadas, 7 días	통화 수, 7일
+Lo que sale en tu perfil como actividad	프로필에 활동으로 표시되는 것
+Lo que suena	지금 재생 중
+Luciérnagas	반딧불이
+Marco	테두리
+Medianoche	미드나이트
+Mensajes borrados en el chat	채팅의 삭제된 메시지
+Mensajes borrados y editados, y cambios de amigos	삭제·수정된 메시지와 친구 변화
+Mensajes hoy	오늘 메시지
+Mensajes por día, últimos 30 días	하루 메시지 수, 최근 30일
+Mensajes, 7 días	메시지, 7일
+Nada coincide. Prueba con otra palabra, en español o en inglés.	일치하는 항목이 없습니다. 다른 단어(스페인어나 영어)로 해 보세요.
+Ninguna zona coincide.	일치하는 시간대가 없습니다.
+No avisar de mensajes de bots	봇 메시지는 알리지 않기
+No suena nada	재생 중인 곡 없음
+Overlay sobre Discord	Discord 위 오버레이
+Palabra o frase	단어 또는 문구
+Partículas	파티클
+Personalizar	꾸미기
+Personas con más mensajes en los canales que ves (sin bots ni tú).	보이는 채널에서 메시지가 가장 많은 사람 (봇과 본인 제외).
+Puedes cambiarlo cuando quieras en Apariencia.	모양에서 언제든 바꿀 수 있습니다.
+Pulsa otra vez para borrar	한 번 더 누르면 삭제됩니다
+Puntos de luz que flotan despacio y se encienden y apagan, cada uno a su ritmo.	빛 점들이 천천히 떠다니며 각자의 리듬으로 켜졌다 꺼집니다.
+Pétalos	꽃잎
+Pétalos que caen girando y se mecen, con los colores del tema.	테마 색의 꽃잎이 돌며 흔들리면서 떨어집니다.
+Quién escribe más	가장 많이 쓰는 사람
+Quién habla, con brillo	말하는 사람 빛내기
+Reproducir	재생
+Resumen, accesos rápidos y tu perfil	요약, 빠른 설정, 내 프로필
+Saltar la guía	안내 건너뛰기
+Servidores con más mensajes	메시지가 가장 많은 서버
+Siguiente	다음
+Solo tú	나만
+Solo ve los mensajes de los canales que Discord carga: los que tienes abiertos y los que le llegan mientras está abierto.	Discord가 불러오는 채널의 메시지만 봅니다. 열어 둔 채널과 Discord가 켜져 있는 동안 메시지가 온 채널입니다.
+Temas, marco, cursor y efectos sobre Discord	테마, 테두리, 커서, Discord 위 효과
+Tiempo total en el mismo canal que tú (de las llamadas guardadas).	나와 같은 채널에 있던 총 시간 (저장된 통화 기준).
+Todavía no hay datos	아직 데이터가 없습니다
+Todavía no hay llamadas guardadas	아직 저장된 통화가 없습니다
+Traductor, recordatorios, snippets y más	번역기, 알림, 스니펫 등
+Tu actividad a partir de los mensajes que Discord guarda en tu PC. No se pide nada a Discord ni se envía nada.	Discord가 PC에 저장한 메시지로 본 내 활동입니다. Discord에 아무것도 요청하지 않고 아무것도 보내지 않습니다.
+Tu actividad por días, servidores y personas	일별, 서버별, 사람별 활동
+Tu aplicación de Discord para el bot y la presencia	봇과 상태 표시용 Discord 애플리케이션
+Tus mensajes por hora del día, desde que se cuentan.	세기 시작한 뒤의 시간대별 내 메시지.
+Tuyos y de los demás, en los canales que Discord cargó.	Discord가 불러온 채널에서 나와 다른 사람의 메시지.
+Tuyos, 7 días	내 메시지, 7일
+Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	새 메시지에 내 단어(이름, 게임, 주제)가 들어 있으면 알려 줍니다. 대소문자와 악센트는 구분하지 않습니다.
+Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Horizon을 켠 채 Discord를 쓰면 들어오는 메시지가 여기서 세어집니다.
+Widgets encima de Discord y avisos	Discord 위 위젯과 알림
+{} de {} encendidos	{}/{} 켜짐
+{} llamadas	통화 {}회
+{} mensajes	메시지 {}개
+«{}» en {}: {}: {}	‘{}’ - {}: {}: {}
+¿A qué hora escribes?	언제 글을 쓰나요?
+¿Qué buscas? Volumen, tema, isla, idioma…	무엇을 찾나요? 볼륨, 테마, 아일랜드, 언어…
+Últimos avisos	최근 알림
+↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ 이동 · Enter 열기 · Esc 닫기
+−1 día	−1일
+Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	음성 위젯과 같은 정보를 쓰므로 음성 연결이 필요합니다. 15초 미만 통화는 저장하지 않습니다.

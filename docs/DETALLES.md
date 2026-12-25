@@ -41,6 +41,7 @@ target\release\HorizonDsOverlay.exe
 | Atajo | Acción |
 |---|---|
 | `Ctrl+Shift+P` | Abrir el panel |
+| `Ctrl+K` (en el panel) | Buscar un ajuste: flechas para moverte, Intro para ir, Esc para cerrar |
 | `Ctrl+Shift+O` | Colocar los widgets del overlay (y salir) |
 | `Ctrl+Shift+H` | Ocultar o mostrar el overlay |
 | `Alt` sobre un nombre | Tarjeta de usuario |
@@ -210,6 +211,35 @@ cargados (canales que abres y DMs).
 
 **Widgets** (se activan por separado y se colocan con `Ctrl+Shift+O`): voz, registro en vivo,
 avisos, reloj, CPU/RAM, estado, snippets (un clic los pega en el chat), temporizador y notas.
+*Lo que suena* enseña la canción de Windows (Spotify, navegador…) y, en modo edición, botones para
+pausar y cambiar. *Hora en el mundo* enseña hasta 6 zonas horarias de Windows, con su horario de
+verano; cada una lleva el nombre que quieras.
+
+**Menú.** Las pestañas van por grupos (Actividad, Personalizar, Herramientas, Avanzado); al pasar
+el ratón por una sale qué hay dentro. `Ctrl+K` o «Buscar ajustes» encuentra un ajuste por palabras
+en español o en inglés y abre su pestaña o su plugin. Inicio tiene ocho accesos rápidos, y la
+primera vez sale una guía de cuatro pasos que termina eligiendo el fondo del panel.
+
+**Fondo del panel** (Apariencia): azul noche, medianoche, grafito o claro. El texto de los botones
+pasa a blanco o negro según cuál se lea mejor sobre el acento, y el acento se oscurece en el fondo
+claro si hace falta para que se lea.
+
+**Efectos nuevos** (Apariencia → Ambiente y ratón): luciérnagas y pétalos, y «Quién habla, con
+brillo», dos anillos que laten alrededor del avatar de quien habla en la lista de voz (necesita la
+voz conectada).
+
+**Llamadas** (pestaña propia): con la voz conectada, guarda cada llamada de 15 segundos o más:
+canal, servidor, hora, duración y quién estuvo. Enseña la llamada actual, las llamadas y el tiempo
+de los últimos 7 días, con quién pasas más rato y el historial por días. Se guarda en `calls.jsonl`.
+
+**Estadísticas** (pestaña propia): cuenta los mensajes nuevos de los canales que Discord carga, a
+partir de la caché que Discord guarda en tu PC. Enseña los mensajes de hoy y de los últimos 7 días
+(los tuyos aparte), un gráfico de los últimos 30 días, a qué hora escribes y los servidores y
+personas con más mensajes. Se guarda en `stats.json`; el botón de borrar pide un segundo clic.
+
+**Avisos por palabras** (plugin): un aviso cuando un mensaje nuevo dice una de tus palabras o
+frases, como palabra entera y sin distinguir mayúsculas ni tildes. No avisa de tus mensajes ni de
+los que tienen más de 10 minutos, y puede ignorar los bots. Los 5 últimos salen en el plugin.
 
 **Emojis y stickers** (pestaña propia):
 - Eliges un servidor de la lista (mismo orden e iconos que tu barra) y ves sus emojis y stickers
@@ -275,7 +305,7 @@ número de huecos `{}`.
 
 Todo se guarda en `%APPDATA%\Horizon dsOverlay` (si existía `%APPDATA%\DiscordOverlay`, se
 renombra la primera vez). El Client Secret, el token del bot y la autorización de voz se
-guardan cifrados con DPAPI: solo tu usuario de Windows puede descifrarlos. El registro de canales es `known_channels.json`. Las traducciones
+guardan cifrados con DPAPI: solo tu usuario de Windows puede descifrarlos. El registro de canales es `known_channels.json`, las llamadas `calls.jsonl` y las estadísticas `stats.json`. Las traducciones
 se piden a Google Translate, y solo cuando tú las usas. Las fuentes de los estilos de nombre se
 descargan de Google Fonts y los emojis de Twemoji (jsDelivr): solo el nombre de la fuente o el
 código del emoji, nada de tu cuenta. La búsqueda de actualizaciones lee `version.txt` del
@@ -292,10 +322,12 @@ Variables solo para depuración (build debug; en release no hacen nada):
 
 | Variable | Efecto |
 |---|---|
-| `HZ_TAB=n` | Abre el panel en la pestaña n: 0 Inicio, 1 Registro, 2 Amigos, 3 Canales ocultos, 4 Plugins, 5 Apariencia, 6 Overlay y widgets, 7 Isla, 8 Detección, 9 Aplicación de Discord, 10 Rich Presence, 11 Juego simulado, 12 Comandos, 13 Emojis y stickers, 14 Utilidades, 15 Ajustes |
+| `HZ_TAB=n` | Abre el panel en la pestaña n: 0 Inicio, 1 Registro, 2 Amigos, 3 Canales ocultos, 4 Llamadas, 5 Estadísticas, 6 Plugins, 7 Apariencia, 8 Overlay y widgets, 9 Isla, 10 Comandos, 11 Emojis y stickers, 12 Utilidades, 13 Aplicación de Discord, 14 Rich Presence, 15 Juego simulado, 16 Detección, 17 Ajustes |
 | `HZ_EMOJI_SRC=n` | En Emojis y stickers, elige el servidor n de la lista |
 | `HZ_EMOJI_DL=ruta` | En Emojis y stickers, descarga una vez todo el servidor elegido a esa carpeta |
-| `HZ_PLUGIN_OPEN=id` | Abre los ajustes de un plugin (`hidden`, `peek`, `logger`, `animate`, `tools`, `narrator`, `links`) |
+| `HZ_PLUGIN_OPEN=id` | Abre los ajustes de un plugin (`hidden`, `peek`, `logger`, `animate`, `tools`, `narrator`, `boost`, `words`, `links`) |
+| `HZ_NO_GUIDE=1` | No enseña la guía de la primera vez |
+| `HZ_PALETTE=texto` | Abre el buscador de ajustes con ese texto escrito |
 | `HZ_NO_PANEL=1` | No abre el panel |
 | `HZ_PANEL_OFFSCREEN=1` | Abre el panel fuera de la pantalla y sin quitar el foco (para capturas) |
 | `HZ_DATA_DIR=ruta` | Usa otra carpeta de datos |

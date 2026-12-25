@@ -6,7 +6,7 @@
 
 use crate::config::{BorderStyle, NotchAlign, NotchCfg, NotchEdge, NotchFill, NotchIcon, NotchInfo, NotchShape};
 use crate::state::{SharedRef, SysStats, ToastKind};
-use crate::theme::{self, accent, ic, MUTED, TEXT};
+use crate::theme::{self, accent, ic, col_muted, col_text};
 use eframe::egui::{self, pos2, vec2, Align2, Color32, FontFamily, FontId, Id, Pos2, Rect, Stroke, Vec2};
 use std::sync::Arc;
 use std::time::{Duration, Instant};
@@ -81,7 +81,7 @@ fn look(cfg: &NotchCfg, theme_cols: [[u8; 3]; 2]) -> Look {
     let lum = |c: Color32| (0.2126 * c.r() as f32 + 0.7152 * c.g() as f32 + 0.0722 * c.b() as f32) / 255.0;
     // Con poca opacidad se ve el fondo oscuro de Discord: el texto claro sigue leyéndose.
     let light = (lum(fill[0]) + lum(fill[1])) / 2.0 * opacity + 0.12 * (1.0 - opacity) > 0.55;
-    let (ink, dim) = if light { (Color32::from_rgb(0x10, 0x14, 0x1C), Color32::from_rgb(0x3A, 0x42, 0x52)) } else { (TEXT, MUTED) };
+    let (ink, dim) = if light { (Color32::from_rgb(0x10, 0x14, 0x1C), Color32::from_rgb(0x3A, 0x42, 0x52)) } else { (col_text(), col_muted()) };
     Look {
         u: cfg.scale.clamp(0.8, 1.4),
         shape: cfg.shape,
@@ -121,10 +121,11 @@ fn fmt_secs(s: f64) -> String {
 fn toast_look(kind: ToastKind) -> (&'static str, Color32) {
     match kind {
         ToastKind::Info => (ic::INFO, accent()),
-        ToastKind::Success => (ic::CHECK, theme::OK),
-        ToastKind::Alert => (ic::BELL, theme::WARN),
-        ToastKind::Deleted => (ic::DELETE, theme::ERR),
-        ToastKind::Edited => (ic::EDIT, theme::WARN),
+        ToastKind::Success => (ic::CHECK, theme::col_ok()),
+        ToastKind::Alert => (ic::BELL, theme::col_warn()),
+        ToastKind::Keyword => (ic::TAG, accent()),
+        ToastKind::Deleted => (ic::DELETE, theme::col_err()),
+        ToastKind::Edited => (ic::EDIT, theme::col_warn()),
         ToastKind::Social => (ic::PEOPLE, accent()),
     }
 }
@@ -185,7 +186,7 @@ fn paint_icon(p: &egui::Painter, kind: &IconKind, c: Pos2, side: f32, speaking: 
             p.add(egui::epaint::RectShape::filled(r, side * 0.22, white).with_texture(*tex, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0))));
         }
         IconKind::Bars => {
-            let col = if speaking > 0 { accent() } else { MUTED.gamma_multiply(0.7) };
+            let col = if speaking > 0 { accent() } else { col_muted().gamma_multiply(0.7) };
             let k = side / 18.0;
             for i in 0..4 {
                 let h = if speaking == 0 {
@@ -652,7 +653,7 @@ impl Notch {
                             // Avisos sin leer que Discord pone en su título.
                             let w = (b.size().x + 10.0 * u).max(16.0 * u);
                             let br = Rect::from_min_size(pos2(xx, cy - 8.0 * u), vec2(w, 16.0 * u));
-                            p.rect_filled(br, 8.0 * u, theme::ERR.gamma_multiply(alpha));
+                            p.rect_filled(br, 8.0 * u, theme::col_err().gamma_multiply(alpha));
                             p.galley(br.center() - b.size() / 2.0, b.clone(), Color32::WHITE.gamma_multiply(alpha));
                             xx += w;
                         }
@@ -705,7 +706,7 @@ impl Notch {
         let u = lk.u;
         let a = |c: Color32| c.gamma_multiply(alpha);
         let (ink, dim) = (lk.ink, lk.dim);
-        let sep = if ink == TEXT { Color32::from_white_alpha(16) } else { Color32::from_black_alpha(34) };
+        let sep = if ink == col_text() { Color32::from_white_alpha(16) } else { Color32::from_black_alpha(34) };
         let left = r.left() + 18.0 * u;
         let right = r.right() - 18.0 * u;
         let w = right - left;
@@ -756,7 +757,7 @@ impl Notch {
 
         if o.unread && d.unread > 0 {
             start(&mut y);
-            p.text(pos2(left, y + 11.0 * u), Align2::LEFT_CENTER, ic::BELL, theme::icon_font(12.0 * u), a(theme::ERR));
+            p.text(pos2(left, y + 11.0 * u), Align2::LEFT_CENTER, ic::BELL, theme::icon_font(12.0 * u), a(theme::col_err()));
             let g = line(ctx, &tr!("{} avisos sin leer en Discord", d.unread), FontId::proportional(12.5 * u), ink, w - 22.0 * u);
             p.galley(pos2(left + 20.0 * u, y + 11.0 * u - g.size().y / 2.0), g, a(ink));
             y += 22.0 * u;
@@ -802,7 +803,7 @@ impl Notch {
                 } else if m.deaf || m.muted {
                     let b = c + vec2(9.0, 9.0) * u;
                     p.circle_filled(b, 6.0 * u, a(lk.fill[0].to_opaque()));
-                    p.text(b, Align2::CENTER_CENTER, if m.deaf { ic::DEAF } else { ic::MIC_OFF }, theme::icon_font(8.0 * u), a(theme::ERR));
+                    p.text(b, Align2::CENTER_CENTER, if m.deaf { ic::DEAF } else { ic::MIC_OFF }, theme::icon_font(8.0 * u), a(theme::col_err()));
                 }
             }
             if extra > 0 {
@@ -899,7 +900,7 @@ impl Notch {
                 p.galley(pos2(right - vg.size().x, y + 8.0 * u - vg.size().y / 2.0), vg, a(ink));
                 let bar = Rect::from_min_max(pos2(left + 44.0 * u, y + 6.0 * u), pos2(right - 130.0 * u, y + 10.0 * u));
                 p.rect_filled(bar, 2.0 * u, a(sep));
-                let col = if frac > 0.88 { theme::ERR } else { accent() };
+                let col = if frac > 0.88 { theme::col_err() } else { accent() };
                 p.rect_filled(Rect::from_min_size(bar.min, vec2(bar.width() * frac.clamp(0.0, 1.0), bar.height())), 2.0 * u, a(col));
                 y += 22.0 * u;
             }

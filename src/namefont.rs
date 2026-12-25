@@ -133,7 +133,7 @@ fn install(ctx: &egui::Context, id: u8, bytes: Vec<u8>) {
 /// Colores de cada letra según el efecto del estilo (1 liso, 2 degradado, 3 neón, 4 cómic,
 /// 5 relieve, 6 brillo, 7 prisma, 8 gominola), con los colores elegidos.
 pub fn letter_colors(effect: u8, colors: &[Color32], letters: usize) -> Vec<Color32> {
-    let colors: Vec<Color32> = if colors.is_empty() { vec![crate::theme::TEXT] } else { colors.to_vec() };
+    let colors: Vec<Color32> = if colors.is_empty() { vec![crate::theme::col_text()] } else { colors.to_vec() };
     let n = letters.max(1);
     let along = |stops: &[Color32], k: f32| -> Color32 {
         if stops.len() == 1 {

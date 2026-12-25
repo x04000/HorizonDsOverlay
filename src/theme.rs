@@ -16,14 +16,159 @@
 
 use crate::state::ServiceStatus;
 use eframe::egui::{self, pos2, vec2, Color32, CornerRadius, FontData, FontFamily, FontId, Margin, Pos2, Rect, Response, Sense, Stroke, TextStyle, Ui};
-use std::sync::atomic::{AtomicBool, AtomicU32, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicU32, AtomicU8, Ordering};
 use std::sync::Arc;
 
-pub const BG: Color32 = Color32::from_rgb(0x0A, 0x0E, 0x18);
-pub const SIDEBAR: Color32 = Color32::from_rgb(0x0D, 0x12, 0x1E);
-pub const CARD: Color32 = Color32::from_rgb(0x12, 0x18, 0x27);
-pub const CARD_HI: Color32 = Color32::from_rgb(0x1A, 0x22, 0x36);
-pub const BORDER: Color32 = Color32::from_rgb(0x22, 0x2C, 0x45);
+/// Colores de superficie de un tema del panel. Decisiones:
+/// - Horizon: el azul noche de siempre, ata el panel a la marca.
+/// - Medianoche: negro casi puro, para pantallas OLED y salas a oscuras.
+/// - Grafito: gris neutro, para quien no quiere tinte azul.
+/// - Claro: para usarlo de día o con Windows en modo claro; el acento se oscurece solo hasta
+///   llegar a 4,5:1 sobre las tarjetas.
+pub struct Surface {
+    pub dark: bool,
+    pub bg: Color32,
+    sidebar: Color32,
+    pub card: Color32,
+    card_hi: Color32,
+    border: Color32,
+    pub text: Color32,
+    pub muted: Color32,
+    ok: Color32,
+    warn: Color32,
+    err: Color32,
+    extreme: Color32,
+    inactive_stroke: Color32,
+    hovered: Color32,
+    hovered_stroke: Color32,
+    strong: Color32,
+}
+
+const fn c(r: u8, g: u8, b: u8) -> Color32 {
+    Color32::from_rgb(r, g, b)
+}
+
+const SURFACES: [Surface; 4] = [
+    Surface {
+        dark: true,
+        bg: c(0x0A, 0x0E, 0x18),
+        sidebar: c(0x0D, 0x12, 0x1E),
+        card: c(0x12, 0x18, 0x27),
+        card_hi: c(0x1A, 0x22, 0x36),
+        border: c(0x22, 0x2C, 0x45),
+        text: c(0xE6, 0xEB, 0xF5),
+        muted: c(0x95, 0xA2, 0xBC),
+        ok: c(0x3D, 0xD6, 0x8C),
+        warn: c(0xF2, 0xB5, 0x44),
+        err: c(0xF2, 0x5C, 0x70),
+        extreme: c(0x07, 0x0A, 0x12),
+        inactive_stroke: c(0x28, 0x33, 0x4F),
+        hovered: c(0x22, 0x2C, 0x45),
+        hovered_stroke: c(0x3A, 0x48, 0x6C),
+        strong: Color32::WHITE,
+    },
+    Surface {
+        dark: true,
+        bg: c(0x00, 0x00, 0x00),
+        sidebar: c(0x06, 0x06, 0x08),
+        card: c(0x0D, 0x0E, 0x12),
+        card_hi: c(0x17, 0x18, 0x1F),
+        border: c(0x22, 0x24, 0x2D),
+        text: c(0xEC, 0xEC, 0xF0),
+        muted: c(0x9A, 0x9C, 0xA8),
+        ok: c(0x3D, 0xD6, 0x8C),
+        warn: c(0xF2, 0xB5, 0x44),
+        err: c(0xF2, 0x5C, 0x70),
+        extreme: c(0x00, 0x00, 0x00),
+        inactive_stroke: c(0x2A, 0x2C, 0x36),
+        hovered: c(0x22, 0x24, 0x2D),
+        hovered_stroke: c(0x3A, 0x3D, 0x4A),
+        strong: Color32::WHITE,
+    },
+    Surface {
+        dark: true,
+        bg: c(0x16, 0x17, 0x19),
+        sidebar: c(0x1B, 0x1C, 0x1F),
+        card: c(0x22, 0x23, 0x27),
+        card_hi: c(0x2C, 0x2D, 0x32),
+        border: c(0x38, 0x3A, 0x40),
+        text: c(0xEE, 0xEE, 0xF0),
+        muted: c(0xA6, 0xA8, 0xB0),
+        ok: c(0x4A, 0xDB, 0x95),
+        warn: c(0xF2, 0xB9, 0x50),
+        err: c(0xF5, 0x6E, 0x80),
+        extreme: c(0x10, 0x11, 0x13),
+        inactive_stroke: c(0x40, 0x42, 0x49),
+        hovered: c(0x38, 0x3A, 0x40),
+        hovered_stroke: c(0x52, 0x55, 0x5E),
+        strong: Color32::WHITE,
+    },
+    Surface {
+        dark: false,
+        bg: c(0xF3, 0xF5, 0xF9),
+        sidebar: c(0xE9, 0xED, 0xF4),
+        card: c(0xFF, 0xFF, 0xFF),
+        card_hi: c(0xEC, 0xF0, 0xF6),
+        border: c(0xD3, 0xDA, 0xE6),
+        text: c(0x14, 0x1A, 0x29),
+        muted: c(0x4E, 0x5A, 0x70),
+        ok: c(0x13, 0x7A, 0x4A),
+        warn: c(0x8A, 0x5A, 0x00),
+        err: c(0xB4, 0x23, 0x3A),
+        extreme: c(0xFF, 0xFF, 0xFF),
+        inactive_stroke: c(0xC4, 0xCC, 0xDA),
+        hovered: c(0xDD, 0xE3, 0xEE),
+        hovered_stroke: c(0xA9, 0xB4, 0xC8),
+        strong: c(0x05, 0x08, 0x10),
+    },
+];
+
+static SURFACE: AtomicU8 = AtomicU8::new(0);
+
+pub fn surface_of(idx: u8) -> &'static Surface {
+    &SURFACES[(idx as usize).min(SURFACES.len() - 1)]
+}
+
+pub fn surface() -> &'static Surface {
+    &SURFACES[(SURFACE.load(Ordering::Relaxed) as usize).min(SURFACES.len() - 1)]
+}
+
+pub fn col_bg() -> Color32 {
+    surface().bg
+}
+pub fn col_sidebar() -> Color32 {
+    surface().sidebar
+}
+pub fn col_card() -> Color32 {
+    surface().card
+}
+pub fn col_card_hi() -> Color32 {
+    surface().card_hi
+}
+pub fn col_border() -> Color32 {
+    surface().border
+}
+/// Texto principal.
+pub fn col_text() -> Color32 {
+    surface().text
+}
+/// Texto secundario (≥ 4,5:1 sobre las tarjetas en todos los temas).
+pub fn col_muted() -> Color32 {
+    surface().muted
+}
+pub fn col_ok() -> Color32 {
+    surface().ok
+}
+pub fn col_warn() -> Color32 {
+    surface().warn
+}
+pub fn col_err() -> Color32 {
+    surface().err
+}
+/// Texto con más peso que el normal (blanco en los oscuros, casi negro en el claro).
+pub fn col_strong() -> Color32 {
+    surface().strong
+}
 /// Colores de acento del tema elegido (por defecto el cian e índigo del logo), guardados
 /// como RGB para leerlos sin bloqueo desde cualquier hilo.
 static ACCENT_RGB: AtomicU32 = AtomicU32::new(0x1FC8FF);
@@ -31,15 +176,61 @@ static SECOND_RGB: AtomicU32 = AtomicU32::new(0x5D6BFF);
 
 /// Fija los dos colores del tema (se llama cada fotograma con la configuración) y, si han
 /// cambiado, actualiza lo que egui pinta con el acento (selección, foco, enlaces, cursor).
-pub fn apply_palette(ctx: &egui::Context, [accent, second]: [[u8; 3]; 2]) {
-    let pack = |c: [u8; 3]| (c[0] as u32) << 16 | (c[1] as u32) << 8 | c[2] as u32;
-    let (a, s) = (pack(accent), pack(second));
+pub fn apply_palette(ctx: &egui::Context, [accent, second]: [[u8; 3]; 2], surface_idx: u8) {
+    let surface_idx = surface_idx.min(SURFACES.len() as u8 - 1);
+    let old_surface = SURFACE.swap(surface_idx, Ordering::Relaxed);
+    let card = SURFACES[surface_idx as usize].card;
+    // El acento se usa como texto sobre las tarjetas: se ajusta hasta 4,5:1 en cada tema.
+    let pack = |c: Color32| (c.r() as u32) << 16 | (c.g() as u32) << 8 | c.b() as u32;
+    let fit = |c: [u8; 3]| pack(readable_on(Color32::from_rgb(c[0], c[1], c[2]), card, 4.5));
+    let (a, s) = (fit(accent), fit(second));
     let (old_a, old_s) = (ACCENT_RGB.swap(a, Ordering::Relaxed), SECOND_RGB.swap(s, Ordering::Relaxed));
-    if old_a == a && old_s == s {
+    if old_a == a && old_s == s && old_surface == surface_idx {
         return;
     }
-    ctx.style_mut_of(egui::Theme::Dark, |style| accent_visuals(&mut style.visuals));
+    if old_surface != surface_idx {
+        setup_style(ctx);
+    } else {
+        ctx.style_mut_of(egui::Theme::Dark, |style| accent_visuals(&mut style.visuals));
+        ctx.style_mut_of(egui::Theme::Light, |style| accent_visuals(&mut style.visuals));
+    }
     ctx.request_repaint();
+}
+
+/// Luminancia relativa (WCAG).
+fn luminance(c: Color32) -> f32 {
+    let ch = |v: u8| {
+        let v = v as f32 / 255.0;
+        if v <= 0.03928 { v / 12.92 } else { ((v + 0.055) / 1.055).powf(2.4) }
+    };
+    0.2126 * ch(c.r()) + 0.7152 * ch(c.g()) + 0.0722 * ch(c.b())
+}
+
+/// Contraste WCAG entre dos colores (1 a 21).
+pub fn contrast(a: Color32, b: Color32) -> f32 {
+    let (la, lb) = (luminance(a), luminance(b));
+    (la.max(lb) + 0.05) / (la.min(lb) + 0.05)
+}
+
+/// `c` oscurecido (sobre fondo claro) o aclarado (sobre oscuro) hasta llegar a `min` de
+/// contraste con `bg`. Si ya llega, tal cual.
+pub fn readable_on(c: Color32, bg: Color32, min: f32) -> Color32 {
+    let target = if luminance(bg) > 0.5 { Color32::BLACK } else { Color32::WHITE };
+    let mut out = c;
+    for i in 1..=20 {
+        if contrast(out, bg) >= min {
+            break;
+        }
+        out = lerp(c, target, i as f32 * 0.05);
+    }
+    out
+}
+
+/// Texto encima del acento: negro o blanco, el que más contraste dé.
+pub fn col_on_accent() -> Color32 {
+    let a = accent();
+    let dark = Color32::from_rgb(0x04, 0x12, 0x1E);
+    if contrast(dark, a) >= contrast(Color32::WHITE, a) { dark } else { Color32::WHITE }
 }
 
 fn accent_visuals(v: &mut egui::Visuals) {
@@ -62,9 +253,7 @@ pub fn indigo() -> Color32 {
 
 /// Fondo de lo activo: el acento muy oscurecido sobre el fondo del panel.
 pub fn accent_soft() -> Color32 {
-    let a = accent();
-    let mix = |c: u8, b: u8| (b as f32 + (c as f32 - b as f32) * 0.16) as u8;
-    Color32::from_rgb(mix(a.r(), 0x0A), mix(a.g(), 0x0E), mix(a.b(), 0x18))
+    lerp(col_bg(), accent(), 0.16)
 }
 /// Color del degradado de la marca en `k` (0..1): del primer color a un punto medio
 /// aclarado y de ahí al segundo, para que el centro brille un poco.
@@ -96,13 +285,6 @@ pub fn brand_galley(ctx: &egui::Context, text: &str, size: f32, bold: bool, ends
     ctx.fonts(|f| f.layout_job(job))
 }
 
-/// Texto sobre el cian (el blanco no llega a 4,5:1 encima).
-pub const ON_ACCENT: Color32 = Color32::from_rgb(0x04, 0x12, 0x1E);
-pub const TEXT: Color32 = Color32::from_rgb(0xE6, 0xEB, 0xF5);
-pub const MUTED: Color32 = Color32::from_rgb(0x95, 0xA2, 0xBC);
-pub const OK: Color32 = Color32::from_rgb(0x3D, 0xD6, 0x8C);
-pub const WARN: Color32 = Color32::from_rgb(0xF2, 0xB5, 0x44);
-pub const ERR: Color32 = Color32::from_rgb(0xF2, 0x5C, 0x70);
 
 pub static ICON_32: &[u8] = include_bytes!("../assets/icon-32.rgba");
 pub static ICON_64: &[u8] = include_bytes!("../assets/icon-64.rgba");
@@ -168,6 +350,9 @@ pub mod ic {
     pub const PREV: &str = "\u{E892}";
     pub const NEXT: &str = "\u{E893}";
     pub const HEART: &str = "\u{EB51}";
+    pub const PHONE: &str = "\u{E717}";
+    pub const CHART: &str = "\u{E9D2}";
+    pub const TAG: &str = "\u{E8EC}";
 }
 
 static MOTION: AtomicBool = AtomicBool::new(true);
@@ -259,8 +444,10 @@ pub fn set_fonts(ctx: &egui::Context) {
 
 fn setup_style(ctx: &egui::Context) {
 
-    ctx.set_theme(egui::Theme::Dark);
-    ctx.style_mut_of(egui::Theme::Dark, |style| {
+    let sf = surface();
+    let theme = if sf.dark { egui::Theme::Dark } else { egui::Theme::Light };
+    ctx.set_theme(theme);
+    ctx.style_mut_of(theme, |style| {
         style.text_styles = [
             (TextStyle::Heading, FontId::new(22.0, FontFamily::Name("semibold".into()))),
             (TextStyle::Body, FontId::proportional(14.5)),
@@ -276,12 +463,12 @@ fn setup_style(ctx: &egui::Context) {
         style.animation_time = anim(0.12);
 
         let v = &mut style.visuals;
-        v.dark_mode = true;
-        v.panel_fill = BG;
-        v.window_fill = CARD;
-        v.extreme_bg_color = Color32::from_rgb(0x07, 0x0A, 0x12);
-        v.faint_bg_color = CARD_HI;
-        v.window_stroke = Stroke::new(1.0, BORDER);
+        v.dark_mode = sf.dark;
+        v.panel_fill = sf.bg;
+        v.window_fill = sf.card;
+        v.extreme_bg_color = sf.extreme;
+        v.faint_bg_color = sf.card_hi;
+        v.window_stroke = Stroke::new(1.0, sf.border);
         v.window_corner_radius = CornerRadius::same(10);
         v.menu_corner_radius = CornerRadius::same(8);
         v.selection.bg_fill = accent().gamma_multiply(0.35);
@@ -291,29 +478,29 @@ fn setup_style(ctx: &egui::Context) {
         v.override_text_color = None;
 
         let r = CornerRadius::same(6);
-        v.widgets.noninteractive.bg_fill = CARD;
-        v.widgets.noninteractive.weak_bg_fill = CARD;
-        v.widgets.noninteractive.bg_stroke = Stroke::new(1.0, BORDER);
-        v.widgets.noninteractive.fg_stroke = Stroke::new(1.0, TEXT);
+        v.widgets.noninteractive.bg_fill = sf.card;
+        v.widgets.noninteractive.weak_bg_fill = sf.card;
+        v.widgets.noninteractive.bg_stroke = Stroke::new(1.0, sf.border);
+        v.widgets.noninteractive.fg_stroke = Stroke::new(1.0, sf.text);
         v.widgets.noninteractive.corner_radius = r;
 
-        v.widgets.inactive.bg_fill = CARD_HI;
-        v.widgets.inactive.weak_bg_fill = CARD_HI;
-        v.widgets.inactive.bg_stroke = Stroke::new(1.0, Color32::from_rgb(0x28, 0x33, 0x4F));
-        v.widgets.inactive.fg_stroke = Stroke::new(1.0, TEXT);
+        v.widgets.inactive.bg_fill = sf.card_hi;
+        v.widgets.inactive.weak_bg_fill = sf.card_hi;
+        v.widgets.inactive.bg_stroke = Stroke::new(1.0, sf.inactive_stroke);
+        v.widgets.inactive.fg_stroke = Stroke::new(1.0, sf.text);
         v.widgets.inactive.corner_radius = r;
 
-        v.widgets.hovered.bg_fill = Color32::from_rgb(0x22, 0x2C, 0x45);
-        v.widgets.hovered.weak_bg_fill = Color32::from_rgb(0x22, 0x2C, 0x45);
-        v.widgets.hovered.bg_stroke = Stroke::new(1.0, Color32::from_rgb(0x3A, 0x48, 0x6C));
-        v.widgets.hovered.fg_stroke = Stroke::new(1.5, Color32::WHITE);
+        v.widgets.hovered.bg_fill = sf.hovered;
+        v.widgets.hovered.weak_bg_fill = sf.hovered;
+        v.widgets.hovered.bg_stroke = Stroke::new(1.0, sf.hovered_stroke);
+        v.widgets.hovered.fg_stroke = Stroke::new(1.5, sf.strong);
         v.widgets.hovered.corner_radius = r;
 
         // «active» también es el aspecto con foco de teclado: borde cian bien visible.
-        v.widgets.active.bg_fill = Color32::from_rgb(0x1A, 0x2E, 0x48);
-        v.widgets.active.weak_bg_fill = Color32::from_rgb(0x1A, 0x2E, 0x48);
+        v.widgets.active.bg_fill = accent_soft();
+        v.widgets.active.weak_bg_fill = accent_soft();
         v.widgets.active.bg_stroke = Stroke::new(1.5, accent());
-        v.widgets.active.fg_stroke = Stroke::new(1.5, Color32::WHITE);
+        v.widgets.active.fg_stroke = Stroke::new(1.5, sf.strong);
         v.widgets.active.corner_radius = r;
 
         v.widgets.open = v.widgets.hovered;
@@ -363,7 +550,7 @@ pub fn rgb(c: u32) -> Color32 {
 // ---------------------------------------------------------------- texto
 
 pub fn muted(text: impl Into<String>) -> egui::RichText {
-    egui::RichText::new(text.into()).color(MUTED).size(13.0)
+    egui::RichText::new(text.into()).color(col_muted()).size(13.0)
 }
 
 pub fn semibold(text: impl Into<String>, size: f32) -> egui::RichText {
@@ -392,14 +579,14 @@ pub fn icon_text(glyph: &str, text: &str, size: f32, color: Color32) -> egui::te
 /// el espacio, no la elevación.
 pub fn card<R>(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui) -> R) -> R {
     egui::Frame::new()
-        .fill(CARD)
-        .stroke(Stroke::new(1.0, BORDER))
+        .fill(col_card())
+        .stroke(Stroke::new(1.0, col_border()))
         .corner_radius(CornerRadius::same(10))
         .inner_margin(Margin::same(16))
         .show(ui, |ui| {
             ui.set_width(ui.available_width());
             if !title.is_empty() {
-                ui.label(semibold(title, 15.5).color(TEXT));
+                ui.label(semibold(title, 15.5).color(col_text()));
                 ui.add_space(2.0);
             }
             add(ui)
@@ -413,7 +600,7 @@ pub fn section(ui: &mut Ui, title: &str, hint: &str) {
     ui.horizontal(|ui| {
         let (r, _) = ui.allocate_exact_size(vec2(12.0, 18.0), Sense::hover());
         diamond(ui.painter(), r.center(), 4.5, 1.0);
-        ui.label(semibold(title, 16.5).color(TEXT));
+        ui.label(semibold(title, 16.5).color(col_text()));
     });
     if !hint.is_empty() {
         ui.label(muted(hint));
@@ -435,12 +622,17 @@ pub fn toggle(ui: &mut Ui, on: &mut bool) -> Response {
     response.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::Checkbox, ui.is_enabled(), *on, ""));
     if ui.is_rect_visible(rect) {
         let t = ui.ctx().animate_bool_with_time(response.id, *on, anim(0.14));
-        let off_col = if response.hovered() { Color32::from_rgb(0x34, 0x40, 0x5E) } else { Color32::from_rgb(0x28, 0x33, 0x4F) };
+        let off_col = match (surface().dark, response.hovered()) {
+            (true, false) => Color32::from_rgb(0x28, 0x33, 0x4F),
+            (true, true) => Color32::from_rgb(0x34, 0x40, 0x5E),
+            (false, false) => Color32::from_rgb(0x8C, 0x97, 0xAB),
+            (false, true) => Color32::from_rgb(0x76, 0x82, 0x98),
+        };
         let bg = lerp(off_col, accent(), t);
         let radius = rect.height() / 2.0;
         ui.painter().rect_filled(rect, radius, bg);
         let x = egui::lerp((rect.left() + radius)..=(rect.right() - radius), t);
-        let knob = lerp(Color32::from_rgb(0xC8, 0xD0, 0xE0), ON_ACCENT, t);
+        let knob = lerp(Color32::from_rgb(0xC8, 0xD0, 0xE0), col_on_accent(), t);
         ui.painter().circle_filled(pos2(x, rect.center().y), radius - 4.0, knob);
         if response.has_focus() {
             focus_ring(ui, rect, radius);
@@ -457,7 +649,7 @@ pub fn toggle_row(ui: &mut Ui, title: &str, hint: &str, on: &mut bool) -> bool {
         ui.vertical(|ui| {
             ui.set_max_width(w);
             ui.spacing_mut().item_spacing.y = 1.0;
-            ui.label(egui::RichText::new(title).color(TEXT));
+            ui.label(egui::RichText::new(title).color(col_text()));
             if !hint.is_empty() {
                 ui.label(muted(hint));
             }
@@ -471,10 +663,10 @@ pub fn toggle_row(ui: &mut Ui, title: &str, hint: &str, on: &mut bool) -> bool {
 
 pub fn status_color(s: ServiceStatus) -> Color32 {
     match s {
-        ServiceStatus::Off => MUTED,
-        ServiceStatus::Connecting => WARN,
-        ServiceStatus::On => OK,
-        ServiceStatus::Error => ERR,
+        ServiceStatus::Off => col_muted(),
+        ServiceStatus::Connecting => col_warn(),
+        ServiceStatus::On => col_ok(),
+        ServiceStatus::Error => col_err(),
     }
 }
 
@@ -519,26 +711,26 @@ fn button_with(ui: &mut Ui, glyph: Option<&str>, text: &str, fill: Color32, fg: 
 
 /// Acción principal de la pantalla (una por pantalla).
 pub fn primary(ui: &mut Ui, glyph: Option<&str>, text: &str) -> Response {
-    button_with(ui, glyph, text, accent(), ON_ACCENT, true)
+    button_with(ui, glyph, text, accent(), col_on_accent(), true)
 }
 
 pub fn primary_enabled(ui: &mut Ui, enabled: bool, glyph: Option<&str>, text: &str) -> Response {
-    let fill = if enabled { accent() } else { Color32::from_rgb(0x24, 0x2E, 0x46) };
-    let fg = if enabled { ON_ACCENT } else { MUTED };
+    let fill = if enabled { accent() } else { col_border() };
+    let fg = if enabled { col_on_accent() } else { col_muted() };
     button_with(ui, glyph, text, fill, fg, enabled)
 }
 
 pub fn secondary(ui: &mut Ui, glyph: Option<&str>, text: &str) -> Response {
-    button_with(ui, glyph, text, CARD_HI, TEXT, true)
+    button_with(ui, glyph, text, col_card_hi(), col_text(), true)
 }
 
 pub fn danger(ui: &mut Ui, glyph: Option<&str>, text: &str) -> Response {
-    button_with(ui, glyph, text, ERR.gamma_multiply(0.22), ERR, true)
+    button_with(ui, glyph, text, col_err().gamma_multiply(0.22), col_err(), true)
 }
 
 /// Botón cuadrado con solo un icono; el texto va en el tooltip y en la accesibilidad.
 pub fn icon_button(ui: &mut Ui, glyph: &str, label: &str) -> Response {
-    let b = egui::Button::new(icon(glyph, 14.0).color(TEXT)).min_size(vec2(30.0, 28.0)).fill(CARD_HI);
+    let b = egui::Button::new(icon(glyph, 14.0).color(col_text())).min_size(vec2(30.0, 28.0)).fill(col_card_hi());
     let r = ui.add(b).on_hover_text(label).on_hover_cursor(egui::CursorIcon::PointingHand);
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::Button, true, label));
     r
@@ -547,12 +739,12 @@ pub fn icon_button(ui: &mut Ui, glyph: &str, label: &str) -> Response {
 /// Control segmentado (pestañas internas de una página).
 pub fn segmented(ui: &mut Ui, selected: &mut usize, labels: &[&str]) -> bool {
     let mut changed = false;
-    egui::Frame::new().fill(Color32::from_rgb(0x0E, 0x14, 0x22)).corner_radius(CornerRadius::same(8)).inner_margin(Margin::same(3)).show(ui, |ui| {
+    egui::Frame::new().fill(col_bg()).corner_radius(CornerRadius::same(8)).inner_margin(Margin::same(3)).show(ui, |ui| {
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 2.0;
             for (i, l) in labels.iter().enumerate() {
                 let on = *selected == i;
-                let text = egui::RichText::new(*l).size(13.5).color(if on { ON_ACCENT } else { MUTED });
+                let text = egui::RichText::new(*l).size(13.5).color(if on { col_on_accent() } else { col_muted() });
                 let b = egui::Button::new(text).fill(if on { accent() } else { Color32::TRANSPARENT }).stroke(Stroke::NONE).min_size(vec2(0.0, 26.0));
                 if ui.add(b).on_hover_cursor(egui::CursorIcon::PointingHand).clicked() && !on {
                     *selected = i;
@@ -570,7 +762,7 @@ pub fn notice(ui: &mut Ui, glyph: &str, color: Color32, text: &str) {
         ui.set_width(ui.available_width());
         ui.horizontal_wrapped(|ui| {
             ui.label(icon(glyph, 14.0).color(color));
-            ui.label(egui::RichText::new(text).color(TEXT).size(13.5));
+            ui.label(egui::RichText::new(text).color(col_text()).size(13.5));
         });
     });
 }

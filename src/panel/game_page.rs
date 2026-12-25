@@ -4,7 +4,7 @@ use super::Panel;
 use crate::config::{GameInfo, GameMode};
 use crate::game::{self, Entry};
 use crate::state::{ServiceStatus, SharedRef};
-use crate::theme::{self, card, ic, muted, semibold, toggle_row, CARD_HI, ERR, MUTED, TEXT};
+use crate::theme::{self, card, ic, muted, semibold, toggle_row, col_card_hi, col_err, col_muted, col_text};
 use eframe::egui::{self, vec2, Color32, RichText, Ui};
 use std::sync::{Arc, Mutex};
 
@@ -39,8 +39,8 @@ impl Panel {
                 ui.painter().add(egui::epaint::RectShape::filled(r, radius, Color32::WHITE).with_texture(f.tex, f.uv));
             }
             None => {
-                ui.painter().rect_filled(r, radius, CARD_HI);
-                ui.painter().text(r.center(), egui::Align2::CENTER_CENTER, ic::CONSOLE, theme::icon_font(side * 0.45), MUTED);
+                ui.painter().rect_filled(r, radius, col_card_hi());
+                ui.painter().text(r.center(), egui::Align2::CENTER_CENTER, ic::CONSOLE, theme::icon_font(side * 0.45), col_muted());
             }
         }
     }
@@ -52,7 +52,7 @@ impl Panel {
             self.game_icon(ui, g, ICON);
             ui.vertical(|ui| {
                 ui.spacing_mut().item_spacing.y = 0.0;
-                ui.label(semibold(&g.name, 13.5).color(TEXT));
+                ui.label(semibold(&g.name, 13.5).color(col_text()));
                 ui.label(muted(&g.id).size(11.5));
             });
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -87,7 +87,7 @@ impl Panel {
         // Estado y juego actual.
         card(ui, "", |ui| {
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Mostrar en mi perfil")).color(TEXT));
+                ui.label(RichText::new(tr!("Mostrar en mi perfil")).color(col_text()));
                 theme::status_pill(ui, status);
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     ui.add_enabled_ui(c.game.is_some(), |ui| theme::toggle(ui, &mut c.enabled));
@@ -101,7 +101,7 @@ impl Panel {
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 1.0;
                             ui.label(muted(tr!("Jugando a")).size(12.0));
-                            ui.label(semibold(&g.name, 16.0).color(TEXT));
+                            ui.label(semibold(&g.name, 16.0).color(col_text()));
                             ui.label(muted(tr!("ID {}", g.id)).size(11.5));
                         });
                     });
@@ -111,7 +111,7 @@ impl Panel {
                 }
             }
             ui.add_space(8.0);
-            ui.label(RichText::new(tr!("Cómo llega a Discord")).color(TEXT));
+            ui.label(RichText::new(tr!("Cómo llega a Discord")).color(col_text()));
             let mut i = match c.mode {
                 GameMode::Presence => 0,
                 GameMode::Detected => 1,
@@ -125,12 +125,12 @@ impl Panel {
                 }
                 GameMode::Detected => {
                     ui.label(muted(tr!("Horizon abre un programa vacío, sin nada a la vista, con el nombre del ejecutable del juego. Discord lo detecta como el juego de verdad: cuenta para la racha y el tiempo jugado. Se cierra al apagarlo o al cerrar Horizon.")));
-                    ui.label(RichText::new(tr!("Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.")).color(theme::WARN).size(12.5));
+                    ui.label(RichText::new(tr!("Es engañar a la detección de Discord: para las misiones va contra sus normas, y el riesgo con tu cuenta es tuyo.")).color(theme::col_warn()).size(12.5));
                 }
             }
             ui.add_space(4.0);
             if !err.is_empty() {
-                ui.label(RichText::new(err).color(ERR).size(13.0));
+                ui.label(RichText::new(err).color(col_err()).size(13.0));
             } else if status == ServiceStatus::On && !exe.is_empty() {
                 ui.label(muted(tr!("Abierto «{}»: Discord lo detecta en unos segundos.", exe)));
             } else if status == ServiceStatus::On {
@@ -187,7 +187,7 @@ impl Panel {
                         }
                     }
                     Some(Err(e)) => {
-                        ui.label(RichText::new(e).color(ERR).size(13.0));
+                        ui.label(RichText::new(e).color(col_err()).size(13.0));
                     }
                     None if !self.game.id_input.trim().is_empty() && !game::looks_like_id(&self.game.id_input) => {
                         ui.label(muted(tr!("Un ID son 17 a 20 cifras, sin espacios.")));
@@ -225,7 +225,7 @@ impl Panel {
                         });
                     }
                     Some(Err(e)) => {
-                        ui.label(RichText::new(e).color(ERR).size(13.0));
+                        ui.label(RichText::new(e).color(col_err()).size(13.0));
                         if theme::secondary(ui, Some(ic::REFRESH), tr!("Reintentar")).clicked() {
                             *self.game.catalog.lock().unwrap() = None;
                             self.game.catalog_asked = false;
@@ -266,7 +266,7 @@ impl Panel {
                     let current = c.game.as_ref().is_some_and(|x| x.id == g.id);
                     ui.horizontal(|ui| {
                         self.game_icon(ui, &g, ICON);
-                        ui.label(semibold(&g.name, 13.5).color(TEXT));
+                        ui.label(semibold(&g.name, 13.5).color(col_text()));
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                             if theme::icon_button(ui, ic::CLOSE, tr!("Quitar de recientes")).clicked() {
                                 remove = Some(i);

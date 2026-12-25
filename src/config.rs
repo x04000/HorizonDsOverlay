@@ -16,6 +16,14 @@ pub struct Config {
     pub voice: VoiceCfg,
     pub narrator: NarratorCfg,
     pub boost: BoostCfg,
+    /// Estadísticas de actividad (a partir de la caché local de Discord).
+    pub stats: StatsCfg,
+    /// Avisos cuando un mensaje dice una de tus palabras.
+    pub words: WordsCfg,
+    /// Historial de llamadas.
+    pub calls: CallsCfg,
+    /// Ya vio la guía de la primera vez.
+    pub onboarded: bool,
     /// La aplicación del Developer Portal que usan Rich Presence, la voz y los comandos.
     pub app: AppCfg,
     pub snippets: Vec<Snippet>,
@@ -44,6 +52,10 @@ impl Default for Config {
             voice: VoiceCfg::default(),
             narrator: NarratorCfg::default(),
             boost: BoostCfg::default(),
+            stats: StatsCfg::default(),
+            words: WordsCfg::default(),
+            calls: CallsCfg::default(),
+            onboarded: false,
             app: AppCfg::default(),
             snippets: vec![
                 Snippet { name: "shrug".into(), text: "¯\\_(ツ)_/¯".into() },
@@ -103,6 +115,37 @@ impl ThemePreset {
     }
 }
 
+/// Fondo del panel de Horizon (y de las tarjetas que pinta encima de Discord).
+#[derive(Clone, Copy, Serialize, Deserialize, PartialEq, Eq, Default, Debug)]
+pub enum PanelTheme {
+    /// Azul noche (el de siempre).
+    #[default]
+    Horizon,
+    /// Negro, para pantallas OLED.
+    Midnight,
+    /// Gris neutro.
+    Graphite,
+    Light,
+}
+
+impl PanelTheme {
+    pub const ALL: [PanelTheme; 4] = [Self::Horizon, Self::Midnight, Self::Graphite, Self::Light];
+
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Horizon => tr!("Azul noche"),
+            Self::Midnight => tr!("Medianoche"),
+            Self::Graphite => tr!("Grafito"),
+            Self::Light => tr!("Claro"),
+        }
+    }
+
+    /// Posición en `theme::SURFACES`.
+    pub fn index(self) -> u8 {
+        self as u8
+    }
+}
+
 /// Marco alrededor de la ventana de Discord.
 #[derive(Clone, Copy, Serialize, Deserialize, PartialEq, Eq, Default, Debug)]
 pub enum BorderStyle {
@@ -120,6 +163,8 @@ pub enum BorderStyle {
 #[serde(default)]
 pub struct LookCfg {
     pub theme: ThemePreset,
+    /// Fondo del panel: azul noche, medianoche, grafito o claro.
+    pub panel: PanelTheme,
     pub custom: [[u8; 3]; 2],
     pub border: BorderStyle,
     /// Radio de las esquinas del marco, en píxeles de pantalla (0: rectas).
@@ -146,12 +191,15 @@ pub struct LookCfg {
     pub ambient_amount: f32,
     /// Cursor propio mientras el ratón está encima de Discord.
     pub cursor: CustomCursor,
+    /// Brillo que late alrededor del avatar de quien habla en la lista de voz.
+    pub speak_glow: bool,
 }
 
 impl Default for LookCfg {
     fn default() -> Self {
         Self {
             theme: ThemePreset::Horizon,
+            panel: PanelTheme::Horizon,
             custom: [[0x1F, 0xC8, 0xFF], [0x5D, 0x6B, 0xFF]],
             border: BorderStyle::Off,
             border_radius: 10.0,
@@ -166,6 +214,7 @@ impl Default for LookCfg {
             ambient: Ambient::Off,
             ambient_amount: 0.5,
             cursor: CustomCursor::default(),
+            speak_glow: false,
         }
     }
 }
@@ -324,6 +373,10 @@ pub enum Ambient {
     Snow,
     /// Rombos diminutos que titilan en su sitio y suben muy despacio.
     Stars,
+    /// Puntos de luz que flotan, se encienden y se apagan.
+    Fireflies,
+    /// Pétalos que caen girando, con los colores del tema.
+    Petals,
 }
 
 #[derive(Clone, Serialize, Deserialize, PartialEq)]
@@ -404,6 +457,12 @@ pub struct OverlayCfg {
     pub positions: HashMap<String, [f32; 2]>,
     /// Isla arriba en el centro de Discord (como el notch de un Mac).
     pub notch: NotchCfg,
+    /// Widget «Hora en el mundo».
+    pub world: bool,
+    /// Zonas horarias del widget: (nombre de zona de Windows, etiqueta).
+    pub world_zones: Vec<(String, String)>,
+    /// Widget «Lo que suena».
+    pub now_playing: bool,
 }
 
 impl Default for OverlayCfg {
@@ -436,6 +495,9 @@ impl Default for OverlayCfg {
             look: LookCfg::default(),
             positions: HashMap::new(),
             notch: NotchCfg::default(),
+            world: false,
+            world_zones: Vec::new(),
+            now_playing: false,
         }
     }
 }
@@ -495,6 +557,48 @@ pub enum ScanSpeed {
     Balanced,
     /// Lecturas seguidas mientras usas Discord.
     Fast,
+}
+
+/// Estadísticas de actividad.
+#[derive(Clone, Serialize, Deserialize, PartialEq)]
+#[serde(default)]
+pub struct StatsCfg {
+    pub enabled: bool,
+}
+
+impl Default for StatsCfg {
+    fn default() -> Self {
+        Self { enabled: true }
+    }
+}
+
+/// Avisos por palabras.
+#[derive(Clone, Serialize, Deserialize, PartialEq)]
+#[serde(default)]
+pub struct WordsCfg {
+    pub enabled: bool,
+    /// Palabras o frases (sin distinguir mayúsculas ni tildes).
+    pub words: Vec<String>,
+    pub ignore_bots: bool,
+}
+
+impl Default for WordsCfg {
+    fn default() -> Self {
+        Self { enabled: false, words: Vec::new(), ignore_bots: true }
+    }
+}
+
+/// Historial de llamadas.
+#[derive(Clone, Serialize, Deserialize, PartialEq)]
+#[serde(default)]
+pub struct CallsCfg {
+    pub enabled: bool,
+}
+
+impl Default for CallsCfg {
+    fn default() -> Self {
+        Self { enabled: true }
+    }
 }
 
 /// Volumen hasta 1000 % por persona (como VolumeBooster de Vencord, sin tocar Discord).

@@ -6,7 +6,9 @@ mod profile;
 mod ambient;
 mod apng;
 mod avatars;
+mod activity;
 mod boost;
+mod calls;
 mod bot;
 mod clipboard;
 mod composer;
@@ -34,6 +36,7 @@ mod uia;
 mod util;
 mod voice;
 mod win;
+mod worldclock;
 
 use config::Config;
 use eframe::egui::{self, ViewportBuilder, ViewportCommand, ViewportId};
@@ -179,6 +182,8 @@ impl eframe::App for App {
         if self.shared.quit_requested.load(Ordering::Relaxed) {
             cursor::restore();
             bot::stop();
+            activity::flush();
+            calls::flush(&self.shared);
             self.save_if_needed(true);
             ctx.send_viewport_cmd(ViewportCommand::Close);
             return;
@@ -190,8 +195,11 @@ impl eframe::App for App {
         }
 
         // Tema de color elegido (panel y overlay comparten contexto).
-        let palette = self.shared.cfg().overlay.look.palette();
-        theme::apply_palette(ctx, palette);
+        let (palette, surface) = {
+            let cfg = self.shared.cfg();
+            (cfg.overlay.look.palette(), cfg.overlay.look.panel.index())
+        };
+        theme::apply_palette(ctx, palette, surface);
 
         let panel_id = ViewportId::from_hash_of("panel");
         if self.shared.panel_requested.swap(false, Ordering::Relaxed) {
@@ -325,6 +333,7 @@ fn main() -> eframe::Result {
             game::spawn(shared.clone());
             update::spawn(shared.clone());
             boost::spawn(shared.clone());
+            calls::spawn(shared.clone());
             spawn_stats(shared.clone());
             media::spawn(shared.clone());
             spawn_reminders(shared.clone(), &handle);

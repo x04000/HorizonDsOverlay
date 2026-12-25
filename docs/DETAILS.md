@@ -41,6 +41,7 @@ target\release\HorizonDsOverlay.exe
 | Shortcut | Action |
 |---|---|
 | `Ctrl+Shift+P` | Open the panel |
+| `Ctrl+K` (in the panel) | Search a setting: arrows to move, Enter to go, Esc to close |
 | `Ctrl+Shift+O` | Place the overlay widgets (and leave) |
 | `Ctrl+Shift+H` | Hide or show the overlay |
 | `Alt` over a name | User card |
@@ -209,6 +210,35 @@ open and DMs).
 
 **Widgets** (turned on separately and placed with `Ctrl+Shift+O`): voice, live log,
 notifications, clock, CPU/RAM, status, snippets (a click pastes them into the chat), timer and notes.
+*Now playing* shows the Windows song (Spotify, browser…) and, in edit mode, buttons to pause and
+skip. *World clock* shows up to 6 Windows time zones, with daylight saving; each one takes the name
+you want.
+
+**Menu.** Tabs are grouped (Activity, Customize, Tools, Advanced); hovering one tells you what is
+inside. `Ctrl+K` or «Search settings» finds a setting by Spanish or English words and opens its tab
+or plugin. Home has eight quick toggles, and the first time a four-step guide shows up that ends by
+picking the panel background.
+
+**Panel background** (Appearance): night blue, midnight, graphite or light. Button text switches to
+white or black, whichever reads better on the accent, and the accent is darkened on the light
+background when it needs to be to stay readable.
+
+**New effects** (Appearance → Ambience and mouse): fireflies and petals, and «Who is speaking, with a
+glow», two rings that pulse around the avatar of whoever is speaking in the voice list (needs voice
+connected).
+
+**Calls** (own tab): with voice connected, it saves every call of 15 seconds or more: channel,
+server, time, length and who was there. It shows the current call, the calls and time of the last 7
+days, who you spend the most time with and the history by day. Saved in `calls.jsonl`.
+
+**Statistics** (own tab): counts new messages in the channels Discord loads, from the cache Discord
+keeps on your PC. It shows today's and the last 7 days' messages (yours apart), a chart of the last
+30 days, the hours you write at and the servers and people with the most messages. Saved in
+`stats.json`; the delete button asks for a second click.
+
+**Keyword alerts** (plugin): an alert when a new message says one of your words or phrases, as a
+whole word and ignoring case and accents. It does not alert for your own messages or ones older than
+10 minutes, and it can ignore bots. The last 5 show up in the plugin.
 
 **Emojis and stickers** (its own tab):
 - Pick a server from the list (same order and icons as your bar) and see its emojis and stickers
@@ -275,7 +305,7 @@ key; `cargo test` fails if a table is missing a text, has an extra one or change
 Everything is saved in `%APPDATA%\Horizon dsOverlay` (if `%APPDATA%\DiscordOverlay` existed, it
 is renamed the first time). The Client Secret, the bot token and the voice authorisation are
 stored encrypted with DPAPI: only your Windows user can decrypt them. The channel register is
-`known_channels.json`. Translations are requested from Google Translate, and only when you use
+`known_channels.json`, the calls `calls.jsonl` and the statistics `stats.json`. Translations are requested from Google Translate, and only when you use
 them. Name style fonts are downloaded from Google Fonts and emojis from Twemoji (jsDelivr): only
 the font name or the emoji code, nothing from your account. Update checks read `version.txt`
 from the GitHub repository and send nothing of yours.
@@ -291,10 +321,12 @@ Debug-only variables (debug build; in release they do nothing):
 
 | Variable | Effect |
 |---|---|
-| `HZ_TAB=n` | Opens the panel on tab n: 0 Home, 1 Log, 2 Friends, 3 Hidden channels, 4 Plugins, 5 Appearance, 6 Overlay and widgets, 7 Island, 8 Detection, 9 Discord application, 10 Rich Presence, 11 Simulated game, 12 Commands, 13 Emojis and stickers, 14 Utilities, 15 Settings |
+| `HZ_TAB=n` | Opens the panel on tab n: 0 Home, 1 Log, 2 Friends, 3 Hidden channels, 4 Calls, 5 Statistics, 6 Plugins, 7 Appearance, 8 Overlay and widgets, 9 Island, 10 Commands, 11 Emojis and stickers, 12 Utilities, 13 Discord application, 14 Rich Presence, 15 Simulated game, 16 Detection, 17 Settings |
 | `HZ_EMOJI_SRC=n` | In Emojis and stickers, picks server n of the list |
 | `HZ_EMOJI_DL=path` | In Emojis and stickers, downloads the whole chosen server once to that folder |
-| `HZ_PLUGIN_OPEN=id` | Opens a plugin's settings (`hidden`, `peek`, `logger`, `animate`, `tools`, `narrator`, `links`) |
+| `HZ_PLUGIN_OPEN=id` | Opens a plugin's settings (`hidden`, `peek`, `logger`, `animate`, `tools`, `narrator`, `boost`, `words`, `links`) |
+| `HZ_NO_GUIDE=1` | Does not show the first-run guide |
+| `HZ_PALETTE=text` | Opens the settings search with that text typed |
 | `HZ_NO_PANEL=1` | Does not open the panel |
 | `HZ_PANEL_OFFSCREEN=1` | Opens the panel off the screen and without taking focus (for screenshots) |
 | `HZ_DATA_DIR=path` | Uses another data folder |

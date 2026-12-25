@@ -15,6 +15,8 @@ pub enum ToastKind {
     Edited,
     /// Amistades, servidores, nombres.
     Social,
+    /// Un mensaje dice una de tus palabras.
+    Keyword,
 }
 
 pub struct Toast {
@@ -91,6 +93,8 @@ pub struct Runtime {
     pub boost_rpc_error: String,
     /// Último clic derecho dentro de Discord (píxeles de pantalla), para la tarjeta de volumen.
     pub right_click: Option<[i32; 2]>,
+    /// Últimos avisos por palabras (el más reciente primero).
+    pub word_hits: Vec<crate::activity::WordHit>,
     pub adorn: crate::uia::Adorn,
     /// Desplazamiento medido desde la última lectura completa en cada lista con scroll
     /// (modo ultrarrápido): (generación de `adorn` a la que se aplica, [(lista, dy)]).

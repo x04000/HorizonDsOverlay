@@ -68,12 +68,22 @@ A piece at the top or bottom of the window, like a Mac notch, that grows when so
 
 <img src="docs/img/en/appearance.png" width="520" align="right" alt="Appearance tab with the colour themes">
 
+- Panel background: night blue, midnight, graphite or light.
 - Themes: Horizon, Aurora, Sakura, Amber, Violet or two colours of your own.
 - Window frame, click ripple and transitions when you change channel.
 - Sparks or trails while you type and an effect when you send.
-- Snow or stars, a mouse trail and your own cursor inside Discord.
+- Snow, stars, fireflies or petals, a mouse trail and your own cursor inside Discord.
+- A pulsing glow around whoever is speaking in the voice list.
 
 <br clear="right">
+
+### Your activity
+
+- **Call history**: who you were with in each voice channel, when and for how long, and who you spend the most time with.
+- **Statistics**: messages per day over the last 30 days, the hours you write at, and the servers and people with the most messages.
+- **Keyword alerts**: an alert when a new message says your name, a game or a topic you care about.
+
+It all comes from what Discord already keeps on your PC and it stays on your PC.
 
 ### Simulated game
 
@@ -91,7 +101,8 @@ Pick a game Discord knows, by its ID or by name.
 
 ### And also
 
-- **Widgets**: voice, live log, clock, CPU and RAM, timer, notes and snippets.
+- **Easier menu**: `Ctrl+K` searches any setting, the menu is grouped, Home has quick toggles and a short guide shows up the first time.
+- **Widgets**: voice, live log, now playing, world clock, clock, CPU and RAM, timer, notes and snippets.
 - **Commands in any DM** with your own Discord application: `/timestamp`, `/remind`, `/poll`, `/translate`, `/convert` and more.
 - **Emojis and stickers**: download a server's set or copy them to another server with your bot.
 - **Clean links**: copied links lose their trackers and switch to a domain that embeds.

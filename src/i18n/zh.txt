@@ -247,7 +247,6 @@ Editado	已编辑
 Editados	已编辑
 Editar overlay	编辑叠加层
 Efectos que se pintan encima de la ventana de Discord.	在 Discord 窗口上方绘制的效果。
-El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	强调色太暗:按钮上的(深色)文字几乎看不清。请选更亮的颜色。
 El bot no está conectado.	机器人未连接。
 El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	聊天以一个从中心扩大的菱形打开,带有所选颜色的边框和拖尾。
 El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	“正在玩”后面显示的名称是你的应用名称。图片在 Developer Portal 的“Rich Presence → Art Assets”中上传;这里用它的键名。
@@ -400,7 +399,6 @@ Lista de amigos	好友列表
 Lista de miembros, canales de voz y llamadas	成员列表、语音频道和通话
 Listo	完成
 Llamada	通话
-Lo detectado	检测到的内容
 Lo guarda en Utilidades → Guardados	保存到 工具 → 已保存
 Lo que incluye	包含内容
 Lo que pase con la app cerrada se detecta al volver a abrirla.	应用关闭期间发生的事,会在重新打开时检测到。
@@ -1150,3 +1148,117 @@ La descarga no coincide con su huella SHA-256: no se ha usado.	下载内容与�
 No se pudo escribir en la carpeta de Horizon: {}	无法写入 Horizon 的文件夹：{}
 No se pudo abrir la versión nueva: {}	无法打开新版本：{}
 Horizon se ha actualizado a la versión {}	Horizon 已更新到版本 {}
++1 día	+1天
+Accesos rápidos	快捷开关
+Actividad	动态
+Actividad: lo que Horizon ha visto (mensajes borrados, amigos, llamadas, estadísticas). Personalizar: plugins, apariencia, widgets e isla. Herramientas: comandos, emojis y utilidades. Avanzado: tu aplicación de Discord y la detección. Pasa el ratón por una pestaña para ver qué hay dentro.	动态：Horizon 看到的内容（已删除的消息、好友、通话、统计）。个性化：插件、外观、小组件和灵动岛。工具：命令、表情和实用工具。高级：你的 Discord 应用和检测。把鼠标移到标签上可以看到里面有什么。
+Anterior	上一首
+Arrástralo para moverlo	拖动来移动
+Atajos que conviene saber	值得记住的快捷键
+Atrás	上一步
+Avanzado	高级
+Avisos por palabras	关键词提醒
+Azul noche	夜蓝
+Aún no hay palabras. Añade la primera arriba.	还没有关键词。在上面添加第一个。
+Bienvenido a Horizon	欢迎使用 Horizon
+Borrar el historial	删除历史
+Borrar las estadísticas	删除统计
+Buscar ajustes	搜索设置
+Buscar ciudad o UTC+9	搜索城市或 UTC+9
+Caben 6 zonas: quita una para añadir otra.	最多 6 个时区：删除一个才能再添加。
+Canales que no puedes ver y quién habla en ellos	你看不到的频道以及谁在里面说话
+Claro	浅色
+Comandos de barra para usar en cualquier chat	可在任何聊天中使用的斜杠命令
+Con quién estuviste en cada canal de voz, cuándo y cuánto tiempo. Se guarda solo en tu PC.	你在每个语音频道和谁在一起、什么时候、多长时间。只保存在你的电脑上。
+Con quién estuviste en llamada y cuánto tiempo	你和谁通话过、多长时间
+Con quién más	最常一起的人
+Contar mensajes	统计消息
+Ctrl+K busca cualquier ajuste. Ctrl+Shift+P abre o cierra este panel. Ctrl+Shift+O deja mover los widgets que hay encima de Discord. Horizon sigue en la bandeja, junto al reloj, aunque cierres esta ventana.	Ctrl+K 搜索任何设置。Ctrl+Shift+P 打开或关闭此面板。Ctrl+Shift+O 可以移动 Discord 上方的小组件。即使关闭此窗口，Horizon 仍在时钟旁的托盘里运行。
+Cuenta los mensajes nuevos de los canales que Discord carga (los que abres y los que te llegan). Los antiguos que aparecen al subir en un chat no cuentan.	统计 Discord 加载的频道（你打开的和收到消息的）中的新消息。在聊天中向上滚动出现的旧消息不计入。
+Cómo lee Horizon la ventana de Discord	Horizon 如何读取 Discord 窗口
+Descargar o copiar emojis de un servidor	下载或复制服务器的表情
+Desde cuándo sois amigos y quién se fue	你们何时成为好友以及谁离开了
+Dos anillos que laten alrededor del avatar de quien habla en la lista de voz, por fuera del anillo verde de Discord. Necesita la voz conectada.	在语音列表中正在说话的人的头像周围，Discord 绿色圆环外侧有两个跳动的光环。需要连接语音。
+El fondo de esta ventana y de las tarjetas que Horizon pinta sobre Discord.	此窗口以及 Horizon 在 Discord 上绘制的卡片的背景。
+El menú de la izquierda	左侧菜单
+El texto de los botones pasa a blanco o negro según cuál se lea mejor sobre tu acento.	按钮文字会根据强调色自动变为更易读的白色或黑色。
+Elige cómo se ve el panel	选择面板的外观
+Elige zonas en el panel, Overlay y widgets	在面板的“叠加层和小组件”中选择时区
+Empezar	开始使用
+En llamada, 7 días	通话时长（7 天）
+Enciende «Contar mensajes» para empezar.	打开“统计消息”即可开始。
+Enseñar en el perfil un juego que no estás jugando	在资料中显示你没在玩的游戏
+Entra en un canal de voz con Discord abierto: al salir, la llamada aparece aquí.	在打开 Discord 的情况下加入语音频道：离开后，通话会显示在这里。
+Estadísticas	统计
+Fondo del panel	面板背景
+Funciones extra que se encienden una a una	逐个开启的额外功能
+Grafito	石墨
+Guardar el historial de llamadas	保存通话历史
+Historial	历史
+Historial de llamadas	通话历史
+Hora en el mundo	世界时钟
+Horizon dibuja funciones extra encima de Discord sin tocar Discord: no cambia sus archivos, no lee su memoria ni usa tu cuenta. Este panel es donde se enciende y se ajusta todo.	Horizon 在 Discord 上方绘制额外功能，但不碰 Discord：不修改它的文件，不读取它的内存，也不使用你的账号。所有功能都在这个面板里开启和调整。
+Idioma, arranque, actualizaciones y atajos	语言、启动、更新和快捷键
+La canción de Spotify, el navegador o el reproductor de Windows. En modo edición trae botones para pausar y cambiar.	来自 Spotify、浏览器或 Windows 播放器的歌曲。在编辑模式下有暂停和切歌按钮。
+La hora de otras ciudades, con los cambios de horario de verano de Windows.	其他城市的时间，按 Windows 的夏令时规则自动调整。
+La isla de arriba: música, llamada y avisos	顶部的灵动岛：音乐、通话和提醒
+La voz no está conectada, así que Horizon no ve tus llamadas. Se conecta con tu aplicación de Discord.	语音未连接，所以 Horizon 看不到你的通话。语音通过你的 Discord 应用连接。
+Llamadas	通话
+Llamadas, 7 días	通话次数（7 天）
+Lo que sale en tu perfil como actividad	在你的资料中显示为动态的内容
+Lo que suena	正在播放
+Luciérnagas	萤火虫
+Marco	边框
+Medianoche	午夜
+Mensajes borrados en el chat	聊天中的已删除消息
+Mensajes borrados y editados, y cambios de amigos	已删除和编辑的消息，以及好友变化
+Mensajes hoy	今天的消息
+Mensajes por día, últimos 30 días	每天的消息数（最近 30 天）
+Mensajes, 7 días	消息（7 天）
+Nada coincide. Prueba con otra palabra, en español o en inglés.	没有匹配项。试试别的词（西班牙语或英语）。
+Ninguna zona coincide.	没有匹配的时区。
+No avisar de mensajes de bots	不提醒机器人的消息
+No suena nada	没有在播放
+Overlay sobre Discord	Discord 上的叠加层
+Palabra o frase	词或短语
+Partículas	粒子
+Personalizar	个性化
+Personas con más mensajes en los canales que ves (sin bots ni tú).	在你看到的频道中消息最多的人（不含机器人和你自己）。
+Puedes cambiarlo cuando quieras en Apariencia.	你可以随时在“外观”中更改。
+Pulsa otra vez para borrar	再点一次即删除
+Puntos de luz que flotan despacio y se encienden y apagan, cada uno a su ritmo.	光点缓缓飘动，按各自的节奏忽明忽暗。
+Pétalos	花瓣
+Pétalos que caen girando y se mecen, con los colores del tema.	主题配色的花瓣旋转着、摇曳着落下。
+Quién escribe más	谁发消息最多
+Quién habla, con brillo	说话的人带光环
+Reproducir	播放
+Resumen, accesos rápidos y tu perfil	概览、快捷开关和你的资料
+Saltar la guía	跳过引导
+Servidores con más mensajes	消息最多的服务器
+Siguiente	下一步
+Solo tú	只有你
+Solo ve los mensajes de los canales que Discord carga: los que tienes abiertos y los que le llegan mientras está abierto.	只能看到 Discord 加载的频道中的消息：你打开的，以及 Discord 打开期间收到消息的。
+Temas, marco, cursor y efectos sobre Discord	主题、边框、光标和 Discord 上的效果
+Tiempo total en el mismo canal que tú (de las llamadas guardadas).	与你在同一频道的总时长（来自已保存的通话）。
+Todavía no hay datos	还没有数据
+Todavía no hay llamadas guardadas	还没有保存的通话
+Traductor, recordatorios, snippets y más	翻译、提醒、文本片段等
+Tu actividad a partir de los mensajes que Discord guarda en tu PC. No se pide nada a Discord ni se envía nada.	根据 Discord 保存在你电脑上的消息统计你的动态。不向 Discord 请求任何内容，也不发送任何内容。
+Tu actividad por días, servidores y personas	按天、服务器和人统计的动态
+Tu aplicación de Discord para el bot y la presencia	用于机器人和状态的 Discord 应用
+Tus mensajes por hora del día, desde que se cuentan.	自开始统计以来，你每个小时段的消息数。
+Tuyos y de los demás, en los canales que Discord cargó.	你和其他人的消息，来自 Discord 加载过的频道。
+Tuyos, 7 días	你的（7 天）
+Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	当新消息包含你设定的词（你的名字、某个游戏、某个话题）时提醒你。不区分大小写和重音。
+Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	在 Horizon 打开时使用 Discord：收到的消息会在这里统计。
+Widgets encima de Discord y avisos	Discord 上方的小组件和提醒
+{} de {} encendidos	已开启 {} / {}
+{} llamadas	{} 次通话
+{} mensajes	{} 条消息
+«{}» en {}: {}: {}	“{}” 出现在 {}：{}：{}
+¿A qué hora escribes?	你几点发消息？
+¿Qué buscas? Volumen, tema, isla, idioma…	你要找什么？音量、主题、灵动岛、语言…
+Últimos avisos	最近的提醒
+↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ 移动 · Enter 前往 · Esc 关闭
+−1 día	−1天
+Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	与语音小组件使用相同的数据来源，所以需要连接语音。少于 15 秒的通话不会保存。

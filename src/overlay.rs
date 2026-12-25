@@ -3,7 +3,7 @@
 //! widgets, escribir notas o pegar snippets.
 
 use crate::state::{ServiceStatus, SharedRef, ToastKind};
-use crate::theme::{self, ic, accent, TEXT};
+use crate::theme::{self, ic, accent, col_text};
 use crate::win;
 use eframe::egui::{self, pos2, vec2, Color32, CornerRadius, Id, Margin, Pos2, Stroke, Vec2, ViewportCommand};
 use std::collections::HashMap;
@@ -179,7 +179,7 @@ impl Overlay {
                 .interactable(false)
                 .show(ctx, |ui| {
                     widget_frame(1.0).fill(accent()).show(ui, |ui| {
-                        ui.label(theme::icon_text(ic::EDIT, tr!("Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar."), 14.0, theme::ON_ACCENT));
+                        ui.label(theme::icon_text(ic::EDIT, tr!("Modo edición: arrastra los widgets. Ctrl+Shift+O para terminar."), 14.0, theme::col_on_accent()));
                     });
                 });
         }
@@ -253,6 +253,17 @@ impl Overlay {
             if cfg.clock {
                 widget("clock", ctx, &mut |ui| clock_ui(ui, cfg.seconds));
             }
+            if cfg.world {
+                widget("world", ctx, &mut |ui| world_ui(ui, &cfg.world_zones, interactive));
+                ctx.request_repaint_after(Duration::from_secs(20));
+            }
+            if cfg.now_playing {
+                let media = shared.rt().media.clone();
+                widget("music", ctx, &mut |ui| music_ui(ui, media.as_ref(), interactive));
+                if media.as_ref().is_some_and(|m| m.playing) {
+                    ctx.request_repaint_after(Duration::from_millis(500));
+                }
+            }
             if cfg.system {
                 widget("system", ctx, &mut |ui| {
                     ui.spacing_mut().item_spacing.y = 4.0;
@@ -260,10 +271,10 @@ impl Overlay {
                     ui.horizontal(|ui| {
                         ui.label(theme::muted("CPU"));
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                            ui.label(egui::RichText::new(format!("{:.0}%", stats.cpu)).color(TEXT));
+                            ui.label(egui::RichText::new(format!("{:.0}%", stats.cpu)).color(col_text()));
                         });
                     });
-                    bar(ui, stats.cpu / 100.0, if stats.cpu > 85.0 { theme::ERR } else { accent() });
+                    bar(ui, stats.cpu / 100.0, if stats.cpu > 85.0 { theme::col_err() } else { accent() });
                     ui.horizontal(|ui| {
                         ui.label(theme::muted("RAM"));
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -273,11 +284,11 @@ impl Overlay {
                                     stats.ram_used as f64 / 1e9,
                                     stats.ram_total as f64 / 1e9
                                 ))
-                                .color(TEXT),
+                                .color(col_text()),
                             );
                         });
                     });
-                    bar(ui, ram, if ram > 0.9 { theme::ERR } else { theme::indigo() });
+                    bar(ui, ram, if ram > 0.9 { theme::col_err() } else { theme::indigo() });
                 });
             }
             if cfg.status {
@@ -291,7 +302,7 @@ impl Overlay {
                         ui.horizontal(|ui| {
                             let (r, _) = ui.allocate_exact_size(vec2(8.0, 8.0), egui::Sense::hover());
                             ui.painter().circle_filled(r.center(), 4.0, theme::status_color(s));
-                            ui.label(egui::RichText::new(name).color(TEXT).size(13.0));
+                            ui.label(egui::RichText::new(name).color(col_text()).size(13.0));
                         });
                     }
                     if !interactive {
@@ -305,7 +316,7 @@ impl Overlay {
                 let hwnd = self.last_discord;
                 let shared2 = shared.clone();
                 widget("snippets", ctx, &mut |ui| {
-                    ui.label(theme::semibold(tr!("Snippets"), 13.5).color(TEXT));
+                    ui.label(theme::semibold(tr!("Snippets"), 13.5).color(col_text()));
                     if snippets.is_empty() {
                         ui.label(theme::muted(tr!("Añádelos en el panel")));
                     }
@@ -334,7 +345,7 @@ impl Overlay {
                     ui.horizontal(|ui| {
                         ui.label(theme::icon(ic::CLOCK, 18.0).color(accent()));
                         let txt = remaining.map(fmt_dur).unwrap_or_else(|| "--:--".into());
-                        ui.label(theme::semibold(txt, 24.0).color(TEXT));
+                        ui.label(theme::semibold(txt, 24.0).color(col_text()));
                     });
                     if let Some(r) = remaining {
                         bar(ui, 1.0 - r.as_secs_f32() / total.as_secs_f32().max(1.0), accent());
@@ -383,7 +394,7 @@ impl Overlay {
                 let mut notes = shared.cfg().notes.clone();
                 let mut changed = false;
                 widget("notes", ctx, &mut |ui| {
-                    ui.label(theme::semibold(tr!("Notas"), 13.5).color(TEXT));
+                    ui.label(theme::semibold(tr!("Notas"), 13.5).color(col_text()));
                     if interactive {
                         changed = ui
                             .add(egui::TextEdit::multiline(&mut notes).desired_rows(5).desired_width(WIDGET_W).frame(false))
@@ -391,7 +402,7 @@ impl Overlay {
                     } else if notes.trim().is_empty() {
                         ui.label(theme::muted(tr!("Ctrl+Shift+O para escribir")));
                     } else {
-                        ui.label(egui::RichText::new(&notes).color(TEXT).size(13.5));
+                        ui.label(egui::RichText::new(&notes).color(col_text()).size(13.5));
                     }
                 });
                 if changed {
@@ -419,7 +430,8 @@ impl Overlay {
         {
             let n = &cfg.notch;
             use crate::config::NotchInfo;
-            shared.media_wanted.store(notch_on && (n.auto_music || n.open.music || n.uses(NotchInfo::Music)), Ordering::Relaxed);
+            let widget_music = cfg.now_playing && cfg.enabled && !hidden && !strip;
+            shared.media_wanted.store(widget_music || notch_on && (n.auto_music || n.open.music || n.uses(NotchInfo::Music)), Ordering::Relaxed);
             let timer = match (self.timer_end, self.timer_paused) {
                 (_, Some(p)) => Some((p, self.timer_total, true)),
                 (Some(end), None) => Some((end.saturating_duration_since(Instant::now()), self.timer_total, false)),
@@ -477,11 +489,11 @@ fn voice_ui(ui: &mut egui::Ui, v: &crate::voice::VoiceView) {
     ui.spacing_mut().item_spacing.y = 6.0;
     let title = if v.guild.is_empty() { v.channel.clone() } else { format!("{} · {}", v.channel, v.guild) };
     ui.horizontal(|ui| {
-        ui.label(theme::icon(ic::VOLUME, 12.0).color(theme::MUTED));
+        ui.label(theme::icon(ic::VOLUME, 12.0).color(theme::col_muted()));
         // Tiempo que llevas en el canal (CallTimer).
         if let Some(since) = v.since {
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                ui.label(egui::RichText::new(fmt_dur(since.elapsed())).color(TEXT).size(12.0).monospace());
+                ui.label(egui::RichText::new(fmt_dur(since.elapsed())).color(col_text()).size(12.0).monospace());
                 ui.add(egui::Label::new(theme::muted(title).size(12.0)).truncate());
             });
         } else {
@@ -499,18 +511,18 @@ fn voice_ui(ui: &mut egui::Ui, v: &crate::voice::VoiceView) {
             let initial: String = m.name.chars().find(|c| c.is_alphanumeric()).map(|c| c.to_uppercase().collect()).unwrap_or_default();
             ui.painter().text(r.center(), egui::Align2::CENTER_CENTER, initial, egui::FontId::proportional(12.0), Color32::WHITE);
             if m.speaking {
-                ui.painter().circle_stroke(r.center(), 12.0, Stroke::new(2.0, theme::OK));
-                ui.painter().circle_stroke(r.center(), 14.5, Stroke::new(1.0, theme::OK.gamma_multiply(0.35)));
+                ui.painter().circle_stroke(r.center(), 12.0, Stroke::new(2.0, theme::col_ok()));
+                ui.painter().circle_stroke(r.center(), 14.5, Stroke::new(1.0, theme::col_ok().gamma_multiply(0.35)));
             }
-            let name_color = role.unwrap_or(TEXT);
+            let name_color = role.unwrap_or(col_text());
             let name_color = if m.speaking { name_color } else { name_color.gamma_multiply(0.82) };
             let txt = if m.speaking { theme::semibold(&m.name, 14.0) } else { egui::RichText::new(&m.name).size(14.0) };
             ui.add(egui::Label::new(txt.color(name_color)).truncate());
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 if m.deaf {
-                    ui.label(theme::icon(ic::DEAF, 13.0).color(theme::ERR)).on_hover_text(tr!("Ensordecido"));
+                    ui.label(theme::icon(ic::DEAF, 13.0).color(theme::col_err())).on_hover_text(tr!("Ensordecido"));
                 } else if m.muted {
-                    ui.label(theme::icon(ic::MIC_OFF, 13.0).color(theme::ERR)).on_hover_text(tr!("Silenciado"));
+                    ui.label(theme::icon(ic::MIC_OFF, 13.0).color(theme::col_err())).on_hover_text(tr!("Silenciado"));
                 }
             });
         });
@@ -520,18 +532,18 @@ fn voice_ui(ui: &mut egui::Ui, v: &crate::voice::VoiceView) {
 fn feed_ui(ui: &mut egui::Ui, feed: &[crate::dcache::LogEntry]) {
     use crate::dcache::LogKind;
     ui.spacing_mut().item_spacing.y = 4.0;
-    ui.label(theme::semibold(tr!("Registro"), 13.5).color(TEXT));
+    ui.label(theme::semibold(tr!("Registro"), 13.5).color(col_text()));
     if feed.is_empty() {
         ui.label(theme::muted(tr!("Sin borrados ni ediciones recientes")));
     }
     for e in feed {
         let (icon, color) = match e.kind {
-            LogKind::Deleted => (ic::DELETE, theme::ERR),
-            LogKind::Edited => (ic::EDIT, theme::WARN),
+            LogKind::Deleted => (ic::DELETE, theme::col_err()),
+            LogKind::Edited => (ic::EDIT, theme::col_warn()),
         };
         ui.horizontal(|ui| {
             ui.label(theme::icon(icon, 12.0).color(color));
-            ui.add(egui::Label::new(theme::semibold(&e.author, 13.0).color(TEXT)).truncate());
+            ui.add(egui::Label::new(theme::semibold(&e.author, 13.0).color(col_text())).truncate());
         });
         ui.add(egui::Label::new(theme::muted(&e.channel).size(11.5)).truncate());
         let body = match (&e.kind, &e.new_content) {
@@ -544,8 +556,71 @@ fn feed_ui(ui: &mut egui::Ui, feed: &[crate::dcache::LogEntry]) {
             _ => e.content.clone(),
         };
         let short: String = body.chars().take(140).collect();
-        ui.label(egui::RichText::new(short).color(TEXT.gamma_multiply(0.9)).size(13.0));
+        ui.label(egui::RichText::new(short).color(col_text().gamma_multiply(0.9)).size(13.0));
         ui.add_space(2.0);
+    }
+}
+
+/// «Hora en el mundo»: una fila por zona, con «+1 día» / «−1 día» si la fecha no es la tuya.
+fn world_ui(ui: &mut egui::Ui, zones: &[(String, String)], interactive: bool) {
+    ui.spacing_mut().item_spacing.y = 3.0;
+    if zones.is_empty() {
+        ui.label(theme::muted(tr!("Elige zonas en el panel, Overlay y widgets")).size(12.5));
+        return;
+    }
+    for (key, label) in zones.iter().take(6) {
+        let Some(zone) = crate::worldclock::find(key) else { continue };
+        let Some((h, m, days)) = crate::worldclock::now_in(zone) else { continue };
+        ui.horizontal(|ui| {
+            ui.label(egui::RichText::new(label).color(theme::col_text()).size(13.0));
+            if days != 0 {
+                ui.label(theme::muted(if days > 0 { tr!("+1 día") } else { tr!("−1 día") }).size(11.5));
+            }
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                ui.label(egui::RichText::new(format!("{h:02}:{m:02}")).color(theme::col_text()).size(15.0).monospace());
+            });
+        });
+    }
+    if interactive {
+        ui.label(theme::muted(tr!("Arrástralo para moverlo")).size(11.0));
+    }
+}
+
+/// «Lo que suena»: título, artista y progreso; con el overlay en modo edición, los controles.
+fn music_ui(ui: &mut egui::Ui, media: Option<&crate::media::Media>, interactive: bool) {
+    ui.spacing_mut().item_spacing.y = 3.0;
+    let Some(m) = media else {
+        ui.label(theme::icon_text(ic::MUSIC, tr!("No suena nada"), 13.0, theme::col_muted()));
+        return;
+    };
+    ui.horizontal(|ui| {
+        ui.label(theme::icon(ic::MUSIC, 14.0).color(if m.playing { accent() } else { theme::col_muted() }));
+        let mut job = egui::text::LayoutJob::single_section(m.title.clone(), egui::TextFormat::simple(egui::FontId::proportional(13.5), theme::col_text()));
+        job.wrap = egui::text::TextWrapping::truncate_at_width(ui.available_width());
+        ui.label(job);
+    });
+    if !m.artist.is_empty() {
+        ui.label(theme::muted(&m.artist).size(12.0));
+    }
+    if let Some((pos, len)) = m.position() {
+        if len > 0.0 {
+            bar(ui, (pos / len) as f32, accent());
+        }
+    }
+    if interactive {
+        ui.horizontal(|ui| {
+            use crate::media::{command, Cmd};
+            if ui.small_button(theme::icon(ic::PREV, 12.0)).on_hover_text(tr!("Anterior")).clicked() {
+                command(Cmd::Prev);
+            }
+            let (g, label) = if m.playing { (ic::PAUSE, tr!("Pausar")) } else { (ic::PLAY, tr!("Reproducir")) };
+            if ui.small_button(theme::icon(g, 12.0)).on_hover_text(label).clicked() {
+                command(Cmd::Toggle);
+            }
+            if ui.small_button(theme::icon(ic::NEXT, 12.0)).on_hover_text(tr!("Siguiente")).clicked() {
+                command(Cmd::Next);
+            }
+        });
     }
 }
 
@@ -553,7 +628,7 @@ fn clock_ui(ui: &mut egui::Ui, seconds: bool) {
     let now = chrono::Local::now();
     ui.spacing_mut().item_spacing.y = 0.0;
     let time = if seconds { now.format("%H:%M:%S") } else { now.format("%H:%M") };
-    ui.label(theme::semibold(time.to_string(), 30.0).color(TEXT));
+    ui.label(theme::semibold(time.to_string(), 30.0).color(col_text()));
     ui.label(theme::muted(date_text(now)));
 }
 
@@ -600,10 +675,11 @@ fn draw_toasts(ctx: &egui::Context, toasts: &[(String, ToastKind, f32)], screen:
                 // El icono y su color dicen de qué tipo es el aviso.
                 let (glyph, color) = match kind {
                     ToastKind::Info => (ic::INFO, accent()),
-                    ToastKind::Success => (ic::CHECK, theme::OK),
-                    ToastKind::Alert => (ic::BELL, theme::WARN),
-                    ToastKind::Deleted => (ic::DELETE, theme::ERR),
-                    ToastKind::Edited => (ic::EDIT, theme::WARN),
+                    ToastKind::Success => (ic::CHECK, theme::col_ok()),
+                    ToastKind::Alert => (ic::BELL, theme::col_warn()),
+                    ToastKind::Keyword => (ic::TAG, accent()),
+                    ToastKind::Deleted => (ic::DELETE, theme::col_err()),
+                    ToastKind::Edited => (ic::EDIT, theme::col_warn()),
                     ToastKind::Social => (ic::PEOPLE, accent()),
                 };
                 ui.scope(|ui| {
@@ -612,7 +688,7 @@ fn draw_toasts(ctx: &egui::Context, toasts: &[(String, ToastKind, f32)], screen:
                         ui.set_width(332.0);
                         ui.horizontal(|ui| {
                             ui.label(theme::icon(glyph, 15.0).color(color));
-                            ui.add(egui::Label::new(egui::RichText::new(text).color(TEXT).size(14.0)).wrap());
+                            ui.add(egui::Label::new(egui::RichText::new(text).color(col_text()).size(14.0)).wrap());
                         });
                     });
                 });

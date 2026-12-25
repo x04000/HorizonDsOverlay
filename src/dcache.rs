@@ -1357,10 +1357,37 @@ impl Watcher {
         }
 
         // Nuevos o modificados
-        let changed: Vec<String> = new_rows.iter().filter(|(k, m)| self.rows.get(*k) != Some(m)).map(|(k, _)| k.clone()).collect();
+        let mut changed: Vec<String> = new_rows.iter().filter(|(k, m)| self.rows.get(*k) != Some(m)).map(|(k, _)| k.clone()).collect();
+        // Del más antiguo al más nuevo: las estadísticas cuentan cada canal por su id más alto visto.
+        changed.sort_by_key(|k| split_key(k).map(|(_, id)| id).unwrap_or(0));
         for k in changed {
             let Some(v) = db.get("messages", &k) else { continue };
             let snap = snap_of(&v);
+            if !self.msgs.contains_key(&k) {
+                // Mensaje que aparece por primera vez: estadísticas y avisos por palabras.
+                if let Some((ch, mid)) = split_key(&k) {
+                    let (label, dm) = db.channel_label(snap.guild, ch);
+                    let guild_name = snap.guild.and_then(|g| self.persisted.guilds.get(&g)).map(String::as_str);
+                    crate::activity::on_message(
+                        shared,
+                        &crate::activity::Seen {
+                            channel_id: ch,
+                            message_id: mid,
+                            guild_id: snap.guild,
+                            guild_name,
+                            channel: &label,
+                            dm,
+                            author_id: snap.author_id,
+                            author: &snap.author,
+                            bot: snap.bot,
+                            content: &snap.content,
+                            sent_at: &snap.sent_at,
+                            mine: snap.author_id == self.me,
+                            first_pass: self.first,
+                        },
+                    );
+                }
+            }
             if !self.first {
                 if let Some(old) = self.msgs.get(&k) {
                     if old.content != snap.content && !v["edited_timestamp"].is_null() && !old.content.is_empty() {

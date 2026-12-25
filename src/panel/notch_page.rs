@@ -4,7 +4,7 @@ use super::{Panel, NotchPreview};
 use crate::config::{BorderStyle, BrandColors, NotchAlign, NotchEdge, NotchFill, NotchIcon, NotchInfo, NotchShape};
 use crate::notch::Mode;
 use crate::state::{SharedRef, ToastKind};
-use crate::theme::{self, card, ic, muted, section, toggle_row, TEXT, WARN};
+use crate::theme::{self, card, ic, muted, section, toggle_row, col_text, col_warn};
 use eframe::egui::{self, pos2, vec2, Color32, Rect, RichText, Ui};
 
 /// Opciones de los huecos de la isla recogida, en el orden del desplegable.
@@ -25,7 +25,7 @@ fn info_label(i: NotchInfo) -> &'static str {
 }
 
 fn label(ui: &mut Ui, text: &str) {
-    ui.add_sized(vec2(130.0, 22.0), egui::Label::new(RichText::new(text).color(TEXT)).wrap_mode(egui::TextWrapMode::Truncate));
+    ui.add_sized(vec2(130.0, 22.0), egui::Label::new(RichText::new(text).color(col_text())).wrap_mode(egui::TextWrapMode::Truncate));
 }
 
 /// Dos colores con «De … a …» (o uno solo).
@@ -33,9 +33,9 @@ fn colors_row(ui: &mut Ui, cols: &mut [[u8; 3]; 2], two: bool) {
     ui.horizontal(|ui| {
         label(ui, if two { tr!("Colores") } else { tr!("Color") });
         if two {
-            ui.label(RichText::new(tr!("De")).color(TEXT));
+            ui.label(RichText::new(tr!("De")).color(col_text()));
             ui.color_edit_button_srgb(&mut cols[0]);
-            ui.label(RichText::new("a").color(TEXT));
+            ui.label(RichText::new("a").color(col_text()));
             ui.color_edit_button_srgb(&mut cols[1]);
             if theme::secondary(ui, Some(ic::SWITCH), tr!("Invertir")).clicked() {
                 cols.swap(0, 1);
@@ -63,7 +63,7 @@ fn voice_note(ui: &mut Ui, shared: &SharedRef) {
         }
         _ => {
             let why = if err.trim().is_empty() { tr!("está desactivada").to_string() } else { err };
-            ui.label(RichText::new(tr!("Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}", why)).color(WARN).size(12.5));
+            ui.label(RichText::new(tr!("Las llamadas salen con la conexión de voz de «Aplicación de Discord», y ahora no está activa: {}", why)).color(col_warn()).size(12.5));
         }
     }
 }
@@ -88,7 +88,7 @@ impl Panel {
             toggle_row(ui, tr!("Usar la isla"), tr!("Desactivada por defecto. Todo lo de esta página se ve aquí abajo aunque esté apagada."), &mut n.enabled);
             ui.separator();
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Vista previa")).color(TEXT));
+                ui.label(RichText::new(tr!("Vista previa")).color(col_text()));
                 let mut i = match self.notch_preview.mode {
                     Mode::Compact => 0,
                     Mode::Toast => 1,
@@ -192,7 +192,7 @@ impl Panel {
                     BrandColors::Theme => {}
                 }
                 if n.border == BorderStyle::Flow && !theme::motion() {
-                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: el borde se queda quieto.")).color(WARN).size(12.5));
+                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: el borde se queda quieto.")).color(col_warn()).size(12.5));
                 }
             }
             ui.separator();
@@ -265,10 +265,10 @@ impl Panel {
                 let name = std::path::Path::new(&path).file_name().map(|x| x.to_string_lossy().into_owned());
                 match &name {
                     Some(f) if std::path::Path::new(&path).is_file() => {
-                        ui.label(RichText::new(tr!("Imagen: {}", f)).color(TEXT));
+                        ui.label(RichText::new(tr!("Imagen: {}", f)).color(col_text()));
                     }
                     Some(f) => {
-                        ui.label(RichText::new(tr!("No se encuentra «{}»: se usa el logo de Horizon.", f)).color(WARN).size(12.5));
+                        ui.label(RichText::new(tr!("No se encuentra «{}»: se usa el logo de Horizon.", f)).color(col_warn()).size(12.5));
                     }
                     None => {
                         ui.label(muted(tr!("Sin imagen elegida: se usa el logo de Horizon.")));

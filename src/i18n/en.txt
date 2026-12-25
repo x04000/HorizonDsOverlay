@@ -247,7 +247,6 @@ Editado	Edited
 Editados	Edited
 Editar overlay	Edit overlay
 Efectos que se pintan encima de la ventana de Discord.	Effects drawn over the Discord window.
-El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	The accent is dark: button text (dark) will be hard to read. Pick a lighter colour.
 El bot no está conectado.	The bot is not connected.
 El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	The chat opens through a diamond that grows from the centre, with an edge and a trail in the chosen colour.
 El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	The name shown after «Playing» is your application's. Images are uploaded in «Rich Presence → Art Assets» in the Developer Portal; here you use their key.
@@ -400,7 +399,6 @@ Lista de amigos	Friend list
 Lista de miembros, canales de voz y llamadas	Member list, voice channels and calls
 Listo	Done
 Llamada	Call
-Lo detectado	What was detected
 Lo guarda en Utilidades → Guardados	Saves it in Utilities → Saved
 Lo que incluye	What it includes
 Lo que pase con la app cerrada se detecta al volver a abrirla.	Whatever happens while the app is closed is detected when you open it again.
@@ -1150,3 +1148,117 @@ La descarga no coincide con su huella SHA-256: no se ha usado.	The download does
 No se pudo escribir en la carpeta de Horizon: {}	Could not write to Horizon's folder: {}
 No se pudo abrir la versión nueva: {}	Could not open the new version: {}
 Horizon se ha actualizado a la versión {}	Horizon has been updated to version {}
++1 día	+1 day
+Accesos rápidos	Quick access
+Actividad	Activity
+Actividad: lo que Horizon ha visto (mensajes borrados, amigos, llamadas, estadísticas). Personalizar: plugins, apariencia, widgets e isla. Herramientas: comandos, emojis y utilidades. Avanzado: tu aplicación de Discord y la detección. Pasa el ratón por una pestaña para ver qué hay dentro.	Activity: what Horizon has seen (deleted messages, friends, calls, statistics). Customize: plugins, appearance, widgets and island. Tools: commands, emojis and utilities. Advanced: your Discord application and detection. Hover a tab to see what is inside.
+Anterior	Previous
+Arrástralo para moverlo	Drag it to move it
+Atajos que conviene saber	Shortcuts worth knowing
+Atrás	Back
+Avanzado	Advanced
+Avisos por palabras	Keyword alerts
+Azul noche	Night blue
+Aún no hay palabras. Añade la primera arriba.	No words yet. Add the first one above.
+Bienvenido a Horizon	Welcome to Horizon
+Borrar el historial	Delete the history
+Borrar las estadísticas	Delete the statistics
+Buscar ajustes	Search settings
+Buscar ciudad o UTC+9	Search a city or UTC+9
+Caben 6 zonas: quita una para añadir otra.	Up to 6 zones: remove one to add another.
+Canales que no puedes ver y quién habla en ellos	Channels you cannot see and who talks in them
+Claro	Light
+Comandos de barra para usar en cualquier chat	Slash commands to use in any chat
+Con quién estuviste en cada canal de voz, cuándo y cuánto tiempo. Se guarda solo en tu PC.	Who you were with in each voice channel, when and for how long. It is only kept on your PC.
+Con quién estuviste en llamada y cuánto tiempo	Who you were in calls with and for how long
+Con quién más	Who you talk with most
+Contar mensajes	Count messages
+Ctrl+K busca cualquier ajuste. Ctrl+Shift+P abre o cierra este panel. Ctrl+Shift+O deja mover los widgets que hay encima de Discord. Horizon sigue en la bandeja, junto al reloj, aunque cierres esta ventana.	Ctrl+K searches any setting. Ctrl+Shift+P opens or closes this panel. Ctrl+Shift+O lets you move the widgets on top of Discord. Horizon stays in the tray, next to the clock, even if you close this window.
+Cuenta los mensajes nuevos de los canales que Discord carga (los que abres y los que te llegan). Los antiguos que aparecen al subir en un chat no cuentan.	Counts new messages in the channels Discord loads (the ones you open and the ones that reach you). Old ones that show up when you scroll up in a chat do not count.
+Cómo lee Horizon la ventana de Discord	How Horizon reads the Discord window
+Descargar o copiar emojis de un servidor	Download or copy a server's emojis
+Desde cuándo sois amigos y quién se fue	How long you have been friends and who left
+Dos anillos que laten alrededor del avatar de quien habla en la lista de voz, por fuera del anillo verde de Discord. Necesita la voz conectada.	Two rings that pulse around the avatar of whoever is speaking in the voice list, outside Discord's green ring. Needs voice connected.
+El fondo de esta ventana y de las tarjetas que Horizon pinta sobre Discord.	The background of this window and of the cards Horizon draws over Discord.
+El menú de la izquierda	The menu on the left
+El texto de los botones pasa a blanco o negro según cuál se lea mejor sobre tu acento.	Button text switches to white or black, whichever reads better on your accent.
+Elige cómo se ve el panel	Choose how the panel looks
+Elige zonas en el panel, Overlay y widgets	Pick zones in the panel, Overlay and widgets
+Empezar	Get going
+En llamada, 7 días	In calls, 7 days
+Enciende «Contar mensajes» para empezar.	Turn on “Count messages” to start.
+Enseñar en el perfil un juego que no estás jugando	Show a game you are not playing on your profile
+Entra en un canal de voz con Discord abierto: al salir, la llamada aparece aquí.	Join a voice channel with Discord open: when you leave, the call shows up here.
+Estadísticas	Statistics
+Fondo del panel	Panel background
+Funciones extra que se encienden una a una	Extra features you turn on one by one
+Grafito	Graphite
+Guardar el historial de llamadas	Keep the call history
+Historial	History
+Historial de llamadas	Call history
+Hora en el mundo	World clock
+Horizon dibuja funciones extra encima de Discord sin tocar Discord: no cambia sus archivos, no lee su memoria ni usa tu cuenta. Este panel es donde se enciende y se ajusta todo.	Horizon draws extra features on top of Discord without touching Discord: it does not change its files, read its memory or use your account. This panel is where everything is turned on and adjusted.
+Idioma, arranque, actualizaciones y atajos	Language, startup, updates and shortcuts
+La canción de Spotify, el navegador o el reproductor de Windows. En modo edición trae botones para pausar y cambiar.	The song from Spotify, the browser or the Windows player. In edit mode it has buttons to pause and skip.
+La hora de otras ciudades, con los cambios de horario de verano de Windows.	The time in other cities, with Windows' daylight saving changes.
+La isla de arriba: música, llamada y avisos	The island at the top: music, call and alerts
+La voz no está conectada, así que Horizon no ve tus llamadas. Se conecta con tu aplicación de Discord.	Voice is not connected, so Horizon cannot see your calls. It connects with your Discord application.
+Llamadas	Calls
+Llamadas, 7 días	Calls, 7 days
+Lo que sale en tu perfil como actividad	What shows on your profile as activity
+Lo que suena	Now playing
+Luciérnagas	Fireflies
+Marco	Border
+Medianoche	Midnight
+Mensajes borrados en el chat	Deleted messages in the chat
+Mensajes borrados y editados, y cambios de amigos	Deleted and edited messages, and friend changes
+Mensajes hoy	Messages today
+Mensajes por día, últimos 30 días	Messages per day, last 30 days
+Mensajes, 7 días	Messages, 7 days
+Nada coincide. Prueba con otra palabra, en español o en inglés.	Nothing matches. Try another word, in Spanish or English.
+Ninguna zona coincide.	No zone matches.
+No avisar de mensajes de bots	Do not alert for bot messages
+No suena nada	Nothing is playing
+Overlay sobre Discord	Overlay on Discord
+Palabra o frase	Word or phrase
+Partículas	Particles
+Personalizar	Customize
+Personas con más mensajes en los canales que ves (sin bots ni tú).	People with the most messages in the channels you see (no bots, not you).
+Puedes cambiarlo cuando quieras en Apariencia.	You can change it any time in Appearance.
+Pulsa otra vez para borrar	Click again to delete
+Puntos de luz que flotan despacio y se encienden y apagan, cada uno a su ritmo.	Points of light that float slowly and glow on and off, each at its own pace.
+Pétalos	Petals
+Pétalos que caen girando y se mecen, con los colores del tema.	Petals that fall spinning and swaying, in the theme colors.
+Quién escribe más	Who writes the most
+Quién habla, con brillo	Who is speaking, with a glow
+Reproducir	Play
+Resumen, accesos rápidos y tu perfil	Overview, quick access and your profile
+Saltar la guía	Skip the guide
+Servidores con más mensajes	Servers with the most messages
+Siguiente	Next
+Solo tú	Just you
+Solo ve los mensajes de los canales que Discord carga: los que tienes abiertos y los que le llegan mientras está abierto.	It only sees messages in the channels Discord loads: the ones you have open and the ones that arrive while it is open.
+Temas, marco, cursor y efectos sobre Discord	Themes, border, cursor and effects on Discord
+Tiempo total en el mismo canal que tú (de las llamadas guardadas).	Total time in the same channel as you (from saved calls).
+Todavía no hay datos	No data yet
+Todavía no hay llamadas guardadas	No saved calls yet
+Traductor, recordatorios, snippets y más	Translator, reminders, snippets and more
+Tu actividad a partir de los mensajes que Discord guarda en tu PC. No se pide nada a Discord ni se envía nada.	Your activity, from the messages Discord keeps on your PC. Nothing is requested from Discord and nothing is sent.
+Tu actividad por días, servidores y personas	Your activity by day, server and person
+Tu aplicación de Discord para el bot y la presencia	Your Discord application for the bot and presence
+Tus mensajes por hora del día, desde que se cuentan.	Your messages by hour of the day, since counting started.
+Tuyos y de los demás, en los canales que Discord cargó.	Yours and others', in the channels Discord loaded.
+Tuyos, 7 días	Yours, 7 days
+Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	An alert when a new message says one of your words: your name, a game, a topic. Ignores case and accents.
+Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Use Discord with Horizon open: incoming messages will be counted here.
+Widgets encima de Discord y avisos	Widgets on top of Discord and alerts
+{} de {} encendidos	{} of {} on
+{} llamadas	{} calls
+{} mensajes	{} messages
+«{}» en {}: {}: {}	“{}” in {}: {}: {}
+¿A qué hora escribes?	When do you write?
+¿Qué buscas? Volumen, tema, isla, idioma…	What are you looking for? Volume, theme, island, language…
+Últimos avisos	Latest alerts
+↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ to move · Enter to go · Esc to close
+−1 día	−1 day
+Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	It uses the same source as the voice widget, so it needs voice connected. Calls shorter than 15 seconds are not saved.

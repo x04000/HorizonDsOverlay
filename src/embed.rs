@@ -1,7 +1,7 @@
 //! Vistas previas (embeds) de los mensajes: se guardan con los borrados y editados y se pintan
 //! como en Discord, debajo del enlace.
 
-use crate::theme::{self, BORDER, CARD_HI, MUTED, TEXT};
+use crate::theme::{self, col_border, col_card_hi, col_muted, col_text};
 use eframe::egui::{self, vec2, Color32, CornerRadius, Margin, Rect, RichText, Stroke};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
@@ -120,10 +120,10 @@ pub fn ui(ui: &mut egui::Ui, e: &Embed, width: f32, frame: &mut dyn FnMut(&str) 
         image(ui, frame, e.image_size(width.min(360.0), 260.0));
         return;
     }
-    let bar = e.color.map(theme::rgb).unwrap_or(BORDER);
+    let bar = e.color.map(theme::rgb).unwrap_or(col_border());
     let resp = egui::Frame::new()
-        .fill(CARD_HI)
-        .stroke(Stroke::new(1.0, BORDER))
+        .fill(col_card_hi())
+        .stroke(Stroke::new(1.0, col_border()))
         .corner_radius(CornerRadius::same(6))
         .inner_margin(Margin { left: 14, right: 12, top: 10, bottom: 10 })
         .show(ui, |ui| {
@@ -135,26 +135,26 @@ pub fn ui(ui: &mut egui::Ui, e: &Embed, width: f32, frame: &mut dyn FnMut(&str) 
                 ui.vertical(|ui| {
                     ui.set_width(text_w);
                     if !e.provider.is_empty() {
-                        ui.label(RichText::new(&e.provider).color(MUTED).size(11.5));
+                        ui.label(RichText::new(&e.provider).color(col_muted()).size(11.5));
                     }
                     if !e.author.is_empty() {
-                        ui.label(theme::semibold(&e.author, 13.0).color(TEXT));
+                        ui.label(theme::semibold(&e.author, 13.0).color(col_text()));
                     }
                     if !e.title.is_empty() {
                         if e.url.is_empty() {
-                            ui.label(theme::semibold(&e.title, 13.5).color(TEXT));
+                            ui.label(theme::semibold(&e.title, 13.5).color(col_text()));
                         } else {
                             ui.hyperlink_to(theme::semibold(&e.title, 13.5).color(theme::accent()), &e.url);
                         }
                     }
                     if !e.description.is_empty() {
                         let d: String = e.description.chars().take(600).collect();
-                        ui.add(egui::Label::new(RichText::new(d).color(TEXT).size(13.0)).wrap());
+                        ui.add(egui::Label::new(RichText::new(d).color(col_text()).size(13.0)).wrap());
                     }
                     for (name, value) in e.fields.iter().take(10) {
                         ui.add_space(2.0);
-                        ui.label(theme::semibold(name, 12.5).color(TEXT));
-                        ui.add(egui::Label::new(RichText::new(value).color(TEXT.gamma_multiply(0.85)).size(12.5)).wrap());
+                        ui.label(theme::semibold(name, 12.5).color(col_text()));
+                        ui.add(egui::Label::new(RichText::new(value).color(col_text().gamma_multiply(0.85)).size(12.5)).wrap());
                     }
                 });
                 if thumb {
@@ -166,7 +166,7 @@ pub fn ui(ui: &mut egui::Ui, e: &Embed, width: f32, frame: &mut dyn FnMut(&str) 
                 image(ui, frame, e.image_size(width - 26.0, 280.0));
             }
             if !e.footer.is_empty() {
-                ui.label(RichText::new(&e.footer).color(MUTED).size(11.5));
+                ui.label(RichText::new(&e.footer).color(col_muted()).size(11.5));
             }
         });
     // Barra del color del embed, como la de Discord: es el color que eligió quien lo envió.

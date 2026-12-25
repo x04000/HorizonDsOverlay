@@ -11,6 +11,9 @@
 
 mod notch_page;
 mod game_page;
+mod calls_page;
+mod stats_page;
+mod guide;
 
 use crate::bot;
 use crate::clipboard::fix_url;
@@ -18,7 +21,7 @@ use crate::config::{data_dir, Reminder, Snippet, APP_NAME};
 use crate::dcache::{EventKind, LogKind};
 use crate::devapp::{self, AppInfo, BotInfo};
 use crate::state::{ServiceStatus, SharedRef, ToastKind};
-use crate::theme::{self, card, ic, muted, section, semibold, toggle_row, accent, BORDER, CARD_HI, ERR, MUTED, OK, SIDEBAR, TEXT, WARN};
+use crate::theme::{self, card, ic, muted, section, semibold, toggle_row, accent, col_border, col_card_hi, col_err, col_muted, col_ok, col_sidebar, col_text, col_warn};
 use crate::util;
 use crate::win;
 use base64::Engine;
@@ -45,6 +48,8 @@ enum Tab {
     Emojis,
     Utils,
     Settings,
+    Calls,
+    Stats,
 }
 
 /// Vista previa de la isla (página «Isla»).
@@ -95,13 +100,47 @@ fn file_safe(s: &str) -> String {
     }
 }
 
-/// (grupo, pestañas). El grupo vacío no lleva título.
-const NAV: [(&str, &[(Tab, &str, &str)]); 5] = [
-    ("", &[(Tab::Home, ic::HOME, trk!("Inicio"))]),
-    (trk!("Lo detectado"), &[(Tab::Log, ic::HISTORY, trk!("Registro")), (Tab::Friends, ic::PEOPLE, trk!("Amigos")), (Tab::Hidden, ic::LOCK, trk!("Canales ocultos"))]),
-    (trk!("Encima de Discord"), &[(Tab::Plugins, ic::PUZZLE, trk!("Plugins")), (Tab::Look, ic::PALETTE, trk!("Apariencia")), (Tab::Overlay, ic::MONITOR, trk!("Overlay y widgets")), (Tab::Notch, ic::NOTCH, trk!("Isla")), (Tab::Detect, ic::PULSE, trk!("Detección"))]),
-    (trk!("Tu aplicación"), &[(Tab::App, ic::KEY, trk!("Aplicación de Discord")), (Tab::Presence, ic::GAME, "Rich Presence"), (Tab::Game, ic::CONSOLE, trk!("Juego simulado")), (Tab::Commands, ic::COMMAND, trk!("Comandos"))]),
-    ("", &[(Tab::Emojis, ic::EMOJI, trk!("Emojis y stickers")), (Tab::Utils, ic::WRENCH, trk!("Utilidades")), (Tab::Settings, ic::SETTINGS, trk!("Ajustes"))]),
+/// (grupo, pestañas). El grupo vacío no lleva título. Cada pestaña: (pestaña, icono, nombre,
+/// ayuda de una línea; sale al pasar el ratón y la usa el buscador).
+const NAV: [(&str, &[(Tab, &str, &str, &str)]); 6] = [
+    ("", &[(Tab::Home, ic::HOME, trk!("Inicio"), trk!("Resumen, accesos rápidos y tu perfil"))]),
+    (
+        trk!("Actividad"),
+        &[
+            (Tab::Log, ic::HISTORY, trk!("Registro"), trk!("Mensajes borrados y editados, y cambios de amigos")),
+            (Tab::Friends, ic::PEOPLE, trk!("Amigos"), trk!("Desde cuándo sois amigos y quién se fue")),
+            (Tab::Hidden, ic::LOCK, trk!("Canales ocultos"), trk!("Canales que no puedes ver y quién habla en ellos")),
+            (Tab::Calls, ic::PHONE, trk!("Llamadas"), trk!("Con quién estuviste en llamada y cuánto tiempo")),
+            (Tab::Stats, ic::CHART, trk!("Estadísticas"), trk!("Tu actividad por días, servidores y personas")),
+        ],
+    ),
+    (
+        trk!("Personalizar"),
+        &[
+            (Tab::Plugins, ic::PUZZLE, trk!("Plugins"), trk!("Funciones extra que se encienden una a una")),
+            (Tab::Look, ic::PALETTE, trk!("Apariencia"), trk!("Temas, marco, cursor y efectos sobre Discord")),
+            (Tab::Overlay, ic::MONITOR, trk!("Overlay y widgets"), trk!("Widgets encima de Discord y avisos")),
+            (Tab::Notch, ic::NOTCH, trk!("Isla"), trk!("La isla de arriba: música, llamada y avisos")),
+        ],
+    ),
+    (
+        trk!("Herramientas"),
+        &[
+            (Tab::Commands, ic::COMMAND, trk!("Comandos"), trk!("Comandos de barra para usar en cualquier chat")),
+            (Tab::Emojis, ic::EMOJI, trk!("Emojis y stickers"), trk!("Descargar o copiar emojis de un servidor")),
+            (Tab::Utils, ic::WRENCH, trk!("Utilidades"), trk!("Traductor, recordatorios, snippets y más")),
+        ],
+    ),
+    (
+        trk!("Avanzado"),
+        &[
+            (Tab::App, ic::KEY, trk!("Aplicación de Discord"), trk!("Tu aplicación de Discord para el bot y la presencia")),
+            (Tab::Presence, ic::GAME, "Rich Presence", trk!("Lo que sale en tu perfil como actividad")),
+            (Tab::Game, ic::CONSOLE, trk!("Juego simulado"), trk!("Enseñar en el perfil un juego que no estás jugando")),
+            (Tab::Detect, ic::PULSE, trk!("Detección"), trk!("Cómo lee Horizon la ventana de Discord")),
+        ],
+    ),
+    ("", &[(Tab::Settings, ic::SETTINGS, trk!("Ajustes"), trk!("Idioma, arranque, actualizaciones y atajos"))]),
 ];
 
 /// Bordes para cambiar el tamaño de la ventana (sin la barra de Windows no hay marco del que
@@ -136,6 +175,11 @@ fn resize_edges(ctx: &egui::Context) {
 
 fn all_tabs() -> Vec<Tab> {
     NAV.iter().flat_map(|(_, t)| t.iter().map(|x| x.0)).collect()
+}
+
+/// (icono, nombre, ayuda) de una pestaña.
+fn tab_info(tab: Tab) -> (&'static str, &'static str, &'static str) {
+    NAV.iter().flat_map(|(_, t)| t.iter()).find(|x| x.0 == tab).map(|x| (x.1, x.2, x.3)).unwrap_or((ic::HOME, "", ""))
 }
 
 #[derive(Clone, Default, PartialEq)]
@@ -232,6 +276,16 @@ pub struct Panel {
     link_test: String,
     rem_when: String,
     rem_text: String,
+    /// Buscador de ajustes (Ctrl+K).
+    palette: guide::Palette,
+    /// Caja de «Avisos por palabras».
+    word_input: String,
+    /// Buscador de zonas de «Hora en el mundo».
+    zone_search: String,
+    /// Paso de la guía de la primera vez (None: cerrada).
+    guide_step: Option<usize>,
+    /// Confirmación de borrar el historial de llamadas o las estadísticas.
+    confirm_clear: Option<(&'static str, Instant)>,
 }
 
 fn ease_out(t: f32) -> f32 {
@@ -277,7 +331,7 @@ impl Panel {
             plugin_filter: 0,
             // Solo depuración: HZ_PLUGIN_OPEN=<id> abre los ajustes de ese plugin (capturas).
             plugin_open: if cfg!(debug_assertions) {
-                std::env::var("HZ_PLUGIN_OPEN").ok().and_then(|v| ["hidden", "peek", "logger", "animate", "tools", "narrator", "boost", "links"].into_iter().find(|id| *id == v))
+                std::env::var("HZ_PLUGIN_OPEN").ok().and_then(|v| ["hidden", "peek", "logger", "animate", "tools", "narrator", "boost", "words", "links"].into_iter().find(|id| *id == v))
             } else {
                 None
             },
@@ -313,6 +367,11 @@ impl Panel {
             link_test: String::new(),
             rem_when: String::new(),
             rem_text: String::new(),
+            palette: guide::Palette::default(),
+            word_input: String::new(),
+            zone_search: String::new(),
+            guide_step: None,
+            confirm_clear: None,
         }
     }
 
@@ -325,7 +384,7 @@ impl Panel {
 
     fn copy_btn(&mut self, ui: &mut Ui, key: &str, text: &str) {
         let recent = self.copied.as_ref().is_some_and(|(k, t)| k == key && t.elapsed().as_secs_f32() < 1.5);
-        let (glyph, label, col) = if recent { (ic::CHECK, tr!("Copiado"), OK) } else { (ic::COPY, tr!("Copiar"), TEXT) };
+        let (glyph, label, col) = if recent { (ic::CHECK, tr!("Copiado"), col_ok()) } else { (ic::COPY, tr!("Copiar"), col_text()) };
         if ui.add(egui::Button::new(theme::icon_text(glyph, label, 13.0, col)).small()).on_hover_cursor(egui::CursorIcon::PointingHand).clicked() {
             ui.ctx().copy_text(text.to_string());
             self.copied = Some((key.to_string(), Instant::now()));
@@ -345,10 +404,10 @@ impl Panel {
         egui::SidePanel::left("nav")
             .exact_width(232.0)
             .resizable(false)
-            .frame(egui::Frame::new().fill(SIDEBAR).inner_margin(Margin { left: 12, right: 12, top: 16, bottom: 12 }).stroke(Stroke::new(1.0, BORDER)))
+            .frame(egui::Frame::new().fill(col_sidebar()).inner_margin(Margin { left: 12, right: 12, top: 16, bottom: 12 }).stroke(Stroke::new(1.0, col_border())))
             .show(ctx, |ui| self.sidebar(ui, shared));
 
-        egui::CentralPanel::default().frame(egui::Frame::new().fill(theme::BG).inner_margin(Margin::symmetric(32, 24))).show(ctx, |ui| {
+        egui::CentralPanel::default().frame(egui::Frame::new().fill(theme::col_bg()).inner_margin(Margin::symmetric(32, 24))).show(ctx, |ui| {
             // Al cambiar de pestaña el contenido entra con un fundido y un desplazamiento
             // corto: confirma que la página ha cambiado sin hacer esperar.
             let dur = theme::anim(0.26);
@@ -382,11 +441,15 @@ impl Panel {
                     Tab::Utils => self.utils(ui, shared),
                     Tab::Emojis => self.emojis(ui, shared),
                     Tab::Settings => self.settings(ui, shared),
+                    Tab::Calls => self.calls_page(ui, shared),
+                    Tab::Stats => self.stats_page(ui, shared),
                 }
                 self.confirm_delete_ui(ui.ctx(), shared);
                 ui.add_space(28.0);
             });
         });
+        self.palette_ui(ctx);
+        self.guide_ui(ctx, shared);
     }
 
     /// Barra de título propia (la ventana va sin la de Windows): marca y sección a la
@@ -398,7 +461,7 @@ impl Panel {
         let section = NAV.iter().flat_map(|(_, t)| t.iter()).find(|t| t.0 == self.tab).map_or("", |t| crate::i18n::tr(t.2));
         egui::TopBottomPanel::top("titlebar")
             .exact_height(H)
-            .frame(egui::Frame::new().fill(SIDEBAR).stroke(Stroke::new(1.0, BORDER)))
+            .frame(egui::Frame::new().fill(col_sidebar()).stroke(Stroke::new(1.0, col_border())))
             .show(ctx, |ui| {
                 let bar = ui.max_rect();
                 let p = ui.painter();
@@ -419,9 +482,9 @@ impl Panel {
                 }
                 let mut x = bar.left() + 42.0;
                 for (text, font, color) in [
-                    ("Horizon".to_string(), egui::FontId::new(13.5, egui::FontFamily::Name("semibold".into())), TEXT),
-                    ("dsOverlay".to_string(), egui::FontId::proportional(13.0), MUTED),
-                    (if section.is_empty() { String::new() } else { format!("/   {section}") }, egui::FontId::proportional(13.0), MUTED),
+                    ("Horizon".to_string(), egui::FontId::new(13.5, egui::FontFamily::Name("semibold".into())), col_text()),
+                    ("dsOverlay".to_string(), egui::FontId::proportional(13.0), col_muted()),
+                    (if section.is_empty() { String::new() } else { format!("/   {section}") }, egui::FontId::proportional(13.0), col_muted()),
                 ] {
                     let g = p.layout_no_wrap(text, font, color);
                     let w = g.size().x;
@@ -445,12 +508,12 @@ impl Panel {
                     // quita la ventana y conviene que se distinga.
                     let fill = match (close, hot, resp.is_pointer_button_down_on()) {
                         (true, true, _) => Color32::from_rgb(0xC4, 0x2B, 0x1C),
-                        (false, true, true) => BORDER,
-                        (false, true, false) => CARD_HI,
+                        (false, true, true) => col_border(),
+                        (false, true, false) => col_card_hi(),
                         _ => Color32::TRANSPARENT,
                     };
                     ui.painter().rect_filled(r, 0.0, fill);
-                    let fg = if close && hot { Color32::WHITE } else if hot { TEXT } else { MUTED };
+                    let fg = if close && hot { Color32::WHITE } else if hot { col_text() } else { col_muted() };
                     ui.painter().text(r.center(), egui::Align2::CENTER_CENTER, glyph, theme::icon_font(10.0), fg);
                     if resp.has_focus() {
                         ui.painter().rect_stroke(r.shrink(2.0), 4.0, Stroke::new(1.5, accent()), egui::StrokeKind::Inside);
@@ -491,11 +554,11 @@ impl Panel {
             }
             let d = shared.rt().discord;
             let (txt, col) = if !d.found {
-                (tr!("Discord no está abierto"), WARN)
+                (tr!("Discord no está abierto"), col_warn())
             } else if d.minimized {
-                (tr!("Discord minimizado"), MUTED)
+                (tr!("Discord minimizado"), col_muted())
             } else {
-                (tr!("Discord a la vista"), OK)
+                (tr!("Discord a la vista"), col_ok())
             };
             ui.horizontal(|ui| {
                 let (r, _) = ui.allocate_exact_size(vec2(8.0, 14.0), egui::Sense::hover());
@@ -503,6 +566,8 @@ impl Panel {
                 ui.label(RichText::new(txt).color(col).size(12.5));
             });
         });
+        self.search_button(ui);
+        ui.add_space(6.0);
         egui::ScrollArea::vertical().id_salt("nav-scroll").auto_shrink([false, false]).show(ui, |ui| self.nav_list(ui));
         if open_settings {
             self.tab = Tab::Settings;
@@ -525,16 +590,16 @@ impl Panel {
             } else if !rects.is_empty() {
                 ui.add_space(8.0);
             }
-            for (tab, glyph, name) in tabs.iter() {
+            for (tab, glyph, name, help) in tabs.iter() {
                 let name = &crate::i18n::tr(name);
                 let selected = self.tab == *tab;
                 let (rect, resp) = ui.allocate_exact_size(vec2(ui.available_width(), 32.0), egui::Sense::click());
                 rects.push((*tab, rect));
                 let h = ui.ctx().animate_bool_with_time(resp.id, resp.hovered() && !selected, theme::anim(0.15));
                 if h > 0.0 {
-                    ui.painter().rect_filled(rect, 7.0, CARD_HI.gamma_multiply(h));
+                    ui.painter().rect_filled(rect, 7.0, col_card_hi().gamma_multiply(h));
                 }
-                let color = if selected { Color32::WHITE } else { theme::lerp(MUTED, TEXT, h) };
+                let color = if selected { theme::col_strong() } else { theme::lerp(col_muted(), col_text(), h) };
                 let icon_col = if selected { accent() } else { color };
                 ui.painter().text(rect.min + vec2(26.0, 16.0), egui::Align2::LEFT_CENTER, *glyph, theme::icon_font(15.0), icon_col);
                 let font = if selected { egui::FontId::new(14.5, egui::FontFamily::Name("semibold".into())) } else { egui::FontId::proportional(14.5) };
@@ -547,7 +612,8 @@ impl Panel {
                     theme::focus_ring(ui, rect, 7.0);
                 }
                 resp.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::SelectableLabel, true, selected, *name));
-                if resp.on_hover_cursor(egui::CursorIcon::PointingHand).clicked() {
+                let resp = resp.on_hover_cursor(egui::CursorIcon::PointingHand).on_hover_text_at_pointer(crate::i18n::tr(help));
+                if resp.clicked() {
                     self.go(*tab);
                 }
                 ui.add_space(-6.0);
@@ -557,7 +623,7 @@ impl Panel {
     }
 
     fn header(ui: &mut Ui, title: &str, subtitle: &str) {
-        ui.label(semibold(title, 25.0).color(TEXT));
+        ui.label(semibold(title, 25.0).color(col_text()));
         if !subtitle.is_empty() {
             ui.label(muted(subtitle).size(14.0));
         }
@@ -623,7 +689,7 @@ impl Panel {
                 // ---- banner (imagen, o su color)
                 let (banner, _) = ui.allocate_exact_size(vec2(w, (w / 2.5).round()), egui::Sense::hover());
                 let round = CornerRadius { nw: R, ne: R, sw: 0, se: 0 };
-                let fill = p.banner_color.map(theme::rgb).or(p.theme.map(|t| theme::rgb(t[0]))).unwrap_or(CARD_HI);
+                let fill = p.banner_color.map(theme::rgb).or(p.theme.map(|t| theme::rgb(t[0]))).unwrap_or(col_card_hi());
                 ui.painter().rect_filled(banner, round, fill);
                 if let Some(f) = p.banner.as_deref().and_then(&mut frame) {
                     ui.painter().add(egui::epaint::RectShape::filled(banner, round, Color32::WHITE).with_texture(f.tex, f.uv));
@@ -632,7 +698,7 @@ impl Panel {
                 let fade_h = banner.height() * 0.45;
                 let mut mesh = egui::epaint::Mesh::default();
                 let (t, b) = (banner.bottom() - fade_h, banner.bottom());
-                for (x, y, c) in [(banner.left(), t, Color32::TRANSPARENT), (banner.right(), t, Color32::TRANSPARENT), (banner.right(), b, theme::CARD.gamma_multiply(0.85)), (banner.left(), b, theme::CARD.gamma_multiply(0.85))] {
+                for (x, y, c) in [(banner.left(), t, Color32::TRANSPARENT), (banner.right(), t, Color32::TRANSPARENT), (banner.right(), b, theme::col_card().gamma_multiply(0.85)), (banner.left(), b, theme::col_card().gamma_multiply(0.85))] {
                     mesh.colored_vertex(pos2(x, y), c);
                 }
                 mesh.add_triangle(0, 1, 2);
@@ -641,14 +707,14 @@ impl Panel {
                 // ---- avatar con marco, mitad sobre el banner
                 let side = 80.0;
                 let c = pos2(banner.left() + 20.0 + side / 2.0, banner.bottom());
-                ui.painter().circle_filled(c, side / 2.0 + 5.0, theme::CARD);
+                ui.painter().circle_filled(c, side / 2.0 + 5.0, theme::col_card());
                 let av = Rect::from_center_size(c, vec2(side, side));
                 match p.look.as_ref().and_then(|l| frame(&l.avatar)) {
                     Some(f) => {
                         ui.painter().add(egui::epaint::RectShape::filled(av, side / 2.0, Color32::WHITE).with_texture(f.tex, f.uv));
                     }
                     None => {
-                        ui.painter().circle_filled(c, side / 2.0, CARD_HI);
+                        ui.painter().circle_filled(c, side / 2.0, col_card_hi());
                     }
                 }
                 if let Some(d) = p.look.as_ref().and_then(|l| l.deco.as_ref()) {
@@ -668,13 +734,13 @@ impl Panel {
                             styled_name(ui, &p.name, 22.0, name_family.clone(), p.name_effect, &p.name_colors, &mut frame);
                         });
                         if let Some((tag, badge)) = &p.tag {
-                            egui::Frame::new().fill(CARD_HI).stroke(Stroke::new(1.0, BORDER)).corner_radius(CornerRadius::same(5)).inner_margin(Margin::symmetric(6, 2)).show(ui, |ui| {
+                            egui::Frame::new().fill(col_card_hi()).stroke(Stroke::new(1.0, col_border())).corner_radius(CornerRadius::same(5)).inner_margin(Margin::symmetric(6, 2)).show(ui, |ui| {
                                 ui.spacing_mut().item_spacing.x = 4.0;
                                 if let Some(f) = badge.as_deref().and_then(&mut frame) {
                                     let (r, _) = ui.allocate_exact_size(vec2(14.0, 14.0), egui::Sense::hover());
                                     ui.painter().image(f.tex, r, f.uv, Color32::WHITE);
                                 }
-                                ui.label(semibold(tag, 12.5).color(TEXT));
+                                ui.label(semibold(tag, 12.5).color(col_text()));
                             });
                         }
                     });
@@ -682,11 +748,11 @@ impl Panel {
                     if !p.pronouns.is_empty() {
                         handle = format!("{handle} · {}", p.pronouns);
                     }
-                    ui.label(RichText::new(drawable(ui, &handle, 13.5)).color(MUTED).size(13.5));
+                    ui.label(RichText::new(drawable(ui, &handle, 13.5)).color(col_muted()).size(13.5));
                     // ---- insignias
                     if !p.badges.is_empty() {
                         ui.add_space(8.0);
-                        egui::Frame::new().fill(CARD_HI).stroke(Stroke::new(1.0, BORDER)).corner_radius(CornerRadius::same(8)).inner_margin(Margin::symmetric(8, 6)).show(ui, |ui| {
+                        egui::Frame::new().fill(col_card_hi()).stroke(Stroke::new(1.0, col_border())).corner_radius(CornerRadius::same(8)).inner_margin(Margin::symmetric(8, 6)).show(ui, |ui| {
                             ui.horizontal_wrapped(|ui| {
                                 ui.spacing_mut().item_spacing = vec2(5.0, 5.0);
                                 // Como Discord: unas pocas y el resto detrás de «+N».
@@ -704,7 +770,7 @@ impl Panel {
                                 }
                                 if p.badges.len() > SHOWN + 1 {
                                     let label = if self.badges_open { tr!("Menos").to_string() } else { format!("+{}", p.badges.len() - SHOWN) };
-                                    let b = ui.add(egui::Button::new(RichText::new(label).color(TEXT).size(12.5)).fill(theme::CARD).stroke(Stroke::new(1.0, BORDER)).corner_radius(CornerRadius::same(6)).min_size(vec2(30.0, 22.0)));
+                                    let b = ui.add(egui::Button::new(RichText::new(label).color(col_text()).size(12.5)).fill(theme::col_card()).stroke(Stroke::new(1.0, col_border())).corner_radius(CornerRadius::same(6)).min_size(vec2(30.0, 22.0)));
                                     let b = b.on_hover_cursor(egui::CursorIcon::PointingHand);
                                     let b = if self.badges_open { b } else { b.on_hover_text(tr!("Ver las {} insignias", p.badges.len())) };
                                     if b.clicked() {
@@ -724,7 +790,7 @@ impl Panel {
                     if let Some((url, label)) = &p.nameplate {
                         ui.add_space(10.0);
                         let (r, resp) = ui.allocate_exact_size(vec2(ui.available_width(), 40.0), egui::Sense::hover());
-                        ui.painter().rect_filled(r, 8.0, CARD_HI);
+                        ui.painter().rect_filled(r, 8.0, col_card_hi());
                         if let Some(f) = frame(url) {
                             ui.painter().add(egui::epaint::RectShape::filled(r, 8.0, Color32::WHITE).with_texture(f.tex, f.uv));
                         }
@@ -732,7 +798,7 @@ impl Panel {
                         if let Some(f) = p.look.as_ref().and_then(|l| frame(&l.avatar)) {
                             ui.painter().add(egui::epaint::RectShape::filled(Rect::from_center_size(ac, vec2(28.0, 28.0)), 14.0, Color32::WHITE).with_texture(f.tex, f.uv));
                         }
-                        ui.painter().text(pos2(ac.x + 22.0, ac.y), egui::Align2::LEFT_CENTER, drawable(ui, &p.name, 14.0), egui::FontId::new(14.0, egui::FontFamily::Name("semibold".into())), TEXT);
+                        ui.painter().text(pos2(ac.x + 22.0, ac.y), egui::Align2::LEFT_CENTER, drawable(ui, &p.name, 14.0), egui::FontId::new(14.0, egui::FontFamily::Name("semibold".into())), col_text());
                         if !label.is_empty() {
                             resp.on_hover_text(tr!("Placa de nombre: {}", label));
                         }
@@ -752,7 +818,7 @@ impl Panel {
             .rect;
         let card = Rect::from_min_max(top, pos2(top.x + w, content.bottom()));
         let shape = crate::marks::rounded_path(card, [R as f32; 4]);
-        ui.painter().set(bg_slot, egui::Shape::rect_filled(card, R, theme::CARD));
+        ui.painter().set(bg_slot, egui::Shape::rect_filled(card, R, theme::col_card()));
         // ---- efecto de perfil, recortado con la forma de la tarjeta (una vez al entrar)
         if let Some(e) = &p.effect {
             let ref_w = e.layers.iter().map(|l| l.pos[0] + l.size[0]).fold(1.0, f32::max);
@@ -796,20 +862,20 @@ impl Panel {
         let date = |d: &chrono::DateTime<chrono::Local>| util::ts_preview(*d, "D");
         // ---- los dos límites de Discord
         let gauge = |ui: &mut Ui, label: &str, n: usize, max: usize, note: String| {
-            egui::Frame::new().fill(theme::CARD).stroke(Stroke::new(1.0, BORDER)).corner_radius(CornerRadius::same(12)).inner_margin(Margin::same(16)).show(ui, |ui| {
+            egui::Frame::new().fill(theme::col_card()).stroke(Stroke::new(1.0, col_border())).corner_radius(CornerRadius::same(12)).inner_margin(Margin::same(16)).show(ui, |ui| {
                 ui.set_width(ui.available_width());
                 ui.label(muted(label).size(13.0));
                 ui.horizontal(|ui| {
                     ui.spacing_mut().item_spacing.x = 4.0;
-                    ui.label(semibold(&n.to_string(), 30.0).color(TEXT));
-                    ui.label(RichText::new(format!("/ {max}")).color(MUTED).size(16.0));
+                    ui.label(semibold(&n.to_string(), 30.0).color(col_text()));
+                    ui.label(RichText::new(format!("/ {max}")).color(col_muted()).size(16.0));
                 });
                 let k = (n as f32 / max.max(1) as f32).clamp(0.0, 1.0);
                 let (r, _) = ui.allocate_exact_size(vec2(ui.available_width(), 6.0), egui::Sense::hover());
-                ui.painter().rect_filled(r, 3.0, CARD_HI);
+                ui.painter().rect_filled(r, 3.0, col_card_hi());
                 let fill = Rect::from_min_size(r.min, vec2((r.width() * k).max(6.0), r.height()));
                 if k >= 0.9 {
-                    ui.painter().rect_filled(fill, 3.0, WARN);
+                    ui.painter().rect_filled(fill, 3.0, col_warn());
                 } else {
                     let mut mesh = egui::epaint::Mesh::default();
                     for (pt, c) in [(fill.left_top(), accent()), (fill.right_top(), theme::indigo()), (fill.right_bottom(), theme::indigo()), (fill.left_bottom(), accent())] {
@@ -854,7 +920,7 @@ impl Panel {
             facts.push((tr!("Colección"), tr!("{} objetos", p.collectibles), p.effect.as_ref().filter(|e| !e.title.is_empty()).map(|e| tr!("Efecto de perfil: {}", e.title)).unwrap_or_default()));
         }
         facts.push((tr!("Conexiones"), p.connections.len().to_string(), p.connections.join(", ")));
-        egui::Frame::new().fill(theme::CARD).stroke(Stroke::new(1.0, BORDER)).corner_radius(CornerRadius::same(12)).inner_margin(Margin::same(16)).show(ui, |ui| {
+        egui::Frame::new().fill(theme::col_card()).stroke(Stroke::new(1.0, col_border())).corner_radius(CornerRadius::same(12)).inner_margin(Margin::same(16)).show(ui, |ui| {
             ui.set_width(ui.available_width());
             let col = (ui.available_width() - 20.0) / 2.0;
             egui::Grid::new("account-facts").num_columns(2).spacing(vec2(20.0, 14.0)).min_col_width(col).max_col_width(col).show(ui, |ui| {
@@ -862,7 +928,7 @@ impl Panel {
                     ui.vertical(|ui| {
                         ui.spacing_mut().item_spacing.y = 1.0;
                         ui.label(muted(*label).size(12.0));
-                        ui.label(RichText::new(value).color(TEXT).size(14.5));
+                        ui.label(RichText::new(value).color(col_text()).size(14.5));
                         if !sub.is_empty() {
                             ui.add(egui::Label::new(muted(sub).size(12.0)).wrap());
                         }
@@ -876,14 +942,14 @@ impl Panel {
             ui.separator();
             ui.add_space(4.0);
             let (glyph, col, text) = match (p.mfa, p.verified) {
-                (true, true) => (ic::CHECK, OK, tr!("Verificación en dos pasos · correo verificado")),
-                (true, false) => (ic::WARNING, WARN, tr!("Verificación en dos pasos · correo sin verificar")),
-                (false, true) => (ic::WARNING, WARN, tr!("Sin verificación en dos pasos · correo verificado")),
-                (false, false) => (ic::WARNING, WARN, tr!("Sin verificación en dos pasos · correo sin verificar")),
+                (true, true) => (ic::CHECK, col_ok(), tr!("Verificación en dos pasos · correo verificado")),
+                (true, false) => (ic::WARNING, col_warn(), tr!("Verificación en dos pasos · correo sin verificar")),
+                (false, true) => (ic::WARNING, col_warn(), tr!("Sin verificación en dos pasos · correo verificado")),
+                (false, false) => (ic::WARNING, col_warn(), tr!("Sin verificación en dos pasos · correo sin verificar")),
             };
             ui.horizontal(|ui| {
                 ui.label(theme::icon(glyph, 13.0).color(col));
-                ui.label(RichText::new(text).color(TEXT).size(13.0));
+                ui.label(RichText::new(text).color(col_text()).size(13.0));
             });
         });
     }
@@ -899,13 +965,13 @@ impl Panel {
 
         // Lo más importante primero: si algo bloquea, es lo único que se ve destacado.
         if accounts.is_empty() && !cache_status.is_empty() {
-            theme::notice(ui, ic::WARNING, ERR, &cache_status);
+            theme::notice(ui, ic::WARNING, col_err(), &cache_status);
             ui.add_space(12.0);
         } else if !app_ready {
             egui::Frame::new().fill(theme::accent_soft()).stroke(Stroke::new(1.0, accent().gamma_multiply(0.5))).corner_radius(CornerRadius::same(10)).inner_margin(Margin::same(18)).show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(semibold(tr!("Siguiente paso: crea tu aplicación de Discord"), 17.0).color(TEXT));
-                ui.label(RichText::new(tr!("Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.")).color(TEXT).size(14.0));
+                ui.label(semibold(tr!("Siguiente paso: crea tu aplicación de Discord"), 17.0).color(col_text()));
+                ui.label(RichText::new(tr!("Con una sola aplicación del Developer Portal se activan la voz con colores de rol, Rich Presence y los comandos en cualquier DM. El asistente te guía y comprueba cada dato.")).color(col_text()).size(14.0));
                 ui.add_space(6.0);
                 if theme::primary(ui, Some(ic::KEY), tr!("Abrir el asistente")).clicked() {
                     self.go(Tab::App);
@@ -913,7 +979,6 @@ impl Panel {
             });
             ui.add_space(14.0);
         }
-
         // ---- tu perfil y tu cuenta
         let want = shared.rt().signed_in;
         self.load_profile(ui.ctx(), want);
@@ -956,6 +1021,10 @@ impl Panel {
             None => {}
         }
 
+        // Accesos rápidos debajo de la información de tu cuenta.
+        self.quick_toggles(ui, shared);
+        ui.add_space(14.0);
+
         section(ui, tr!("Estado"), "");
         let since = chrono::Utc::now().timestamp() - 86400;
         let deleted_today = shared.rt().msg_log.iter().take_while(|e| e.at >= since).filter(|e| e.kind == LogKind::Deleted).count();
@@ -979,11 +1048,11 @@ impl Panel {
                         ui.label(theme::icon(glyph, 16.0).color(accent()));
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 0.0;
-                            ui.label(RichText::new(name).color(TEXT));
+                            ui.label(RichText::new(name).color(col_text()));
                             ui.add(egui::Label::new(muted(desc)).truncate());
                         });
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                            let open = ui.add(egui::Button::new(theme::icon(ic::CHEVRON, 12.0).color(MUTED)).frame(false)).on_hover_text(tr!("Ir a {}", name));
+                            let open = ui.add(egui::Button::new(theme::icon(ic::CHEVRON, 12.0).color(col_muted())).frame(false)).on_hover_text(tr!("Ir a {}", name));
                             theme::status_pill(ui, status);
                             open.clicked()
                         })
@@ -1006,9 +1075,9 @@ impl Panel {
                 .take(6)
                 .map(|e| {
                     if e.kind == LogKind::Deleted {
-                        (e.at, ic::DELETE, ERR, tr!("{} borró un mensaje en {}", e.author, e.channel))
+                        (e.at, ic::DELETE, col_err(), tr!("{} borró un mensaje en {}", e.author, e.channel))
                     } else {
-                        (e.at, ic::EDIT, WARN, tr!("{} editó un mensaje en {}", e.author, e.channel))
+                        (e.at, ic::EDIT, col_warn(), tr!("{} editó un mensaje en {}", e.author, e.channel))
                     }
                 })
                 .collect();
@@ -1024,7 +1093,7 @@ impl Panel {
             for (at, g, c, text) in recent {
                 ui.horizontal(|ui| {
                     ui.label(theme::icon(g, 13.0).color(c));
-                    ui.add(egui::Label::new(RichText::new(text).color(TEXT).size(13.5)).truncate());
+                    ui.add(egui::Label::new(RichText::new(text).color(col_text()).size(13.5)).truncate());
                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                         if let Some(d) = chrono::DateTime::from_timestamp(at, 0) {
                             ui.label(muted(util::relative(d.with_timezone(&chrono::Local))).size(12.0));
@@ -1059,7 +1128,7 @@ impl Panel {
             toggle_row(ui, tr!("Overlay activado"), tr!("Se ve siempre que Discord esté a la vista, tenga o no el foco. Si pones otra ventana delante de Discord, también queda delante del overlay."), &mut c.enabled);
             ui.separator();
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Lo que se pinta pegado a Discord está en")).color(TEXT));
+                ui.label(RichText::new(tr!("Lo que se pinta pegado a Discord está en")).color(col_text()));
                 if ui.link(RichText::new(tr!("Plugins")).color(accent())).clicked() {
                     self.go(Tab::Plugins);
                 }
@@ -1116,8 +1185,15 @@ impl Panel {
                 toggle_row(ui, tr!("Reloj con segundos"), "", &mut c.seconds);
             }
             ui.separator();
+            toggle_row(ui, tr!("Lo que suena"), tr!("La canción de Spotify, el navegador o el reproductor de Windows. En modo edición trae botones para pausar y cambiar."), &mut c.now_playing);
+            ui.separator();
+            toggle_row(ui, tr!("Hora en el mundo"), tr!("La hora de otras ciudades, con los cambios de horario de verano de Windows."), &mut c.world);
+            if c.world {
+                self.zone_picker(ui, &mut c.world_zones);
+            }
+            ui.separator();
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Opacidad de los widgets")).color(TEXT));
+                ui.label(RichText::new(tr!("Opacidad de los widgets")).color(col_text()));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     ui.label(muted(format!("{:.0} %", c.opacity * 100.0)));
                     ui.add(egui::Slider::new(&mut c.opacity, 0.3..=1.0).show_value(false));
@@ -1140,6 +1216,43 @@ impl Panel {
         }
     }
 
+    /// Zonas del widget «Hora en el mundo»: las elegidas (con su nombre editable) y un buscador.
+    fn zone_picker(&mut self, ui: &mut Ui, chosen: &mut Vec<(String, String)>) {
+        let mut remove = None;
+        for (i, (key, label)) in chosen.iter_mut().enumerate() {
+            ui.horizontal(|ui| {
+                ui.add(egui::TextEdit::singleline(label).desired_width(160.0).char_limit(24));
+                let time = crate::worldclock::find(key).and_then(crate::worldclock::now_in).map(|(h, m, _)| format!("{h:02}:{m:02}")).unwrap_or_default();
+                ui.label(RichText::new(time).color(col_text()).monospace());
+                if theme::icon_button(ui, ic::DELETE, tr!("Quitar")).clicked() {
+                    remove = Some(i);
+                }
+            });
+        }
+        if let Some(i) = remove {
+            chosen.remove(i);
+        }
+        if chosen.len() >= 6 {
+            ui.label(muted(tr!("Caben 6 zonas: quita una para añadir otra.")).size(12.5));
+            return;
+        }
+        ui.add(egui::TextEdit::singleline(&mut self.zone_search).hint_text(tr!("Buscar ciudad o UTC+9")).desired_width(260.0));
+        let q = crate::activity::fold(self.zone_search.trim());
+        if q.is_empty() {
+            return;
+        }
+        let found: Vec<_> = crate::worldclock::zones().iter().filter(|z| crate::activity::fold(&z.display).contains(&q) || crate::activity::fold(&z.key).contains(&q)).take(6).collect();
+        if found.is_empty() {
+            ui.label(muted(tr!("Ninguna zona coincide.")).size(12.5));
+        }
+        for z in found {
+            if ui.add(egui::Button::new(RichText::new(&z.display).color(col_text()).size(13.0)).frame(false)).on_hover_cursor(egui::CursorIcon::PointingHand).clicked() && !chosen.iter().any(|(k, _)| *k == z.key) {
+                chosen.push((z.key.clone(), crate::worldclock::short_label(&z.display)));
+                self.zone_search.clear();
+            }
+        }
+    }
+
     // ================================================================ Plugins
     /// Una fila por plugin, como en la lista de Vencord: todas iguales a propósito, porque
     /// son elementos del mismo tipo que se recorren y se comparan.
@@ -1158,30 +1271,30 @@ impl Panel {
         let before = *on;
         let open = self.plugin_open == Some(id);
         egui::Frame::new()
-            .fill(theme::CARD)
-            .stroke(Stroke::new(1.0, if open { accent().gamma_multiply(0.5) } else { BORDER }))
+            .fill(theme::col_card())
+            .stroke(Stroke::new(1.0, if open { accent().gamma_multiply(0.5) } else { col_border() }))
             .corner_radius(CornerRadius::same(10))
             .inner_margin(Margin::symmetric(16, 12))
             .show(ui, |ui| {
                 ui.set_width(ui.available_width());
                 ui.horizontal(|ui| {
-                    ui.label(theme::icon(glyph, 18.0).color(if *on { accent() } else { MUTED }));
+                    ui.label(theme::icon(glyph, 18.0).color(if *on { accent() } else { col_muted() }));
                     ui.add_space(4.0);
                     let w = ui.available_width() - 110.0;
                     ui.vertical(|ui| {
                         ui.set_max_width(w);
                         ui.spacing_mut().item_spacing.y = 1.0;
                         ui.horizontal_wrapped(|ui| {
-                            ui.label(semibold(name, 15.0).color(TEXT));
+                            ui.label(semibold(name, 15.0).color(col_text()));
                             if !like.is_empty() {
                                 ui.label(muted(like).size(12.0));
                             }
                         });
-                        ui.label(RichText::new(desc).color(MUTED).size(13.0));
+                        ui.label(RichText::new(desc).color(col_muted()).size(13.0));
                         if let Some(n) = needs {
                             ui.horizontal(|ui| {
-                                ui.label(theme::icon(ic::KEY, 11.0).color(WARN));
-                                ui.label(RichText::new(n).color(WARN).size(12.0));
+                                ui.label(theme::icon(ic::KEY, 11.0).color(col_warn()));
+                                ui.label(RichText::new(n).color(col_warn()).size(12.0));
                             });
                         }
                     });
@@ -1189,7 +1302,7 @@ impl Panel {
                         theme::toggle(ui, on);
                         if settings.is_some() {
                             let glyph = if open { ic::CHEVRON_UP } else { ic::CHEVRON_DOWN };
-                            let b = ui.add(egui::Button::new(theme::icon(glyph, 12.0).color(TEXT)).fill(CARD_HI).min_size(vec2(30.0, 26.0))).on_hover_text(tr!("Ajustes")).on_hover_cursor(egui::CursorIcon::PointingHand);
+                            let b = ui.add(egui::Button::new(theme::icon(glyph, 12.0).color(col_text())).fill(col_card_hi()).min_size(vec2(30.0, 26.0))).on_hover_text(tr!("Ajustes")).on_hover_cursor(egui::CursorIcon::PointingHand);
                             b.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::Button, true, tr!("Ajustes de {}", name)));
                             if b.clicked() {
                                 self.plugin_open = if open { None } else { Some(id) };
@@ -1230,14 +1343,14 @@ impl Panel {
         let needs_voice = (!voice_ready).then_some(tr!("Necesita la voz conectada (Aplicación de Discord, paso 4)"));
 
         ui.horizontal(|ui| {
-            ui.label(theme::icon(ic::SEARCH, 14.0).color(MUTED));
+            ui.label(theme::icon(ic::SEARCH, 14.0).color(col_muted()));
             ui.add(egui::TextEdit::singleline(&mut self.plugin_search).hint_text(tr!("Buscar plugin (nombre o el de Vencord)")).desired_width(300.0));
             ui.add_space(12.0);
             theme::segmented(ui, &mut self.plugin_filter, &[tr!("Todos"), tr!("Apagados"), tr!("Activados")]);
         });
         if !c.overlay.enabled {
             ui.add_space(8.0);
-            theme::notice(ui, ic::WARNING, WARN, tr!("El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets»."));
+            theme::notice(ui, ic::WARNING, col_warn(), tr!("El overlay está desactivado: los plugins no se verán hasta que lo actives en «Overlay y widgets»."));
         }
         ui.add_space(10.0);
 
@@ -1255,9 +1368,9 @@ impl Panel {
             Some(&mut |ui: &mut Ui| {
                 toggle_row(ui, tr!("Quién está en los canales de voz ocultos"), tr!("Se pregunta al RPC local de Discord cada 8 segundos mientras el servidor está abierto. El número en verde de la fila es la gente conectada."), &mut hv);
                 if !voice_ready {
-                    ui.label(RichText::new(tr!("Necesita la voz conectada en «Aplicación de Discord» (paso 4).")).color(WARN).size(12.5));
+                    ui.label(RichText::new(tr!("Necesita la voz conectada en «Aplicación de Discord» (paso 4).")).color(col_warn()).size(12.5));
                 } else if let Some(e) = &hidden_err {
-                    ui.label(RichText::new(tr!("Discord no dio datos de algún canal: {}", e)).color(WARN).size(12.5));
+                    ui.label(RichText::new(tr!("Discord no dio datos de algún canal: {}", e)).color(col_warn()).size(12.5));
                 } else if hidden_ok > 0 {
                     ui.label(theme::muted(&tr!("Funcionando: Discord responde por {} canales de voz ocultos.", hidden_ok)).size(12.5));
                 }
@@ -1360,7 +1473,7 @@ impl Panel {
             None,
             Some(&mut |ui: &mut Ui| {
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Traducir al idioma")).color(TEXT));
+                    ui.label(RichText::new(tr!("Traducir al idioma")).color(col_text()));
                     ui.add(egui::TextEdit::singleline(&mut lang).desired_width(60.0));
                     ui.label(muted(tr!("código de dos letras: es, en, fr…")));
                 });
@@ -1385,19 +1498,19 @@ impl Panel {
                 toggle_row(ui, tr!("Al irse alguien"), "", &mut n.leaves);
                 toggle_row(ui, tr!("Al silenciarse o activar el micro"), "", &mut n.mutes);
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Volumen")).color(TEXT));
+                    ui.label(RichText::new(tr!("Volumen")).color(col_text()));
                     ui.add(egui::Slider::new(&mut n.volume, 0..=100).suffix(" %"));
                 });
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Velocidad")).color(TEXT));
+                    ui.label(RichText::new(tr!("Velocidad")).color(col_text()));
                     ui.add(egui::Slider::new(&mut n.rate, -5..=6));
                 });
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Al entrar")).color(TEXT));
+                    ui.label(RichText::new(tr!("Al entrar")).color(col_text()));
                     ui.add(egui::TextEdit::singleline(&mut n.join_text).desired_width(220.0));
                 });
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Al irse")).color(TEXT));
+                    ui.label(RichText::new(tr!("Al irse")).color(col_text()));
                     ui.add(egui::TextEdit::singleline(&mut n.leave_text).desired_width(220.0));
                 });
                 ui.label(muted(tr!("{nombre} se sustituye por el nombre de la persona.")));
@@ -1429,7 +1542,7 @@ impl Panel {
             needs_voice,
             Some(&mut |ui: &mut Ui| {
                 if voice_ready && !can_write {
-                    theme::notice(ui, ic::KEY, WARN, tr!("Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez."));
+                    theme::notice(ui, ic::KEY, col_warn(), tr!("Falta un permiso: tu autorización de la voz es de antes de este plugin y no deja cambiar volúmenes. Discord te pedirá aceptar otra vez."));
                     ui.add_space(4.0);
                     if theme::primary(ui, Some(ic::KEY), tr!("Dar permiso en Discord")).clicked() {
                         grant = true;
@@ -1450,7 +1563,7 @@ impl Panel {
                             let key = m.id.to_string();
                             let set = levels.get(&key).copied();
                             ui.horizontal(|ui| {
-                                ui.add_sized(vec2(150.0, 20.0), egui::Label::new(RichText::new(theme::drawable(ui, &m.name, 14.0)).color(TEXT)).truncate());
+                                ui.add_sized(vec2(150.0, 20.0), egui::Label::new(RichText::new(theme::drawable(ui, &m.name, 14.0)).color(col_text())).truncate());
                                 let mut val = set.unwrap_or(100);
                                 let r = ui.add(egui::Slider::new(&mut val, 0..=1000).suffix(" %").step_by(5.0));
                                 r.widget_info(|| egui::WidgetInfo::slider(true, val as f64, tr!("Volumen de {}", m.name)));
@@ -1471,10 +1584,10 @@ impl Panel {
                 ui.add_space(4.0);
                 let g = crate::boost::gain();
                 if amp_on && g > 1.001 {
-                    ui.label(theme::icon_text(ic::VOLUME, &tr!("Amplificador encendido: audio de Discord ×{}", format!("{g:.1}")), 12.5, OK));
+                    ui.label(theme::icon_text(ic::VOLUME, &tr!("Amplificador encendido: audio de Discord ×{}", format!("{g:.1}")), 12.5, col_ok()));
                 }
                 for e in [&amp_err, &rpc_err].into_iter().filter(|e| !e.is_empty()) {
-                    ui.label(RichText::new(tr!("No se pudo completar: {}", e)).color(WARN).size(12.5));
+                    ui.label(RichText::new(tr!("No se pudo completar: {}", e)).color(col_warn()).size(12.5));
                 }
                 ui.label(muted(tr!("Por encima del 200 %, Horizon baja a todos en Discord y vuelve a reproducir su audio 6 veces más fuerte por la misma salida que usa Discord (también con Sonar u otros mezcladores). También suben los sonidos de Discord y los directos. Usa cascos: con altavoces, tu micro puede coger el audio amplificado.")).size(12.0));
                 ui.label(muted(tr!("Al apagar el plugin o salir del canal, cada persona vuelve al volumen que tenía en Discord.")).size(12.0));
@@ -1485,6 +1598,59 @@ impl Panel {
             shared.edit_cfg(|cfg| cfg.voice.token_protected.clear());
             shared.voice_auth_requested.store(true, Ordering::Relaxed);
         }
+
+        // ---- Avisos por palabras
+        let hits = shared.rt().word_hits.clone();
+        let mut word_input = std::mem::take(&mut self.word_input);
+        self.plugin(
+            ui,
+            "words",
+            ic::TAG,
+            tr!("Avisos por palabras"),
+            "KeywordNotify",
+            tr!("Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes."),
+            &mut c.words.enabled,
+            None,
+            Some(&mut |ui: &mut Ui| {
+                ui.label(muted(tr!("Solo ve los mensajes de los canales que Discord carga: los que tienes abiertos y los que le llegan mientras está abierto.")).size(12.5));
+                ui.add_space(4.0);
+                ui.horizontal(|ui| {
+                    let edit = ui.add(egui::TextEdit::singleline(&mut word_input).hint_text(tr!("Palabra o frase")).desired_width(240.0));
+                    let enter = edit.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
+                    let add = theme::secondary(ui, Some(ic::ADD), tr!("Añadir")).clicked();
+                    let w = word_input.trim().to_string();
+                    if (enter || add) && !w.is_empty() && !c.words.words.iter().any(|x| crate::activity::fold(x) == crate::activity::fold(&w)) {
+                        c.words.words.push(w);
+                        word_input.clear();
+                    }
+                });
+                if c.words.words.is_empty() {
+                    ui.label(muted(tr!("Aún no hay palabras. Añade la primera arriba.")).size(12.5));
+                }
+                let mut remove = None;
+                ui.horizontal_wrapped(|ui| {
+                    for (i, w) in c.words.words.iter().enumerate() {
+                        let b = ui.add(egui::Button::new(theme::icon_text(ic::CLOSE, w, 12.5, col_text())).fill(col_card_hi())).on_hover_text(tr!("Quitar")).on_hover_cursor(egui::CursorIcon::PointingHand);
+                        if b.clicked() {
+                            remove = Some(i);
+                        }
+                    }
+                });
+                if let Some(i) = remove {
+                    c.words.words.remove(i);
+                }
+                ui.checkbox(&mut c.words.ignore_bots, tr!("No avisar de mensajes de bots"));
+                if !hits.is_empty() {
+                    ui.add_space(4.0);
+                    ui.label(semibold(tr!("Últimos avisos"), 13.5).color(col_text()));
+                    for h in hits.iter().take(5) {
+                        ui.label(RichText::new(format!("{} · «{}» · {}: {}", h.at.format("%H:%M"), h.word, h.channel, h.author)).color(col_text()).size(12.5));
+                        ui.label(muted(&h.preview).size(12.0));
+                    }
+                }
+            }),
+        );
+        self.word_input = word_input;
 
         // ---- Arreglo de enlaces
         let mut go_utils = false;
@@ -1531,6 +1697,7 @@ impl Panel {
                 cfg.boost.enabled = c.boost.enabled;
                 cfg.boost.levels = c.boost.levels;
                 cfg.clipboard.enabled = c.clipboard.enabled;
+                cfg.words = c.words.clone();
             });
         }
     }
@@ -1554,7 +1721,7 @@ impl Panel {
         let r = if single { 8.0 } else { 4.0 };
         if on {
             painter.rect_filled(bx, r, theme::accent());
-            painter.text(bx.center(), egui::Align2::CENTER_CENTER, ic::CHECK, theme::icon_font(10.0), theme::ON_ACCENT);
+            painter.text(bx.center(), egui::Align2::CENTER_CENTER, ic::CHECK, theme::icon_font(10.0), theme::col_on_accent());
         } else {
             painter.rect_stroke(bx, r, egui::Stroke::new(1.5, Color32::from_rgb(0x4A, 0x57, 0x78)), egui::StrokeKind::Inside);
         }
@@ -1572,14 +1739,14 @@ impl Panel {
                 painter.add(egui::epaint::RectShape::filled(ir, 11.0, Color32::WHITE).with_texture(f.tex, f.uv));
             }
             None => {
-                painter.rect_filled(ir, if p.place.guild { 7.0 } else { 11.0 }, CARD_HI);
+                painter.rect_filled(ir, if p.place.guild { 7.0 } else { 11.0 }, col_card_hi());
                 let initial: String = p.place.name.chars().find(|c| c.is_alphanumeric()).map(|c| c.to_uppercase().collect()).unwrap_or_default();
-                painter.text(ir.center(), egui::Align2::CENTER_CENTER, initial, egui::FontId::proportional(11.0), MUTED);
+                painter.text(ir.center(), egui::Align2::CENTER_CENTER, initial, egui::FontId::proportional(11.0), col_muted());
             }
         }
         let name_rect = egui::Rect::from_min_max(pos2(ir.right() + 10.0, row.top()), row.max);
-        let galley = painter.layout(p.place.name.clone(), egui::FontId::proportional(13.5), if on { TEXT } else { Color32::from_rgb(0xC6, 0xCE, 0xDE) }, name_rect.width());
-        painter.with_clip_rect(name_rect).galley(pos2(name_rect.left(), row.center().y - galley.size().y / 2.0), galley, TEXT);
+        let galley = painter.layout(p.place.name.clone(), egui::FontId::proportional(13.5), if on { col_text() } else { Color32::from_rgb(0xC6, 0xCE, 0xDE) }, name_rect.width());
+        painter.with_clip_rect(name_rect).galley(pos2(name_rect.left(), row.center().y - galley.size().y / 2.0), galley, col_text());
         (resp, pending)
     }
 
@@ -1598,16 +1765,16 @@ impl Panel {
                 (true, n) => tr!("Se registra solo en {} sitios", n),
                 (false, n) => tr!("No se registra en {} sitios", n),
             };
-            ui.label(RichText::new(text).color(TEXT));
+            ui.label(RichText::new(text).color(col_text()));
             if !chosen.is_empty() && theme::secondary(ui, Some(ic::CLOSE), tr!("Desmarcar todos")).clicked() {
                 chosen.clear();
             }
         });
         if chosen.is_empty() {
-            ui.label(RichText::new(if scope == Scope::Only { tr!("Sin nada marcado no se registra nada: marca algún servidor o DM.") } else { tr!("Sin nada marcado se registra en todas partes.") }).color(WARN).size(12.5));
+            ui.label(RichText::new(if scope == Scope::Only { tr!("Sin nada marcado no se registra nada: marca algún servidor o DM.") } else { tr!("Sin nada marcado se registra en todas partes.") }).color(col_warn()).size(12.5));
         }
         ui.horizontal(|ui| {
-            ui.label(RichText::new(ic::SEARCH).family(theme::icons_family()).color(MUTED));
+            ui.label(RichText::new(ic::SEARCH).family(theme::icons_family()).color(col_muted()));
             ui.add(egui::TextEdit::singleline(&mut self.place_search).hint_text(tr!("Buscar servidor o DM")).desired_width(320.0));
         });
         let known = shared.rt().places.clone();
@@ -1620,7 +1787,7 @@ impl Panel {
             return;
         };
         if all.is_empty() {
-            ui.label(RichText::new(tr!("No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.")).color(WARN).size(12.5));
+            ui.label(RichText::new(tr!("No hay servidores ni DMs en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.")).color(col_warn()).size(12.5));
             return;
         }
         let q = self.place_search.trim().to_lowercase();
@@ -1630,7 +1797,7 @@ impl Panel {
             return;
         }
         let ctx = ui.ctx().clone();
-        egui::Frame::new().fill(Color32::from_rgb(0x0E, 0x13, 0x20)).corner_radius(8.0).inner_margin(egui::Margin::same(6)).show(ui, |ui| {
+        egui::Frame::new().fill(theme::col_bg()).corner_radius(8.0).inner_margin(egui::Margin::same(6)).show(ui, |ui| {
             egui::ScrollArea::vertical().id_salt("places").min_scrolled_height(320.0).max_height(320.0).auto_shrink([false, false]).show(ui, |ui| {
                 let mut header: Option<(bool, Option<&str>)> = None;
                 // Iconos aún descargándose: la descarga avisa al overlay, no a esta ventana.
@@ -1640,11 +1807,11 @@ impl Panel {
                     let h = (p.place.guild, p.folder.as_deref());
                     if header.map(|x| x.0) != Some(h.0) {
                         ui.add_space(4.0);
-                        ui.label(RichText::new(if h.0 { tr!("Servidores") } else { tr!("Mensajes directos") }).color(MUTED).size(12.0).strong());
+                        ui.label(RichText::new(if h.0 { tr!("Servidores") } else { tr!("Mensajes directos") }).color(col_muted()).size(12.0).strong());
                     }
                     if header != Some(h) {
                         if let Some(f) = h.1 {
-                            ui.label(RichText::new(format!("{} {f}", ic::FOLDER)).family(theme::icons_family()).color(MUTED).size(12.0));
+                            ui.label(RichText::new(format!("{} {f}", ic::FOLDER)).family(theme::icons_family()).color(col_muted()).size(12.0));
                         }
                     }
                     header = Some(h);
@@ -1674,6 +1841,36 @@ impl Panel {
         let orig = shared.cfg().overlay.look.clone();
         let mut l = orig.clone();
 
+        section(ui, tr!("Fondo del panel"), tr!("El fondo de esta ventana y de las tarjetas que Horizon pinta sobre Discord."));
+        card(ui, "", |ui| {
+            ui.horizontal_wrapped(|ui| {
+                ui.spacing_mut().item_spacing = vec2(10.0, 10.0);
+                for t in crate::config::PanelTheme::ALL {
+                    let on = l.panel == t;
+                    let (rect, resp) = ui.allocate_exact_size(vec2(118.0, 78.0), egui::Sense::click());
+                    let sf = theme::surface_of(t.index());
+                    let p = ui.painter();
+                    // Muestra: el fondo del tema con una tarjeta, dos líneas de texto y el acento.
+                    p.rect_filled(rect, 8.0, sf.bg);
+                    let inner = Rect::from_min_size(rect.min + vec2(10.0, 10.0), vec2(rect.width() - 20.0, 34.0));
+                    p.rect_filled(inner, 5.0, sf.card);
+                    p.rect_filled(Rect::from_min_size(inner.min + vec2(8.0, 8.0), vec2(52.0, 6.0)), 3.0, sf.text);
+                    p.rect_filled(Rect::from_min_size(inner.min + vec2(8.0, 20.0), vec2(36.0, 5.0)), 3.0, sf.muted);
+                    p.rect_filled(Rect::from_min_size(pos2(inner.right() - 26.0, inner.top() + 10.0), vec2(18.0, 12.0)), 3.0, theme::readable_on(theme::accent(), sf.card, 3.0));
+                    p.text(pos2(rect.center().x, rect.bottom() - 15.0), egui::Align2::CENTER_CENTER, t.label(), egui::FontId::proportional(13.0), sf.text);
+                    let ring = if on { theme::accent() } else if resp.hovered() { col_muted() } else { col_border() };
+                    p.rect_stroke(rect, 8.0, egui::Stroke::new(if on { 2.0 } else { 1.0 }, ring), egui::StrokeKind::Inside);
+                    if resp.has_focus() {
+                        p.rect_stroke(rect.expand(2.0), 10.0, egui::Stroke::new(1.5, theme::accent()), egui::StrokeKind::Outside);
+                    }
+                    if resp.on_hover_cursor(egui::CursorIcon::PointingHand).clicked() {
+                        l.panel = t;
+                    }
+                }
+            });
+        });
+
+        ui.add_space(14.0);
         section(ui, tr!("Tema"), tr!("Colores del panel y de todo lo que Horizon pinta sobre Discord: marcas, transiciones, listas y marco."));
         card(ui, "", |ui| {
             ui.horizontal_wrapped(|ui| {
@@ -1683,7 +1880,7 @@ impl Panel {
                     let (rect, resp) = ui.allocate_exact_size(vec2(92.0, 70.0), egui::Sense::click());
                     let on = l.theme == t;
                     let p = ui.painter();
-                    let fill = if resp.hovered() { Color32::from_rgb(0x22, 0x2C, 0x45) } else { CARD_HI };
+                    let fill = if resp.hovered() { col_border() } else { col_card_hi() };
                     p.rect_filled(rect, 8.0, fill);
                     if on {
                         p.rect_stroke(rect, 8.0, egui::Stroke::new(1.5, a), egui::StrokeKind::Inside);
@@ -1700,7 +1897,7 @@ impl Panel {
                     mesh.add_triangle(0, 1, 2);
                     mesh.add_triangle(0, 2, 3);
                     p.add(egui::Shape::mesh(mesh));
-                    p.text(pos2(rect.center().x, rect.bottom() - 13.0), egui::Align2::CENTER_CENTER, t.label(), egui::FontId::proportional(13.0), if on { TEXT } else { MUTED });
+                    p.text(pos2(rect.center().x, rect.bottom() - 13.0), egui::Align2::CENTER_CENTER, t.label(), egui::FontId::proportional(13.0), if on { col_text() } else { col_muted() });
                     let resp = resp.on_hover_cursor(egui::CursorIcon::PointingHand);
                     if resp.clicked() {
                         l.theme = t;
@@ -1710,25 +1907,20 @@ impl Panel {
             if l.theme == ThemePreset::Custom {
                 ui.add_space(4.0);
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Acento")).color(TEXT));
+                    ui.label(RichText::new(tr!("Acento")).color(col_text()));
                     ui.color_edit_button_srgb(&mut l.custom[0]);
                     ui.add_space(12.0);
-                    ui.label(RichText::new(tr!("Segundo color")).color(TEXT));
+                    ui.label(RichText::new(tr!("Segundo color")).color(col_text()));
                     ui.color_edit_button_srgb(&mut l.custom[1]);
                 });
-                // El texto sobre el acento es oscuro: un acento oscuro no se leería.
-                let [r, g, b] = l.custom[0];
-                let luma = 0.2126 * r as f32 + 0.7152 * g as f32 + 0.0722 * b as f32;
-                if luma < 110.0 {
-                    ui.label(RichText::new(tr!("El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.")).color(WARN).size(12.5));
-                }
+                ui.label(muted(tr!("El texto de los botones pasa a blanco o negro según cuál se lea mejor sobre tu acento.")).size(12.5));
             }
         });
 
         ui.add_space(14.0);
         section(ui, tr!("Sobre Discord"), tr!("Efectos que se pintan encima de la ventana de Discord."));
         card(ui, "", |ui| {
-            ui.label(RichText::new(tr!("Marco de la ventana")).color(TEXT));
+            ui.label(RichText::new(tr!("Marco de la ventana")).color(col_text()));
             const BORDERS: [BorderStyle; 4] = [BorderStyle::Off, BorderStyle::Line, BorderStyle::Glow, BorderStyle::Flow];
             let mut i = BORDERS.iter().position(|b| *b == l.border).unwrap_or(0);
             if theme::segmented(ui, &mut i, &[tr!("Sin marco"), tr!("Línea"), tr!("Resplandor"), tr!("En movimiento")]) {
@@ -1741,17 +1933,17 @@ impl Panel {
                 BorderStyle::Flow => tr!("Los colores recorren el borde despacio (una vuelta cada 8 s)."),
             }));
             if l.border == BorderStyle::Flow && !theme::motion() {
-                ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: el marco se queda quieto.")).color(WARN).size(12.5));
+                ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: el marco se queda quieto.")).color(col_warn()).size(12.5));
             }
             if l.border != BorderStyle::Off {
                 ui.add_space(4.0);
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Redondeo")).color(TEXT));
+                    ui.label(RichText::new(tr!("Redondeo")).color(col_text()));
                     ui.add(egui::Slider::new(&mut l.border_radius, 0.0..=40.0).show_value(false));
                     ui.label(muted(if l.border_radius < 0.5 { tr!("esquinas rectas").to_string() } else { tr!("{:.0} px", l.border_radius) }));
                 });
                 // Qué esquinas: un cuadro con un botón en cada una, como la ventana.
-                ui.label(RichText::new(tr!("Esquinas redondeadas")).color(TEXT));
+                ui.label(RichText::new(tr!("Esquinas redondeadas")).color(col_text()));
                 ui.horizontal(|ui| {
                     // Una ventana en miniatura: su contorno sigue las esquinas elegidas y cada
                     // esquina tiene su propio botón dentro.
@@ -1770,13 +1962,13 @@ impl Panel {
                         if on {
                             ui.painter().rect_filled(b, 5.0, theme::accent());
                         } else {
-                            ui.painter().rect(b, 5.0, if resp.hovered() { CARD_HI } else { Color32::from_rgb(0x1A, 0x22, 0x36) }, egui::Stroke::new(1.5, Color32::from_rgb(0x4A, 0x57, 0x78)), egui::StrokeKind::Inside);
+                            ui.painter().rect(b, 5.0, if resp.hovered() { col_card_hi() } else { Color32::from_rgb(0x1A, 0x22, 0x36) }, egui::Stroke::new(1.5, Color32::from_rgb(0x4A, 0x57, 0x78)), egui::StrokeKind::Inside);
                         }
                         if resp.has_focus() {
                             ui.painter().rect_stroke(b.expand(2.0), 6.0, egui::Stroke::new(1.5, theme::accent()), egui::StrokeKind::Outside);
                         }
                         if on {
-                            ui.painter().text(b.center(), egui::Align2::CENTER_CENTER, ic::CHECK, theme::icon_font(10.0), theme::ON_ACCENT);
+                            ui.painter().text(b.center(), egui::Align2::CENTER_CENTER, ic::CHECK, theme::icon_font(10.0), theme::col_on_accent());
                         }
                         if resp.clicked() {
                             l.border_corners[k] = !on;
@@ -1799,7 +1991,7 @@ impl Panel {
             toggle_row(ui, tr!("Nombres de voz en degradado"), tr!("Con «Colores de rol en voz»: el nombre pasa del color del rol a uno más claro"), &mut l.name_gradient);
             ui.separator();
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Velo de color")).color(TEXT));
+                ui.label(RichText::new(tr!("Velo de color")).color(col_text()));
                 ui.add(egui::Slider::new(&mut l.tint, 0.0..=0.2).show_value(false));
                 ui.label(muted(if l.tint <= 0.0 { tr!("apagado").to_string() } else { format!("{:.0} %", l.tint * 100.0) }));
             });
@@ -1841,7 +2033,7 @@ impl Panel {
             use crate::config::{BrandColors, SendFx, TypingFx};
             let fc = &mut l.composer;
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Al escribir")).color(TEXT));
+                ui.label(RichText::new(tr!("Al escribir")).color(col_text()));
                 const TYPING: [TypingFx; 4] = [TypingFx::Off, TypingFx::Sparks, TypingFx::Diamonds, TypingFx::Trail];
                 let mut i = TYPING.iter().position(|s| *s == fc.typing).unwrap_or(0);
                 if theme::segmented(ui, &mut i, &[tr!("Nada"), tr!("Chispas"), tr!("Rombos"), tr!("Estela")]) {
@@ -1856,7 +2048,7 @@ impl Panel {
             }));
             ui.add_space(4.0);
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Al enviar")).color(TEXT));
+                ui.label(RichText::new(tr!("Al enviar")).color(col_text()));
                 const SEND: [SendFx; 4] = [SendFx::Off, SendFx::Launch, SendFx::Burst, SendFx::Sweep];
                 let mut i = SEND.iter().position(|s| *s == fc.send).unwrap_or(0);
                 if theme::segmented(ui, &mut i, &[tr!("Nada"), tr!("Despegue"), tr!("Estallido"), tr!("Barrido")]) {
@@ -1871,7 +2063,7 @@ impl Panel {
             }));
             ui.add_space(4.0);
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Borde mientras escribes")).color(TEXT));
+                ui.label(RichText::new(tr!("Borde mientras escribes")).color(col_text()));
                 const STYLES: [BorderStyle; 4] = [BorderStyle::Off, BorderStyle::Line, BorderStyle::Glow, BorderStyle::Flow];
                 let mut i = STYLES.iter().position(|s| *s == fc.border).unwrap_or(0);
                 if theme::segmented(ui, &mut i, &[tr!("Sin borde"), tr!("Línea"), tr!("Resplandor"), tr!("En movimiento")]) {
@@ -1882,7 +2074,7 @@ impl Panel {
             if fc.active() {
                 ui.add_space(4.0);
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Color")).color(TEXT));
+                    ui.label(RichText::new(tr!("Color")).color(col_text()));
                     const MODES: [BrandColors; 3] = [BrandColors::Theme, BrandColors::Custom, BrandColors::Solid];
                     let mut i = MODES.iter().position(|m| *m == fc.colors).unwrap_or(0);
                     if theme::segmented(ui, &mut i, &[tr!("Degradado del tema"), tr!("Degradado propio"), tr!("Color liso")]) {
@@ -1892,9 +2084,9 @@ impl Panel {
                 match fc.colors {
                     BrandColors::Custom => {
                         ui.horizontal(|ui| {
-                            ui.label(RichText::new(tr!("De")).color(TEXT));
+                            ui.label(RichText::new(tr!("De")).color(col_text()));
                             ui.color_edit_button_srgb(&mut fc.custom[0]);
-                            ui.label(RichText::new("a").color(TEXT));
+                            ui.label(RichText::new("a").color(col_text()));
                             ui.color_edit_button_srgb(&mut fc.custom[1]);
                             if theme::secondary(ui, Some(ic::SWITCH), tr!("Invertir")).clicked() {
                                 fc.custom.swap(0, 1);
@@ -1903,14 +2095,14 @@ impl Panel {
                     }
                     BrandColors::Solid => {
                         ui.horizontal(|ui| {
-                            ui.label(RichText::new(tr!("Color")).color(TEXT));
+                            ui.label(RichText::new(tr!("Color")).color(col_text()));
                             ui.color_edit_button_srgb(&mut fc.custom[0]);
                         });
                     }
                     BrandColors::Theme => {}
                 }
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Tamaño")).color(TEXT));
+                    ui.label(RichText::new(tr!("Tamaño")).color(col_text()));
                     ui.add(egui::Slider::new(&mut fc.size, 0.6..=1.6).show_value(false));
                     ui.label(muted(format!("{:.0} %", fc.size * 100.0)));
                 });
@@ -1922,7 +2114,7 @@ impl Panel {
                 }
                 composer_preview(ui, fc, ends, &mut self.fx_preview);
                 if !theme::motion() {
-                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: estos efectos no se ven.")).color(WARN).size(12.5));
+                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: estos efectos no se ven.")).color(col_warn()).size(12.5));
                 }
                 ui.label(muted(tr!("Horizon mira cuántas letras tiene el cuadro y dónde está el cursor, con la accesibilidad de Windows, y si pulsas Intro, para saber que has enviado. No lee el resto del teclado ni guarda lo que escribes.")));
             }
@@ -1934,10 +2126,10 @@ impl Panel {
         card(ui, "", |ui| {
             use crate::config::{Ambient, CursorTrail};
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Ambiente")).color(TEXT));
-                const AMB: [Ambient; 3] = [Ambient::Off, Ambient::Snow, Ambient::Stars];
+                ui.label(RichText::new(tr!("Ambiente")).color(col_text()));
+                const AMB: [Ambient; 5] = [Ambient::Off, Ambient::Snow, Ambient::Stars, Ambient::Fireflies, Ambient::Petals];
                 let mut i = AMB.iter().position(|s| *s == l.ambient).unwrap_or(0);
-                if theme::segmented(ui, &mut i, &[tr!("Nada"), tr!("Nieve"), tr!("Estrellas")]) {
+                if theme::segmented(ui, &mut i, &[tr!("Nada"), tr!("Nieve"), tr!("Estrellas"), tr!("Luciérnagas"), tr!("Pétalos")]) {
                     l.ambient = AMB[i];
                 }
             });
@@ -1945,18 +2137,22 @@ impl Panel {
                 Ambient::Off => tr!("Sin partículas."),
                 Ambient::Snow => tr!("Copos que caen despacio y se mecen; los cercanos, más grandes y rápidos."),
                 Ambient::Stars => tr!("Rombos diminutos que titilan y suben muy despacio."),
+                Ambient::Fireflies => tr!("Puntos de luz que flotan despacio y se encienden y apagan, cada uno a su ritmo."),
+                Ambient::Petals => tr!("Pétalos que caen girando y se mecen, con los colores del tema."),
             }));
             if l.ambient != Ambient::Off {
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Cantidad")).color(TEXT));
+                    ui.label(RichText::new(tr!("Cantidad")).color(col_text()));
                     ui.add(egui::Slider::new(&mut l.ambient_amount, 0.2..=1.0).show_value(false));
                     ui.label(muted(format!("{:.0} %", l.ambient_amount * 100.0)));
                 });
                 ui.label(muted(tr!("Se pinta unas 30 veces por segundo mientras Discord está a la vista: usa algo más de procesador.")));
             }
             ui.add_space(4.0);
+            toggle_row(ui, tr!("Quién habla, con brillo"), tr!("Dos anillos que laten alrededor del avatar de quien habla en la lista de voz, por fuera del anillo verde de Discord. Necesita la voz conectada."), &mut l.speak_glow);
+            ui.add_space(4.0);
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Estela del ratón")).color(TEXT));
+                ui.label(RichText::new(tr!("Estela del ratón")).color(col_text()));
                 const TRAIL: [CursorTrail; 3] = [CursorTrail::Off, CursorTrail::Diamonds, CursorTrail::Comet];
                 let mut i = TRAIL.iter().position(|s| *s == l.cursor_trail).unwrap_or(0);
                 if theme::segmented(ui, &mut i, &[tr!("Nada"), tr!("Rombos"), tr!("Cometa")]) {
@@ -1973,7 +2169,7 @@ impl Panel {
                 let ends = l.theme.colors(l.custom).map(|c| Color32::from_rgb(c[0], c[1], c[2]));
                 ambient_preview(ui, l.ambient, l.ambient_amount, l.cursor_trail, ends, &mut self.trail_preview);
                 if !theme::motion() {
-                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: estos efectos no se ven.")).color(WARN).size(12.5));
+                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: estos efectos no se ven.")).color(col_warn()).size(12.5));
                 }
             }
         });
@@ -2021,12 +2217,12 @@ impl Panel {
                                 ui.painter().image(t.id(), Rect::from_min_size(rect.min + vec2(4.0, 4.0), s * k), Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), Color32::WHITE);
                             }
                             None => {
-                                ui.painter().text(rect.center(), egui::Align2::CENTER_CENTER, if path.is_empty() { "-" } else { "?" }, egui::FontId::proportional(14.0), MUTED);
+                                ui.painter().text(rect.center(), egui::Align2::CENTER_CENTER, if path.is_empty() { "-" } else { "?" }, egui::FontId::proportional(14.0), col_muted());
                             }
                         }
                         ui.add_space(6.0);
                         ui.vertical(|ui| {
-                            ui.label(RichText::new(label).color(TEXT));
+                            ui.label(RichText::new(label).color(col_text()));
                             ui.label(muted(if path.is_empty() { tr!("El de Windows").to_string() } else { tr!("Propio").to_string() }));
                         });
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -2046,7 +2242,7 @@ impl Panel {
                     });
                 }
                 if let Some(e) = cursor_err {
-                    ui.label(RichText::new(e.as_str()).color(WARN).size(12.5));
+                    ui.label(RichText::new(e.as_str()).color(col_warn()).size(12.5));
                 }
                 ui.label(muted(tr!("Sirven los .cur y .ani de las webs de cursores. Se guarda una copia en la carpeta de Horizon.")));
                 ui.label(muted(tr!("Windows no deja cambiar el cursor de una sola ventana: se cambia el del sistema al entrar en Discord y se devuelve al salir. Si Horizon se cerrara de golpe, se devuelve al abrirlo otra vez.")));
@@ -2071,7 +2267,7 @@ impl Panel {
                 }
                 ui.add_space(4.0);
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Texto")).color(TEXT));
+                    ui.label(RichText::new(tr!("Texto")).color(col_text()));
                     let edit = ui.add(egui::TextEdit::singleline(&mut b.text).char_limit(24).hint_text("Horizon").desired_width(200.0));
                     edit.on_hover_text(tr!("Hasta 24 caracteres. Vacío: «Horizon»."));
                     if b.text != "Horizon" && theme::secondary(ui, Some(ic::REFRESH), tr!("Restablecer")).clicked() {
@@ -2079,7 +2275,7 @@ impl Panel {
                     }
                 });
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Color")).color(TEXT));
+                    ui.label(RichText::new(tr!("Color")).color(col_text()));
                     const MODES: [BrandColors; 3] = [BrandColors::Theme, BrandColors::Custom, BrandColors::Solid];
                     let mut i = MODES.iter().position(|m| *m == b.colors).unwrap_or(0);
                     if theme::segmented(ui, &mut i, &[tr!("Degradado del tema"), tr!("Degradado propio"), tr!("Color liso")]) {
@@ -2089,9 +2285,9 @@ impl Panel {
                 match b.colors {
                     BrandColors::Custom => {
                         ui.horizontal(|ui| {
-                            ui.label(RichText::new(tr!("De")).color(TEXT));
+                            ui.label(RichText::new(tr!("De")).color(col_text()));
                             ui.color_edit_button_srgb(&mut b.custom[0]);
-                            ui.label(RichText::new("a").color(TEXT));
+                            ui.label(RichText::new("a").color(col_text()));
                             ui.color_edit_button_srgb(&mut b.custom[1]);
                             if theme::secondary(ui, Some(ic::SWITCH), tr!("Invertir")).clicked() {
                                 b.custom.swap(0, 1);
@@ -2100,7 +2296,7 @@ impl Panel {
                     }
                     BrandColors::Solid => {
                         ui.horizontal(|ui| {
-                            ui.label(RichText::new(tr!("Color")).color(TEXT));
+                            ui.label(RichText::new(tr!("Color")).color(col_text()));
                             ui.color_edit_button_srgb(&mut b.custom[0]);
                         });
                     }
@@ -2130,13 +2326,13 @@ impl Panel {
                 let name = std::path::Path::new(hi.path.trim()).file_name().map(|n| n.to_string_lossy().into_owned());
                 match &name {
                     Some(n) if std::path::Path::new(hi.path.trim()).is_file() => {
-                        ui.label(RichText::new(tr!("Imagen: {}", n)).color(TEXT));
+                        ui.label(RichText::new(tr!("Imagen: {}", n)).color(col_text()));
                     }
                     Some(n) => {
-                        ui.label(RichText::new(tr!("No se encuentra «{}»: se usa el logo de Horizon.", n)).color(WARN).size(12.5));
+                        ui.label(RichText::new(tr!("No se encuentra «{}»: se usa el logo de Horizon.", n)).color(col_warn()).size(12.5));
                     }
                     None => {
-                        ui.label(RichText::new(tr!("Imagen: logo de Horizon")).color(TEXT));
+                        ui.label(RichText::new(tr!("Imagen: logo de Horizon")).color(col_text()));
                     }
                 }
                 ui.horizontal(|ui| {
@@ -2174,7 +2370,7 @@ impl Panel {
                 }
                 ui.add_space(8.0);
                 ui.vertical(|ui| {
-                    ui.label(RichText::new(tr!("Reborde del botón")).color(TEXT));
+                    ui.label(RichText::new(tr!("Reborde del botón")).color(col_text()));
                     const STYLES: [BorderStyle; 4] = [BorderStyle::Off, BorderStyle::Line, BorderStyle::Glow, BorderStyle::Flow];
                     let mut i = STYLES.iter().position(|s| *s == hi.ring).unwrap_or(0);
                     if theme::segmented(ui, &mut i, &[tr!("Sin reborde"), tr!("Línea"), tr!("Resplandor"), tr!("En movimiento")]) {
@@ -2185,7 +2381,7 @@ impl Panel {
             if hi.ring != BorderStyle::Off {
                 use crate::config::BrandColors;
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Color")).color(TEXT));
+                    ui.label(RichText::new(tr!("Color")).color(col_text()));
                     const MODES: [BrandColors; 3] = [BrandColors::Theme, BrandColors::Custom, BrandColors::Solid];
                     let mut i = MODES.iter().position(|m| *m == hi.ring_colors).unwrap_or(0);
                     if theme::segmented(ui, &mut i, &[tr!("Degradado del tema"), tr!("Degradado propio"), tr!("Color liso")]) {
@@ -2195,9 +2391,9 @@ impl Panel {
                 match hi.ring_colors {
                     BrandColors::Custom => {
                         ui.horizontal(|ui| {
-                            ui.label(RichText::new(tr!("De")).color(TEXT));
+                            ui.label(RichText::new(tr!("De")).color(col_text()));
                             ui.color_edit_button_srgb(&mut hi.ring_custom[0]);
-                            ui.label(RichText::new("a").color(TEXT));
+                            ui.label(RichText::new("a").color(col_text()));
                             ui.color_edit_button_srgb(&mut hi.ring_custom[1]);
                             if theme::secondary(ui, Some(ic::SWITCH), tr!("Invertir")).clicked() {
                                 hi.ring_custom.swap(0, 1);
@@ -2206,14 +2402,14 @@ impl Panel {
                     }
                     BrandColors::Solid => {
                         ui.horizontal(|ui| {
-                            ui.label(RichText::new(tr!("Color")).color(TEXT));
+                            ui.label(RichText::new(tr!("Color")).color(col_text()));
                             ui.color_edit_button_srgb(&mut hi.ring_custom[0]);
                         });
                     }
                     BrandColors::Theme => {}
                 }
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new(tr!("Grosor")).color(TEXT));
+                    ui.label(RichText::new(tr!("Grosor")).color(col_text()));
                     ui.add(egui::Slider::new(&mut hi.ring_width, 1.0..=4.0).show_value(false));
                     ui.label(muted(format!("{:.1} px", hi.ring_width)));
                 });
@@ -2223,7 +2419,7 @@ impl Panel {
                     _ => tr!("Una línea alrededor del botón, de un color al otro."),
                 }));
                 if hi.ring == BorderStyle::Flow && !theme::motion() {
-                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: el reborde se queda quieto.")).color(WARN).size(12.5));
+                    ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: el reborde se queda quieto.")).color(col_warn()).size(12.5));
                 }
             }
         });
@@ -2251,28 +2447,28 @@ impl Panel {
             // Caché
             ui.horizontal(|ui| {
                 ui.label(theme::icon(ic::FOLDER, 16.0).color(accent()));
-                ui.label(semibold(tr!("Caché local de Discord"), 14.5).color(TEXT));
+                ui.label(semibold(tr!("Caché local de Discord"), 14.5).color(col_text()));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     theme::status_pill(ui, if accounts.is_empty() { ServiceStatus::Error } else { ServiceStatus::On });
                 });
             });
             ui.label(muted(tr!("Mensajes borrados y editados, amistades, servidores, grupos, cambios de nombre y canales ocultos.")));
             if accounts.is_empty() {
-                ui.label(RichText::new(if status.is_empty() { tr!("Buscando…").to_string() } else { status }).color(ERR).size(13.0));
+                ui.label(RichText::new(if status.is_empty() { tr!("Buscando…").to_string() } else { status }).color(col_err()).size(13.0));
             } else {
                 let names: Vec<String> = accounts.iter().map(|(_, n)| n.clone()).collect();
-                ui.label(RichText::new(tr!("Cuentas: {}", names.join(", "))).color(TEXT).size(13.0));
+                ui.label(RichText::new(tr!("Cuentas: {}", names.join(", "))).color(col_text()).size(13.0));
                 let ago = last.map(|t| tr!("hace {} s", t.elapsed().as_secs())).unwrap_or_else(|| tr!("todavía no").into());
                 ui.label(muted(tr!("Última lectura {} · {} ms. Solo se lee cuando Discord guarda algo nuevo.", ago, ms)));
             }
             for d in &dirs {
-                ui.label(RichText::new(d).monospace().size(12.0).color(MUTED));
+                ui.label(RichText::new(d).monospace().size(12.0).color(col_muted()));
             }
             ui.separator();
             // Pantalla
             ui.horizontal(|ui| {
                 ui.label(theme::icon(ic::EYE, 16.0).color(accent()));
-                ui.label(semibold(tr!("Pantalla (accesibilidad de Windows)"), 14.5).color(TEXT));
+                ui.label(semibold(tr!("Pantalla (accesibilidad de Windows)"), 14.5).color(col_text()));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     let s = if !discord.found || discord.minimized { ServiceStatus::Off } else if adorn_ms > 0 { ServiceStatus::On } else { ServiceStatus::Connecting };
                     theme::status_pill(ui, s);
@@ -2286,7 +2482,7 @@ impl Panel {
             // RPC
             ui.horizontal(|ui| {
                 ui.label(theme::icon(ic::VOLUME, 16.0).color(accent()));
-                ui.label(semibold(tr!("RPC local de Discord"), 14.5).color(TEXT));
+                ui.label(semibold(tr!("RPC local de Discord"), 14.5).color(col_text()));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| theme::status_pill(ui, voice));
             });
             ui.label(muted(tr!("Quién habla en tu canal de voz. Es la conexión oficial que usan StreamKit y OBS; requiere tu aplicación.")));
@@ -2315,7 +2511,7 @@ impl Panel {
 
             // ---- Dónde: todos, solo una lista o todos menos una lista
             ui.separator();
-            ui.label(RichText::new(tr!("Dónde se registran")).color(TEXT).strong());
+            ui.label(RichText::new(tr!("Dónde se registran")).color(col_text()).strong());
             use crate::config::Scope;
             const SCOPES: [Scope; 3] = [Scope::All, Scope::Only, Scope::Except];
             let mut i = SCOPES.iter().position(|s| *s == c.scope).unwrap_or(0);
@@ -2392,10 +2588,10 @@ impl Panel {
                 for (i, (g, name, ok, need)) in items.iter().enumerate() {
                     let ui = &mut cols[i];
                     ui.horizontal(|ui| {
-                        ui.label(theme::icon(g, 15.0).color(if *ok { OK } else { MUTED }));
-                        ui.label(RichText::new(*name).color(TEXT));
+                        ui.label(theme::icon(g, 15.0).color(if *ok { col_ok() } else { col_muted() }));
+                        ui.label(RichText::new(*name).color(col_text()));
                     });
-                    ui.label(if *ok { RichText::new(tr!("Listo")).color(OK).size(13.0) } else { muted(*need) });
+                    ui.label(if *ok { RichText::new(tr!("Listo")).color(col_ok()).size(13.0) } else { muted(*need) });
                 }
             });
         });
@@ -2432,7 +2628,7 @@ impl Panel {
         let summary2 = if s2 { format!("{} · {}", cfg.app.name, cfg.app.client_id) } else { String::new() };
         if self.step(ui, 2, tr!("Pega el Application ID"), s2, current, &summary2) {
             step_body(ui, |ui| {
-            ui.label(RichText::new(tr!("En tu aplicación, «General Information» → «Application ID» → «Copy».")).color(TEXT));
+            ui.label(RichText::new(tr!("En tu aplicación, «General Information» → «Application ID» → «Copy».")).color(col_text()));
             ui.horizontal(|ui| {
                 ui.add(egui::TextEdit::singleline(&mut self.id_input).hint_text(tr!("Application ID (solo cifras)")).desired_width(260.0));
                 let running = w.app == Check::Running;
@@ -2471,7 +2667,7 @@ impl Panel {
         let summary3 = if s3 { tr!("Client Secret guardado (cifrado) y redirect añadido").to_string() } else { String::new() };
         if self.step(ui, 3, tr!("Client Secret y redirect"), s3, current, &summary3) {
             step_body(ui, |ui| {
-            ui.label(RichText::new(tr!("En «OAuth2»:")).color(TEXT));
+            ui.label(RichText::new(tr!("En «OAuth2»:")).color(col_text()));
             steps_text(
                 ui,
                 &[
@@ -2481,8 +2677,8 @@ impl Panel {
             );
             if secret_ok {
                 ui.horizontal(|ui| {
-                    ui.label(theme::icon(ic::CHECK, 13.0).color(OK));
-                    ui.label(RichText::new(tr!("Client Secret guardado y comprobado, cifrado con tu usuario de Windows.")).color(OK).size(13.5));
+                    ui.label(theme::icon(ic::CHECK, 13.0).color(col_ok()));
+                    ui.label(RichText::new(tr!("Client Secret guardado y comprobado, cifrado con tu usuario de Windows.")).color(col_ok()).size(13.5));
                     if ui.small_button(tr!("Cambiar")).clicked() {
                         shared.edit_cfg(|c| c.app.secret_protected.clear());
                         w.secret = Check::Idle;
@@ -2517,7 +2713,7 @@ impl Panel {
             }
             ui.add_space(4.0);
             ui.horizontal(|ui| {
-                ui.label(RichText::new("http://localhost").monospace().color(TEXT));
+                ui.label(RichText::new("http://localhost").monospace().color(col_text()));
                 self.copy_btn(ui, "redirect", "http://localhost");
             });
             let mut redirect = cfg.app.redirect_done;
@@ -2531,7 +2727,7 @@ impl Panel {
         let summary4 = if s4 { tr!("Autorizado").to_string() } else { String::new() };
         if self.step(ui, 4, tr!("Autoriza la voz"), s4, current, &summary4) {
             step_body(ui, |ui| {
-            ui.label(RichText::new(tr!("Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.")).color(TEXT));
+            ui.label(RichText::new(tr!("Discord te mostrará una ventana pidiendo permiso para que tu aplicación lea el estado de voz. Acepta. Como la aplicación es tuya, no hace falta que Discord la apruebe.")).color(col_text()));
             ui.horizontal(|ui| {
                 let ready = s2 && s3;
                 if theme::primary_enabled(ui, ready, Some(ic::VOLUME), tr!("Autorizar en Discord")).clicked() {
@@ -2565,7 +2761,7 @@ impl Panel {
         };
         if self.step(ui, 5, tr!("Comandos en cualquier DM (opcional)"), s5, current.max(if s1 && s2 { 5 } else { current }), &summary5) {
             step_body(ui, |ui| {
-            ui.label(RichText::new(tr!("Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.")).color(TEXT));
+            ui.label(RichText::new(tr!("Para usar /timestamp, /calc, Traducir con clic derecho… en cualquier DM. En tu aplicación, «Bot» → «Reset Token» → copia el token.")).color(col_text()));
             ui.horizontal(|ui| {
                 ui.add(egui::TextEdit::singleline(&mut self.token_input).password(true).hint_text(tr!("Token del bot")).desired_width(260.0));
                 let running = w.bot == Check::Running;
@@ -2609,7 +2805,7 @@ impl Panel {
             check_line(ui, &w.bot, |b| tr!("Bot «{}» de la aplicación «{}».", b.bot_name, b.app_name));
             if let Check::Ok(b) = &w.bot {
                 if !cfg.app.client_id.is_empty() && b.app_id != cfg.app.client_id {
-                    theme::notice(ui, ic::WARNING, WARN, tr!("Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma."));
+                    theme::notice(ui, ic::WARNING, col_warn(), tr!("Este token es de otra aplicación distinta a la del paso 2. Funcionará, pero lo normal es usar la misma."));
                 }
             }
             check_line(ui, &w.install, |_| tr!("«User Install» activado en tu aplicación.").into());
@@ -2652,15 +2848,15 @@ impl Panel {
             let c = r.center();
             if done {
                 theme::diamond(ui.painter(), c, 11.0, 1.0);
-                ui.painter().text(c, egui::Align2::CENTER_CENTER, ic::CHECK, theme::icon_font(10.0), theme::ON_ACCENT);
+                ui.painter().text(c, egui::Align2::CENTER_CENTER, ic::CHECK, theme::icon_font(10.0), theme::col_on_accent());
             } else {
-                let col = if is_current { accent() } else { MUTED.gamma_multiply(0.6) };
+                let col = if is_current { accent() } else { col_muted().gamma_multiply(0.6) };
                 theme::diamond_outline(ui.painter(), c, 11.0, Stroke::new(1.5, col));
                 ui.painter().text(c, egui::Align2::CENTER_CENTER, n.to_string(), egui::FontId::new(11.5, egui::FontFamily::Name("semibold".into())), col);
             }
             ui.vertical(|ui| {
                 ui.spacing_mut().item_spacing.y = 0.0;
-                let col = if done || is_current { TEXT } else { MUTED };
+                let col = if done || is_current { col_text() } else { col_muted() };
                 ui.label(semibold(title, 15.5).color(col));
                 if done && !summary.is_empty() && !open {
                     ui.label(muted(summary));
@@ -2688,7 +2884,7 @@ impl Panel {
         Self::header(ui, "Rich Presence", tr!("La actividad que se ve en tu perfil, con el nombre de tu aplicación."));
         let app = shared.cfg().app.clone();
         if app.client_id.is_empty() {
-            theme::notice(ui, ic::KEY, WARN, tr!("Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente)."));
+            theme::notice(ui, ic::KEY, col_warn(), tr!("Necesitas tu aplicación de Discord (pasos 1 y 2 del asistente)."));
             ui.add_space(6.0);
             if theme::primary(ui, Some(ic::KEY), tr!("Abrir el asistente")).clicked() {
                 self.go(Tab::App);
@@ -2703,14 +2899,14 @@ impl Panel {
         };
         card(ui, "", |ui| {
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Mostrar en mi perfil")).color(TEXT));
+                ui.label(RichText::new(tr!("Mostrar en mi perfil")).color(col_text()));
                 theme::status_pill(ui, status);
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     theme::toggle(ui, &mut c.enabled);
                 });
             });
             if !err.is_empty() {
-                ui.label(RichText::new(err).color(ERR).size(13.0));
+                ui.label(RichText::new(err).color(col_err()).size(13.0));
             }
         });
         ui.add_space(12.0);
@@ -2736,21 +2932,21 @@ impl Panel {
                 toggle_row(ui, tr!("Mostrar el tiempo transcurrido"), "", &mut c.show_elapsed);
             });
             card(&mut cols[1], tr!("Vista previa"), |ui| {
-                egui::Frame::new().fill(Color32::from_rgb(0x0B, 0x10, 0x1B)).corner_radius(CornerRadius::same(8)).inner_margin(Margin::same(12)).show(ui, |ui| {
+                egui::Frame::new().fill(theme::col_bg()).corner_radius(CornerRadius::same(8)).inner_margin(Margin::same(12)).show(ui, |ui| {
                     ui.set_width(ui.available_width());
                     ui.label(muted(tr!("Jugando a")).size(12.0));
                     ui.horizontal(|ui| {
                         let (r, _) = ui.allocate_exact_size(vec2(64.0, 64.0), egui::Sense::hover());
-                        ui.painter().rect_filled(r, 8.0, CARD_HI);
-                        ui.painter().text(r.center(), egui::Align2::CENTER_CENTER, ic::GAME, theme::icon_font(24.0), MUTED);
+                        ui.painter().rect_filled(r, 8.0, col_card_hi());
+                        ui.painter().text(r.center(), egui::Align2::CENTER_CENTER, ic::GAME, theme::icon_font(24.0), col_muted());
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 1.0;
-                            ui.label(semibold(if app.name.is_empty() { tr!("Tu aplicación") } else { &app.name }, 14.0).color(TEXT));
+                            ui.label(semibold(if app.name.is_empty() { tr!("Tu aplicación") } else { &app.name }, 14.0).color(col_text()));
                             if !c.details.is_empty() {
-                                ui.label(RichText::new(&c.details).size(13.0).color(TEXT));
+                                ui.label(RichText::new(&c.details).size(13.0).color(col_text()));
                             }
                             if !c.state.is_empty() {
-                                ui.label(RichText::new(&c.state).size(13.0).color(TEXT));
+                                ui.label(RichText::new(&c.state).size(13.0).color(col_text()));
                             }
                             if c.show_elapsed {
                                 ui.label(muted(tr!("00:12 transcurrido")).size(12.5));
@@ -2783,7 +2979,7 @@ impl Panel {
         let mut c = orig.clone();
         let token = decrypt_token(&c.token_protected);
         if token.is_none() {
-            theme::notice(ui, ic::KEY, WARN, tr!("Falta el token del bot (paso 5 del asistente)."));
+            theme::notice(ui, ic::KEY, col_warn(), tr!("Falta el token del bot (paso 5 del asistente)."));
             ui.add_space(6.0);
             if theme::primary(ui, Some(ic::KEY), tr!("Abrir el asistente")).clicked() {
                 self.wiz_open = Some(5);
@@ -2793,7 +2989,7 @@ impl Panel {
         } else {
             card(ui, "", |ui| {
                 ui.horizontal(|ui| {
-                    ui.label(semibold(tr!("Estado"), 15.0).color(TEXT));
+                    ui.label(semibold(tr!("Estado"), 15.0).color(col_text()));
                     theme::status_pill(ui, status);
                     if !user.is_empty() {
                         ui.label(muted(tr!("como {}", user)));
@@ -2843,16 +3039,16 @@ impl Panel {
         };
         let mut done: Option<bool> = None;
         let modal = egui::Modal::new(egui::Id::new("confirm-delete")).frame(
-            egui::Frame::new().fill(theme::CARD).stroke(Stroke::new(1.0, BORDER)).corner_radius(CornerRadius::same(12)).inner_margin(Margin::same(20)),
+            egui::Frame::new().fill(theme::col_card()).stroke(Stroke::new(1.0, col_border())).corner_radius(CornerRadius::same(12)).inner_margin(Margin::same(20)),
         );
         let resp = modal.show(ctx, |ui| {
             ui.set_width(380.0);
             ui.horizontal(|ui| {
-                ui.label(theme::icon(ic::DELETE, 16.0).color(ERR));
-                ui.label(semibold(tr!("Borrar del registro"), 16.0).color(TEXT));
+                ui.label(theme::icon(ic::DELETE, 16.0).color(col_err()));
+                ui.label(semibold(tr!("Borrar del registro"), 16.0).color(col_text()));
             });
             ui.add_space(6.0);
-            ui.label(RichText::new(&question).color(TEXT).size(14.0));
+            ui.label(RichText::new(&question).color(col_text()).size(14.0));
             ui.label(muted(tr!("Solo se borra de Horizon: en Discord no cambia nada.")).size(12.5));
             ui.add_space(12.0);
             ui.horizontal(|ui| {
@@ -2958,7 +3154,7 @@ impl Panel {
         }
         if entries.is_empty() {
             if accounts_empty {
-                theme::notice(ui, ic::WARNING, ERR, tr!("No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección."));
+                theme::notice(ui, ic::WARNING, col_err(), tr!("No se encuentra la caché de Discord, así que no se puede registrar nada. Mira la pestaña Detección."));
             } else if !q.is_empty() || self.log_filter != 0 {
                 card(ui, "", |ui| {
                     ui.label(muted(tr!("Nada coincide con el filtro.")));
@@ -2973,8 +3169,8 @@ impl Panel {
             let key = e.key();
             let picked = self.log_sel.contains(&key);
             egui::Frame::new()
-                .fill(if picked { theme::accent_soft() } else { theme::CARD })
-                .stroke(Stroke::new(1.0, if picked { accent().gamma_multiply(0.6) } else { BORDER }))
+                .fill(if picked { theme::accent_soft() } else { theme::col_card() })
+                .stroke(Stroke::new(1.0, if picked { accent().gamma_multiply(0.6) } else { col_border() }))
                 .corner_radius(CornerRadius::same(10))
                 .inner_margin(Margin::same(16))
                 .show(ui, |ui| {
@@ -2989,12 +3185,12 @@ impl Panel {
                         }
                     }
                     let (g, col, label) = match e.kind {
-                        LogKind::Deleted => (ic::DELETE, ERR, tr!("Borrado")),
-                        LogKind::Edited => (ic::EDIT, WARN, tr!("Editado")),
+                        LogKind::Deleted => (ic::DELETE, col_err(), tr!("Borrado")),
+                        LogKind::Edited => (ic::EDIT, col_warn(), tr!("Editado")),
                     };
                     ui.label(theme::icon(g, 13.0).color(col));
                     ui.label(RichText::new(label).color(col).size(13.0));
-                    ui.label(semibold(&e.author, 14.5).color(TEXT));
+                    ui.label(semibold(&e.author, 14.5).color(col_text()));
                     ui.add(egui::Label::new(muted(&e.channel)).truncate());
                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                         if let Some(d) = chrono::DateTime::from_timestamp(e.at, 0) {
@@ -3005,13 +3201,13 @@ impl Panel {
                 match (&e.kind, &e.new_content) {
                     (LogKind::Edited, Some(new)) => {
                         ui.label(muted(tr!("Antes")));
-                        ui.label(RichText::new(&e.content).color(TEXT.gamma_multiply(0.75)));
+                        ui.label(RichText::new(&e.content).color(col_text().gamma_multiply(0.75)));
                         ui.label(muted(tr!("Ahora")));
-                        ui.label(RichText::new(new).color(TEXT));
+                        ui.label(RichText::new(new).color(col_text()));
                     }
                     _ => {
                         if !e.content.is_empty() {
-                            ui.label(RichText::new(&e.content).color(TEXT));
+                            ui.label(RichText::new(&e.content).color(col_text()));
                         }
                     }
                 }
@@ -3031,7 +3227,7 @@ impl Panel {
                 ui.horizontal(|ui| {
                     let text = e.new_content.clone().map(|n| format!("{}\n→ {}", e.content, n)).unwrap_or_else(|| e.content.clone());
                     self.copy_btn(ui, &format!("log{}", i), &text);
-                    if ui.add(egui::Button::new(theme::icon_text(ic::OPEN, tr!("Ir al canal"), 13.0, TEXT)).small()).clicked() {
+                    if ui.add(egui::Button::new(theme::icon_text(ic::OPEN, tr!("Ir al canal"), 13.0, col_text())).small()).clicked() {
                         win::open_url(&e.channel_link());
                     }
                     if e.seen_on_screen {
@@ -3075,7 +3271,7 @@ impl Panel {
                     ui.horizontal(|ui| {
                         let (g, col) = event_glyph(&e.kind);
                         ui.label(theme::icon(g, 13.0).color(col));
-                        ui.label(RichText::new(e.describe()).color(TEXT));
+                        ui.label(RichText::new(e.describe()).color(col_text()));
                         if e.offline {
                             ui.label(muted(tr!("(con la app cerrada)")));
                         }
@@ -3114,7 +3310,7 @@ impl Panel {
             }
             egui::Grid::new("friends").num_columns(3).striped(true).spacing(vec2(16.0, 6.0)).show(ui, |ui| {
                 for f in friends.iter().take(400) {
-                    ui.label(RichText::new(&f.name).color(TEXT));
+                    ui.label(RichText::new(&f.name).color(col_text()));
                     ui.label(muted(format!("@{}", f.username)));
                     match f.since {
                         Some(d) => ui.label(muted(tr!("desde {} ({})", d.format("%d/%m/%Y"), util::relative(d)))),
@@ -3152,7 +3348,7 @@ impl Panel {
             return;
         }
         if accounts.is_empty() {
-            theme::notice(ui, ic::WARNING, ERR, tr!("No se encuentra la caché de Discord. Mira la pestaña Detección."));
+            theme::notice(ui, ic::WARNING, col_err(), tr!("No se encuentra la caché de Discord. Mira la pestaña Detección."));
             return;
         }
         if lists.is_empty() {
@@ -3180,16 +3376,16 @@ impl Panel {
                     if chans.is_empty() {
                         continue;
                     }
-                    egui::CollapsingHeader::new(RichText::new(format!("{}  ·  {}", g.name, chans.len())).color(TEXT)).id_salt((acc, g.id)).show(ui, |ui| {
+                    egui::CollapsingHeader::new(RichText::new(format!("{}  ·  {}", g.name, chans.len())).color(col_text())).id_salt((acc, g.id)).show(ui, |ui| {
                         for c in chans {
                             ui.horizontal(|ui| {
                                 if matches!(c.kind, 2 | 13) {
-                                    ui.label(theme::icon(ic::VOLUME, 12.0).color(MUTED));
+                                    ui.label(theme::icon(ic::VOLUME, 12.0).color(col_muted()));
                                 } else {
-                                    ui.label(RichText::new("#").color(MUTED));
+                                    ui.label(RichText::new("#").color(col_muted()));
                                 }
                                 // Sin nombre real (Discord no lo manda): en cursiva y apagado.
-                                ui.label(if c.redacted { RichText::new(&c.name).italics().color(MUTED) } else { RichText::new(&c.name).color(TEXT) });
+                                ui.label(if c.redacted { RichText::new(&c.name).italics().color(col_muted()) } else { RichText::new(&c.name).color(col_text()) });
                                 if !c.category.is_empty() {
                                     ui.label(muted(tr!("en {}", c.category)));
                                 }
@@ -3198,7 +3394,7 @@ impl Panel {
                                         .on_hover_text(tr!("Discord ya no manda su nombre: es el que tenía la última vez que llegó a tu cliente."));
                                 }
                                 if c.had_access {
-                                    ui.label(RichText::new(tr!("tuviste acceso")).color(WARN).size(11.5));
+                                    ui.label(RichText::new(tr!("tuviste acceso")).color(col_warn()).size(11.5));
                                 }
                             });
                             if !c.topic.is_empty() {
@@ -3241,26 +3437,26 @@ impl Panel {
                 let gid = list[i].1.guild;
                 let j = list[i..].iter().position(|x| x.1.guild != gid).map_or(list.len(), |n| i + n);
                 let group = &list[i..j];
-                egui::CollapsingHeader::new(RichText::new(format!("{}  ·  {}", group[0].1.guild_name, group.len())).color(TEXT)).id_salt(("register", gid)).show(ui, |ui| {
+                egui::CollapsingHeader::new(RichText::new(format!("{}  ·  {}", group[0].1.guild_name, group.len())).color(col_text())).id_salt(("register", gid)).show(ui, |ui| {
                     for (id, k) in group {
                         ui.horizontal(|ui| {
                             if matches!(k.kind, 2 | 13) {
-                                ui.label(theme::icon(ic::VOLUME, 12.0).color(MUTED));
+                                ui.label(theme::icon(ic::VOLUME, 12.0).color(col_muted()));
                             } else if k.kind == 4 {
-                                ui.label(theme::icon(ic::FOLDER, 12.0).color(MUTED));
+                                ui.label(theme::icon(ic::FOLDER, 12.0).color(col_muted()));
                             } else {
-                                ui.label(RichText::new("#").color(MUTED));
+                                ui.label(RichText::new("#").color(col_muted()));
                             }
-                            ui.label(RichText::new(&k.name).color(TEXT));
+                            ui.label(RichText::new(&k.name).color(col_text()));
                             if !k.category.is_empty() {
                                 ui.label(muted(tr!("en {}", k.category)));
                             }
                             if k.gone {
-                                ui.label(RichText::new(tr!("ya no está")).color(ERR).size(11.5))
+                                ui.label(RichText::new(tr!("ya no está")).color(col_err()).size(11.5))
                                     .on_hover_text(tr!("Ya no llega a tu cliente aunque el servidor sí: lo borraron o dejaste de recibirlo."));
                             }
                             if k.had_access {
-                                ui.label(RichText::new(tr!("tuviste acceso")).color(WARN).size(11.5));
+                                ui.label(RichText::new(tr!("tuviste acceso")).color(col_warn()).size(11.5));
                             }
                         });
                         ui.indent(("reg", *id), |ui| {
@@ -3298,12 +3494,12 @@ impl Panel {
         };
         let guilds: Vec<&crate::dcache::PlaceInfo> = all.iter().filter(|p| p.place.guild).collect();
         if guilds.is_empty() {
-            card(ui, "", |ui| ui.label(RichText::new(tr!("No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.")).color(WARN)));
+            card(ui, "", |ui| ui.label(RichText::new(tr!("No hay servidores en la caché de Discord: abre Discord con tu cuenta y vuelve a esta pestaña.")).color(col_warn())));
             return;
         }
         card(ui, "", |ui| {
             ui.horizontal(|ui| {
-                ui.label(RichText::new(ic::SEARCH).family(theme::icons_family()).color(MUTED));
+                ui.label(RichText::new(ic::SEARCH).family(theme::icons_family()).color(col_muted()));
                 ui.add(egui::TextEdit::singleline(&mut self.emoji.source_search).hint_text(tr!("Buscar servidor")).desired_width(320.0));
             });
             let q = self.emoji.source_search.trim().to_lowercase();
@@ -3355,7 +3551,7 @@ impl Panel {
                 ui.label(muted(tr!("Discord no tiene guardada la lista de emojis de este servidor (solo la guarda de algunos). Si tiene emojis, abre el servidor en Discord y vuelve a elegirlo.")));
             }
             ui.horizontal(|ui| {
-                ui.label(RichText::new(ic::SEARCH).family(theme::icons_family()).color(MUTED));
+                ui.label(RichText::new(ic::SEARCH).family(theme::icons_family()).color(col_muted()));
                 ui.add(egui::TextEdit::singleline(&mut self.emoji.filter).hint_text(tr!("Filtrar por nombre")).desired_width(220.0));
                 if theme::secondary(ui, None, tr!("Marcar todos")).clicked() {
                     self.emoji.picked.extend(emojis.iter().map(|e| e.id).chain(stickers.iter().map(|s| s.id)));
@@ -3374,7 +3570,7 @@ impl Panel {
                         let (rect, resp) = ui.allocate_exact_size(vec2(58.0, 58.0), egui::Sense::click());
                         let on = self.emoji.picked.contains(&id);
                         let p = ui.painter().clone();
-                        p.rect_filled(rect, 8.0, if on { theme::accent_soft() } else if resp.hovered() { CARD_HI } else { Color32::from_rgb(0x0E, 0x13, 0x20) });
+                        p.rect_filled(rect, 8.0, if on { theme::accent_soft() } else if resp.hovered() { col_card_hi() } else { theme::col_bg() });
                         if on {
                             p.rect_stroke(rect, 8.0, egui::Stroke::new(1.5, theme::accent()), egui::StrokeKind::Inside);
                         }
@@ -3390,7 +3586,7 @@ impl Panel {
                             None => {
                                 pending |= visible && !thumb.is_empty();
                                 // Sticker Lottie (vectorial): no se puede previsualizar aquí.
-                                p.text(img.center(), egui::Align2::CENTER_CENTER, if sticker { "Lottie" } else { "" }, egui::FontId::proportional(10.0), MUTED);
+                                p.text(img.center(), egui::Align2::CENTER_CENTER, if sticker { "Lottie" } else { "" }, egui::FontId::proportional(10.0), col_muted());
                             }
                         }
                         // Marcas pequeñas: animado (GIF) y sticker.
@@ -3400,7 +3596,7 @@ impl Panel {
                             _ => None,
                         };
                         if let Some(t) = tag {
-                            p.text(rect.right_bottom() - vec2(5.0, 4.0), egui::Align2::RIGHT_BOTTOM, t, egui::FontId::proportional(9.0), MUTED);
+                            p.text(rect.right_bottom() - vec2(5.0, 4.0), egui::Align2::RIGHT_BOTTOM, t, egui::FontId::proportional(9.0), col_muted());
                         }
                         let resp = resp.on_hover_cursor(egui::CursorIcon::PointingHand).on_hover_text(format!(":{}:", name));
                         if resp.clicked() {
@@ -3454,7 +3650,7 @@ impl Panel {
         let bot_on = shared.bot_running.load(std::sync::atomic::Ordering::Relaxed);
         card(ui, "", |ui| {
             if !bot_on {
-                ui.label(RichText::new(tr!("Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.")).color(WARN));
+                ui.label(RichText::new(tr!("Tu bot no está conectado. Actívalo en «Aplicación de Discord» y vuelve aquí.")).color(col_warn()));
                 if theme::secondary(ui, Some(ic::KEY), tr!("Ir a Aplicación de Discord")).clicked() {
                     self.go(Tab::App);
                 }
@@ -3476,7 +3672,7 @@ impl Panel {
                     ui.label(muted(tr!("Preguntando a Discord en qué servidores está tu bot…")));
                 }
                 Some(Err(e)) => {
-                    ui.label(RichText::new(tr!("Discord no dio la lista de servidores del bot: {}", e)).color(ERR));
+                    ui.label(RichText::new(tr!("Discord no dio la lista de servidores del bot: {}", e)).color(col_err()));
                     if theme::secondary(ui, Some(ic::REFRESH), tr!("Reintentar")).clicked() {
                         *self.emoji.bot_guilds.lock().unwrap() = None;
                     }
@@ -3484,18 +3680,18 @@ impl Panel {
                 Some(Ok(gs)) => {
                     let usable: Vec<&(u64, String, bool)> = gs.iter().filter(|g| g.0 != src).collect();
                     if usable.is_empty() {
-                        ui.label(RichText::new(tr!("Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.")).color(WARN));
+                        ui.label(RichText::new(tr!("Tu bot no está en ningún otro servidor. Añádelo al servidor de destino con el botón de abajo.")).color(col_warn()));
                     }
                     for (id, name, can) in usable {
                         ui.horizontal(|ui| {
                             let on = self.emoji.dest == Some(*id);
-                            let text = RichText::new(name).color(if *can { TEXT } else { MUTED });
+                            let text = RichText::new(name).color(if *can { col_text() } else { col_muted() });
                             let r = ui.add_enabled(*can, egui::SelectableLabel::new(on, text)).on_hover_cursor(egui::CursorIcon::PointingHand);
                             if r.clicked() {
                                 self.emoji.dest = Some(*id);
                             }
                             if !*can {
-                                ui.label(RichText::new(tr!("sin permiso para crear emojis")).color(WARN).size(12.0));
+                                ui.label(RichText::new(tr!("sin permiso para crear emojis")).color(col_warn()).size(12.0));
                             }
                         });
                     }
@@ -3533,13 +3729,13 @@ impl Panel {
             ui.add_space(10.0);
             card(ui, "", |ui| {
                 let state = if job.running { tr!("{}… {} de {}", job.what, job.done, job.total) } else { tr!("{}: {} de {} hechos", if job.what == tr!("Descargando") { tr!("Descarga terminada") } else { tr!("Copia terminada") }, job.ok, job.total) };
-                ui.label(RichText::new(state).color(TEXT));
+                ui.label(RichText::new(state).color(col_text()));
                 ui.add(egui::ProgressBar::new(job.done as f32 / job.total.max(1) as f32).desired_height(6.0));
                 if let Some(s) = &job.stopped {
-                    ui.label(RichText::new(s).color(WARN).size(12.5));
+                    ui.label(RichText::new(s).color(col_warn()).size(12.5));
                 }
                 for e in job.errors.iter().take(6) {
-                    ui.label(RichText::new(e).color(ERR).size(12.5));
+                    ui.label(RichText::new(e).color(col_err()).size(12.5));
                 }
                 if job.errors.len() > 6 {
                     ui.label(muted(tr!("y {} errores más", job.errors.len() - 6)));
@@ -3677,15 +3873,15 @@ impl Panel {
                         for (f, label) in util::TS_FORMATS {
                             let code = format!("<t:{}:{}>", ts, f);
                             ui.label(muted(crate::i18n::tr(label)));
-                            ui.label(RichText::new(util::ts_preview(dt, f)).color(TEXT));
-                            ui.label(RichText::new(&code).monospace().size(12.5).color(MUTED));
+                            ui.label(RichText::new(util::ts_preview(dt, f)).color(col_text()));
+                            ui.label(RichText::new(&code).monospace().size(12.5).color(col_muted()));
                             self.copy_btn(ui, &format!("ts{}", f), &code);
                             ui.end_row();
                         }
                     });
                 }
                 None if !self.ts_input.trim().is_empty() => {
-                    ui.label(RichText::new(tr!("No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».")).color(WARN));
+                    ui.label(RichText::new(tr!("No entiendo esa fecha. Prueba «en 2h», «18:30» o «24/12 21:00».")).color(col_warn()));
                 }
                 None => {}
             }
@@ -3701,9 +3897,9 @@ impl Panel {
                 }
             });
             if !self.fx_out.is_empty() {
-                egui::Frame::new().fill(CARD_HI).corner_radius(CornerRadius::same(6)).inner_margin(Margin::same(10)).show(ui, |ui| {
+                egui::Frame::new().fill(col_card_hi()).corner_radius(CornerRadius::same(6)).inner_margin(Margin::same(10)).show(ui, |ui| {
                     ui.set_width(ui.available_width());
-                    ui.label(RichText::new(&self.fx_out).color(TEXT));
+                    ui.label(RichText::new(&self.fx_out).color(col_text()));
                 });
                 let out = self.fx_out.clone();
                 self.copy_btn(ui, "fx", &out);
@@ -3723,7 +3919,7 @@ impl Panel {
                             });
                         }
                         Err(e) => {
-                            ui.label(RichText::new(e).color(WARN).size(13.0));
+                            ui.label(RichText::new(e).color(col_warn()).size(13.0));
                         }
                     }
                 }
@@ -3754,11 +3950,11 @@ impl Panel {
                         });
                     }
                     Check::Ok(t) => {
-                        ui.label(RichText::new(&t).color(TEXT));
+                        ui.label(RichText::new(&t).color(col_text()));
                         self.copy_btn(ui, "tr", &t);
                     }
                     Check::Err(e) => {
-                        ui.label(RichText::new(e).color(ERR).size(13.0));
+                        ui.label(RichText::new(e).color(col_err()).size(13.0));
                     }
                     Check::Idle => {}
                 }
@@ -3865,7 +4061,7 @@ impl Panel {
         for (i, m) in saved.iter().enumerate() {
             card(ui, "", |ui| {
                 ui.horizontal(|ui| {
-                    ui.label(semibold(&m.author, 14.5).color(TEXT));
+                    ui.label(semibold(&m.author, 14.5).color(col_text()));
                     let when = chrono::DateTime::from_timestamp(m.saved_at, 0).map(|d| d.with_timezone(&chrono::Local).format("%d/%m %H:%M").to_string()).unwrap_or_default();
                     ui.label(muted(when));
                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -3878,7 +4074,7 @@ impl Panel {
                         self.copy_btn(ui, &format!("saved{}", i), &m.content);
                     });
                 });
-                ui.label(RichText::new(&m.content).color(TEXT));
+                ui.label(RichText::new(&m.content).color(col_text()));
             });
             ui.add_space(8.0);
         }
@@ -3909,7 +4105,7 @@ impl Panel {
                     ui.label(muted(format!("{} ({})", d.format("%d/%m %H:%M"), util::relative(d))));
                 }
                 None if !self.rem_when.trim().is_empty() => {
-                    ui.label(RichText::new(tr!("No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».")).color(WARN).size(13.0));
+                    ui.label(RichText::new(tr!("No entiendo ese momento. Prueba «20m», «1h30m» o «18:00».")).color(col_warn()).size(13.0));
                 }
                 None => {}
             }
@@ -3939,7 +4135,7 @@ impl Panel {
                         }
                     });
                 });
-                ui.label(RichText::new(&r.text).color(TEXT));
+                ui.label(RichText::new(&r.text).color(col_text()));
             });
             ui.add_space(8.0);
         }
@@ -3962,7 +4158,7 @@ impl Panel {
         let mut lang = orig.translate_to.clone();
         card(ui, tr!("Idioma"), |ui| {
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Idioma del programa")).color(TEXT));
+                ui.label(RichText::new(tr!("Idioma del programa")).color(col_text()));
                 let auto = crate::i18n::system();
                 let auto_text = tr!("Automático ({})", auto.native());
                 let mut ui_lang = orig.lang.clone();
@@ -3999,7 +4195,7 @@ impl Panel {
         ui.add_space(12.0);
         card(ui, tr!("Traducción"), |ui| {
             ui.horizontal(|ui| {
-                ui.label(RichText::new(tr!("Traducir a")).color(TEXT));
+                ui.label(RichText::new(tr!("Traducir a")).color(col_text()));
                 egui::ComboBox::from_id_salt("lang").selected_text(lang.clone()).show_ui(ui, |ui| {
                     for (code, name) in [("es", "Español"), ("en", "English"), ("fr", "Français"), ("de", "Deutsch"), ("it", "Italiano"), ("pt", "Português"), ("ca", "Català"), ("ja", "日本語"), ("ko", "한국어"), ("zh-CN", "中文"), ("ru", "Русский")] {
                         ui.selectable_value(&mut lang, code.to_string(), format!("{} ({})", name, code));
@@ -4053,13 +4249,13 @@ impl Panel {
 
 fn event_glyph(k: &EventKind) -> (&'static str, Color32) {
     match k {
-        EventKind::FriendRemoved => (ic::PERSON, ERR),
-        EventKind::FriendAdded => (ic::PERSON, OK),
+        EventKind::FriendRemoved => (ic::PERSON, col_err()),
+        EventKind::FriendAdded => (ic::PERSON, col_ok()),
         EventKind::RequestIncoming => (ic::BELL, accent()),
-        EventKind::RequestGone => (ic::CLOSE, MUTED),
-        EventKind::Blocked => (ic::HIDE, ERR),
-        EventKind::GuildRemoved => (ic::CLOSE, ERR),
-        EventKind::GroupRemoved => (ic::PEOPLE, ERR),
+        EventKind::RequestGone => (ic::CLOSE, col_muted()),
+        EventKind::Blocked => (ic::HIDE, col_err()),
+        EventKind::GuildRemoved => (ic::CLOSE, col_err()),
+        EventKind::GroupRemoved => (ic::PEOPLE, col_err()),
         EventKind::NameChanged => (ic::EDIT, accent()),
     }
 }
@@ -4076,7 +4272,7 @@ fn steps_text(ui: &mut Ui, steps: &[&str]) {
     for (i, s) in steps.iter().enumerate() {
         ui.horizontal_wrapped(|ui| {
             ui.label(semibold(format!("{}.", i + 1), 14.0).color(accent()));
-            ui.label(RichText::new(*s).color(TEXT));
+            ui.label(RichText::new(*s).color(col_text()));
         });
     }
 }
@@ -4093,14 +4289,14 @@ fn check_line<T>(ui: &mut Ui, c: &Check<T>, ok: impl Fn(&T) -> String) {
         }
         Check::Ok(v) => {
             ui.horizontal(|ui| {
-                ui.label(theme::icon(ic::CHECK, 13.0).color(OK));
-                ui.label(RichText::new(ok(v)).color(OK).size(13.5));
+                ui.label(theme::icon(ic::CHECK, 13.0).color(col_ok()));
+                ui.label(RichText::new(ok(v)).color(col_ok()).size(13.5));
             });
         }
         Check::Err(e) => {
             ui.horizontal_wrapped(|ui| {
-                ui.label(theme::icon(ic::WARNING, 13.0).color(ERR));
-                ui.label(RichText::new(e).color(ERR).size(13.5));
+                ui.label(theme::icon(ic::WARNING, 13.0).color(col_err()));
+                ui.label(RichText::new(e).color(col_err()).size(13.5));
             });
         }
     }
@@ -4208,19 +4404,19 @@ fn composer_preview(ui: &mut Ui, fc: &crate::config::ComposerFxCfg, ends: [Color
     let text_rect = Rect::from_min_max(pos2(bx.left() + 14.0, bx.top() + 11.0), pos2(bx.right() - 14.0, bx.bottom() - 11.0));
     let typed = age.map_or(0, |a| (((a - t0) / STEP).floor() as i64 + 1).clamp(0, n as i64) as usize);
     let prefix = |k: usize| -> String { text.chars().take(k).collect() };
-    let width_of = |k: usize| p.layout_no_wrap(prefix(k), font.clone(), TEXT).size().x;
+    let width_of = |k: usize| p.layout_no_wrap(prefix(k), font.clone(), col_text()).size().x;
     let sent = age.is_some_and(|a| a >= sent_at);
     if sent {
         // El mensaje ya está en el chat, encima del cuadro.
         let a = ((age.unwrap_or(0.0) - sent_at) / 0.2).clamp(0.0, 1.0);
-        p.text(pos2(bx.left() + 4.0, bx.top() - 14.0), egui::Align2::LEFT_CENTER, text, font.clone(), TEXT.gamma_multiply(a));
-        p.text(text_rect.left_center(), egui::Align2::LEFT_CENTER, tr!("Enviar mensaje"), font.clone(), MUTED);
+        p.text(pos2(bx.left() + 4.0, bx.top() - 14.0), egui::Align2::LEFT_CENTER, text, font.clone(), col_text().gamma_multiply(a));
+        p.text(text_rect.left_center(), egui::Align2::LEFT_CENTER, tr!("Enviar mensaje"), font.clone(), col_muted());
     } else if typed > 0 {
-        p.text(text_rect.left_center(), egui::Align2::LEFT_CENTER, prefix(typed), font.clone(), TEXT);
+        p.text(text_rect.left_center(), egui::Align2::LEFT_CENTER, prefix(typed), font.clone(), col_text());
         let x = text_rect.left() + width_of(typed) + 1.0;
-        p.line_segment([pos2(x, text_rect.center().y - 8.0), pos2(x, text_rect.center().y + 8.0)], egui::Stroke::new(1.0, TEXT));
+        p.line_segment([pos2(x, text_rect.center().y - 8.0), pos2(x, text_rect.center().y + 8.0)], egui::Stroke::new(1.0, col_text()));
     } else {
-        p.text(text_rect.left_center(), egui::Align2::LEFT_CENTER, tr!("Enviar mensaje"), font.clone(), MUTED);
+        p.text(text_rect.left_center(), egui::Align2::LEFT_CENTER, tr!("Enviar mensaje"), font.clone(), col_muted());
     }
     if let Some(a) = age {
         let fx = p.with_clip_rect(area);
@@ -4277,7 +4473,7 @@ fn ambient_preview(ui: &mut Ui, kind: crate::config::Ambient, amount: f32, trail
         }
     }
     if trail != crate::config::CursorTrail::Off && pts.is_empty() {
-        p.text(area.center(), egui::Align2::CENTER_CENTER, tr!("Pasa el ratón por aquí"), egui::FontId::proportional(13.0), MUTED);
+        p.text(area.center(), egui::Align2::CENTER_CENTER, tr!("Pasa el ratón por aquí"), egui::FontId::proportional(13.0), col_muted());
     }
 }
 
@@ -4288,7 +4484,7 @@ fn transition_ui(ui: &mut Ui, tr: &mut crate::config::TransitionCfg, preview: &m
     let mut i = STYLES.iter().position(|s| *s == tr.style).unwrap_or(0);
     let picked = ui
         .horizontal(|ui| {
-            ui.label(RichText::new(tr!("Estilo")).color(TEXT));
+            ui.label(RichText::new(tr!("Estilo")).color(col_text()));
             theme::segmented(ui, &mut i, &[tr!("Prisma"), tr!("Persianas"), tr!("Telón"), tr!("Destello"), tr!("Fundido")])
         })
         .inner;
@@ -4305,16 +4501,16 @@ fn transition_ui(ui: &mut Ui, tr: &mut crate::config::TransitionCfg, preview: &m
     }));
     ui.add_space(4.0);
     ui.horizontal(|ui| {
-        ui.label(RichText::new(tr!("Duración")).color(TEXT));
+        ui.label(RichText::new(tr!("Duración")).color(col_text()));
         ui.add(egui::Slider::new(&mut tr.ms, 150..=1200).suffix(tr!(" ms")));
     });
     ui.horizontal(|ui| {
-        ui.label(RichText::new(tr!("Intensidad")).color(TEXT));
+        ui.label(RichText::new(tr!("Intensidad")).color(col_text()));
         ui.add(egui::Slider::new(&mut tr.strength, 0.2..=1.0).show_value(false));
         ui.label(muted(format!("{:.0} %", tr.strength * 100.0)));
     });
     ui.horizontal(|ui| {
-        ui.label(RichText::new(tr!("Color")).color(TEXT));
+        ui.label(RichText::new(tr!("Color")).color(col_text()));
         ui.color_edit_button_srgb(&mut tr.color);
         for (label, col) in [("Horizon", [0x1F, 0xC8, 0xFF]), (tr!("Índigo"), [0x5D, 0x6B, 0xFF]), (tr!("Blanco"), [0xF2, 0xF4, 0xF8])] {
             if ui.add(egui::Button::new(RichText::new(label).size(12.5)).small()).on_hover_cursor(egui::CursorIcon::PointingHand).clicked() {
@@ -4328,7 +4524,7 @@ fn transition_ui(ui: &mut Ui, tr: &mut crate::config::TransitionCfg, preview: &m
         *preview = true;
     }
     if !theme::motion() {
-        ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.")).color(WARN).size(12.5));
+        ui.label(RichText::new(tr!("Las animaciones de Windows están desactivadas: solo se mostrará la etiqueta, sin movimiento.")).color(col_warn()).size(12.5));
     }
 }
 
@@ -4408,9 +4604,9 @@ fn rich_text(ui: &mut Ui, s: &str, size: f32, frame: &mut dyn FnMut(&str) -> Opt
                     for seg in crate::emoji::split(t) {
                         match seg {
                             crate::emoji::Seg::Text(t) => {
-                                ui.label(RichText::new(drawable(ui, t, size)).color(TEXT).size(size));
+                                ui.label(RichText::new(drawable(ui, t, size)).color(col_text()).size(size));
                             }
-                            crate::emoji::Seg::Emoji(g) => emoji_image(ui, g, size, TEXT, frame),
+                            crate::emoji::Seg::Emoji(g) => emoji_image(ui, g, size, col_text(), frame),
                         }
                     }
                 }
@@ -4488,7 +4684,7 @@ fn styled_name(ui: &mut Ui, name: &str, size: f32, family: Option<egui::FontFami
                     Extra::Shadow => p.galley_with_override_text_color(r.min + vec2(1.5, 2.0), galley.clone(), Color32::from_black_alpha(170)),
                     Extra::None => {}
                 }
-                p.galley(r.min, galley, TEXT);
+                p.galley(r.min, galley, col_text());
             }
             Seg::Emoji(g) => emoji_image(ui, g, size, cols[0], frame),
         }
@@ -4524,7 +4720,7 @@ fn about_card(ui: &mut Ui, shared: &SharedRef) {
     use crate::update::{UpdateReq, UpdateState};
     card(ui, tr!("Acerca de"), |ui| {
         ui.horizontal_wrapped(|ui| {
-            ui.label(semibold(format!("{} {}", APP_NAME, crate::update::VERSION), 14.0).color(TEXT));
+            ui.label(semibold(format!("{} {}", APP_NAME, crate::update::VERSION), 14.0).color(col_text()));
             ui.label(muted(tr!("· desarrollado por {}", crate::config::AUTHOR)));
         });
         ui.add_space(6.0);
@@ -4544,7 +4740,7 @@ fn about_card(ui: &mut Ui, shared: &SharedRef) {
                 ui.label(muted(tr!("Buscando actualizaciones…")));
             }
             UpdateState::UpToDate => {
-                ui.label(theme::icon_text(ic::CHECK, &tr!("Tienes la última versión"), 14.5, OK));
+                ui.label(theme::icon_text(ic::CHECK, &tr!("Tienes la última versión"), 14.5, col_ok()));
                 if theme::secondary(ui, Some(ic::REFRESH), tr!("Buscar ahora")).clicked() {
                     ask(UpdateReq::Check);
                 }
@@ -4568,7 +4764,7 @@ fn about_card(ui: &mut Ui, shared: &SharedRef) {
             }
             UpdateState::Failed(e) => {
                 ui.vertical(|ui| {
-                    ui.label(RichText::new(tr!("No se pudo completar: {}", e)).color(WARN));
+                    ui.label(RichText::new(tr!("No se pudo completar: {}", e)).color(col_warn()));
                     ui.horizontal_wrapped(|ui| {
                         if theme::secondary(ui, Some(ic::REFRESH), tr!("Reintentar")).clicked() {
                             ask(UpdateReq::Check);

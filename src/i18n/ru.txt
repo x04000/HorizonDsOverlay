@@ -247,7 +247,6 @@ Editado	Изменено
 Editados	Изменённые
 Editar overlay	Редактировать оверлей
 Efectos que se pintan encima de la ventana de Discord.	Эффекты, которые рисуются поверх окна Discord.
-El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	Акцент слишком тёмный: (тёмный) текст на кнопках почти не будет читаться. Выберите цвет светлее.
 El bot no está conectado.	Бот не подключён.
 El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	Чат открывается ромбом, растущим из центра, с рамкой и шлейфом выбранного цвета.
 El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	После «Играет в» стоит имя вашего приложения. Картинки загружаются в «Rich Presence → Art Assets» в Developer Portal; здесь используется их ключ.
@@ -400,7 +399,6 @@ Lista de amigos	Список друзей
 Lista de miembros, canales de voz y llamadas	Список участников, голосовые каналы и звонки
 Listo	Готово
 Llamada	Звонок
-Lo detectado	Обнаруженное
 Lo guarda en Utilidades → Guardados	Сохраняет в Утилиты → Сохранённые
 Lo que incluye	Что включено
 Lo que pase con la app cerrada se detecta al volver a abrirla.	То, что происходит при закрытом приложении, обнаружится при следующем запуске.
@@ -1150,3 +1148,117 @@ La descarga no coincide con su huella SHA-256: no se ha usado.	Загрузка 
 No se pudo escribir en la carpeta de Horizon: {}	Не удалось записать в папку Horizon: {}
 No se pudo abrir la versión nueva: {}	Не удалось открыть новую версию: {}
 Horizon se ha actualizado a la versión {}	Horizon обновлён до версии {}
++1 día	+1 день
+Accesos rápidos	Быстрый доступ
+Actividad	Активность
+Actividad: lo que Horizon ha visto (mensajes borrados, amigos, llamadas, estadísticas). Personalizar: plugins, apariencia, widgets e isla. Herramientas: comandos, emojis y utilidades. Avanzado: tu aplicación de Discord y la detección. Pasa el ratón por una pestaña para ver qué hay dentro.	Активность: то, что увидел Horizon (удалённые сообщения, друзья, звонки, статистика). Настройка: плагины, внешний вид, виджеты и остров. Инструменты: команды, эмодзи и утилиты. Дополнительно: ваше приложение Discord и распознавание. Наведите на вкладку, чтобы увидеть, что в ней.
+Anterior	Назад
+Arrástralo para moverlo	Перетащите, чтобы переместить
+Atajos que conviene saber	Полезные сочетания клавиш
+Atrás	Назад
+Avanzado	Дополнительно
+Avisos por palabras	Оповещения по словам
+Azul noche	Ночной синий
+Aún no hay palabras. Añade la primera arriba.	Слов пока нет. Добавьте первое выше.
+Bienvenido a Horizon	Добро пожаловать в Horizon
+Borrar el historial	Удалить историю
+Borrar las estadísticas	Удалить статистику
+Buscar ajustes	Поиск настроек
+Buscar ciudad o UTC+9	Город или UTC+9
+Caben 6 zonas: quita una para añadir otra.	Не больше 6 поясов: удалите один, чтобы добавить другой.
+Canales que no puedes ver y quién habla en ellos	Каналы, которые вы не видите, и кто в них говорит
+Claro	Светлая
+Comandos de barra para usar en cualquier chat	Слэш-команды для любого чата
+Con quién estuviste en cada canal de voz, cuándo y cuánto tiempo. Se guarda solo en tu PC.	С кем вы были в каждом голосовом канале, когда и сколько. Хранится только на вашем ПК.
+Con quién estuviste en llamada y cuánto tiempo	С кем и сколько вы были в звонках
+Con quién más	С кем чаще всего
+Contar mensajes	Считать сообщения
+Ctrl+K busca cualquier ajuste. Ctrl+Shift+P abre o cierra este panel. Ctrl+Shift+O deja mover los widgets que hay encima de Discord. Horizon sigue en la bandeja, junto al reloj, aunque cierres esta ventana.	Ctrl+K ищет любую настройку. Ctrl+Shift+P открывает и закрывает эту панель. Ctrl+Shift+O позволяет двигать виджеты поверх Discord. Horizon остаётся в трее у часов, даже если закрыть это окно.
+Cuenta los mensajes nuevos de los canales que Discord carga (los que abres y los que te llegan). Los antiguos que aparecen al subir en un chat no cuentan.	Считает новые сообщения в каналах, которые загружает Discord (открытых вами и тех, куда приходят сообщения). Старые, что появляются при прокрутке чата вверх, не считаются.
+Cómo lee Horizon la ventana de Discord	Как Horizon читает окно Discord
+Descargar o copiar emojis de un servidor	Скачать или скопировать эмодзи сервера
+Desde cuándo sois amigos y quién se fue	С каких пор вы друзья и кто ушёл
+Dos anillos que laten alrededor del avatar de quien habla en la lista de voz, por fuera del anillo verde de Discord. Necesita la voz conectada.	Два пульсирующих кольца вокруг аватара говорящего в списке голоса, снаружи зелёного кольца Discord. Нужен подключённый голос.
+El fondo de esta ventana y de las tarjetas que Horizon pinta sobre Discord.	Фон этого окна и карточек, которые Horizon рисует поверх Discord.
+El menú de la izquierda	Меню слева
+El texto de los botones pasa a blanco o negro según cuál se lea mejor sobre tu acento.	Текст кнопок становится белым или чёрным, смотря что лучше читается на вашем акценте.
+Elige cómo se ve el panel	Выберите вид панели
+Elige zonas en el panel, Overlay y widgets	Выберите пояса в панели: Оверлей и виджеты
+Empezar	Начать
+En llamada, 7 días	В звонках, 7 дней
+Enciende «Contar mensajes» para empezar.	Включите «Считать сообщения», чтобы начать.
+Enseñar en el perfil un juego que no estás jugando	Показать в профиле игру, в которую вы не играете
+Entra en un canal de voz con Discord abierto: al salir, la llamada aparece aquí.	Зайдите в голосовой канал с открытым Discord: когда выйдете, звонок появится здесь.
+Estadísticas	Статистика
+Fondo del panel	Фон панели
+Funciones extra que se encienden una a una	Дополнительные функции, включаемые по одной
+Grafito	Графит
+Guardar el historial de llamadas	Сохранять историю звонков
+Historial	История
+Historial de llamadas	История звонков
+Hora en el mundo	Мировое время
+Horizon dibuja funciones extra encima de Discord sin tocar Discord: no cambia sus archivos, no lee su memoria ni usa tu cuenta. Este panel es donde se enciende y se ajusta todo.	Horizon рисует дополнительные функции поверх Discord, не трогая сам Discord: не меняет его файлы, не читает его память и не использует ваш аккаунт. В этой панели всё включается и настраивается.
+Idioma, arranque, actualizaciones y atajos	Язык, запуск, обновления и сочетания клавиш
+La canción de Spotify, el navegador o el reproductor de Windows. En modo edición trae botones para pausar y cambiar.	Песня из Spotify, браузера или проигрывателя Windows. В режиме правки есть кнопки паузы и переключения.
+La hora de otras ciudades, con los cambios de horario de verano de Windows.	Время в других городах с переходами на летнее время по правилам Windows.
+La isla de arriba: música, llamada y avisos	Остров сверху: музыка, звонок и уведомления
+La voz no está conectada, así que Horizon no ve tus llamadas. Se conecta con tu aplicación de Discord.	Голос не подключён, поэтому Horizon не видит ваших звонков. Он подключается через ваше приложение Discord.
+Llamadas	Звонки
+Llamadas, 7 días	Звонки, 7 дней
+Lo que sale en tu perfil como actividad	Что показывается в профиле как активность
+Lo que suena	Сейчас играет
+Luciérnagas	Светлячки
+Marco	Рамка
+Medianoche	Полночь
+Mensajes borrados en el chat	Удалённые сообщения в чате
+Mensajes borrados y editados, y cambios de amigos	Удалённые и изменённые сообщения, изменения в друзьях
+Mensajes hoy	Сообщений сегодня
+Mensajes por día, últimos 30 días	Сообщений в день, последние 30 дней
+Mensajes, 7 días	Сообщения, 7 дней
+Nada coincide. Prueba con otra palabra, en español o en inglés.	Ничего не найдено. Попробуйте другое слово, на испанском или английском.
+Ninguna zona coincide.	Подходящих поясов нет.
+No avisar de mensajes de bots	Не оповещать о сообщениях ботов
+No suena nada	Ничего не играет
+Overlay sobre Discord	Оверлей поверх Discord
+Palabra o frase	Слово или фраза
+Partículas	Частицы
+Personalizar	Настройка
+Personas con más mensajes en los canales que ves (sin bots ni tú).	Люди с наибольшим числом сообщений в видимых вам каналах (без ботов и без вас).
+Puedes cambiarlo cuando quieras en Apariencia.	Это можно изменить в любой момент во «Внешнем виде».
+Pulsa otra vez para borrar	Нажмите ещё раз, чтобы удалить
+Puntos de luz que flotan despacio y se encienden y apagan, cada uno a su ritmo.	Огоньки медленно плавают и мерцают, каждый в своём ритме.
+Pétalos	Лепестки
+Pétalos que caen girando y se mecen, con los colores del tema.	Лепестки в цветах темы падают, кружась и покачиваясь.
+Quién escribe más	Кто пишет больше всех
+Quién habla, con brillo	Кто говорит, со свечением
+Reproducir	Воспроизвести
+Resumen, accesos rápidos y tu perfil	Сводка, быстрый доступ и ваш профиль
+Saltar la guía	Пропустить обзор
+Servidores con más mensajes	Серверы с наибольшим числом сообщений
+Siguiente	Далее
+Solo tú	Только вы
+Solo ve los mensajes de los canales que Discord carga: los que tienes abiertos y los que le llegan mientras está abierto.	Видит только сообщения каналов, которые загружает Discord: открытых вами и тех, куда сообщения приходят, пока он открыт.
+Temas, marco, cursor y efectos sobre Discord	Темы, рамка, курсор и эффекты поверх Discord
+Tiempo total en el mismo canal que tú (de las llamadas guardadas).	Общее время в одном канале с вами (по сохранённым звонкам).
+Todavía no hay datos	Данных пока нет
+Todavía no hay llamadas guardadas	Сохранённых звонков пока нет
+Traductor, recordatorios, snippets y más	Переводчик, напоминания, сниппеты и другое
+Tu actividad a partir de los mensajes que Discord guarda en tu PC. No se pide nada a Discord ni se envía nada.	Ваша активность по сообщениям, которые Discord хранит на вашем ПК. У Discord ничего не запрашивается и ничего не отправляется.
+Tu actividad por días, servidores y personas	Ваша активность по дням, серверам и людям
+Tu aplicación de Discord para el bot y la presencia	Ваше приложение Discord для бота и статуса
+Tus mensajes por hora del día, desde que se cuentan.	Ваши сообщения по часам суток с начала подсчёта.
+Tuyos y de los demás, en los canales que Discord cargó.	Ваши и чужие, в каналах, которые загрузил Discord.
+Tuyos, 7 días	Ваши, 7 дней
+Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	Оповещение, когда в новом сообщении есть одно из ваших слов: ваше имя, игра, тема. Без учёта регистра и ударений.
+Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Пользуйтесь Discord с открытым Horizon: входящие сообщения будут считаться здесь.
+Widgets encima de Discord y avisos	Виджеты поверх Discord и уведомления
+{} de {} encendidos	Включено {} из {}
+{} llamadas	Звонков: {}
+{} mensajes	Сообщений: {}
+«{}» en {}: {}: {}	«{}» в {}: {}: {}
+¿A qué hora escribes?	В какое время вы пишете?
+¿Qué buscas? Volumen, tema, isla, idioma…	Что ищете? Громкость, тема, остров, язык…
+Últimos avisos	Последние оповещения
+↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ перемещение · Enter перейти · Esc закрыть
+−1 día	−1 день
+Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	Использует тот же источник, что и голосовой виджет, поэтому нужен подключённый голос. Звонки короче 15 секунд не сохраняются.

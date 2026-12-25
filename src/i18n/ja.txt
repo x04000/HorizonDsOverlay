@@ -247,7 +247,6 @@ Editado	編集済み
 Editados	編集
 Editar overlay	オーバーレイを編集
 Efectos que se pintan encima de la ventana de Discord.	Discord のウィンドウの上に描くエフェクト。
-El acento es oscuro: el texto de los botones (oscuro) apenas se leerá. Elige un color más claro.	アクセントが暗すぎます: ボタンの(暗い)文字がほとんど読めません。明るい色を選んでください。
 El bot no está conectado.	ボットが接続されていません。
 El chat se abre por un rombo que crece desde el centro, con el borde y una estela del color elegido.	チャットが中央から広がるひし形で開き、選んだ色の枠と軌跡が出ます。
 El nombre que aparece tras «Jugando a» es el de tu aplicación. Las imágenes se suben en «Rich Presence → Art Assets» del Developer Portal; aquí se usa su clave.	「プレイ中」の後に出る名前はあなたのアプリケーション名です。画像は Developer Portal の「Rich Presence → Art Assets」でアップロードし、ここではそのキーを使います。
@@ -400,7 +399,6 @@ Lista de amigos	フレンドリスト
 Lista de miembros, canales de voz y llamadas	メンバーリスト、ボイスチャンネル、通話
 Listo	完了
 Llamada	通話
-Lo detectado	検出したもの
 Lo guarda en Utilidades → Guardados	ユーティリティ → 保存済み に保存します
 Lo que incluye	含まれるもの
 Lo que pase con la app cerrada se detecta al volver a abrirla.	アプリを閉じている間のことは、次に開いたときに検出されます。
@@ -1151,3 +1149,117 @@ La descarga no coincide con su huella SHA-256: no se ha usado.	ダウンロー�
 No se pudo escribir en la carpeta de Horizon: {}	Horizon のフォルダーに書き込めませんでした: {}
 No se pudo abrir la versión nueva: {}	新しいバージョンを開けませんでした: {}
 Horizon se ha actualizado a la versión {}	Horizon をバージョン {} に更新しました
++1 día	+1日
+Accesos rápidos	クイックアクセス
+Actividad	アクティビティ
+Actividad: lo que Horizon ha visto (mensajes borrados, amigos, llamadas, estadísticas). Personalizar: plugins, apariencia, widgets e isla. Herramientas: comandos, emojis y utilidades. Avanzado: tu aplicación de Discord y la detección. Pasa el ratón por una pestaña para ver qué hay dentro.	アクティビティ: Horizon が見たもの (削除されたメッセージ、フレンド、通話、統計)。カスタマイズ: プラグイン、外観、ウィジェット、アイランド。ツール: コマンド、絵文字、ユーティリティ。詳細設定: Discord アプリケーションと検出。タブにマウスを乗せると中身が表示されます。
+Anterior	前へ
+Arrástralo para moverlo	ドラッグで移動
+Atajos que conviene saber	覚えておきたいショートカット
+Atrás	戻る
+Avanzado	詳細設定
+Avisos por palabras	キーワード通知
+Azul noche	ナイトブルー
+Aún no hay palabras. Añade la primera arriba.	まだ単語がありません。上で最初の単語を追加してください。
+Bienvenido a Horizon	Horizon へようこそ
+Borrar el historial	履歴を削除
+Borrar las estadísticas	統計を削除
+Buscar ajustes	設定を検索
+Buscar ciudad o UTC+9	都市名や UTC+9 で検索
+Caben 6 zonas: quita una para añadir otra.	6 つまでです。追加するには 1 つ外してください。
+Canales que no puedes ver y quién habla en ellos	見られないチャンネルとそこで話している人
+Claro	ライト
+Comandos de barra para usar en cualquier chat	どのチャットでも使えるスラッシュコマンド
+Con quién estuviste en cada canal de voz, cuándo y cuánto tiempo. Se guarda solo en tu PC.	各ボイスチャンネルで誰といたか、いつ、どのくらいか。この PC にだけ保存されます。
+Con quién estuviste en llamada y cuánto tiempo	誰と通話していたか、どのくらいか
+Con quién más	よく一緒にいる人
+Contar mensajes	メッセージを数える
+Ctrl+K busca cualquier ajuste. Ctrl+Shift+P abre o cierra este panel. Ctrl+Shift+O deja mover los widgets que hay encima de Discord. Horizon sigue en la bandeja, junto al reloj, aunque cierres esta ventana.	Ctrl+K でどの設定でも検索できます。Ctrl+Shift+P でこのパネルを開閉します。Ctrl+Shift+O で Discord の上のウィジェットを動かせます。このウィンドウを閉じても、Horizon は時計の横のトレイに残ります。
+Cuenta los mensajes nuevos de los canales que Discord carga (los que abres y los que te llegan). Los antiguos que aparecen al subir en un chat no cuentan.	Discord が読み込むチャンネル (開いたものと届いたもの) の新しいメッセージを数えます。チャットを上にスクロールして出てくる古いメッセージは数えません。
+Cómo lee Horizon la ventana de Discord	Horizon が Discord のウィンドウを読む方法
+Descargar o copiar emojis de un servidor	サーバーの絵文字をダウンロード・コピー
+Desde cuándo sois amigos y quién se fue	いつからフレンドか、誰が去ったか
+Dos anillos que laten alrededor del avatar de quien habla en la lista de voz, por fuera del anillo verde de Discord. Necesita la voz conectada.	ボイスリストで話している人のアバターの周りに、Discord の緑の輪の外側で 2 つの輪が脈打ちます。ボイスの接続が必要です。
+El fondo de esta ventana y de las tarjetas que Horizon pinta sobre Discord.	このウィンドウと、Horizon が Discord の上に描くカードの背景です。
+El menú de la izquierda	左のメニュー
+El texto de los botones pasa a blanco o negro según cuál se lea mejor sobre tu acento.	ボタンの文字は、アクセント色の上で読みやすい白か黒に切り替わります。
+Elige cómo se ve el panel	パネルの見た目を選ぶ
+Elige zonas en el panel, Overlay y widgets	パネルの「オーバーレイとウィジェット」でゾーンを選んでください
+Empezar	はじめる
+En llamada, 7 días	通話時間 (7日間)
+Enciende «Contar mensajes» para empezar.	始めるには「メッセージを数える」をオンにしてください。
+Enseñar en el perfil un juego que no estás jugando	プレイしていないゲームをプロフィールに表示
+Entra en un canal de voz con Discord abierto: al salir, la llamada aparece aquí.	Discord を開いたままボイスチャンネルに入ってください。退出すると通話がここに表示されます。
+Estadísticas	統計
+Fondo del panel	パネルの背景
+Funciones extra que se encienden una a una	1 つずつオンにする追加機能
+Grafito	グラファイト
+Guardar el historial de llamadas	通話履歴を保存
+Historial	履歴
+Historial de llamadas	通話履歴
+Hora en el mundo	世界時計
+Horizon dibuja funciones extra encima de Discord sin tocar Discord: no cambia sus archivos, no lee su memoria ni usa tu cuenta. Este panel es donde se enciende y se ajusta todo.	Horizon は Discord に触れずに、その上に追加機能を描きます。ファイルを変更せず、メモリを読まず、あなたのアカウントも使いません。このパネルですべてをオンにして調整します。
+Idioma, arranque, actualizaciones y atajos	言語、起動、更新、ショートカット
+La canción de Spotify, el navegador o el reproductor de Windows. En modo edición trae botones para pausar y cambiar.	Spotify、ブラウザー、Windows のプレーヤーで流れている曲。編集モードでは一時停止と曲送りのボタンが出ます。
+La hora de otras ciudades, con los cambios de horario de verano de Windows.	他の都市の時刻。Windows の夏時間の切り替えにも対応します。
+La isla de arriba: música, llamada y avisos	上部のアイランド: 音楽、通話、通知
+La voz no está conectada, así que Horizon no ve tus llamadas. Se conecta con tu aplicación de Discord.	ボイスが接続されていないため、Horizon には通話が見えません。Discord アプリケーションで接続します。
+Llamadas	通話
+Llamadas, 7 días	通話数 (7日間)
+Lo que sale en tu perfil como actividad	プロフィールにアクティビティとして表示されるもの
+Lo que suena	再生中
+Luciérnagas	ホタル
+Marco	枠
+Medianoche	ミッドナイト
+Mensajes borrados en el chat	チャット内の削除されたメッセージ
+Mensajes borrados y editados, y cambios de amigos	削除・編集されたメッセージとフレンドの変化
+Mensajes hoy	今日のメッセージ
+Mensajes por día, últimos 30 días	1日あたりのメッセージ (過去30日)
+Mensajes, 7 días	メッセージ (7日間)
+Nada coincide. Prueba con otra palabra, en español o en inglés.	一致するものがありません。別の言葉 (スペイン語か英語) で試してください。
+Ninguna zona coincide.	一致するゾーンがありません。
+No avisar de mensajes de bots	ボットのメッセージは通知しない
+No suena nada	何も再生していません
+Overlay sobre Discord	Discord 上のオーバーレイ
+Palabra o frase	単語またはフレーズ
+Partículas	パーティクル
+Personalizar	カスタマイズ
+Personas con más mensajes en los canales que ves (sin bots ni tú).	あなたが見ているチャンネルでメッセージが多い人 (ボットとあなたを除く)。
+Puedes cambiarlo cuando quieras en Apariencia.	外観でいつでも変更できます。
+Pulsa otra vez para borrar	もう一度押すと削除します
+Puntos de luz que flotan despacio y se encienden y apagan, cada uno a su ritmo.	光の点がゆっくり漂い、それぞれのリズムで明滅します。
+Pétalos	花びら
+Pétalos que caen girando y se mecen, con los colores del tema.	テーマの色の花びらが回りながら揺れて落ちてきます。
+Quién escribe más	よく書き込む人
+Quién habla, con brillo	話している人を光らせる
+Reproducir	再生
+Resumen, accesos rápidos y tu perfil	概要、クイックアクセス、プロフィール
+Saltar la guía	ガイドをスキップ
+Servidores con más mensajes	メッセージが多いサーバー
+Siguiente	次へ
+Solo tú	あなただけ
+Solo ve los mensajes de los canales que Discord carga: los que tienes abiertos y los que le llegan mientras está abierto.	Discord が読み込むチャンネルのメッセージだけが対象です。開いているものと、Discord を開いている間に届いたものです。
+Temas, marco, cursor y efectos sobre Discord	テーマ、枠、カーソル、Discord 上のエフェクト
+Tiempo total en el mismo canal que tú (de las llamadas guardadas).	あなたと同じチャンネルにいた合計時間 (保存された通話から)。
+Todavía no hay datos	まだデータがありません
+Todavía no hay llamadas guardadas	保存された通話はまだありません
+Traductor, recordatorios, snippets y más	翻訳、リマインダー、スニペットなど
+Tu actividad a partir de los mensajes que Discord guarda en tu PC. No se pide nada a Discord ni se envía nada.	Discord がこの PC に保存しているメッセージから見たあなたのアクティビティ。Discord に何も要求せず、何も送信しません。
+Tu actividad por días, servidores y personas	日別・サーバー別・人別のアクティビティ
+Tu aplicación de Discord para el bot y la presencia	ボットとプレゼンス用の Discord アプリケーション
+Tus mensajes por hora del día, desde que se cuentan.	数え始めてからの、時間帯ごとのあなたのメッセージ。
+Tuyos y de los demás, en los canales que Discord cargó.	Discord が読み込んだチャンネルの、あなたと他の人のメッセージ。
+Tuyos, 7 días	あなた (7日間)
+Un aviso cuando un mensaje nuevo dice una de tus palabras: tu nombre, un juego, un tema. Sin distinguir mayúsculas ni tildes.	新しいメッセージにあなたの単語 (名前、ゲーム、話題) が含まれると通知します。大文字・小文字やアクセントは区別しません。
+Usa Discord con Horizon abierto: los mensajes que lleguen se irán contando aquí.	Horizon を開いたまま Discord を使うと、届いたメッセージがここで数えられます。
+Widgets encima de Discord y avisos	Discord 上のウィジェットと通知
+{} de {} encendidos	{} / {} オン
+{} llamadas	{} 回
+{} mensajes	{} 件
+«{}» en {}: {}: {}	「{}」 {}: {}: {}
+¿A qué hora escribes?	何時に書き込んでいますか?
+¿Qué buscas? Volumen, tema, isla, idioma…	何を探しますか? 音量、テーマ、アイランド、言語…
+Últimos avisos	最近の通知
+↑ ↓ para moverte · Intro para ir · Esc para cerrar	↑ ↓ で移動 · Enter で開く · Esc で閉じる
+−1 día	−1日
+Usa lo mismo que el widget de voz, así que necesita la voz conectada. Las llamadas de menos de 15 segundos no se guardan.	ボイスウィジェットと同じ情報を使うため、ボイスの接続が必要です。15 秒未満の通話は保存しません。
