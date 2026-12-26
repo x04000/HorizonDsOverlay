@@ -1,6 +1,6 @@
 [package]
 name = "horizon-dsoverlay"
-version = "1.4.2"
+version = "1.4.3"
 edition = "2021"
 authors = ["x04000"]
 license = "MIT"

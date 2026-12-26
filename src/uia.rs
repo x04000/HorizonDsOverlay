@@ -336,9 +336,9 @@ struct Parsed {
     members_clip: Option<[i32; 4]>,
     /// Lista de mensajes directos (barra lateral en la portada).
     dms_clip: Option<[i32; 4]>,
-    /// Llamadas: cada recuadro de un participante («Call tile») y la fila de avatares de una
-    /// llamada de MD (sus avatares también se animan).
-    call_tiles: Vec<[i32; 4]>,
+    /// Llamadas: cada recuadro de un participante, con el @usuario que lleva al final de su
+    /// nombre, y la fila de avatares de una llamada de MD (sus avatares también se animan).
+    call_tiles: Vec<([i32; 4], String)>,
     dm_call: Option<[i32; 4]>,
     /// Rectángulos de lo que flota encima de la interfaz (menús, perfiles, tooltips…).
     occluders: Vec<[i32; 4]>,
@@ -411,8 +411,13 @@ fn parse(elems: &[Elem]) -> Parsed {
             let list = [p.members_clip, p.dms_clip].into_iter().flatten().find(|c| center_in(e.rect, *c));
             p.images.push((e.rect, e.name.clone(), list));
         }
-        if e.ct == UIA_ButtonControlTypeId && e.rect[2] > 0 && e.name.to_lowercase().starts_with("call tile") {
-            p.call_tiles.push(e.rect);
+        // Recuadro de una llamada: un botón grande del contenido con un avatar justo en el centro
+        // (el avatar llega antes que su botón). Así no depende del idioma de Discord; el nombre
+        // en inglés queda para los recuadros con el avatar en otro sitio.
+        let centered = || p.sidebar_edge.is_some_and(|s| e.rect[0] >= s[0]) && p.images.iter().any(|(img, ..)| is_call_tile(e.rect, *img));
+        if e.ct == UIA_ButtonControlTypeId && e.rect[2] > 0 && (e.name.to_lowercase().starts_with("call tile") || centered()) {
+            let user = e.name.rsplit(", ").next().unwrap_or("").trim().to_string();
+            p.call_tiles.push((e.rect, user));
         }
         if e.id == "dm-call-avatars" && e.rect[2] > 0 {
             p.dm_call = Some(e.rect);
@@ -548,6 +553,18 @@ fn parse(elems: &[Elem]) -> Parsed {
         }
     }
     p
+}
+
+/// ¿Es `btn` el recuadro de una llamada que tiene el avatar `img` en el centro?
+fn is_call_tile(btn: [i32; 4], img: [i32; 4]) -> bool {
+    let off = |i: usize| ((btn[i] * 2 + btn[i + 2]) - (img[i] * 2 + img[i + 2])).abs();
+    img[2] >= 32 && btn[2] * 2 >= img[2] * 3 && btn[3] * 5 >= img[3] * 6 && off(0) <= 6 && off(1) <= 6
+}
+
+/// El @usuario del recuadro que tiene `img` en el centro. Otras imágenes del recuadro (el aviso
+/// de tu directo en pausa, por ejemplo) no son su avatar.
+fn tile_user(tiles: &[([i32; 4], String)], img: [i32; 4]) -> Option<&str> {
+    tiles.iter().find(|(btn, _)| is_call_tile(*btn, img)).map(|(_, user)| user.as_str())
 }
 
 /// `list` sin la parte que queda tapada por `panel` cuando el panel ocupa su borde de abajo.
@@ -1075,6 +1092,23 @@ impl Resolver {
             return None;
         }
         guild.and_then(|g| self.user_by_name(account, g, first)).or_else(|| self.user_by_username(account, first))
+    }
+
+    /// Quien está en tu llamada (o tú) por su nombre visible. Hace falta en servidores que
+    /// Discord aún no ha guardado en su caché: ahí no hay lista de miembros donde buscar.
+    /// Si dos personas se llaman igual no se elige a ninguna.
+    fn user_in_call(&mut self, account: u64, people: &[(u64, String)], name: &str) -> Option<u64> {
+        let mut found: Vec<u64> = people.iter().filter(|(_, n)| n == name).map(|(id, _)| *id).collect();
+        found.dedup();
+        match found[..] {
+            [one] => Some(one),
+            [] => {
+                let me = self.me(account)?;
+                let (shown, user) = self.db(account)?.user(me);
+                (name == shown || name == user).then_some(me)
+            }
+            _ => None,
+        }
     }
 
     fn channel_map(db: &CacheDb) -> HashMap<u64, u64> {
@@ -1770,6 +1804,7 @@ pub fn spawn(shared: SharedRef, _rt: tokio::runtime::Handle) {
                             }
                         }
                     }
+                    let people: Vec<(u64, String)> = shared.rt().voice.as_ref().map(|v| v.members.iter().map(|m| (m.id, m.name.clone())).collect()).unwrap_or_default();
                     let wants = |u: u64| if Some(u) == me { cfg.animate.mine } else { cfg.animate.others };
                     // Discord enseña el marco en la lista de miembros, en la de mensajes directos
                     // y en el chat; en las dos listas además el indicador de estado.
@@ -1779,14 +1814,19 @@ pub fn spawn(shared: SharedRef, _rt: tokio::runtime::Handle) {
                         // avatares: un emoji con el mismo nombre que alguien pintaba su foto encima.
                         let chat = p.chat_clip.filter(|c| center_in(*rect, *c));
                         // En llamada: el recuadro de cada participante o la fila de avatares del MD.
-                        let call = p.call_tiles.iter().copied().chain(p.dm_call).find(|c| center_in(*rect, *c));
+                        let call = p.call_tiles.iter().map(|t| t.0).find(|c| center_in(*rect, *c)).or(p.dm_call.filter(|c| center_in(*rect, *c)));
                         if list.is_none() && chat.is_none() && call.is_none() {
                             continue;
                         }
                         if p.user_panels.is_some_and(|panel| center_in(*rect, panel)) {
                             continue;
                         }
-                        let Some(u) = resolver.user_by_label(a, guild, label) else { continue };
+                        // En un recuadro manda su @usuario, que es único; los nombres visibles no.
+                        let user = tile_user(&p.call_tiles, *rect)
+                            .and_then(|name| resolver.user_by_username(a, name))
+                            .or_else(|| resolver.user_by_label(a, guild, label))
+                            .or_else(|| call.and_then(|_| resolver.user_in_call(a, &people, label)));
+                        let Some(u) = user else { continue };
                         if !wants(u) {
                             continue;
                         }
@@ -1800,15 +1840,13 @@ pub fn spawn(shared: SharedRef, _rt: tokio::runtime::Handle) {
                         }
                     }
                     // Usuarios de los canales de voz: el avatar (24 px) va 8 px dentro de su fila.
-                    if let Some(g) = guild {
-                        for (name, _, btn) in &p.voice {
-                            let Some(u) = resolver.user_by_name(a, g, name) else { continue };
-                            if !wants(u) {
-                                continue;
-                            }
-                            if let Some(look) = resolver.look(a, guild, u).filter(|l| l.animated) {
-                                add(AvatarSpot { rect: [btn[0] + 8, btn[1] + 4, 24, 24], url: Some(look.avatar), shape: Shape::Circle, cutout: None, clip: p.side_clip, deco: None, speaker: Some(u) });
-                            }
+                    for (name, _, btn) in &p.voice {
+                        let Some(u) = guild.and_then(|g| resolver.user_by_name(a, g, name)).or_else(|| resolver.user_in_call(a, &people, name)) else { continue };
+                        if !wants(u) {
+                            continue;
+                        }
+                        if let Some(look) = resolver.look(a, guild, u).filter(|l| l.animated) {
+                            add(AvatarSpot { rect: [btn[0] + 8, btn[1] + 4, 24, 24], url: Some(look.avatar), shape: Shape::Circle, cutout: None, clip: p.side_clip, deco: None, speaker: Some(u) });
                         }
                     }
                     if cfg.animate.servers {
@@ -2236,6 +2274,26 @@ mod tests {
         assert_eq!(p.voice.iter().map(|v| v.0.as_str()).collect::<Vec<_>>(), vec!["Ana"]);
         // El icono del canal no es un avatar.
         assert!(p.images.is_empty());
+    }
+
+    #[test]
+    fn finds_call_tiles_in_any_language() {
+        use windows::Win32::UI::Accessibility::*;
+        let el = |ct, role: &str, name: &str, rect| Elem { ct, name: name.into(), id: String::new(), rect, role: role.into() };
+        // Medidas reales de una llamada con alguien compartiendo pantalla.
+        let elems = vec![
+            el(UIA_SeparatorControlTypeId, "separator", "Cambiar tamaño", [395, 32, 4, 1024]),
+            el(UIA_ImageControlTypeId, "img", "ana", [1438, 37, 24, 24]),
+            el(UIA_ButtonControlTypeId, "button", "Recuadro de llamada, transmisión, luis", [656, 863, 195, 112]),
+            el(UIA_ImageControlTypeId, "img", "Ana ✨", [1525, 879, 80, 80]),
+            el(UIA_ButtonControlTypeId, "button", "Recuadro de llamada, ana", [1468, 863, 195, 112]),
+            el(UIA_ButtonControlTypeId, "button", "Ocultar miembros", [1129, 871, 60, 32]),
+        ];
+        let tiles = parse(&elems).call_tiles;
+        assert_eq!(tiles, vec![([1468, 863, 195, 112], "ana".to_string())]);
+        assert_eq!(super::tile_user(&tiles, [1525, 879, 80, 80]), Some("ana"));
+        // El icono de aviso de arriba del recuadro no es el avatar de nadie.
+        assert_eq!(super::tile_user(&tiles, [1586, 869, 24, 24]), None);
     }
 
     #[test]
