@@ -184,7 +184,8 @@ The **Detection** tab shows the state of each source and what is notified.
 - **Discord's local cache**. Discord 2.0 keeps one SQLite database per account. Horizon looks in
   `%LOCALAPPDATA%` for any Discord folder with `store` (since version 2.0.101652 it is in
   `Discord-PhoenixData\store\<account>\cache.sqlite`; before, in `Discord\phoenix\store`) and
-  keeps looking if Discord moves it. It opens it read-only and only when Discord writes something
+  also in `%ProgramData%\<user>`, where Discord installs itself on some PCs. If an account has
+  several copies, it uses the one Discord wrote most recently, and keeps looking if it moves. It opens it read-only and only when Discord writes something
   new (`PRAGMA data_version`).
 - **Screen**. Besides knowing where to draw, it confirms deletions: if a message disappears from
   the cache and it is not clear whether it was deleted or the cache was just cleaned, Horizon

@@ -958,6 +958,7 @@ fn flat_bg(avatar: [i32; 4]) -> Option<([u8; 3], [u8; 3])> {
 
 struct AccountDb {
     id: u64,
+    path: std::path::PathBuf,
     db: CacheDb,
     /// canal → servidor
     channels: HashMap<u64, u64>,
@@ -968,6 +969,8 @@ struct AccountDb {
 struct Resolver {
     dbs: Vec<AccountDb>,
     built: Instant,
+    /// Última vez que se miró si Discord ha cambiado la caché de carpeta.
+    checked: Instant,
     names: HashMap<u64, (Instant, HashMap<String, u64>)>,
     usernames: HashMap<(u64, String), Option<u64>>,
     authors: HashMap<u64, u64>,
@@ -995,6 +998,7 @@ impl Resolver {
         Self {
             dbs: Vec::new(),
             built: Instant::now(),
+            checked: Instant::now(),
             names: HashMap::new(),
             usernames: HashMap::new(),
             authors: HashMap::new(),
@@ -1122,12 +1126,20 @@ impl Resolver {
     }
 
     fn ensure(&mut self) {
+        // Si Discord se muda, su caché vieja sigue ahí y se abre bien, pero ya no cambia.
+        if self.checked.elapsed() > Duration::from_secs(30) {
+            self.checked = Instant::now();
+            let now = find_accounts();
+            if self.dbs.iter().any(|d| now.iter().any(|a| a.id == d.id && a.db != d.path)) {
+                *self = Self::new();
+            }
+        }
         if self.dbs.is_empty() {
             self.built = Instant::now();
             for a in find_accounts() {
                 if let Ok(db) = CacheDb::open(&a.db) {
                     let channels = Self::channel_map(&db);
-                    self.dbs.push(AccountDb { id: a.id, db, channels, loaded: Instant::now() });
+                    self.dbs.push(AccountDb { id: a.id, path: a.db, db, channels, loaded: Instant::now() });
                 }
             }
         }

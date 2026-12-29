@@ -185,8 +185,9 @@ La pestaña **Detección** muestra el estado de cada fuente y qué se avisa.
 
 - **Caché local de Discord**. Discord 2.0 guarda una base SQLite por cuenta. Horizon busca en
   `%LOCALAPPDATA%` cualquier carpeta de Discord con `store` (desde la versión 2.0.101652 está en
-  `Discord-PhoenixData\store\<cuenta>\cache.sqlite`; antes en `Discord\phoenix\store`) y sigue
-  buscando si Discord la mueve. La abre en solo lectura y solo cuando Discord escribe algo
+  `Discord-PhoenixData\store\<cuenta>\cache.sqlite`; antes en `Discord\phoenix\store`) y también en
+  `%ProgramData%\<usuario>`, donde Discord se instala en algunos equipos. Si hay varias copias de
+  una cuenta, usa la que Discord ha escrito más recientemente, y sigue buscando si la mueve. La abre en solo lectura y solo cuando Discord escribe algo
   nuevo (`PRAGMA data_version`).
 - **Pantalla**. Además de saber dónde pintar, confirma borrados: si un mensaje desaparece de la
   caché sin que esté claro si se borró o solo se limpió la caché, Horizon espera unos segundos a

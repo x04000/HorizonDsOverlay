@@ -1,7 +1,7 @@
 //! Lector de la caché local del cliente nativo de Discord (Discord 2.0 «phoenix»).
 //!
 //! El cliente guarda en `%LOCALAPPDATA%\Discord-PhoenixData\store\<cuenta>\cache.sqlite`
-//! (versiones anteriores: `Discord\phoenix\store`) un
+//! (versiones anteriores: `Discord\phoenix\store`; otras, en `%ProgramData%\<usuario>`) un
 //! almacén clave-valor (JSON) con mensajes recientes, amistades, servidores, miembros y
 //! roles. Lo abrimos en SOLO LECTURA y con consultas cortas: no tocamos la red de Discord,
 //! no enviamos nada y no modificamos nada. Con eso replicamos plugins tipo:
@@ -286,13 +286,28 @@ pub struct AccountPath {
 }
 
 /// Carpetas `store` del cliente nativo. Discord la ha movido entre versiones
-/// (`Discord\phoenix\store` → `Discord-PhoenixData\store`), así que se buscan todas las
-/// carpetas de %LOCALAPPDATA% que empiecen por «Discord».
+/// (`Discord\phoenix\store` → `Discord-PhoenixData\store`) y a veces se instala en
+/// `%ProgramData%\<usuario>` en vez de en %LOCALAPPDATA%, así que se buscan en los dos sitios
+/// todas las carpetas que empiecen por «Discord».
 pub fn store_dirs() -> Vec<PathBuf> {
-    let Some(local) = std::env::var_os("LOCALAPPDATA").map(PathBuf::from) else { return vec![] };
-    let Ok(rd) = std::fs::read_dir(&local) else { return vec![] };
+    let var = |k: &str| std::env::var_os(k).map(PathBuf::from);
+    let mut roots: Vec<PathBuf> = var("LOCALAPPDATA").into_iter().collect();
+    if let Some(shared) = var("ProgramData") {
+        // Solo la carpeta de este usuario de Windows: las de otros no son suyas.
+        let profile = var("USERPROFILE").and_then(|p| p.file_name().map(PathBuf::from));
+        for user in [var("USERNAME"), profile].into_iter().flatten() {
+            let root = shared.join(user);
+            if !roots.contains(&root) {
+                roots.push(root);
+            }
+        }
+    }
+    stores_in(&roots)
+}
+
+fn stores_in(roots: &[PathBuf]) -> Vec<PathBuf> {
     let mut out = Vec::new();
-    for e in rd.flatten() {
+    for e in roots.iter().filter_map(|r| std::fs::read_dir(r).ok()).flat_map(|rd| rd.flatten()) {
         let name = e.file_name().to_string_lossy().to_ascii_lowercase();
         if !name.starts_with("discord") {
             continue;
@@ -308,19 +323,30 @@ pub fn store_dirs() -> Vec<PathBuf> {
 
 /// Cuentas con caché, de la más usada recientemente a la menos.
 pub fn find_accounts() -> Vec<AccountPath> {
+    accounts_in(&store_dirs())
+}
+
+/// Al mudarse, Discord deja atrás la caché vieja: de cada cuenta solo vale la más reciente.
+fn accounts_in(stores: &[PathBuf]) -> Vec<AccountPath> {
     let mut out: Vec<(std::time::SystemTime, AccountPath)> = Vec::new();
-    for store in store_dirs() {
-        let Ok(rd) = std::fs::read_dir(&store) else { continue };
+    for rd in stores.iter().filter_map(|s| std::fs::read_dir(s).ok()) {
         for e in rd.flatten() {
             let Some(id) = e.file_name().to_str().and_then(|s| s.parse::<u64>().ok()) else { continue };
             let db = e.path().join("cache.sqlite");
-            if let Ok(meta) = std::fs::metadata(&db) {
-                out.push((meta.modified().unwrap_or(std::time::UNIX_EPOCH), AccountPath { id, db }));
+            if db.is_file() {
+                out.push((last_written(&db), AccountPath { id, db }));
             }
         }
     }
     out.sort_by(|a, b| b.0.cmp(&a.0));
-    out.into_iter().map(|(_, a)| a).collect()
+    let mut seen = HashSet::new();
+    out.into_iter().map(|(_, a)| a).filter(|a| seen.insert(a.id)).collect()
+}
+
+/// Última escritura de Discord en una caché: la del archivo o la de su diario (-wal).
+fn last_written(db: &Path) -> std::time::SystemTime {
+    let wal = db.with_extension("sqlite-wal");
+    [db, wal.as_path()].iter().filter_map(|p| std::fs::metadata(p).and_then(|m| m.modified()).ok()).max().unwrap_or(std::time::UNIX_EPOCH)
 }
 
 // ---------------------------------------------------------------- acceso a la BD
@@ -989,14 +1015,10 @@ impl ChannelMemory {
 }
 
 /// Si la caché `db` es la que Discord ha escrito más recientemente de todas las cuentas (la
-/// de la que usas). Se mira la fecha del archivo y la de su diario (-wal).
+/// de la que usas).
 fn freshest_cache(db: &Path) -> bool {
-    let written = |db: &Path| {
-        let wal = db.with_extension("sqlite-wal");
-        [db, wal.as_path()].iter().filter_map(|p| std::fs::metadata(p).and_then(|m| m.modified()).ok()).max().unwrap_or(std::time::UNIX_EPOCH)
-    };
-    let mine = written(db);
-    find_accounts().iter().all(|a| a.db == db || written(&a.db) <= mine)
+    let mine = last_written(db);
+    find_accounts().iter().all(|a| a.db == db || last_written(&a.db) <= mine)
 }
 
 fn memory_path() -> PathBuf {
@@ -1727,11 +1749,14 @@ pub fn spawn(shared: SharedRef) {
 
 fn watch_account(shared: SharedRef, acc: AccountPath) {
     let mut hidden_gen = 0u32;
+    // Discord se ha mudado y ahora escribe la caché de esta cuenta en otra carpeta.
+    let moved = || find_accounts().iter().any(|a| a.id == acc.id && a.db != acc.db);
+    let mut checked = Instant::now();
     loop {
         if shared.quit_requested.load(Ordering::Relaxed) {
             return;
         }
-        if !acc.db.exists() {
+        if !acc.db.exists() || moved() {
             shared.rt().accounts.retain(|(id, _)| *id != acc.id);
             return;
         }
@@ -1784,6 +1809,12 @@ fn watch_account(shared: SharedRef, acc: AccountPath) {
             if !acc.db.exists() {
                 break;
             }
+            if checked.elapsed() > Duration::from_secs(20) {
+                checked = Instant::now();
+                if moved() {
+                    break;
+                }
+            }
             let gen = shared.hidden_generation.load(Ordering::Relaxed);
             if gen != hidden_gen {
                 hidden_gen = gen;
@@ -1805,6 +1836,31 @@ fn watch_account(shared: SharedRef, acc: AccountPath) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn reads_the_cache_discord_is_writing_after_moving() {
+        let base = std::env::temp_dir().join(format!("horizon-stores-{}", std::process::id()));
+        let (local, shared) = (base.join("local"), base.join("shared"));
+        let day = |n: u64| std::time::UNIX_EPOCH + Duration::from_secs(n * 86_400);
+        let put = |store: PathBuf, id: u64, file: &str, at: u64| {
+            let dir = store.join(id.to_string());
+            std::fs::create_dir_all(&dir).unwrap();
+            let f = std::fs::File::create(dir.join(file)).unwrap();
+            f.set_modified(day(at)).unwrap();
+            dir.join("cache.sqlite")
+        };
+        let old = local.join("Discord").join("phoenix").join("store");
+        let new = shared.join("Discord").join("phoenix").join("store");
+        put(old.clone(), 1, "cache.sqlite", 10);
+        let only_old = put(old, 2, "cache.sqlite", 11);
+        // El archivo principal va atrasado: lo reciente está en su diario.
+        let current = put(new.clone(), 1, "cache.sqlite", 9);
+        put(new, 1, "cache.sqlite-wal", 20);
+        put(shared.join("Otra").join("store"), 3, "cache.sqlite", 30);
+        let found: Vec<_> = accounts_in(&stores_in(&[local, shared])).into_iter().map(|a| (a.id, a.db)).collect();
+        std::fs::remove_dir_all(&base).unwrap();
+        assert_eq!(found, [(1, current), (2, only_old)]);
+    }
 
     #[test]
     fn the_channel_register_keeps_what_discord_stops_sending() {
